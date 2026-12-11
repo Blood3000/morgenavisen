@@ -1,37 +1,34 @@
-name: Weather collection
+name: Daily edition
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - .github/workflows/weather.yml
   schedule:
-    - cron: '23 */3 * * *'
+    - cron: '30 4 * * *'
+      timezone: 'Europe/Copenhagen'
 permissions:
   contents: write
 concurrency:
-  group: weather-collection
+  group: daily-edition
   cancel-in-progress: false
 jobs:
-  weather:
+  collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m unittest discover -s scripts -p 'test_*.py'
+      - run: python scripts/collect.py
       - run: python scripts/weather.py
         env:
           MET_TERMS_ACCEPTED: 'true'
       - run: |
-          test -s data/weather.json
-          python -c "import json; d=json.load(open('data/weather.json')); assert d['timeseries']; print('Forecast entries:', len(d['timeseries']))"
-      - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/weather.json
+          git add data/
           if ! git diff --cached --quiet; then
-            git commit -m 'Update cached weather forecast'
+            git commit -m 'Update daily edition'
             git pull --rebase
             git push
           fi
