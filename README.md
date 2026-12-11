@@ -53,3 +53,6 @@ GitHub Actions og GitHub Pages undersøges som gratis drift inden for deres kvot
 - Daglig workflow indsamler nyheder og vejr og gemmer JSON i repository. Publicering via Pages skal verificeres; commits fra standard Actions-token udløser ikke nødvendigvis Pages-build.
 - Eksisterende mobilprototype er koblet til JSON, med sektionsmenu, læsevisning, kildeoversigt og time-/7-dages vejrvisning. Ingen rigtige artikelbilleder eller AI-resuméer endnu. Gemte/læste markeringer nulstilles ved ny udgave for at undgå forkert indeksmatch.
 - Workflow og brugerflade er endnu ikke end-to-end-testet; tidszoneunderstøttelse, første live vejrdata og publicering af daglig udgave skal verificeres.
+
+## Første samlede udgave
+Daily edition #2 (11. december 2026): 174 historier, 86 prognosepunkter, 7 fungerende feeds og 3 beståede enhedstests. Data gemt på main. Denne README-commit udløser en ny Pages-build ved branch-baseret publicering. Offentlig visning er endnu ikke verificeret; fremtidige automatiske data-commits kræver særskilt Pages-publicering.
