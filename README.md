@@ -56,3 +56,9 @@ GitHub Actions og GitHub Pages undersøges som gratis drift inden for deres kvot
 
 ## Første samlede udgave
 Daily edition #2 (11. december 2026): 174 historier, 86 prognosepunkter, 7 fungerende feeds og 3 beståede enhedstests. Data gemt på main. Denne README-commit udløser en ny Pages-build ved branch-baseret publicering. Offentlig visning er endnu ikke verificeret; fremtidige automatiske data-commits kræver særskilt Pages-publicering.
+
+## Grafisk vejrudsigt
+- Yr-inspireret SVG-visning med fælles tidsakse, vejrsymboler, temperaturkurve, nedbørssøjler og vindkurve.
+- Valg mellem 24 timer og 7 dage, vandret scrolling og dansk lokal tid.
+- Nedbør vises pr. tilgængeligt prognoseinterval (1 eller 6 timer); ingen opdigtede vindstød eller usikkerhedsintervaller.
+- Ingen eksterne grafbiblioteker eller ekstra driftsudgifter. Vejrsymboler er foreløbige emoji. Mobilvisning afventer praktisk test.
