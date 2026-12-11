@@ -72,3 +72,5 @@ Daily edition #2 (11. december 2026): 174 historier, 86 prognosepunkter, 7 funge
 - Baggrundsikoner kan slås til/fra med knappen Ikoner i grafvisningen. Standard er fra; valget gemmes lokalt. Vejrsymboler langs tidsaksen og signaturforklaringen bevares.
 
 - De tre faste skalakolonner er komprimeret fra 76 til 60 px uden at reducere skriftstørrelsen.
+
+- Swipe: vandret swipe i begge retninger lukker læsevisningen; lodret swipe på hero-billedet skifter artikel, mens resten af artiklen kan scrolles normalt. Afventer mobiltest.
