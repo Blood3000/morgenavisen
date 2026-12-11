@@ -68,3 +68,5 @@ Daily edition #2 (11. december 2026): 174 historier, 86 prognosepunkter, 7 funge
 - Yr-inspireret revision: separat dato og klokkeslæt, faste Y-akser, heltalsskalaer, dag/nat-symboler, temperaturfarve ved frysepunktet, blå nedbørssøjler, lilla vindkurve med betingede vindstød, diskret kurvefyld og signaturforklaring. Lokal dansk opdateringstid. Grafhøjde 150 px plus signatur; mobiltest og publicering afventer. Vindstød vises kun hvis tilgængelige i data.
 
 - Fælles kompakt vejrdiagram (150 px): tre faste, uafhængige farvekodede skalaer med heltal, rød temperaturkurve, blå nedbørssøjler pr. prognoseinterval og lilla vindkurve med eventuelle vindstød. Store gentagne SVG-baggrundsikoner med 30 % opacitet. Tabelvisning og 24 timer/7 dage bevaret. Temperaturkurven er ensfarvet for at matche sin skala. Mobiltest og Pages-publicering afventer verificering.
+
+- Baggrundsikoner kan slås til/fra med knappen Ikoner i grafvisningen. Standard er fra; valget gemmes lokalt. Vejrsymboler langs tidsaksen og signaturforklaringen bevares.
