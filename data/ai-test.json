@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-11T18:47:15.837499+00:00",
+  "test": true,
+  "input_sha": "fb96c923d08bd114476a0deb8aa8216e77defa3e",
+  "articles": [
+    {
+      "section": "Teknologi",
+      "title": "Mulig læk af pasoplysninger om Harry, Meghan og tidligere premierministre",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 17:19:25 GMT"
+        }
+      ],
+      "summary": "BBC rapporterer, at pasoplysninger om Harry, Meghan og tidligere premierministre tilsyneladende er blevet eksponeret ved et databrud.",
+      "summary_type": "ai_rss_headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Olieprisen falder til laveste niveau siden august",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 13:53:36 GMT"
+        }
+      ],
+      "summary": "Ifølge BBC er olieprisen faldet til det laveste niveau siden august på baggrund af håb om fred i krigen mellem USA og Iran.",
+      "summary_type": "ai_rss_headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Forskere undersøger skeletfund ved Tower of London",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+          "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 06:02:24 GMT"
+        }
+      ],
+      "summary": "BBC rapporterer, at forskere forsøger at opklare mysteriet om skeletter fundet ved Tower of London.",
+      "summary_type": "ai_rss_headline_digest"
+    }
+  ]
+}
