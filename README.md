@@ -42,3 +42,8 @@ GitHub Actions og GitHub Pages undersøges som gratis drift inden for deres kvot
 - Konservativ titelbaseret gruppering inden for samme sektion og 24 timer. Tre automatiske enhedstests tilføjet. Tværsproglig gruppering og egentlig AI-opsummering er ikke implementeret; headline_digest er kun en samling overskrifter.
 - MET Norway Locationforecast-indsamler tilføjet med Helsingør som foreløbig lokalitet, identifikation, cache og licensmetadata. Ingen livekald før ejeren har accepteret https://docs.api.met.no/doc/TermsOfService. Aktivering kræver MET_TERMS_ACCEPTED=true samt vedvarende cache i driftsmiljøet. Ingen planlagt vejrworkflow endnu.
 - Ny Actions-test konfigureret; resultat endnu ikke verificeret. Ingen færdig brugerflade eller publicering af data endnu.
+
+## Verificering og vejraktivering
+- RSS validation #3: alle 7 feeds leverede i alt 183 gyldige poster før deduplikering. Alle 3 grupperingstests bestået.
+- Projektejer har accepteret MET API-vilkårene 11. december 2026.
+- Vejrworkflow aktiveret hver tredje time ved minut 23 UTC, med vedvarende cache i data/weather.json, betingede HTTP-kald og kilde-/licensmetadata. Første livekørsel afventer verificering. Vejrvisning i brugerfladen er endnu ikke implementeret.
