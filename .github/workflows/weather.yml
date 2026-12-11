@@ -1,6 +1,9 @@
 name: Daily edition
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/weather.yml
   schedule:
     - cron: '30 4 * * *'
       timezone: 'Europe/Copenhagen'
@@ -23,6 +26,8 @@ jobs:
       - run: python scripts/weather.py
         env:
           MET_TERMS_ACCEPTED: 'true'
+      - run: |
+          python -c "import json; n=json.load(open('data/news.json')); w=json.load(open('data/weather.json')); assert n['articles'] and all(a['sources'] for a in n['articles']); assert w['timeseries']; print('Stories:',len(n['articles']),'Forecast entries:',len(w['timeseries']))"
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
