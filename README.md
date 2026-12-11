@@ -35,3 +35,10 @@ GitHub Actions og GitHub Pages undersøges som gratis drift inden for deres kvot
 - Kildehenvisning og tidspunkt for seneste opdatering.
 - API-identifikation, caching og licenskrav skal overholdes.
 - [ ] Verificer API-vilkår og implementer vejrindsamling.
+
+## Version 0.2 – 11. december 2026
+- Første RSS-test: BBC 25, DR 20, NASA 10 gyldige poster (55 før deduplikering), bekræftet i Actions-log.
+- Fire yderligere RSS-feeds tilføjet som kandidater; tilgængelighed og genbrugsvilkår afventer verificering.
+- Konservativ titelbaseret gruppering inden for samme sektion og 24 timer. Tre automatiske enhedstests tilføjet. Tværsproglig gruppering og egentlig AI-opsummering er ikke implementeret; headline_digest er kun en samling overskrifter.
+- MET Norway Locationforecast-indsamler tilføjet med Helsingør som foreløbig lokalitet, identifikation, cache og licensmetadata. Ingen livekald før ejeren har accepteret https://docs.api.met.no/doc/TermsOfService. Aktivering kræver MET_TERMS_ACCEPTED=true samt vedvarende cache i driftsmiljøet. Ingen planlagt vejrworkflow endnu.
+- Ny Actions-test konfigureret; resultat endnu ikke verificeret. Ingen færdig brugerflade eller publicering af data endnu.
