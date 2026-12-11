@@ -22,9 +22,9 @@ const scales=[[tmin,tmin+4*ts],[0,4*ps],[0,4*ws]];
 const y=(v,k)=>bottom-(v-scales[k][0])/(scales[k][1]-scales[k][0])*(bottom-top);
 const txt=(x,y,s,color='#d0d7df',anchor='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="'+color+'">'+esc(s)+'</text>';
 const startSvg=w=>'<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+H+'" style="display:block;font:10px system-ui">';
-let svg=startSvg(width),axis=startSvg(76),prev='';
-['°C','mm','m/s'].forEach((s,k)=>axis+=txt(13+k*25,34,s,colors[k]));
-for(let i=0;i<=4;i++){const yy=top+i*(bottom-top)/4;svg+='<path d="M0 '+yy+'H'+width+'" stroke="#39434d"/>';scales.forEach(([lo,hi],k)=>axis+=txt(13+k*25,yy+3,hi-i*(hi-lo)/4,colors[k]))}
+let svg=startSvg(width),axis=startSvg(60),prev='';
+['°C','mm','m/s'].forEach((s,k)=>axis+=txt(10+k*20,34,s,colors[k]));
+for(let i=0;i<=4;i++){const yy=top+i*(bottom-top)/4;svg+='<path d="M0 '+yy+'H'+width+'" stroke="#39434d"/>';scales.forEach(([lo,hi],k)=>axis+=txt(10+k*20,yy+3,hi-i*(hi-lo)/4,colors[k]))}
 const dateFmt=new Intl.DateTimeFormat('da-DK',{timeZone:'Europe/Copenhagen',weekday:'short',day:'numeric',month:'short'}),hourFmt=new Intl.DateTimeFormat('da-DK',{timeZone:'Europe/Copenhagen',hour:'2-digit',minute:'2-digit'});
 rows.forEach((t,i)=>{const date=dateFmt.format(new Date(t.time));if(date!==prev){svg+=txt(x(t),10,date,'#d0d7df','start');prev=date}if(i%(hours===24?2:4)===0){svg+=txt(x(t),23,hourFmt.format(new Date(t.time)));svg+=txt(x(t),36,icon(t.data.next_1_hours?.summary?.symbol_code??t.data.next_6_hours?.summary?.symbol_code));svg+='<path d="M'+x(t)+' '+top+'V'+bottom+'" stroke="#39434d"/>'}});
 if(showIcons)for(let offset=0;offset<width;offset+=300){svg+='<g transform="translate('+offset+' 48)" opacity=".30" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><g stroke="'+colors[0]+'"><rect x="36" y="7" width="14" height="48" rx="7"/><circle cx="43" cy="66" r="13"/><path d="M43 26V66"/></g><path stroke="'+colors[1]+'" d="M145 7Q100 65 132 77Q145 84 158 77Q190 65 145 7Z"/><path stroke="'+colors[2]+'" d="M215 24H257Q280 24 270 9 M207 44H272Q293 44 283 29 M218 64H255Q276 64 266 79"/></g>'}
