@@ -1,1 +1,29 @@
-# morgenavisen
+# Morgenavisen
+
+Personlig, reklamefri digital morgenavis.
+
+## Krav
+- Mobilvenlig sektionsmenu med nyheder vist med billede (hvor tilladt), titel og kort opsummering.
+- Fungerende scrolling og navigation på mobil.
+- Én kilde: direkte link til originalartiklen.
+- Flere kilder: »Se alle kilder (N)« åbner en samlet oversigt med medienavn, artikeltitel, publiceringsdato (hvis tilgængelig) og direkte link til hver originalartikel.
+- Alle og kun de kilder, der faktisk ligger til grund for opsummeringen, skal angives.
+- Ingen nødvendige betalte API'er eller løbende driftsudgifter.
+- Respekter ophavsret og kildernes adgangsvilkår.
+
+## Foreslået arkitektur
+Gratis RSS-feeds → normalisering → gruppering af historier → opsummering → JSON → mobilvenlig webapp/PWA.
+GitHub Actions og GitHub Pages undersøges som gratis drift inden for deres kvoter. Automatisk opsummering uden betalt AI-API er endnu ikke afklaret.
+
+## Roadmap
+- [x] Repository oprettet
+- [x] Indledende krav dokumenteret
+- [ ] Test gratis RSS-kilder og metadata
+- [ ] Implementer nyhedsindsamler
+- [ ] Afprøv gruppering og gratis opsummering
+- [ ] Implementer nyhedsvisning og kildeoversigt
+- [ ] Test mobilnavigation og scrolling
+- [ ] Automatiser opdatering
+
+## Status
+11. december 2026: Tidlig brugerfladeprototype afprøvet i chatten. RSS-indsamling, opsummering og automatisk drift er endnu ikke verificeret.
