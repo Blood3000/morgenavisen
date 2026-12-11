@@ -62,3 +62,5 @@ Daily edition #2 (11. december 2026): 174 historier, 86 prognosepunkter, 7 funge
 - Valg mellem 24 timer og 7 dage, vandret scrolling og dansk lokal tid.
 - Nedbør vises pr. tilgængeligt prognoseinterval (1 eller 6 timer); ingen opdigtede vindstød eller usikkerhedsintervaller.
 - Ingen eksterne grafbiblioteker eller ekstra driftsudgifter. Vejrsymboler er foreløbige emoji. Mobilvisning afventer praktisk test.
+
+- Mobilfeedback: grafhøjde reduceret fra 390 til 130 px; kompakte kontroller og skift mellem graf og tabel, med lokalt gemt visningsvalg. Begge understøtter 24 timer og 7 dage. Tabel kan scrolles i et begrænset felt. Afventer mobiltest af læsbarhed og samlet sektionshøjde.
