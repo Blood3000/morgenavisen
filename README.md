@@ -70,3 +70,5 @@ Daily edition #2 (11. december 2026): 174 historier, 86 prognosepunkter, 7 funge
 - Fælles kompakt vejrdiagram (150 px): tre faste, uafhængige farvekodede skalaer med heltal, rød temperaturkurve, blå nedbørssøjler pr. prognoseinterval og lilla vindkurve med eventuelle vindstød. Store gentagne SVG-baggrundsikoner med 30 % opacitet. Tabelvisning og 24 timer/7 dage bevaret. Temperaturkurven er ensfarvet for at matche sin skala. Mobiltest og Pages-publicering afventer verificering.
 
 - Baggrundsikoner kan slås til/fra med knappen Ikoner i grafvisningen. Standard er fra; valget gemmes lokalt. Vejrsymboler langs tidsaksen og signaturforklaringen bevares.
+
+- De tre faste skalakolonner er komprimeret fra 76 til 60 px uden at reducere skriftstørrelsen.
