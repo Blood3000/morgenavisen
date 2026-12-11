@@ -47,3 +47,9 @@ GitHub Actions og GitHub Pages undersøges som gratis drift inden for deres kvot
 - RSS validation #3: alle 7 feeds leverede i alt 183 gyldige poster før deduplikering. Alle 3 grupperingstests bestået.
 - Projektejer har accepteret MET API-vilkårene 11. december 2026.
 - Vejrworkflow aktiveret hver tredje time ved minut 23 UTC, med vedvarende cache i data/weather.json, betingede HTTP-kald og kilde-/licensmetadata. Første livekørsel afventer verificering. Vejrvisning i brugerfladen er endnu ikke implementeret.
+
+## Daglig udgave og brugerflade
+- Den tidligere tretimersplan er erstattet af én daglig kørsel kl. 04.30 Europe/Copenhagen (mål: klar kl. 05.00; GitHub kan forsinke planlagte kørsler). Manuel kørsel er også mulig.
+- Daglig workflow indsamler nyheder og vejr og gemmer JSON i repository. Publicering via Pages skal verificeres; commits fra standard Actions-token udløser ikke nødvendigvis Pages-build.
+- Eksisterende mobilprototype er koblet til JSON, med sektionsmenu, læsevisning, kildeoversigt og time-/7-dages vejrvisning. Ingen rigtige artikelbilleder eller AI-resuméer endnu. Gemte/læste markeringer nulstilles ved ny udgave for at undgå forkert indeksmatch.
+- Workflow og brugerflade er endnu ikke end-to-end-testet; tidszoneunderstøttelse, første live vejrdata og publicering af daglig udgave skal verificeres.
