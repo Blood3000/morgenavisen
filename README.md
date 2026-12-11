@@ -27,3 +27,11 @@ GitHub Actions og GitHub Pages undersøges som gratis drift inden for deres kvot
 
 ## Status
 11. december 2026: Tidlig brugerfladeprototype afprøvet i chatten. RSS-indsamling, opsummering og automatisk drift er endnu ikke verificeret.
+
+## Vejrudsigt
+- Vejrdata fra MET Norway (Yr), via Locationforecast API, under gældende vilkår.
+- Foreslået: dagens timeprognose og 7-dages udsigt med temperatur, nedbør, vind og vejrikoner.
+- Valgfri lokalitet, foreslået standard Helsingør.
+- Kildehenvisning og tidspunkt for seneste opdatering.
+- API-identifikation, caching og licenskrav skal overholdes.
+- [ ] Verificer API-vilkår og implementer vejrindsamling.
