@@ -1,0 +1,596 @@
+{
+  "input_sha": "fb96c923d08bd114476a0deb8aa8216e77defa3e",
+  "updated": "2026-12-11T18:47:15.837499+00:00",
+  "test": true,
+  "articles": [
+    {
+      "section": "Teknologi",
+      "title": "Mulig læk af pasoplysninger om Harry, Meghan og tidligere premierministre",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 17:19:25 GMT"
+        }
+      ],
+      "summary": "Pasoplysninger om Harry, Meghan og tidligere premierministre ser ifølge RSS-overskriften ud til at være blevet eksponeret ved et databrud.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 0
+    },
+    {
+      "section": "Teknologi",
+      "title": "Etisk hacker afslører svagheder i it-systemer",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 16:21:44 GMT"
+        }
+      ],
+      "summary": "Afslørede sikkerhedsbrister sætter fokus på it-systemernes sårbarhed.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 1
+    },
+    {
+      "section": "Teknologi",
+      "title": "Acorn Computers' medstifter Chris Curry er død",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 16:02:35 GMT"
+        }
+      ],
+      "summary": "Chris Curry, der var med til at grundlægge Acorn Computers, er død som 80-årig.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 2
+    },
+    {
+      "section": "Teknologi",
+      "title": "Oliepris på laveste niveau siden august",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 13:53:36 GMT"
+        }
+      ],
+      "summary": "Olieprisen er ifølge overskriften faldet på baggrund af håb om fred mellem USA og Iran.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 3
+    },
+    {
+      "section": "Teknologi",
+      "title": "Huangs vidneudsagn vækker vrede blandt amerikanske politikere",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 11:15:53 GMT"
+        }
+      ],
+      "summary": "Politikere reagerer kritisk trods et løfte om at ændre Nvidias salg af chips.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 4
+    },
+    {
+      "section": "Teknologi",
+      "title": "Dario Amodei kåret til årets person af Time",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Who is Time Person of The Year Dario Amodei?",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 04:44:15 GMT"
+        }
+      ],
+      "summary": "Artiklen sætter fokus på Dario Amodei, som Time har kåret til årets person.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 5
+    },
+    {
+      "section": "Teknologi",
+      "title": "Emballage bliver et samlerobjekt",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Why packaging is becoming collectable",
+          "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 00:02:31 GMT"
+        }
+      ],
+      "summary": "Artiklen undersøger, hvorfor emballage er blevet interessant for samlere.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 6
+    },
+    {
+      "section": "Teknologi",
+      "title": "AI-virksomheder ønsker ændret australsk ophavsret",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 19:28:58 GMT"
+        }
+      ],
+      "summary": "Kunstnere protesterer mod AI-virksomheders ønske om ændringer af Australiens ophavsretslovgivning.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 7
+    },
+    {
+      "section": "Teknologi",
+      "title": "ChatGPT genkender tegn på slagtilfælde under teknisk support",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "ChatGPT spots man is having stroke in chat about tech support",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 16:09:02 GMT"
+        }
+      ],
+      "summary": "Overskriften beskriver en mand, hvis slagtilfælde blev opdaget under en samtale med ChatGPT om teknisk support.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 8
+    },
+    {
+      "section": "Teknologi",
+      "title": "Cyberangreb giver adgangsproblemer hos Hargreaves Lansdown",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 13:26:22 GMT"
+        }
+      ],
+      "summary": "Kunder har problemer med at få adgang til en kontroltjeneste efter et cyberangreb.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 9
+    },
+    {
+      "section": "Teknologi",
+      "title": "Passagerdata stjålet ved hackerangreb mod Changi-lufthavnen",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 11:25:53 GMT"
+        }
+      ],
+      "summary": "Ifølge overskriften er oplysninger om 1,7 millioner passagerer blevet stjålet ved et hackerangreb i Singapore.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 10
+    },
+    {
+      "section": "Teknologi",
+      "title": "Nvidia sænker Jensen Huangs løn til én dollar",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 10:10:25 GMT"
+        }
+      ],
+      "summary": "Ifølge overskriften advarer Nvidia også om mulige bøder efter en påstået spionagesag med forbindelse til Kina.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 11
+    },
+    {
+      "section": "Teknologi",
+      "title": "Ofcom klar til konflikt om sociale medier for børn",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 08:18:07 GMT"
+        }
+      ],
+      "summary": "Tilsynet signalerer, at det ikke vil vige tilbage for en konflikt med teknologivirksomheder om et forbud for børn under 16 år.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 12
+    },
+    {
+      "section": "Videnskab",
+      "title": "Bliver himlen klar under Geminidernes maksimum?",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+          "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 17:06:23 GMT"
+        }
+      ],
+      "summary": "Artiklen undersøger udsigten til klart vejr, når Geminidernes meteorregn topper.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 21
+    },
+    {
+      "section": "Videnskab",
+      "title": "Forskere undersøger skeletfund ved Tower of London",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+          "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 06:02:24 GMT"
+        }
+      ],
+      "summary": "Forskere forsøger at opklare mysteriet om skeletter fundet ved Tower of London.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 22
+    },
+    {
+      "section": "Videnskab",
+      "title": "Anden terminal i Holyhead havn genåbner i det nye år",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Second terminal to reopen at Holyhead Port in the new year",
+          "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 12:09:06 GMT"
+        }
+      ],
+      "summary": "Havnens anden terminal ventes ifølge overskriften at genåbne i det nye år.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 23
+    },
+    {
+      "section": "Videnskab",
+      "title": "Britiske meteorologer overraskede over varmeprognose for 2027",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 11:22:42 GMT"
+        }
+      ],
+      "summary": "Met Office-forskere beskrives som chokerede over prognosen for rekordvarme i 2027.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 24
+    },
+    {
+      "section": "Videnskab",
+      "title": "Skatterabatter skal hjælpe kommuner med ulovlige affaldspladser",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Tax rebates to help councils clear up illegal waste sites",
+          "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 11:10:54 GMT"
+        }
+      ],
+      "summary": "Skatterabatter skal understøtte kommunernes oprydning på ulovlige affaldspladser.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 25
+    },
+    {
+      "section": "Videnskab",
+      "title": "Elefanter deltager i jagten på undsluppet tiger i Indien",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Elephants join search for Indian tiger on the loose for six days",
+          "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 09:53:36 GMT"
+        }
+      ],
+      "summary": "Elefanter er sat ind i eftersøgningen af en tiger, der ifølge overskriften har været på fri fod i seks dage.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 26
+    },
+    {
+      "section": "Videnskab",
+      "title": "Met Office: 2027 bliver næsten sikkert det varmeste år målt",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 00:31:09 GMT"
+        }
+      ],
+      "summary": "Det britiske meteorologiske institut vurderer ifølge overskriften, at 2027 næsten sikkert bliver det varmeste registrerede år.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 27
+    }
+  ],
+  "frasorteringsforslag": [
+    {
+      "input_index": 13,
+      "title": "Tech Life",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Tech Life",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 14,
+      "title": "Tech Life",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Tech Life",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 01 Dec 2026 20:30:00 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 15,
+      "title": "Tech Life",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Tech Life",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 24 Nov 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 16,
+      "title": "Tech Life",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Tech Life",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 17 Nov 2026 20:30:00 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 17,
+      "title": "Tech Now",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Tech Now",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 05 Dec 2026 01:00:17 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 18,
+      "title": "Tech Now",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Tech Now",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 28 Nov 2026 01:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 19,
+      "title": "Tech Now",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Tech Now",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 21 Nov 2026 01:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 20,
+      "title": "Tech Now",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Tech Now",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 14 Nov 2026 01:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 45,
+      "title": "BBC Inside Science",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "BBC Inside Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 46,
+      "title": "BBC Inside Science",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "BBC Inside Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 03 Dec 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 47,
+      "title": "BBC Inside Science",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "BBC Inside Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978n?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 26 Nov 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 48,
+      "title": "BBC Inside Science",
+      "reason": "Generisk programtitel uden konkret emne",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "BBC Inside Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978m?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 19 Nov 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "input_index": 164,
+      "title": "Basic Object Motion",
+      "reason": "Undervisningsmateriale frem for aktuel nyhed",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Basic Object Motion",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+          "published": "Fri, 11 Dec 2026 17:05:34 +0000"
+        }
+      ]
+    },
+    {
+      "input_index": 165,
+      "title": "Motion of Free Falling Object",
+      "reason": "Undervisningsmateriale frem for aktuel nyhed",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Motion of Free Falling Object",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+          "published": "Fri, 11 Dec 2026 17:04:57 +0000"
+        }
+      ]
+    },
+    {
+      "input_index": 166,
+      "title": "Free Fall without Air Resistance",
+      "reason": "Undervisningsmateriale frem for aktuel nyhed",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Free Fall without Air Resistance",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+          "published": "Fri, 11 Dec 2026 17:04:40 +0000"
+        }
+      ]
+    },
+    {
+      "input_index": 167,
+      "title": "Falling Object with Air Resistance",
+      "reason": "Undervisningsmateriale frem for aktuel nyhed",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Falling Object with Air Resistance",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+          "published": "Fri, 11 Dec 2026 17:04:24 +0000"
+        }
+      ]
+    },
+    {
+      "input_index": 168,
+      "title": "Aircraft Motion – Newton’s first law",
+      "reason": "Undervisningsmateriale frem for aktuel nyhed",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Aircraft Motion – Newton’s first law",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+          "published": "Fri, 11 Dec 2026 17:03:30 +0000"
+        }
+      ]
+    },
+    {
+      "input_index": 169,
+      "title": "Aircraft Translations",
+      "reason": "Undervisningsmateriale frem for aktuel nyhed",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Aircraft Translations",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+          "published": "Fri, 11 Dec 2026 17:03:11 +0000"
+        }
+      ]
+    },
+    {
+      "input_index": 170,
+      "title": "Airplane Parts and Function",
+      "reason": "Undervisningsmateriale frem for aktuel nyhed",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Airplane Parts and Function",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+          "published": "Fri, 11 Dec 2026 17:02:03 +0000"
+        }
+      ]
+    },
+    {
+      "input_index": 171,
+      "title": "Fuselage",
+      "reason": "Undervisningsmateriale frem for aktuel nyhed",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Fuselage",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+          "published": "Fri, 11 Dec 2026 17:01:46 +0000"
+        }
+      ]
+    },
+    {
+      "input_index": 172,
+      "title": "Winglets",
+      "reason": "Undervisningsmateriale frem for aktuel nyhed",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Winglets",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+          "published": "Fri, 11 Dec 2026 17:01:11 +0000"
+        }
+      ]
+    },
+    {
+      "input_index": 173,
+      "title": "Ailerons",
+      "reason": "Undervisningsmateriale frem for aktuel nyhed",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Ailerons",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/",
+          "published": "Fri, 11 Dec 2026 17:00:31 +0000"
+        }
+      ]
+    }
+  ],
+  "next_input_index": 28
+}
