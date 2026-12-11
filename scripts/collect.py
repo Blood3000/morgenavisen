@@ -1,4 +1,7 @@
 import json
+import re
+from html import unescape
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from datetime import datetime, timezone
 from urllib.request import Request, urlopen
@@ -7,10 +10,42 @@ import xml.etree.ElementTree as ET
 
 # Candidate feeds: availability and reuse terms still need verification.
 FEEDS = [
+    ('BBC Technology', 'https://feeds.bbci.co.uk/news/technology/rss.xml', 'Teknologi'),
+    ('BBC Science', 'https://feeds.bbci.co.uk/news/science_and_environment/rss.xml', 'Videnskab'),
+    ('The Guardian', 'https://www.theguardian.com/world/rss', 'Verden'),
+    ('DR Politik', 'https://www.dr.dk/nyheder/service/feeds/politik', 'Danmark'),
     ('BBC', 'https://feeds.bbci.co.uk/news/world/rss.xml', 'Verden'),
     ('DR', 'https://www.dr.dk/nyheder/service/feeds/allenyheder', 'Danmark'),
     ('NASA', 'https://www.nasa.gov/news-release/feed/', 'Videnskab'),
 ]
+
+def tokens(title):
+    return set(re.findall(r"[^\W_]+", title.casefold())) - set("the a an of in on to for and is as at by from with det en et og i på af til med er for".split())
+
+def related(a, b):
+    x, y = tokens(a['title']), tokens(b['title'])
+    if len(x & y) < 4 or len(x & y) / max(1, len(x | y)) < .65:
+        return False
+    try:
+        return abs((parsedate_to_datetime(a['sources'][0]['published']) - parsedate_to_datetime(b['sources'][0]['published'])).total_seconds()) <= 86400
+    except (TypeError, ValueError):
+        return False
+
+def group(articles):
+    groups = []
+    for article in articles:
+        match = next((g for g in groups if g['section'] == article['section'] and all(related(member, article) for member in g['members'])), None)
+        if match is None:
+            match = {'section': article['section'], 'title': article['title'], 'members': []}
+            groups.append(match)
+        match['members'].append(article)
+    for g in groups:
+        members = g.pop('members')
+        g['sources'] = [s for a in members for s in a['sources']]
+        # Headline-based digest only; no invented synthesis or article body reuse.
+        g['summary'] = ' / '.join(dict.fromkeys(a['title'] for a in members))
+        g['summary_type'] = 'headline_digest'
+    return groups
 
 def collect():
     articles, errors, seen = [], [], set()
@@ -39,7 +74,7 @@ def collect():
         raise SystemExit('No articles collected; previous output preserved')
     output = Path('data/news.json')
     output.parent.mkdir(exist_ok=True)
-    output.write_text(json.dumps({'updated': datetime.now(timezone.utc).isoformat(), 'articles': articles, 'errors': errors}, ensure_ascii=False, indent=2), encoding='utf-8')
+    output.write_text(json.dumps({'updated': datetime.now(timezone.utc).isoformat(), 'articles': group(articles), 'errors': errors}, ensure_ascii=False, indent=2), encoding='utf-8')
 
 if __name__ == '__main__':
     collect()
