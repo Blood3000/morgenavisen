@@ -1,6 +1,6 @@
 {
   "input_sha": "fb96c923d08bd114476a0deb8aa8216e77defa3e",
-  "updated": "2026-12-12T03:00:12.364Z",
+  "updated": "2026-12-12T04:01:55.966Z",
   "test": true,
   "articles": [
     {
@@ -1208,6 +1208,306 @@
       "summary": "Dommen har ifølge overskriften skabt frygt for sager om bigami blandt personer med indisk baggrund.",
       "summary_type": "ai_rss_headline_digest",
       "input_index": 91
+    },
+    {
+      "section": "Verden",
+      "title": "Burnham lover mærkbare forbedringer for pressede familier i tiårsplan",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Burnham promises ‘tangible benefits’ for struggling families in 10-year plan",
+          "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
+          "published": "Fri, 11 Dec 2026 18:34:46 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 92
+    },
+    {
+      "section": "Verden",
+      "title": "Downing Street offentliggør dokumentation om Burnhams møder med Manchester City",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – latest updates",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+          "published": "Fri, 11 Dec 2026 18:33:41 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 93
+    },
+    {
+      "section": "Verden",
+      "title": "Politiet søger mand efter formodet bortførelsesforsøg mod treårig pige i Sydlondon",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Police hunt man after alleged attempted abduction of three-year-old girl in south London",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/police-hunt-man-alleged-attempted-abduction-girl-3-south-london",
+          "published": "Fri, 11 Dec 2026 18:12:48 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 94
+    },
+    {
+      "section": "Verden",
+      "title": "Tre britiske byggemarkedskæders hjemmesider lukket efter muligt cyberangreb",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+          "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+          "published": "Fri, 11 Dec 2026 17:36:59 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 95
+    },
+    {
+      "section": "Verden",
+      "title": "Britiske skoleeksamener kan få flere multiple choice-spørgsmål",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "A-level and GCSE exams could feature more multiple-choice questions",
+          "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
+          "published": "Fri, 11 Dec 2026 17:30:11 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 96
+    },
+    {
+      "section": "Verden",
+      "title": "Mysteriet om en ugle, der angriber mennesker, fortsætter efter den mistænkte ugles død",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Hoo-dunnit? Mystery of people-blitzing owl deepens after prime suspect’s death",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/owl-attacks-humans-massachusetts",
+          "published": "Fri, 11 Dec 2026 18:27:25 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 97
+    },
+    {
+      "section": "Verden",
+      "title": "USA's Senat fremmer midlertidig finansiering; Trump og Putin drøfter våbenhvile i Ukraine",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+          "published": "Fri, 11 Dec 2026 18:17:22 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 98
+    },
+    {
+      "section": "Verden",
+      "title": "USA's Senat fremmer midlertidig finansiering for at undgå nedlukning",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "US Senate advances short-term funding bill to avert government shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+          "published": "Fri, 11 Dec 2026 17:42:50 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 99
+    },
+    {
+      "section": "Verden",
+      "title": "Føderalt forbud mod hampbaserede produkter skaber uro i THC-industrien",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
+          "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+          "published": "Fri, 11 Dec 2026 17:42:11 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 100
+    },
+    {
+      "section": "Verden",
+      "title": "Medier: Elon Musk bygger knap 20 meter høj mur omkring datacenter efter støjklager",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Elon Musk building 64ft wall around datacenter campus after noise complaints – reports",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-wall-data-center-noise-complaints",
+          "published": "Fri, 11 Dec 2026 17:36:25 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 101
+    },
+    {
+      "section": "Danmark",
+      "title": "Analyse: DF åbner døren på klem til en mulig alliance",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "ANALYSE: Mens Messerschmidts målinger skyder i vejret, åbner DF'erne døren på klem til en (u)mulig alliance",
+          "url": "https://www.dr.dk/nyheder/politik/analyse-mens-messerschmidts-maalinger-skyder-i-vejret-aabner-df-erne-doeren-paa-klem-til-en-u-mulig",
+          "published": "Fri, 11 Dec 2026 17:04:00 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 102
+    },
+    {
+      "section": "Danmark",
+      "title": "Pia Olsen Dyhr forklarer, hvorfor hun ikke vil undskylde i krænkersag",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Pia Olsen Dyhr om krænkersag: Derfor vil jeg ikke sige undskyld",
+          "url": "https://www.dr.dk/nyheder/politik/pia-olsen-dyhr-om-kraenkersag-derfor-vil-jeg-ikke-sige-undskyld",
+          "published": "Fri, 11 Dec 2026 16:31:19 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 103
+    },
+    {
+      "section": "Danmark",
+      "title": "Beslutning om nye fregatter udskydes",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Beslutning om nye fregatter udskydes - vil levetidsforlænge de nuværende",
+          "url": "https://www.dr.dk/nyheder/indland/live-stor-ekstraregning-paa-nye-arktiske-krigsskibe?focusId=13022082#liveblog-embed",
+          "published": "Fri, 11 Dec 2026 15:36:40 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 104
+    },
+    {
+      "section": "Danmark",
+      "title": "Messerschmidt og DF går frem",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Messerschmidt og DF brager frem: 'Det er han god til'",
+          "url": "https://www.dr.dk/nyheder/politik/reels/messerschmidt-og-df-brager-frem-det-er-han-god-til",
+          "published": "Fri, 11 Dec 2026 14:35:51 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 105
+    },
+    {
+      "section": "Danmark",
+      "title": "Rasmus-skandale trækkes ind i afgørende politiske forhandlinger",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "'Alle elsker Rasmus'-skandalen bliver trukket helt ind i afgørende forhandlinger på Christiansborg",
+          "url": "https://www.dr.dk/nyheder/politik/alle-elsker-rasmus-skandalen-bliver-trukket-helt-ind-i-afgoerende-forhandlinger-paa-christiansborg",
+          "published": "Fri, 11 Dec 2026 06:30:00 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 106
+    },
+    {
+      "section": "Danmark",
+      "title": "DF får bedste måling under Messerschmidts formandskab",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "DF får den bedste måling i al den tid, Morten Messerschmidt har været formand",
+          "url": "https://www.dr.dk/nyheder/politik/df-faar-den-bedste-maaling-i-al-den-tid-morten-messerschmidt-har-vaeret-formand",
+          "published": "Fri, 11 Dec 2026 05:01:00 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 107
+    },
+    {
+      "section": "Danmark",
+      "title": "Minister: Cybertruslen mod Danmark er mere alvorlig end nogensinde",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Minister: Cybertruslen mod Danmark er den mest alvorlige nogensinde",
+          "url": "https://www.dr.dk/nyheder/indland/minister-cybertruslen-mod-danmark-er-den-mest-alvorlige-nogensinde",
+          "published": "Thu, 10 Dec 2026 14:21:23 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 108
+    },
+    {
+      "section": "Danmark",
+      "title": "Pressemøde om cybertruslen mod Danmark",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "LIVE Pressemøde om cybertruslen mod Danmark",
+          "url": "https://www.dr.dk/nyheder/politik/live-pressemoede-om-cybertruslen-mod-danmark",
+          "published": "Thu, 10 Dec 2026 13:30:00 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 109
+    },
+    {
+      "section": "Danmark",
+      "title": "Eksperter efterlyser samlet strategi for milliardoprustning",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Eksperter efterlyser samlet strategi for historisk milliardoprustning",
+          "url": "https://www.dr.dk/nyheder/politik/eksperter-efterlyser-samlet-strategi-historisk-milliardoprustning",
+          "published": "Thu, 10 Dec 2026 10:29:34 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 110
+    },
+    {
+      "section": "Danmark",
+      "title": "Forsvarschefen får IT-afdeling til digital krigsførelse",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Forsvarschef får IT-afdeling for at styrke digital krigsførelse",
+          "url": "https://www.dr.dk/nyheder/politik/forsvarschef-faar-it-afdeling-styrke-digital-krigsfoerelse",
+          "published": "Thu, 10 Dec 2026 09:49:05 GMT"
+        }
+      ],
+      "summary": "",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 111
     }
   ],
   "frasorteringsforslag": [
@@ -1498,5 +1798,5 @@
       ]
     }
   ],
-  "next_input_index": 92
+  "next_input_index": 112
 }
