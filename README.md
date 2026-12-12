@@ -74,3 +74,6 @@ Daily edition #2 (11. december 2026): 174 historier, 86 prognosepunkter, 7 funge
 - De tre faste skalakolonner er komprimeret fra 76 til 60 px uden at reducere skriftstørrelsen.
 
 - Swipe: vandret swipe i begge retninger lukker læsevisningen; lodret swipe på hero-billedet skifter artikel, mens resten af artiklen kan scrolles normalt. Afventer mobiltest.
+
+## Deludgave 12. december 2026
+100 AI-behandlede overskrifter fra 11. december-data. De sidste 20 har oversat titel uden særskilt resumé. UI forsøger at validere Git blob SHA og kildeobjekter før visning, skjuler dokumenterede frasorteringer og viser resterende RSS-poster. Ved fejl vises rå RSS. Mobiltest og Pages-publicering er ikke verificeret. Ingen betalt API.
