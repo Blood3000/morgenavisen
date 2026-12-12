@@ -4,548 +4,30 @@
   "source_url": "https://www.yr.no/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "changes": "Selected location and forecast fields for display",
-  "updated": "2026-12-11T18:28:07Z",
+  "updated": "2026-12-12T08:27:26Z",
   "timeseries": [
-    {
-      "time": "2026-12-11T18:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1006.6,
-            "air_temperature": 1.0,
-            "cloud_area_fraction": 35.0,
-            "relative_humidity": 72.9,
-            "wind_from_direction": 350.0,
-            "wind_speed": 6.8
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "fair_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "fair_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-11T19:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1007.1,
-            "air_temperature": 1.2,
-            "cloud_area_fraction": 19.7,
-            "relative_humidity": 72.2,
-            "wind_from_direction": 346.0,
-            "wind_speed": 7.4
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "fair_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-11T20:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1007.7,
-            "air_temperature": 1.2,
-            "cloud_area_fraction": 23.7,
-            "relative_humidity": 74.4,
-            "wind_from_direction": 349.0,
-            "wind_speed": 7.3
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "fair_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-11T21:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1008.4,
-            "air_temperature": 1.1,
-            "cloud_area_fraction": 28.0,
-            "relative_humidity": 73.9,
-            "wind_from_direction": 348.0,
-            "wind_speed": 7.6
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "fair_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-11T22:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1009.3,
-            "air_temperature": 0.8,
-            "cloud_area_fraction": 36.6,
-            "relative_humidity": 73.8,
-            "wind_from_direction": 348.0,
-            "wind_speed": 7.3
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "fair_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-11T23:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1009.8,
-            "air_temperature": 0.8,
-            "cloud_area_fraction": 53.2,
-            "relative_humidity": 72.9,
-            "wind_from_direction": 347.0,
-            "wind_speed": 7.5
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-12T00:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1010.1,
-            "air_temperature": 0.7,
-            "cloud_area_fraction": 39.5,
-            "relative_humidity": 72.0,
-            "wind_from_direction": 346.0,
-            "wind_speed": 7.5
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "fair_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-12T01:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1010.3,
-            "air_temperature": 0.8,
-            "cloud_area_fraction": 86.6,
-            "relative_humidity": 70.8,
-            "wind_from_direction": 346.0,
-            "wind_speed": 7.4
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "fair_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "cloudy"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-12T02:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1010.6,
-            "air_temperature": 0.8,
-            "cloud_area_fraction": 79.4,
-            "relative_humidity": 69.7,
-            "wind_from_direction": 345.0,
-            "wind_speed": 7.1
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "fair_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-12T03:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1010.6,
-            "air_temperature": 0.5,
-            "cloud_area_fraction": 65.4,
-            "relative_humidity": 74.1,
-            "wind_from_direction": 347.0,
-            "wind_speed": 6.6
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "fair_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "fair_day"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-12T04:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1010.9,
-            "air_temperature": 0.4,
-            "cloud_area_fraction": 89.8,
-            "relative_humidity": 76.1,
-            "wind_from_direction": 352.0,
-            "wind_speed": 5.9
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "clearsky_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "fair_day"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-12T05:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1010.9,
-            "air_temperature": 0.4,
-            "cloud_area_fraction": 77.3,
-            "relative_humidity": 76.6,
-            "wind_from_direction": 354.0,
-            "wind_speed": 5.6
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "clearsky_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "clearsky_day"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-12T06:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1010.8,
-            "air_temperature": 0.2,
-            "cloud_area_fraction": 15.7,
-            "relative_humidity": 77.2,
-            "wind_from_direction": 0.0,
-            "wind_speed": 5.3
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "clearsky_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "fair_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "clearsky_day"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-12T07:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1011.0,
-            "air_temperature": -0.1,
-            "cloud_area_fraction": 3.7,
-            "relative_humidity": 78.5,
-            "wind_from_direction": 5.0,
-            "wind_speed": 4.5
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "clearsky_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "clearsky_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "clearsky_day"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
     {
       "time": "2026-12-12T08:00:00Z",
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1011.6,
-            "air_temperature": -0.4,
-            "cloud_area_fraction": 1.6,
-            "relative_humidity": 82.2,
-            "wind_from_direction": 8.0,
-            "wind_speed": 3.6
+            "air_pressure_at_sea_level": 1011.3,
+            "air_temperature": -0.9,
+            "cloud_area_fraction": 17.2,
+            "relative_humidity": 81.4,
+            "wind_from_direction": 9.0,
+            "wind_speed": 4.5
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "clearsky_day"
+            "symbol_code": "fair_day"
           },
           "details": {}
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "clearsky_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -553,7 +35,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "clearsky_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -566,17 +48,17 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1012.0,
-            "air_temperature": -0.2,
-            "cloud_area_fraction": 1.0,
-            "relative_humidity": 78.6,
-            "wind_from_direction": 3.0,
-            "wind_speed": 3.4
+            "air_pressure_at_sea_level": 1011.7,
+            "air_temperature": -0.8,
+            "cloud_area_fraction": 12.2,
+            "relative_humidity": 82.2,
+            "wind_from_direction": 357.0,
+            "wind_speed": 4.0
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "clearsky_day"
+            "symbol_code": "fair_day"
           },
           "details": {}
         },
@@ -590,7 +72,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "clearsky_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -603,12 +85,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1012.4,
-            "air_temperature": 0.0,
-            "cloud_area_fraction": 2.8,
-            "relative_humidity": 76.1,
-            "wind_from_direction": 6.0,
-            "wind_speed": 3.5
+            "air_pressure_at_sea_level": 1012.0,
+            "air_temperature": -0.3,
+            "cloud_area_fraction": 16.0,
+            "relative_humidity": 77.8,
+            "wind_from_direction": 353.0,
+            "wind_speed": 4.0
           }
         },
         "next_12_hours": {
@@ -619,7 +101,7 @@
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "clearsky_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -640,12 +122,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1012.3,
-            "air_temperature": 0.3,
-            "cloud_area_fraction": 7.1,
-            "relative_humidity": 75.0,
-            "wind_from_direction": 353.0,
-            "wind_speed": 3.6
+            "air_pressure_at_sea_level": 1012.1,
+            "air_temperature": -0.4,
+            "cloud_area_fraction": 23.1,
+            "relative_humidity": 81.0,
+            "wind_from_direction": 352.0,
+            "wind_speed": 4.0
           }
         },
         "next_12_hours": {
@@ -656,7 +138,7 @@
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "clearsky_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -677,12 +159,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1012.4,
-            "air_temperature": 0.5,
-            "cloud_area_fraction": 10.8,
-            "relative_humidity": 73.2,
-            "wind_from_direction": 351.0,
-            "wind_speed": 4.0
+            "air_pressure_at_sea_level": 1011.9,
+            "air_temperature": -0.2,
+            "cloud_area_fraction": 15.0,
+            "relative_humidity": 77.9,
+            "wind_from_direction": 345.0,
+            "wind_speed": 4.1
           }
         },
         "next_12_hours": {
@@ -693,7 +175,7 @@
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "clearsky_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -714,12 +196,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1012.4,
-            "air_temperature": 0.5,
-            "cloud_area_fraction": 8.0,
-            "relative_humidity": 73.0,
-            "wind_from_direction": 353.0,
-            "wind_speed": 4.4
+            "air_pressure_at_sea_level": 1011.9,
+            "air_temperature": 0.1,
+            "cloud_area_fraction": 24.4,
+            "relative_humidity": 73.4,
+            "wind_from_direction": 345.0,
+            "wind_speed": 5.1
           }
         },
         "next_12_hours": {
@@ -730,7 +212,7 @@
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "clearsky_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -751,12 +233,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1012.6,
-            "air_temperature": 0.3,
-            "cloud_area_fraction": 2.9,
-            "relative_humidity": 74.3,
-            "wind_from_direction": 350.0,
-            "wind_speed": 4.2
+            "air_pressure_at_sea_level": 1012.3,
+            "air_temperature": 0.1,
+            "cloud_area_fraction": 5.9,
+            "relative_humidity": 72.6,
+            "wind_from_direction": 341.0,
+            "wind_speed": 5.5
           }
         },
         "next_12_hours": {
@@ -788,17 +270,17 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1012.9,
+            "air_pressure_at_sea_level": 1012.4,
             "air_temperature": 0.2,
-            "cloud_area_fraction": 0.6,
-            "relative_humidity": 72.4,
-            "wind_from_direction": 351.0,
-            "wind_speed": 4.6
+            "cloud_area_fraction": 5.6,
+            "relative_humidity": 71.9,
+            "wind_from_direction": 350.0,
+            "wind_speed": 5.5
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "clearsky_night"
+            "symbol_code": "fair_night"
           },
           "details": {}
         },
@@ -812,7 +294,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "clearsky_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -825,12 +307,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.3,
-            "air_temperature": 0.0,
-            "cloud_area_fraction": 0.5,
-            "relative_humidity": 74.0,
-            "wind_from_direction": 355.0,
-            "wind_speed": 3.8
+            "air_pressure_at_sea_level": 1012.6,
+            "air_temperature": 0.3,
+            "cloud_area_fraction": 3.3,
+            "relative_humidity": 70.9,
+            "wind_from_direction": 349.0,
+            "wind_speed": 5.6
           }
         },
         "next_12_hours": {
@@ -849,7 +331,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "clearsky_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -862,12 +344,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.3,
-            "air_temperature": 0.0,
-            "cloud_area_fraction": 0.0,
-            "relative_humidity": 73.0,
-            "wind_from_direction": 354.0,
-            "wind_speed": 3.9
+            "air_pressure_at_sea_level": 1012.8,
+            "air_temperature": -0.1,
+            "cloud_area_fraction": 2.1,
+            "relative_humidity": 77.6,
+            "wind_from_direction": 0.0,
+            "wind_speed": 4.0
           }
         },
         "next_12_hours": {
@@ -886,7 +368,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "clearsky_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -899,12 +381,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.4,
-            "air_temperature": -0.5,
-            "cloud_area_fraction": 0.0,
-            "relative_humidity": 74.9,
-            "wind_from_direction": 350.0,
-            "wind_speed": 3.3
+            "air_pressure_at_sea_level": 1012.9,
+            "air_temperature": -0.4,
+            "cloud_area_fraction": 8.5,
+            "relative_humidity": 81.3,
+            "wind_from_direction": 2.0,
+            "wind_speed": 3.0
           }
         },
         "next_12_hours": {
@@ -923,7 +405,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "clearsky_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -936,23 +418,23 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.6,
-            "air_temperature": -0.8,
-            "cloud_area_fraction": 0.0,
-            "relative_humidity": 78.1,
-            "wind_from_direction": 349.0,
-            "wind_speed": 3.0
+            "air_pressure_at_sea_level": 1012.8,
+            "air_temperature": -0.7,
+            "cloud_area_fraction": 33.5,
+            "relative_humidity": 81.8,
+            "wind_from_direction": 5.0,
+            "wind_speed": 2.6
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "fair_night"
           },
           "details": {}
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "clearsky_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -973,12 +455,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.7,
-            "air_temperature": -1.1,
-            "cloud_area_fraction": 0.0,
-            "relative_humidity": 81.6,
-            "wind_from_direction": 7.0,
-            "wind_speed": 3.0
+            "air_pressure_at_sea_level": 1013.0,
+            "air_temperature": -1.0,
+            "cloud_area_fraction": 23.0,
+            "relative_humidity": 83.4,
+            "wind_from_direction": 8.0,
+            "wind_speed": 2.6
           }
         },
         "next_12_hours": {
@@ -989,7 +471,7 @@
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "clearsky_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -997,7 +479,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "fair_night"
+            "symbol_code": "clearsky_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1010,12 +492,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.3,
-            "air_temperature": -1.4,
-            "cloud_area_fraction": 0.4,
-            "relative_humidity": 84.2,
-            "wind_from_direction": 19.0,
-            "wind_speed": 2.9
+            "air_pressure_at_sea_level": 1013.4,
+            "air_temperature": -1.3,
+            "cloud_area_fraction": 10.5,
+            "relative_humidity": 86.2,
+            "wind_from_direction": 15.0,
+            "wind_speed": 2.8
           }
         },
         "next_12_hours": {
@@ -1047,12 +529,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.4,
-            "air_temperature": -1.9,
-            "cloud_area_fraction": 4.0,
-            "relative_humidity": 88.3,
-            "wind_from_direction": 22.0,
-            "wind_speed": 2.0
+            "air_pressure_at_sea_level": 1013.1,
+            "air_temperature": -1.5,
+            "cloud_area_fraction": 3.7,
+            "relative_humidity": 82.9,
+            "wind_from_direction": 25.0,
+            "wind_speed": 4.0
           }
         },
         "next_12_hours": {
@@ -1071,7 +553,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1084,12 +566,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.3,
-            "air_temperature": -2.3,
-            "cloud_area_fraction": 3.3,
-            "relative_humidity": 90.7,
-            "wind_from_direction": 40.0,
-            "wind_speed": 1.7
+            "air_pressure_at_sea_level": 1013.4,
+            "air_temperature": -2.0,
+            "cloud_area_fraction": 1.0,
+            "relative_humidity": 84.2,
+            "wind_from_direction": 22.0,
+            "wind_speed": 2.6
           }
         },
         "next_12_hours": {
@@ -1108,7 +590,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1121,12 +603,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.1,
-            "air_temperature": -2.5,
-            "cloud_area_fraction": 13.8,
-            "relative_humidity": 90.1,
-            "wind_from_direction": 47.0,
-            "wind_speed": 1.2
+            "air_pressure_at_sea_level": 1013.2,
+            "air_temperature": -2.3,
+            "cloud_area_fraction": 9.7,
+            "relative_humidity": 85.3,
+            "wind_from_direction": 30.0,
+            "wind_speed": 2.6
           }
         },
         "next_12_hours": {
@@ -1137,7 +619,7 @@
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "fair_night"
+            "symbol_code": "clearsky_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1158,12 +640,49 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1012.7,
+            "air_pressure_at_sea_level": 1012.8,
             "air_temperature": -2.6,
-            "cloud_area_fraction": 20.0,
-            "relative_humidity": 90.3,
-            "wind_from_direction": 90.0,
-            "wind_speed": 1.2
+            "cloud_area_fraction": 4.3,
+            "relative_humidity": 85.2,
+            "wind_from_direction": 24.0,
+            "wind_speed": 1.9
+          }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "partlycloudy_day"
+          },
+          "details": {}
+        },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "clearsky_night"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "partlycloudy_night"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-13T02:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1012.3,
+            "air_temperature": -2.7,
+            "cloud_area_fraction": 36.5,
+            "relative_humidity": 87.5,
+            "wind_from_direction": 45.0,
+            "wind_speed": 1.7
           }
         },
         "next_12_hours": {
@@ -1191,52 +710,15 @@
       }
     },
     {
-      "time": "2026-12-13T02:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1012.2,
-            "air_temperature": -2.6,
-            "cloud_area_fraction": 45.0,
-            "relative_humidity": 86.2,
-            "wind_from_direction": 122.0,
-            "wind_speed": 1.4
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_day"
-          },
-          "details": {}
-        },
-        "next_1_hours": {
-          "summary": {
-            "symbol_code": "partlycloudy_night"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "cloudy"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
       "time": "2026-12-13T03:00:00Z",
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1011.3,
-            "air_temperature": -2.5,
-            "cloud_area_fraction": 68.7,
-            "relative_humidity": 83.5,
-            "wind_from_direction": 114.0,
+            "air_pressure_at_sea_level": 1011.6,
+            "air_temperature": -2.9,
+            "cloud_area_fraction": 37.6,
+            "relative_humidity": 89.0,
+            "wind_from_direction": 78.0,
             "wind_speed": 1.7
           }
         },
@@ -1248,7 +730,7 @@
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1256,7 +738,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "cloudy"
+            "symbol_code": "partlycloudy_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1269,12 +751,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1010.5,
-            "air_temperature": -2.0,
-            "cloud_area_fraction": 92.4,
-            "relative_humidity": 84.9,
-            "wind_from_direction": 113.0,
-            "wind_speed": 2.1
+            "air_pressure_at_sea_level": 1011.2,
+            "air_temperature": -2.8,
+            "cloud_area_fraction": 60.6,
+            "relative_humidity": 87.3,
+            "wind_from_direction": 102.0,
+            "wind_speed": 1.9
           }
         },
         "next_12_hours": {
@@ -1285,7 +767,7 @@
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "cloudy"
+            "symbol_code": "partlycloudy_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1293,7 +775,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "cloudy"
+            "symbol_code": "partlycloudy_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1306,12 +788,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1009.5,
-            "air_temperature": -1.9,
-            "cloud_area_fraction": 99.3,
-            "relative_humidity": 80.9,
-            "wind_from_direction": 111.0,
-            "wind_speed": 2.4
+            "air_pressure_at_sea_level": 1010.4,
+            "air_temperature": -2.6,
+            "cloud_area_fraction": 75.2,
+            "relative_humidity": 88.1,
+            "wind_from_direction": 107.0,
+            "wind_speed": 2.6
           }
         },
         "next_12_hours": {
@@ -1322,7 +804,7 @@
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "cloudy"
+            "symbol_code": "partlycloudy_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1343,12 +825,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1009.1,
-            "air_temperature": -1.7,
-            "cloud_area_fraction": 100.0,
-            "relative_humidity": 79.2,
-            "wind_from_direction": 115.0,
-            "wind_speed": 3.0
+            "air_pressure_at_sea_level": 1009.8,
+            "air_temperature": -2.1,
+            "cloud_area_fraction": 87.4,
+            "relative_humidity": 82.0,
+            "wind_from_direction": 118.0,
+            "wind_speed": 3.1
           }
         },
         "next_12_hours": {
@@ -1380,17 +862,17 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1009.0,
-            "air_temperature": -1.6,
-            "cloud_area_fraction": 100.0,
-            "relative_humidity": 78.8,
-            "wind_from_direction": 110.0,
-            "wind_speed": 3.1
+            "air_pressure_at_sea_level": 1009.5,
+            "air_temperature": -2.0,
+            "cloud_area_fraction": 90.1,
+            "relative_humidity": 79.1,
+            "wind_from_direction": 115.0,
+            "wind_speed": 3.5
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_day"
+            "symbol_code": "fair_day"
           },
           "details": {}
         },
@@ -1417,17 +899,17 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1008.9,
-            "air_temperature": -1.5,
-            "cloud_area_fraction": 99.7,
-            "relative_humidity": 75.6,
+            "air_pressure_at_sea_level": 1009.3,
+            "air_temperature": -2.0,
+            "cloud_area_fraction": 96.2,
+            "relative_humidity": 76.9,
             "wind_from_direction": 107.0,
-            "wind_speed": 3.2
+            "wind_speed": 3.1
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_day"
+            "symbol_code": "fair_day"
           },
           "details": {}
         },
@@ -1454,23 +936,23 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1008.6,
-            "air_temperature": -1.3,
-            "cloud_area_fraction": 93.3,
-            "relative_humidity": 76.0,
-            "wind_from_direction": 104.0,
-            "wind_speed": 3.7
+            "air_pressure_at_sea_level": 1009.0,
+            "air_temperature": -1.8,
+            "cloud_area_fraction": 69.8,
+            "relative_humidity": 74.9,
+            "wind_from_direction": 98.0,
+            "wind_speed": 3.1
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_day"
+            "symbol_code": "fair_day"
           },
           "details": {}
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "cloudy"
+            "symbol_code": "partlycloudy_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1491,23 +973,23 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1008.4,
-            "air_temperature": -0.9,
-            "cloud_area_fraction": 66.5,
-            "relative_humidity": 74.9,
-            "wind_from_direction": 101.0,
-            "wind_speed": 3.8
+            "air_pressure_at_sea_level": 1008.9,
+            "air_temperature": -1.5,
+            "cloud_area_fraction": 38.4,
+            "relative_humidity": 72.9,
+            "wind_from_direction": 92.0,
+            "wind_speed": 3.2
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_day"
+            "symbol_code": "fair_day"
           },
           "details": {}
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1515,7 +997,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1528,17 +1010,17 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1008.0,
-            "air_temperature": -0.6,
-            "cloud_area_fraction": 47.5,
-            "relative_humidity": 71.0,
-            "wind_from_direction": 97.0,
-            "wind_speed": 4.0
+            "air_pressure_at_sea_level": 1008.6,
+            "air_temperature": -1.1,
+            "cloud_area_fraction": 51.3,
+            "relative_humidity": 71.6,
+            "wind_from_direction": 76.0,
+            "wind_speed": 3.3
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_day"
+            "symbol_code": "fair_day"
           },
           "details": {}
         },
@@ -1552,7 +1034,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1565,12 +1047,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1007.6,
-            "air_temperature": -0.3,
-            "cloud_area_fraction": 35.7,
-            "relative_humidity": 65.3,
-            "wind_from_direction": 92.0,
-            "wind_speed": 3.9
+            "air_pressure_at_sea_level": 1008.4,
+            "air_temperature": -0.7,
+            "cloud_area_fraction": 30.6,
+            "relative_humidity": 71.2,
+            "wind_from_direction": 63.0,
+            "wind_speed": 3.3
           }
         },
         "next_12_hours": {
@@ -1589,7 +1071,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1602,13 +1084,19 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1007.5,
-            "air_temperature": -0.4,
-            "cloud_area_fraction": 17.9,
-            "relative_humidity": 66.7,
-            "wind_from_direction": 71.0,
-            "wind_speed": 3.7
+            "air_pressure_at_sea_level": 1008.4,
+            "air_temperature": -0.7,
+            "cloud_area_fraction": 23.8,
+            "relative_humidity": 74.4,
+            "wind_from_direction": 48.0,
+            "wind_speed": 3.4
           }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "partlycloudy_day"
+          },
+          "details": {}
         },
         "next_1_hours": {
           "summary": {
@@ -1620,7 +1108,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "fair_day"
+            "symbol_code": "clearsky_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1633,17 +1121,23 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1007.7,
-            "air_temperature": -0.9,
-            "cloud_area_fraction": 7.9,
-            "relative_humidity": 73.7,
-            "wind_from_direction": 56.0,
-            "wind_speed": 4.4
+            "air_pressure_at_sea_level": 1008.7,
+            "air_temperature": -1.1,
+            "cloud_area_fraction": 19.0,
+            "relative_humidity": 78.5,
+            "wind_from_direction": 49.0,
+            "wind_speed": 3.4
           }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "partlycloudy_night"
+          },
+          "details": {}
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "clearsky_day"
+            "symbol_code": "fair_day"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1651,7 +1145,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "clearsky_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1664,17 +1158,23 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1008.2,
-            "air_temperature": -1.1,
-            "cloud_area_fraction": 31.5,
-            "relative_humidity": 75.2,
-            "wind_from_direction": 56.0,
-            "wind_speed": 4.6
+            "air_pressure_at_sea_level": 1009.1,
+            "air_temperature": -1.3,
+            "cloud_area_fraction": 7.3,
+            "relative_humidity": 81.4,
+            "wind_from_direction": 50.0,
+            "wind_speed": 3.5
           }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "partlycloudy_night"
+          },
+          "details": {}
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "fair_night"
+            "symbol_code": "clearsky_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1682,7 +1182,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1695,17 +1195,23 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1008.9,
-            "air_temperature": -1.1,
-            "cloud_area_fraction": 90.8,
-            "relative_humidity": 78.1,
-            "wind_from_direction": 48.0,
-            "wind_speed": 3.9
+            "air_pressure_at_sea_level": 1009.7,
+            "air_temperature": -1.3,
+            "cloud_area_fraction": 0.3,
+            "relative_humidity": 80.8,
+            "wind_from_direction": 49.0,
+            "wind_speed": 3.6
           }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "partlycloudy_night"
+          },
+          "details": {}
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "clearsky_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1713,7 +1219,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1726,17 +1232,23 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1009.3,
-            "air_temperature": -1.3,
-            "cloud_area_fraction": 71.2,
-            "relative_humidity": 80.1,
-            "wind_from_direction": 46.0,
-            "wind_speed": 4.2
+            "air_pressure_at_sea_level": 1010.5,
+            "air_temperature": -1.5,
+            "cloud_area_fraction": 7.5,
+            "relative_humidity": 82.2,
+            "wind_from_direction": 39.0,
+            "wind_speed": 3.1
           }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "partlycloudy_night"
+          },
+          "details": {}
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "clearsky_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1757,12 +1269,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1009.6,
-            "air_temperature": -1.8,
-            "cloud_area_fraction": 8.5,
-            "relative_humidity": 82.4,
-            "wind_from_direction": 45.0,
-            "wind_speed": 4.2
+            "air_pressure_at_sea_level": 1011.3,
+            "air_temperature": -1.9,
+            "cloud_area_fraction": 22.9,
+            "relative_humidity": 84.5,
+            "wind_from_direction": 18.0,
+            "wind_speed": 2.3
           }
         },
         "next_12_hours": {
@@ -1773,7 +1285,7 @@
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "clearsky_night"
+            "symbol_code": "fair_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1794,17 +1306,31 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1010.7,
-            "air_temperature": -2.0,
-            "cloud_area_fraction": 5.8,
-            "relative_humidity": 84.9,
-            "wind_from_direction": 29.0,
-            "wind_speed": 3.7
+            "air_pressure_at_sea_level": 1012.1,
+            "air_temperature": -2.3,
+            "cloud_area_fraction": 15.9,
+            "relative_humidity": 84.4,
+            "wind_from_direction": 9.0,
+            "wind_speed": 2.0
           }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "partlycloudy_night"
+          },
+          "details": {}
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "clearsky_night"
+            "symbol_code": "fair_night"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "partlycloudy_night"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1817,17 +1343,31 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1011.6,
-            "air_temperature": -1.7,
-            "cloud_area_fraction": 58.7,
-            "relative_humidity": 85.1,
-            "wind_from_direction": 14.0,
-            "wind_speed": 3.1
+            "air_pressure_at_sea_level": 1012.6,
+            "air_temperature": -2.4,
+            "cloud_area_fraction": 14.5,
+            "relative_humidity": 83.7,
+            "wind_from_direction": 26.0,
+            "wind_speed": 2.0
           }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {}
         },
         "next_1_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "fair_night"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1840,17 +1380,31 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1012.2,
-            "air_temperature": -1.5,
-            "cloud_area_fraction": 84.7,
-            "relative_humidity": 83.9,
-            "wind_from_direction": 16.0,
-            "wind_speed": 3.0
+            "air_pressure_at_sea_level": 1013.4,
+            "air_temperature": -2.1,
+            "cloud_area_fraction": 62.1,
+            "relative_humidity": 83.4,
+            "wind_from_direction": 4.0,
+            "wind_speed": 1.7
           }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {}
         },
         "next_1_hours": {
           "summary": {
             "symbol_code": "partlycloudy_night"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1863,15 +1417,29 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.1,
-            "air_temperature": -1.3,
-            "cloud_area_fraction": 90.3,
-            "relative_humidity": 81.3,
-            "wind_from_direction": 1.0,
-            "wind_speed": 3.3
+            "air_pressure_at_sea_level": 1014.1,
+            "air_temperature": -1.7,
+            "cloud_area_fraction": 89.6,
+            "relative_humidity": 83.6,
+            "wind_from_direction": 340.0,
+            "wind_speed": 1.4
           }
         },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {}
+        },
         "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
+        "next_6_hours": {
           "summary": {
             "symbol_code": "cloudy"
           },
@@ -1886,15 +1454,29 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.6,
-            "air_temperature": -1.3,
-            "cloud_area_fraction": 93.5,
-            "relative_humidity": 80.2,
-            "wind_from_direction": 8.0,
-            "wind_speed": 3.8
+            "air_pressure_at_sea_level": 1014.6,
+            "air_temperature": -1.4,
+            "cloud_area_fraction": 98.7,
+            "relative_humidity": 80.1,
+            "wind_from_direction": 15.0,
+            "wind_speed": 1.6
           }
         },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {}
+        },
         "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
+        "next_6_hours": {
           "summary": {
             "symbol_code": "cloudy"
           },
@@ -1909,23 +1491,186 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1014.0,
-            "air_temperature": -1.4,
-            "cloud_area_fraction": 93.9,
-            "relative_humidity": 80.9,
-            "wind_from_direction": 7.0,
-            "wind_speed": 3.5
+            "air_pressure_at_sea_level": 1014.7,
+            "air_temperature": -1.2,
+            "cloud_area_fraction": 97.5,
+            "relative_humidity": 79.0,
+            "wind_from_direction": 44.0,
+            "wind_speed": 1.6
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_day"
+            "symbol_code": "cloudy"
           },
           "details": {}
         },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
         "next_6_hours": {
           "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-14T01:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1015.2,
+            "air_temperature": -1.2,
+            "cloud_area_fraction": 98.9,
+            "relative_humidity": 80.6,
+            "wind_from_direction": 60.0,
+            "wind_speed": 1.3
+          }
+        },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-14T02:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1015.7,
+            "air_temperature": -1.1,
+            "cloud_area_fraction": 99.2,
+            "relative_humidity": 78.8,
+            "wind_from_direction": 95.0,
+            "wind_speed": 1.4
+          }
+        },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-14T03:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1016.0,
+            "air_temperature": -1.0,
+            "cloud_area_fraction": 93.7,
+            "relative_humidity": 79.8,
+            "wind_from_direction": 113.0,
+            "wind_speed": 0.7
+          }
+        },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-14T04:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1016.1,
+            "air_temperature": -0.9,
+            "cloud_area_fraction": 85.2,
+            "relative_humidity": 82.2,
+            "wind_from_direction": 135.0,
+            "wind_speed": 0.9
+          }
+        },
+        "next_1_hours": {
+          "summary": {
             "symbol_code": "partlycloudy_night"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-14T05:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1016.4,
+            "air_temperature": -1.0,
+            "cloud_area_fraction": 83.3,
+            "relative_humidity": 87.0,
+            "wind_from_direction": 182.0,
+            "wind_speed": 0.9
+          }
+        },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "partlycloudy_night"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1938,23 +1683,146 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1015.2,
-            "air_temperature": -0.5,
-            "cloud_area_fraction": 78.1,
-            "relative_humidity": 83.5,
-            "wind_from_direction": 6.9,
-            "wind_speed": 3.3
+            "air_pressure_at_sea_level": 1016.4,
+            "air_temperature": -0.7,
+            "cloud_area_fraction": 91.4,
+            "relative_humidity": 88.7,
+            "wind_from_direction": 135.0,
+            "wind_speed": 1.6
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "cloudy"
+            "symbol_code": "partlycloudy_day"
           },
           "details": {}
         },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_day"
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-14T07:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1016.9,
+            "air_temperature": -0.6,
+            "cloud_area_fraction": 96.3,
+            "relative_humidity": 88.1,
+            "wind_from_direction": 135.0,
+            "wind_speed": 2.0
+          }
+        },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-14T08:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1017.3,
+            "air_temperature": -0.4,
+            "cloud_area_fraction": 92.4,
+            "relative_humidity": 87.2,
+            "wind_from_direction": 129.0,
+            "wind_speed": 2.7
+          }
+        },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-14T09:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1017.6,
+            "air_temperature": -0.1,
+            "cloud_area_fraction": 93.7,
+            "relative_humidity": 85.3,
+            "wind_from_direction": 139.0,
+            "wind_speed": 2.9
+          }
+        },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-14T10:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1017.9,
+            "air_temperature": 0.3,
+            "cloud_area_fraction": 97.5,
+            "relative_humidity": 85.4,
+            "wind_from_direction": 156.0,
+            "wind_speed": 3.1
+          }
+        },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-14T11:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1018.2,
+            "air_temperature": 0.6,
+            "cloud_area_fraction": 99.8,
+            "relative_humidity": 85.2,
+            "wind_from_direction": 156.0,
+            "wind_speed": 3.7
+          }
+        },
+        "next_1_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -1967,17 +1835,17 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1018.4,
-            "air_temperature": 0.8,
-            "cloud_area_fraction": 84.8,
-            "relative_humidity": 74.1,
-            "wind_from_direction": 342.1,
-            "wind_speed": 3.2
+            "air_pressure_at_sea_level": 1018.2,
+            "air_temperature": 1.1,
+            "cloud_area_fraction": 99.8,
+            "relative_humidity": 83.2,
+            "wind_from_direction": 166.0,
+            "wind_speed": 4.0
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "cloudy"
+            "symbol_code": "lightsleet"
           },
           "details": {}
         },
@@ -1996,26 +1864,26 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1020.4,
-            "air_temperature": 0.5,
+            "air_pressure_at_sea_level": 1019.2,
+            "air_temperature": 0.6,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 85.2,
-            "wind_from_direction": 160.3,
-            "wind_speed": 2.6
+            "relative_humidity": 90.1,
+            "wind_from_direction": 155.2,
+            "wind_speed": 3.2
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "lightsleet"
+            "symbol_code": "rain"
           },
           "details": {}
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "cloudy"
+            "symbol_code": "sleet"
           },
           "details": {
-            "precipitation_amount": 0.0
+            "precipitation_amount": 3.0
           }
         }
       }
@@ -2025,26 +1893,26 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1020.0,
-            "air_temperature": 1.2,
+            "air_pressure_at_sea_level": 1017.2,
+            "air_temperature": 2.4,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 89.0,
-            "wind_from_direction": 160.5,
-            "wind_speed": 4.3
+            "relative_humidity": 95.4,
+            "wind_from_direction": 155.1,
+            "wind_speed": 5.1
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "lightsleet"
+            "symbol_code": "lightrain"
           },
           "details": {}
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "lightsleet"
+            "symbol_code": "rain"
           },
           "details": {
-            "precipitation_amount": 2.1
+            "precipitation_amount": 3.1
           }
         }
       }
@@ -2054,12 +1922,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1016.6,
-            "air_temperature": 3.7,
+            "air_pressure_at_sea_level": 1014.3,
+            "air_temperature": 4.5,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 95.4,
-            "wind_from_direction": 164.3,
-            "wind_speed": 5.3
+            "relative_humidity": 97.0,
+            "wind_from_direction": 168.1,
+            "wind_speed": 5.1
           }
         },
         "next_12_hours": {
@@ -2083,12 +1951,41 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1016.0,
-            "air_temperature": 4.9,
+            "air_pressure_at_sea_level": 1014.7,
+            "air_temperature": 7.1,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 94.5,
-            "wind_from_direction": 250.5,
-            "wind_speed": 4.9
+            "relative_humidity": 97.8,
+            "wind_from_direction": 255.8,
+            "wind_speed": 5.1
+          }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {}
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-15T18:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1016.1,
+            "air_temperature": 7.5,
+            "cloud_area_fraction": 100.0,
+            "relative_humidity": 97.9,
+            "wind_from_direction": 254.4,
+            "wind_speed": 5.0
           }
         },
         "next_12_hours": {
@@ -2108,45 +2005,16 @@
       }
     },
     {
-      "time": "2026-12-15T18:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 1016.4,
-            "air_temperature": 6.0,
-            "cloud_area_fraction": 100.0,
-            "relative_humidity": 96.3,
-            "wind_from_direction": 253.2,
-            "wind_speed": 4.6
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "lightrain"
-          },
-          "details": {}
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "lightrain"
-          },
-          "details": {
-            "precipitation_amount": 2.1
-          }
-        }
-      }
-    },
-    {
       "time": "2026-12-16T00:00:00Z",
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1016.0,
-            "air_temperature": 6.2,
+            "air_pressure_at_sea_level": 1016.9,
+            "air_temperature": 7.3,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 97.6,
-            "wind_from_direction": 244.2,
-            "wind_speed": 4.6
+            "relative_humidity": 98.0,
+            "wind_from_direction": 248.5,
+            "wind_speed": 4.7
           }
         },
         "next_12_hours": {
@@ -2157,10 +2025,10 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "rain"
+            "symbol_code": "lightrain"
           },
           "details": {
-            "precipitation_amount": 2.9
+            "precipitation_amount": 1.7
           }
         }
       }
@@ -2170,12 +2038,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1014.3,
-            "air_temperature": 6.9,
+            "air_pressure_at_sea_level": 1016.1,
+            "air_temperature": 7.5,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 97.6,
-            "wind_from_direction": 210.9,
-            "wind_speed": 4.8
+            "relative_humidity": 97.9,
+            "wind_from_direction": 236.5,
+            "wind_speed": 4.5
           }
         },
         "next_12_hours": {
@@ -2199,12 +2067,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1013.6,
-            "air_temperature": 7.7,
+            "air_pressure_at_sea_level": 1015.2,
+            "air_temperature": 8.1,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 96.5,
-            "wind_from_direction": 238.3,
-            "wind_speed": 4.9
+            "relative_humidity": 97.7,
+            "wind_from_direction": 218.3,
+            "wind_speed": 5.0
           }
         },
         "next_12_hours": {
@@ -2228,12 +2096,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1011.8,
-            "air_temperature": 7.3,
+            "air_pressure_at_sea_level": 1013.7,
+            "air_temperature": 7.8,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 96.1,
-            "wind_from_direction": 208.3,
-            "wind_speed": 5.1
+            "relative_humidity": 96.7,
+            "wind_from_direction": 210.3,
+            "wind_speed": 5.3
           }
         },
         "next_12_hours": {
@@ -2257,12 +2125,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1009.5,
-            "air_temperature": 6.8,
+            "air_pressure_at_sea_level": 1011.9,
+            "air_temperature": 7.3,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 95.5,
-            "wind_from_direction": 201.9,
-            "wind_speed": 5.2
+            "relative_humidity": 93.9,
+            "wind_from_direction": 202.9,
+            "wind_speed": 5.3
           }
         },
         "next_12_hours": {
@@ -2286,12 +2154,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1006.0,
-            "air_temperature": 6.4,
+            "air_pressure_at_sea_level": 1007.9,
+            "air_temperature": 6.3,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 94.5,
-            "wind_from_direction": 197.2,
-            "wind_speed": 5.3
+            "relative_humidity": 93.6,
+            "wind_from_direction": 202.4,
+            "wind_speed": 4.9
           }
         },
         "next_12_hours": {
@@ -2315,12 +2183,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1004.4,
-            "air_temperature": 6.6,
+            "air_pressure_at_sea_level": 1007.4,
+            "air_temperature": 6.2,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 90.4,
-            "wind_from_direction": 205.7,
-            "wind_speed": 5.4
+            "relative_humidity": 90.3,
+            "wind_from_direction": 201.2,
+            "wind_speed": 4.8
           }
         },
         "next_12_hours": {
@@ -2344,17 +2212,17 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1004.2,
-            "air_temperature": 5.6,
-            "cloud_area_fraction": 96.1,
-            "relative_humidity": 92.7,
-            "wind_from_direction": 206.3,
-            "wind_speed": 5.2
+            "air_pressure_at_sea_level": 1007.2,
+            "air_temperature": 5.7,
+            "cloud_area_fraction": 100.0,
+            "relative_humidity": 93.1,
+            "wind_from_direction": 197.2,
+            "wind_speed": 4.8
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "cloudy"
           },
           "details": {}
         },
@@ -2373,12 +2241,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1000.7,
-            "air_temperature": 5.3,
-            "cloud_area_fraction": 70.3,
-            "relative_humidity": 93.4,
-            "wind_from_direction": 208.5,
-            "wind_speed": 5.0
+            "air_pressure_at_sea_level": 1008.2,
+            "air_temperature": 5.6,
+            "cloud_area_fraction": 100.0,
+            "relative_humidity": 93.8,
+            "wind_from_direction": 201.6,
+            "wind_speed": 4.3
           }
         },
         "next_12_hours": {
@@ -2389,7 +2257,7 @@
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "partlycloudy_night"
+            "symbol_code": "cloudy"
           },
           "details": {
             "precipitation_amount": 0.0
@@ -2402,12 +2270,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 1002.9,
-            "air_temperature": 4.7,
+            "air_pressure_at_sea_level": 1005.6,
+            "air_temperature": 5.2,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 95.2,
-            "wind_from_direction": 204.1,
-            "wind_speed": 5.3
+            "relative_humidity": 95.6,
+            "wind_from_direction": 163.9,
+            "wind_speed": 4.6
           }
         },
         "next_12_hours": {
@@ -2431,12 +2299,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 994.4,
-            "air_temperature": 5.6,
-            "cloud_area_fraction": 100.0,
-            "relative_humidity": 92.1,
-            "wind_from_direction": 165.0,
-            "wind_speed": 6.7
+            "air_pressure_at_sea_level": 1005.9,
+            "air_temperature": 6.0,
+            "cloud_area_fraction": 98.8,
+            "relative_humidity": 90.4,
+            "wind_from_direction": 156.0,
+            "wind_speed": 4.9
           }
         },
         "next_12_hours": {
@@ -2460,17 +2328,17 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 990.4,
-            "air_temperature": 5.6,
+            "air_pressure_at_sea_level": 1003.3,
+            "air_temperature": 5.4,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 91.8,
-            "wind_from_direction": 207.0,
-            "wind_speed": 6.9
+            "relative_humidity": 94.2,
+            "wind_from_direction": 159.5,
+            "wind_speed": 5.3
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "lightrain"
+            "symbol_code": "cloudy"
           },
           "details": {}
         },
@@ -2489,26 +2357,26 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 987.9,
-            "air_temperature": 5.4,
+            "air_pressure_at_sea_level": 1002.7,
+            "air_temperature": 5.3,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 92.4,
-            "wind_from_direction": 194.2,
-            "wind_speed": 6.0
+            "relative_humidity": 93.5,
+            "wind_from_direction": 165.9,
+            "wind_speed": 5.2
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "rain"
+            "symbol_code": "cloudy"
           },
           "details": {}
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "rain"
+            "symbol_code": "cloudy"
           },
           "details": {
-            "precipitation_amount": 2.7
+            "precipitation_amount": 0.0
           }
         }
       }
@@ -2518,12 +2386,70 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 986.2,
-            "air_temperature": 5.8,
+            "air_pressure_at_sea_level": 1000.3,
+            "air_temperature": 5.6,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 94.7,
-            "wind_from_direction": 202.8,
-            "wind_speed": 6.9
+            "relative_humidity": 92.8,
+            "wind_from_direction": 188.2,
+            "wind_speed": 5.8
+          }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {}
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-19T12:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 996.7,
+            "air_temperature": 6.2,
+            "cloud_area_fraction": 100.0,
+            "relative_humidity": 90.6,
+            "wind_from_direction": 161.0,
+            "wind_speed": 6.5
+          }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "lightrain"
+          },
+          "details": {}
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-19T18:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 993.8,
+            "air_temperature": 6.1,
+            "cloud_area_fraction": 99.2,
+            "relative_humidity": 92.0,
+            "wind_from_direction": 160.2,
+            "wind_speed": 6.2
           }
         },
         "next_12_hours": {
@@ -2543,74 +2469,16 @@
       }
     },
     {
-      "time": "2026-12-19T12:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 984.8,
-            "air_temperature": 6.2,
-            "cloud_area_fraction": 100.0,
-            "relative_humidity": 93.6,
-            "wind_from_direction": 192.3,
-            "wind_speed": 6.9
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "cloudy"
-          },
-          "details": {}
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "cloudy"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
-      "time": "2026-12-19T18:00:00Z",
-      "data": {
-        "instant": {
-          "details": {
-            "air_pressure_at_sea_level": 986.4,
-            "air_temperature": 5.5,
-            "cloud_area_fraction": 99.2,
-            "relative_humidity": 91.2,
-            "wind_from_direction": 203.3,
-            "wind_speed": 6.9
-          }
-        },
-        "next_12_hours": {
-          "summary": {
-            "symbol_code": "cloudy"
-          },
-          "details": {}
-        },
-        "next_6_hours": {
-          "summary": {
-            "symbol_code": "cloudy"
-          },
-          "details": {
-            "precipitation_amount": 0.0
-          }
-        }
-      }
-    },
-    {
       "time": "2026-12-20T00:00:00Z",
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 985.3,
-            "air_temperature": 5.1,
-            "cloud_area_fraction": 98.4,
-            "relative_humidity": 88.8,
-            "wind_from_direction": 193.3,
-            "wind_speed": 5.8
+            "air_pressure_at_sea_level": 992.0,
+            "air_temperature": 5.8,
+            "cloud_area_fraction": 100.0,
+            "relative_humidity": 92.7,
+            "wind_from_direction": 160.7,
+            "wind_speed": 5.7
           }
         },
         "next_12_hours": {
@@ -2634,17 +2502,17 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 985.9,
-            "air_temperature": 5.0,
+            "air_pressure_at_sea_level": 993.7,
+            "air_temperature": 5.7,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 92.0,
-            "wind_from_direction": 198.6,
-            "wind_speed": 5.2
+            "relative_humidity": 93.5,
+            "wind_from_direction": 192.0,
+            "wind_speed": 5.0
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "lightrain"
+            "symbol_code": "cloudy"
           },
           "details": {}
         },
@@ -2663,26 +2531,26 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 988.3,
-            "air_temperature": 5.5,
+            "air_pressure_at_sea_level": 996.2,
+            "air_temperature": 6.1,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 89.1,
-            "wind_from_direction": 198.8,
-            "wind_speed": 5.4
+            "relative_humidity": 89.7,
+            "wind_from_direction": 168.2,
+            "wind_speed": 4.8
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "lightrain"
+            "symbol_code": "cloudy"
           },
           "details": {}
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "lightrain"
+            "symbol_code": "cloudy"
           },
           "details": {
-            "precipitation_amount": 1.8
+            "precipitation_amount": 0.0
           }
         }
       }
@@ -2692,26 +2560,26 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 989.8,
-            "air_temperature": 5.0,
+            "air_pressure_at_sea_level": 997.7,
+            "air_temperature": 5.5,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 94.9,
-            "wind_from_direction": 202.1,
-            "wind_speed": 5.2
+            "relative_humidity": 92.6,
+            "wind_from_direction": 197.0,
+            "wind_speed": 4.8
           }
         },
         "next_12_hours": {
           "summary": {
-            "symbol_code": "lightrain"
+            "symbol_code": "cloudy"
           },
           "details": {}
         },
         "next_6_hours": {
           "summary": {
-            "symbol_code": "lightrain"
+            "symbol_code": "cloudy"
           },
           "details": {
-            "precipitation_amount": 1.5
+            "precipitation_amount": 0.0
           }
         }
       }
@@ -2721,12 +2589,12 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 990.9,
-            "air_temperature": 4.3,
+            "air_pressure_at_sea_level": 999.9,
+            "air_temperature": 5.1,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 94.7,
-            "wind_from_direction": 202.6,
-            "wind_speed": 4.8
+            "relative_humidity": 92.1,
+            "wind_from_direction": 204.3,
+            "wind_speed": 4.5
           }
         },
         "next_12_hours": {
@@ -2750,12 +2618,41 @@
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 992.8,
-            "air_temperature": 4.3,
-            "cloud_area_fraction": 100.0,
-            "relative_humidity": 92.4,
-            "wind_from_direction": 200.7,
-            "wind_speed": 4.7
+            "air_pressure_at_sea_level": 1000.6,
+            "air_temperature": 5.1,
+            "cloud_area_fraction": 85.2,
+            "relative_humidity": 91.7,
+            "wind_from_direction": 208.9,
+            "wind_speed": 4.6
+          }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {}
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "partlycloudy_day"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-21T12:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1003.4,
+            "air_temperature": 5.5,
+            "cloud_area_fraction": 93.7,
+            "relative_humidity": 84.4,
+            "wind_from_direction": 246.9,
+            "wind_speed": 4.5
           }
         },
         "next_12_hours": {
@@ -2775,16 +2672,45 @@
       }
     },
     {
-      "time": "2026-12-21T12:00:00Z",
+      "time": "2026-12-21T18:00:00Z",
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 996.3,
+            "air_pressure_at_sea_level": 1005.2,
             "air_temperature": 4.7,
             "cloud_area_fraction": 100.0,
-            "relative_humidity": 89.0,
-            "wind_from_direction": 209.4,
-            "wind_speed": 4.8
+            "relative_humidity": 91.2,
+            "wind_from_direction": 251.8,
+            "wind_speed": 4.4
+          }
+        },
+        "next_12_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {}
+        },
+        "next_6_hours": {
+          "summary": {
+            "symbol_code": "cloudy"
+          },
+          "details": {
+            "precipitation_amount": 0.0
+          }
+        }
+      }
+    },
+    {
+      "time": "2026-12-22T00:00:00Z",
+      "data": {
+        "instant": {
+          "details": {
+            "air_pressure_at_sea_level": 1006.1,
+            "air_temperature": 4.5,
+            "cloud_area_fraction": 100.0,
+            "relative_humidity": 91.8,
+            "wind_from_direction": 202.6,
+            "wind_speed": 4.1
           }
         },
         "next_6_hours": {
@@ -2798,21 +2724,21 @@
       }
     },
     {
-      "time": "2026-12-21T18:00:00Z",
+      "time": "2026-12-22T06:00:00Z",
       "data": {
         "instant": {
           "details": {
-            "air_pressure_at_sea_level": 997.4,
-            "air_temperature": 4.3,
-            "cloud_area_fraction": 96.1,
-            "relative_humidity": 91.7,
-            "wind_from_direction": 200.8,
-            "wind_speed": 4.7
+            "air_pressure_at_sea_level": 1007.0,
+            "air_temperature": 4.4,
+            "cloud_area_fraction": 100.0,
+            "relative_humidity": 93.5,
+            "wind_from_direction": 198.5,
+            "wind_speed": 4.0
           }
         }
       }
     }
   ],
-  "last_modified": "Fri, 11 Dec 2026 18:40:44 GMT",
-  "next_request": "2026-12-11T19:40:44.027504+00:00"
+  "last_modified": "Sat, 12 Dec 2026 08:35:15 GMT",
+  "next_request": "2026-12-12T09:35:14.711318+00:00"
 }
