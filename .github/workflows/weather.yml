@@ -4,8 +4,9 @@ on:
   push:
     paths:
       - .github/workflows/weather.yml
+      - scripts/collect.py
   schedule:
-    - cron: '30 4 * * *'
+    - cron: '0 1 * * *'
       timezone: 'Europe/Copenhagen'
 permissions:
   contents: write
