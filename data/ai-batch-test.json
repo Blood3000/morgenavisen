@@ -1,6 +1,6 @@
 {
   "input_sha": "fb96c923d08bd114476a0deb8aa8216e77defa3e",
-  "updated": "2026-12-11T18:47:15.837499+00:00",
+  "updated": "2026-12-12T03:00:12.364Z",
   "test": true,
   "articles": [
     {
@@ -908,6 +908,306 @@
       "summary": "Kina har præsenteret dronesværme, ubemandede stealthfly og robotsoldater i et forsøg på at mindske afstanden til USA.",
       "summary_type": "ai_rss_headline_digest",
       "input_index": 71
+    },
+    {
+      "section": "Verden",
+      "title": "David Jones ramt af hackerangreb",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+          "published": "Fri, 11 Dec 2026 13:08:44 GMT"
+        }
+      ],
+      "summary": "Den australske regering peger ifølge overskriften på kriminelle gruppers brug af AI.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 72
+    },
+    {
+      "section": "Verden",
+      "title": "Liberale i New South Wales under pres",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
+          "published": "Fri, 11 Dec 2026 06:45:24 GMT"
+        }
+      ],
+      "summary": "Partiet beskrives som økonomisk og organisatorisk svækket.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 73
+    },
+    {
+      "section": "Verden",
+      "title": "Australsk debat om cyberangreb",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+          "published": "Fri, 11 Dec 2026 06:16:00 GMT"
+        }
+      ],
+      "summary": "Taylor kritiserer regeringens beskyttelse mod cyberangreb, mens Burke peger på kriminelles brug af AI.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 74
+    },
+    {
+      "section": "Verden",
+      "title": "Forsvaret afviser motiver bag anklager mod Alan Jones",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
+          "published": "Fri, 11 Dec 2026 06:05:18 GMT"
+        }
+      ],
+      "summary": "Forsvaret hævder i sin afsluttende procedure, at penge, desperation og opportunisme ligger bag anklagerne.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 75
+    },
+    {
+      "section": "Verden",
+      "title": "Australsk budgetopdatering med nedskæringer",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
+          "published": "Fri, 11 Dec 2026 05:39:56 GMT"
+        }
+      ],
+      "summary": "Jim Chalmers’ budgetopdatering omfatter ifølge overskriften nedskæringer i NDIS, ingen leveomkostningsstøtte og ingen gasafgift.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 76
+    },
+    {
+      "section": "Verden",
+      "title": "Vilhelm Erobrerens lårben skal graves frem",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+          "published": "Fri, 11 Dec 2026 17:51:37 GMT"
+        }
+      ],
+      "summary": "Det planlægges i anledning af tusindåret for hans fødsel.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 77
+    },
+    {
+      "section": "Verden",
+      "title": "Tyske kristendemokrater stemmer for eksklusion",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+          "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+          "published": "Fri, 11 Dec 2026 17:26:22 GMT"
+        }
+      ],
+      "summary": "Et medlem har påtaget sig en rolle under en delstatsleder fra AfD.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 78
+    },
+    {
+      "section": "Verden",
+      "title": "Russiske angreb rammer busser i Zaporizjzja",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+          "published": "Fri, 11 Dec 2026 16:40:42 GMT"
+        }
+      ],
+      "summary": "Overskriften omtaler også en ukrainsk generals død i Kyiv.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 79
+    },
+    {
+      "section": "Verden",
+      "title": "Russisk angreb rammer ukrainsk bus",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+          "published": "Fri, 11 Dec 2026 15:48:47 GMT"
+        }
+      ],
+      "summary": "Overskriften omtaler også en højtstående generals død i Kyiv.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 80
+    },
+    {
+      "section": "Verden",
+      "title": "BAE Systems vinder britisk forsvarskontrakt",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
+          "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
+          "published": "Fri, 11 Dec 2026 08:53:06 GMT"
+        }
+      ],
+      "summary": "Aftalen med RAF er på 3,9 mia. pund og følger efter annoncerede planer om jobnedskæringer.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 81
+    },
+    {
+      "section": "Verden",
+      "title": "Ehud Olmert kritiserer Netanyahus eftermæle",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+          "published": "Fri, 11 Dec 2026 06:44:48 GMT"
+        }
+      ],
+      "summary": "Den tidligere israelske leder udtrykker bekymring for skaden på Israel og håb for Eisenkot.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 82
+    },
+    {
+      "section": "Verden",
+      "title": "Burnham kan blive involveret i kampen om FN-toppost",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Burnham expected to be drawn into battle over new UN secretary general",
+          "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+          "published": "Fri, 11 Dec 2026 05:00:47 GMT"
+        }
+      ],
+      "summary": "Han ventes ifølge overskriften at blive inddraget i spørgsmålet om den næste generalsekretær.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 83
+    },
+    {
+      "section": "Verden",
+      "title": "Verdensledere byder Eisenkots valg velkommen",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "World leaders welcome Eisenkot’s election – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+          "published": "Fri, 11 Dec 2026 02:40:37 GMT"
+        }
+      ],
+      "summary": "RSS-overskriften omtaler internationale reaktioner på valget.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 84
+    },
+    {
+      "section": "Verden",
+      "title": "Gadi Eisenkot indsat som Israels premierminister",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+          "published": "Thu, 10 Dec 2026 22:55:10 GMT"
+        }
+      ],
+      "summary": "Han afløser Benjamin Netanyahu ifølge overskriften.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 85
+    },
+    {
+      "section": "Verden",
+      "title": "Analyse: Er Netanyahus politiske karriere slut?",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+          "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+          "published": "Thu, 10 Dec 2026 20:24:24 GMT"
+        }
+      ],
+      "summary": "Artiklen rejser spørgsmålet efter tre årtier og to politiske comebacks.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 86
+    },
+    {
+      "section": "Verden",
+      "title": "Undsluppet tiger i Indien stadig på fri fod",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+          "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+          "published": "Fri, 11 Dec 2026 08:36:51 GMT"
+        }
+      ],
+      "summary": "Tigeren er endnu ikke indfanget trods en bedøvelsespil.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 87
+    },
+    {
+      "section": "Verden",
+      "title": "Indiske virksomheder ventes at skabe britiske job",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
+          "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
+          "published": "Thu, 10 Dec 2026 07:58:30 GMT"
+        }
+      ],
+      "summary": "Healey siger, at mere end 2.600 job vil blive skabt efter en handelsrejse.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 88
+    },
+    {
+      "section": "Verden",
+      "title": "Elefanter indsat i eftersøgning af tiger i Indien",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+          "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
+          "published": "Wed, 09 Dec 2026 06:37:56 GMT"
+        }
+      ],
+      "summary": "En tiger er undsluppet fra en zoologisk have, og en større eftersøgning er i gang.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 89
+    },
+    {
+      "section": "Verden",
+      "title": "Analyse af Modis nye valgkredsinddeling",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
+          "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
+          "published": "Tue, 08 Dec 2026 07:30:53 GMT"
+        }
+      ],
+      "summary": "Artiklen undersøger betydningen for det indiske demokrati.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 90
+    },
+    {
+      "section": "Verden",
+      "title": "Indisk skilsmissedom vækker bekymring i Storbritannien",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
+          "published": "Sun, 06 Dec 2026 13:00:57 GMT"
+        }
+      ],
+      "summary": "Dommen har ifølge overskriften skabt frygt for sager om bigami blandt personer med indisk baggrund.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 91
     }
   ],
   "frasorteringsforslag": [
@@ -1198,5 +1498,5 @@
       ]
     }
   ],
-  "next_input_index": 72
+  "next_input_index": 92
 }
