@@ -1,6 +1,7 @@
 import json
 import re
 from html import unescape
+from html.parser import HTMLParser
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from datetime import datetime, timezone
@@ -18,6 +19,19 @@ FEEDS = [
     ('DR', 'https://www.dr.dk/nyheder/service/feeds/allenyheder', 'Danmark'),
     ('NASA', 'https://www.nasa.gov/news-release/feed/', 'Videnskab'),
 ]
+
+class PlainText(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts = []
+    def handle_data(self, data):
+        self.parts.append(data)
+
+def description(item, title):
+    parser = PlainText()
+    parser.feed(item.findtext('description') or '')
+    value = ' '.join(' '.join(parser.parts).split())
+    return value if value and value.casefold() != title.casefold() else None
 
 def tokens(title):
     return set(re.findall(r"[^\W_]+", title.casefold())) - set("the a an of in on to for and is as at by from with det en et og i på af til med er for".split())
@@ -45,6 +59,7 @@ def group(articles):
         # Headline-based digest only; no invented synthesis or article body reuse.
         g['summary'] = ' / '.join(dict.fromkeys(a['title'] for a in members))
         g['summary_type'] = 'headline_digest'
+        # Descriptions are retained as input for factual paraphrasing, not displayed verbatim.
     return groups
 
 def collect():
@@ -63,7 +78,7 @@ def collect():
                 if link in seen:
                     continue
                 seen.add(link)
-                articles.append({'section': section, 'title': title, 'summary': None, 'sources': [{'name': name, 'title': title, 'url': link, 'published': item.findtext('pubDate')}]})
+                articles.append({'section': section, 'title': title, 'summary': None, 'sources': [{'name': name, 'title': title, 'url': link, 'published': item.findtext('pubDate'), 'description': description(item, title)}]})
             if not count:
                 raise ValueError('No valid RSS items')
             print(f'{name}: {count} valid items')
