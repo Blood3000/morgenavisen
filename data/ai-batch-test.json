@@ -302,6 +302,306 @@
       "summary": "Det britiske meteorologiske institut vurderer ifølge overskriften, at 2027 næsten sikkert bliver det varmeste registrerede år.",
       "summary_type": "ai_rss_headline_digest",
       "input_index": 27
+    },
+    {
+      "section": "Videnskab",
+      "title": "Kraftig El Niño rejser nye klimaspørgsmål",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Why this super El Niño is raising new questions about our changing climate",
+          "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 00:27:23 GMT"
+        }
+      ],
+      "summary": "BBC undersøger, hvilke nye spørgsmål den kraftige El Niño rejser om klimaets udvikling.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 28
+    },
+    {
+      "section": "Videnskab",
+      "title": "Elefantgrav giver sjældent indblik i tidlige menneskers liv",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Elephant grave offers rare glimpse into life of early humans",
+          "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 16:15:16 GMT"
+        }
+      ],
+      "summary": "Fundet giver ifølge BBC et sjældent indblik i tidlige menneskers liv.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 29
+    },
+    {
+      "section": "Videnskab",
+      "title": "Små fodspor afslører nye reder fra hasselmus",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Tiny footprints lead to new nests of the elusive dormouse",
+          "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 11:25:28 GMT"
+        }
+      ],
+      "summary": "Fodspor har ført til fund af nye reder fra den svært observerbare hasselmus.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 30
+    },
+    {
+      "section": "Videnskab",
+      "title": "Skotlands klimarisici vokser hurtigere end beredskabet",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 06:04:41 GMT"
+        }
+      ],
+      "summary": "Rådgivere advarer om, at Skotlands forberedelser ikke følger med klimarisiciene.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 31
+    },
+    {
+      "section": "Videnskab",
+      "title": "E. coli-målinger sår tvivl om oprensning af Themsen",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 01:21:51 GMT"
+        }
+      ],
+      "summary": "Bakteriemålinger udfordrer påstande om effekten af Themsens nye kloaksystem.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 32
+    },
+    {
+      "section": "Videnskab",
+      "title": "Fornyet interesse for sæbe fra træer",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "A resurgence for the soap that grows on trees",
+          "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 00:00:08 GMT"
+        }
+      ],
+      "summary": "BBC beskriver en genopblussen i interessen for sæbe, der vokser på træer.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 33
+    },
+    {
+      "section": "Videnskab",
+      "title": "Frivillig finder glæde ved at fjerne invasive planter",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+          "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 09:28:48 GMT"
+        }
+      ],
+      "summary": "En person, der fjerner invasive planter langs en flod, beskriver arbejdet som meget tilfredsstillende.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 34
+    },
+    {
+      "section": "Videnskab",
+      "title": "Derfor fylder datacentre meget i Skotland",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Why are data centres such a big deal in Scotland?",
+          "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 18:33:33 GMT"
+        }
+      ],
+      "summary": "BBC undersøger datacentrenes betydning i Skotland.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 35
+    },
+    {
+      "section": "Videnskab",
+      "title": "Store skummasser i flod opstod angiveligt naturligt",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Huge clouds of river foam 'occurred naturally'",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 16:16:32 GMT"
+        }
+      ],
+      "summary": "De store skummasser i en flod beskrives som naturligt opståede.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 36
+    },
+    {
+      "section": "Videnskab",
+      "title": "Alvorlig bekymring over udvidelse af dronefabrik",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "'Serious concerns' over drone factory expansion plans",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 11:07:32 GMT"
+        }
+      ],
+      "summary": "Der er udtrykt alvorlig bekymring over planer om at udvide en dronefabrik.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 37
+    },
+    {
+      "section": "Videnskab",
+      "title": "NASA offentliggør første billeder fra nyt rumteleskop",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Nasa publishes first images of the Universe from new space telescope",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 07 Dec 2026 21:42:06 GMT"
+        }
+      ],
+      "summary": "NASA har offentliggjort de første billeder af universet fra et nyt rumteleskop.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 38
+    },
+    {
+      "section": "Videnskab",
+      "title": "Tesla og SpaceX afbryder fusionsforhandlinger",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 07 Dec 2026 14:50:45 GMT"
+        }
+      ],
+      "summary": "Elon Musks Tesla og SpaceX har ifølge BBC afsluttet samtaler om en stor fusion.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 39
+    },
+    {
+      "section": "Videnskab",
+      "title": "Tidligere NASA-leverandør stjal månebilshjul til salg på Facebook",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 01:41:14 GMT"
+        }
+      ],
+      "summary": "En tidligere NASA-kontraktansat stjal ifølge BBC et hjul fra en månebil med henblik på salg via Facebook.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 40
+    },
+    {
+      "section": "Videnskab",
+      "title": "Hvor kan man se Geminiderne i vest?",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Where to spot Geminid meteor shower in the West",
+          "url": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 03 Dec 2026 12:07:15 GMT"
+        }
+      ],
+      "summary": "BBC omtaler mulighederne for at observere meteorregnen Geminiderne i den vestlige region.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 41
+    },
+    {
+      "section": "Videnskab",
+      "title": "Ildkugle stjæler opmærksomheden ved droneshow i Indiana",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Fireball steals the show during Thanksgiving drone display in Indiana",
+          "url": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 26 Nov 2026 16:18:30 GMT"
+        }
+      ],
+      "summary": "En ildkugle blev bemærket under et droneshow ved Thanksgiving i Indiana.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 42
+    },
+    {
+      "section": "Videnskab",
+      "title": "Wales dropper mål for grøn strøm",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Wales drops green power target as part of new energy strategy",
+          "url": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 15:38:14 GMT"
+        }
+      ],
+      "summary": "Wales har opgivet et mål for grøn strøm som led i en ny energistrategi.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 43
+    },
+    {
+      "section": "Videnskab",
+      "title": "Rekordmange delfinobservationer vest for Skotland",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Dolphin sightings hit record levels off west coast of Scotland",
+          "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 11:36:23 GMT"
+        }
+      ],
+      "summary": "Antallet af observationer af delfiner ud for Skotlands vestkyst har nået rekordniveau.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 44
+    },
+    {
+      "section": "Videnskab",
+      "title": "NASA-sondes sammenstød med asteroide",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Moment Nasa spacecraft hit asteroid - and what happened next",
+          "url": "https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 25 Nov 2026 20:11:46 GMT"
+        }
+      ],
+      "summary": "BBC beskriver en NASA-sondes sammenstød med en asteroide og det efterfølgende forløb.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 49
+    },
+    {
+      "section": "Videnskab",
+      "title": "Billeder afslører krater på størrelse med et stadion",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 25 Nov 2026 17:30:16 GMT"
+        }
+      ],
+      "summary": "Billeder af en asteroide brugt til test af Jordens forsvar viser et stort krater.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 50
+    },
+    {
+      "section": "Videnskab",
+      "title": "Rumsonde når Merkur efter otte års rejse",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Mysterious Mercury gets a visitor - after spacecraft's eight-year epic voyage",
+          "url": "https://www.bbc.co.uk/news/articles/c39w9l4v1p9ro?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 22 Nov 2026 10:44:12 GMT"
+        }
+      ],
+      "summary": "En rumsonde er nået frem til Merkur efter en otte år lang rejse.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 51
     }
   ],
   "frasorteringsforslag": [
@@ -592,5 +892,5 @@
       ]
     }
   ],
-  "next_input_index": 28
+  "next_input_index": 52
 }
