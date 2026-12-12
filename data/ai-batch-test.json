@@ -602,6 +602,312 @@
       "summary": "En rumsonde er nået frem til Merkur efter en otte år lang rejse.",
       "summary_type": "ai_rss_headline_digest",
       "input_index": 51
+    },
+    {
+      "section": "Videnskab",
+      "title": "SpaceX griber toppen af Starship-raketten for første gang",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "SpaceX successfully catches top of huge Starship rocket for first time",
+          "url": "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 14 Nov 2026 22:15:52 GMT"
+        }
+      ],
+      "summary": "SpaceX har for første gang haft held med at gribe den øverste del af sin store Starship-raket.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 52
+    },
+    {
+      "section": "Videnskab",
+      "title": "Stormagternes energikamp kan påvirke regningerne",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "The superpower battle over energy – and what it means for your bills",
+          "url": "https://www.bbc.co.uk/news/articles/cw62y2z53pg1o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 10 Nov 2026 00:08:28 GMT"
+        }
+      ],
+      "summary": "Artiklen undersøger stormagternes kamp om energi og betydningen for forbrugernes regninger.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 53
+    },
+    {
+      "section": "Videnskab",
+      "title": "Matematikerstrid vækker bekymring om AI i forskning",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "A bust-up between mathematicians is fuelling fears that AI could undermine science",
+          "url": "https://www.bbc.co.uk/news/articles/c6gelgxjwzdzo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 28 Oct 2026 01:01:02 GMT"
+        }
+      ],
+      "summary": "En konflikt mellem matematikere har skabt frygt for, at AI kan underminere videnskaben.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 54
+    },
+    {
+      "section": "Videnskab",
+      "title": "Renere luft kan fremskynde global opvarmning",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "How cleaning up the air is speeding up global warming - and revealing a bigger problem",
+          "url": "https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Sep 2026 23:11:52 GMT"
+        }
+      ],
+      "summary": "Artiklen beskriver, hvordan mindre luftforurening kan øge opvarmningen og afdække et større problem.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 55
+    },
+    {
+      "section": "Videnskab",
+      "title": "Britisk ekstremvarme ændrer debatten om aircondition",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "How the UK's extreme heat is shifting the conversation about air-con",
+          "url": "https://www.bbc.co.uk/news/articles/cy5dw4plzvlo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 29 Jul 2026 23:33:01 GMT"
+        }
+      ],
+      "summary": "Ekstrem varme i Storbritannien har ændret samtalen om brugen af aircondition.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 56
+    },
+    {
+      "section": "Verden",
+      "title": "Eritrea fordømmer britisk visumforbud",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+          "published": "Fri, 11 Dec 2026 11:48:18 GMT"
+        }
+      ],
+      "summary": "Eritrea kritiserer Storbritanniens visumforbud efter uenighed om tilbagesendelse af migranter.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 57
+    },
+    {
+      "section": "Verden",
+      "title": "Storbritannien indfører indrejseforbud for eritreanske besøgende",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+          "published": "Thu, 10 Dec 2026 17:42:51 GMT"
+        }
+      ],
+      "summary": "Det britiske indenrigsministerium har ifølge overskriften forbudt eritreanere at besøge landet.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 58
+    },
+    {
+      "section": "Verden",
+      "title": "Britisk minister fordømmer brug af sult i Sudan",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+          "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+          "published": "Thu, 10 Dec 2026 12:00:27 GMT"
+        }
+      ],
+      "summary": "En britisk minister betegner brugen af sult som våben i Sudans krig som et angreb på menneskeligheden.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 59
+    },
+    {
+      "section": "Verden",
+      "title": "Ægte strudsefjer solgt som kunstige",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+          "published": "Thu, 10 Dec 2026 06:00:20 GMT"
+        }
+      ],
+      "summary": "En undersøgelse har ifølge overskriften fundet ægte strudsefjer mærket som kunstige hos store detailhandlere.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 60
+    },
+    {
+      "section": "Verden",
+      "title": "Emiraterne beskyldes for pres mod FN-efterforsker",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+          "published": "Thu, 10 Dec 2026 06:00:20 GMT"
+        }
+      ],
+      "summary": "De Forenede Arabiske Emirater beskyldes for at have forsøgt at presse en FN-efterforsker i en sag om våbensmugling til Sudan.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 61
+    },
+    {
+      "section": "Verden",
+      "title": "USA sendte kontanter til Venezuela efter pågribelsen af Maduro",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "published": "Fri, 11 Dec 2026 12:00:06 GMT"
+        }
+      ],
+      "summary": "USA sendte ifølge overskriften mere end en halv milliard i kontanter til Venezuela efter pågribelsen af Maduro.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 62
+    },
+    {
+      "section": "Verden",
+      "title": "Colombias præsident melder om dræbte FARC-dissidenter",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+          "published": "Fri, 11 Dec 2026 06:23:16 GMT"
+        }
+      ],
+      "summary": "Præsidenten oplyser, at FARC-dissidenter er blevet dræbt i et luftangreb.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 63
+    },
+    {
+      "section": "Verden",
+      "title": "Køber af prinsesse Dianas berømte kjole afsløret",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+          "published": "Thu, 10 Dec 2026 20:13:00 GMT"
+        },
+        {
+          "name": "BBC",
+          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 21:05:53 GMT"
+        }
+      ],
+      "summary": "Identiteten på køberen af kjolen, der blev solgt på auktion for 5,8 millioner dollar, er blevet afsløret.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 64
+    },
+    {
+      "section": "Verden",
+      "title": "Canada opretter sin første udenlandske efterretningstjeneste",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+          "published": "Thu, 10 Dec 2026 20:12:34 GMT"
+        }
+      ],
+      "summary": "Canada lancerer ifølge overskriften sin første efterretningstjeneste rettet mod udlandet.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 65
+    },
+    {
+      "section": "Verden",
+      "title": "Modstand mod Chiles præsident efter stor valgsejr",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Chileans turn on far-right president who took power after election landslide",
+          "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+          "published": "Thu, 10 Dec 2026 11:00:26 GMT"
+        }
+      ],
+      "summary": "Artiklen beskriver voksende modstand mod den yderligtgående højreorienterede præsident efter hans store valgsejr.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 66
+    },
+    {
+      "section": "Verden",
+      "title": "Fransk journalist beskyldes for opdigtet Nordkorea-besøg",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "French journalist accused of making up visit to North Korea for new book",
+          "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+          "published": "Fri, 11 Dec 2026 13:29:19 GMT"
+        }
+      ],
+      "summary": "En journalist beskyldes for at have opdigtet et besøg i Nordkorea til en ny bog.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 67
+    },
+    {
+      "section": "Verden",
+      "title": "Aben Punch er død i Japan",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+          "published": "Fri, 11 Dec 2026 10:32:12 GMT"
+        }
+      ],
+      "summary": "Aben Punch, der blev kendt for sin tilknytning til et tøjdyr, er død.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 68
+    },
+    {
+      "section": "Verden",
+      "title": "Tropisk cyklon skriver meteorologisk historie",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+          "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+          "published": "Fri, 11 Dec 2026 09:37:53 GMT"
+        }
+      ],
+      "summary": "En tropisk cyklon i Det Indiske Ocean beskrives som meteorologisk historisk; overskriften angiver ikke hvorfor.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 69
+    },
+    {
+      "section": "Verden",
+      "title": "Stigende priser dæmper julefejringen i Japan",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
+          "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
+          "published": "Fri, 11 Dec 2026 04:54:06 GMT"
+        }
+      ],
+      "summary": "Artiklen beskriver enklere kager og færre fester i Japan i lyset af stigende priser.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 70
+    },
+    {
+      "section": "Verden",
+      "title": "Kina præsenterer nye ubemandede militærsystemer",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+          "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+          "published": "Thu, 10 Dec 2026 01:56:53 GMT"
+        }
+      ],
+      "summary": "Kina har præsenteret dronesværme, ubemandede stealthfly og robotsoldater i et forsøg på at mindske afstanden til USA.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 71
     }
   ],
   "frasorteringsforslag": [
@@ -892,5 +1198,5 @@
       ]
     }
   ],
-  "next_input_index": 52
+  "next_input_index": 72
 }
