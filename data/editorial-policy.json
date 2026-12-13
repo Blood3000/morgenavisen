@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "timezone": "Europe/Copenhagen",
+  "daily_topics": [
+    "Geopolitik og international sikkerhed",
+    "Dansk og europæisk politik",
+    "Økonomi og samfund",
+    "AI og teknologisk udvikling"
+  ],
+  "themes": {
+    "Monday": [
+      "AI",
+      "Teknologi",
+      "Fremtiden"
+    ],
+    "Tuesday": [
+      "Psykologi",
+      "ADHD",
+      "Menneskelig adfærd"
+    ],
+    "Wednesday": [
+      "Videnskab",
+      "Fysik",
+      "Universet"
+    ],
+    "Thursday": [
+      "Sundhed",
+      "Neurovidenskab",
+      "Ny forskning"
+    ],
+    "Friday": [
+      "Filosofi",
+      "Bevidsthed",
+      "Eksistens"
+    ],
+    "Saturday": [
+      "Historie",
+      "Kultur",
+      "Natur"
+    ],
+    "Sunday": [
+      "Ugens overblik",
+      "Oversete artikler"
+    ]
+  },
+  "collection": {
+    "lookback_hours": 48,
+    "archive_for_theme_day": true,
+    "allow_multiple_themes": true,
+    "urgent_override": true
+  },
+  "reading_minutes": [
+    15,
+    20
+  ],
+  "optional_topics": [
+    "Helsingør og omegn",
+    "Keltiske svedehytter, ceremonier og retreats",
+    "Koncerter baseret på musikpræferencer",
+    "Foredrag, workshops og kultur",
+    "Vandring, friluftsliv og natur"
+  ]
+}
