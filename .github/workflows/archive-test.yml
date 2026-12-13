@@ -1,0 +1,19 @@
+name: Archive prototype test
+on:
+  push:
+    paths:
+      - 'scripts/archive.py'
+      - 'scripts/test_archive.py'
+      - '.github/workflows/archive-test.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m unittest discover -s scripts -p 'test_archive.py'
+      - run: |
+          python scripts/archive.py --archive /tmp/archive-test.json
+          python scripts/archive.py --archive /tmp/archive-test.json
