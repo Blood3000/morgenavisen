@@ -1,6 +1,6 @@
 {
   "input_sha": "d7102b9948596ada380aa711245348b1290deb77",
-  "updated": "2026-12-13T02:05:15.269Z",
+  "updated": "2026-12-13T02:58:35.830Z",
   "test": true,
   "articles": [
     {
@@ -626,6 +626,198 @@
       "summary": "BBC ser på mulighederne for at opleve meteorregnen, når den topper.",
       "summary_type": "ai_rss_description_digest",
       "input_index": 22
+    },
+    {
+      "section": "Danmark",
+      "title": "Analyse: DF's fremgang og muligheden for en alliance",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "ANALYSE: Mens Messerschmidts målinger skyder i vejret, åbner DF'erne døren på klem til en (u)mulig alliance",
+          "url": "https://www.dr.dk/nyheder/politik/analyse-mens-messerschmidts-maalinger-skyder-i-vejret-aabner-df-erne-doeren-paa-klem-til-en-u-mulig",
+          "published": "Fri, 11 Dec 2026 17:04:00 GMT",
+          "description": "DF's himmelflugt kan næppe veksles til reel magt, med mindre Messerschmidt æder sine ord i stedet for at æde Løkke."
+        }
+      ],
+      "summary": "DR's analyse vurderer, at DF's fremgang ikke nødvendigvis kan omsættes til politisk magt uden kompromiser.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 103
+    },
+    {
+      "section": "Verden",
+      "title": "Cyklon rammer Maldiverne efter oversvømmelser i Sri Lanka",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 17:03:26 GMT",
+          "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
+        }
+      ],
+      "summary": "Maldiverne har erklæret national katastrofetilstand forud for cyklonen Kaani.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 128
+    },
+    {
+      "section": "Verden",
+      "title": "Eksplosion i Kyiv rammer ukrainske militærchefer",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 16:43:48 GMT",
+          "description": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports."
+        }
+      ],
+      "summary": "BBC rapporterer om et tilsyneladende målrettet angreb i Kyiv.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 137
+    },
+    {
+      "section": "Verden",
+      "title": "Russiske angreb i Zaporizjzja og eksplosion i Kyiv",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+          "published": "Fri, 11 Dec 2026 16:40:42 GMT",
+          "description": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the Kyiv region,” it said. Continue reading..."
+        }
+      ],
+      "summary": "Ukraines anklagemyndighed har foreløbigt klassificeret eksplosionen i Kyiv som terror og indledt en undersøgelse.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 81
+    },
+    {
+      "section": "Danmark",
+      "title": "Pia Olsen Dyhr afviser at undskylde i krænkelsessag",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Pia Olsen Dyhr om krænkersag: Derfor vil jeg ikke sige undskyld",
+          "url": "https://www.dr.dk/nyheder/politik/pia-olsen-dyhr-om-kraenkersag-derfor-vil-jeg-ikke-sige-undskyld",
+          "published": "Fri, 11 Dec 2026 16:31:19 GMT",
+          "description": "SF-rådmand Lotte Kofoed får ikke nogen undskyldning fra sin partiformand, Pia Olsen Dyhr."
+        }
+      ],
+      "summary": "SF-rådmand Lotte Kofoed får ikke en undskyldning fra partiformanden.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 104
+    },
+    {
+      "section": "Teknologi",
+      "title": "Etisk hacker finder svagheder i cybersystemer",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 16:21:44 GMT",
+          "description": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game."
+        }
+      ],
+      "summary": "Eaton Zveare forsøger at finde sårbarheder før kriminelle. AI ændrer vilkårene for arbejdet.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 3
+    },
+    {
+      "section": "Teknologi",
+      "title": "Acorn Computers' medstifter Chris Curry er død som 80-årig",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 16:02:35 GMT",
+          "description": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT."
+        }
+      ],
+      "summary": "Curry udviklede BBC Micro-computere, som introducerede en generation af britiske skolebørn til IT.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 4
+    },
+    {
+      "section": "Danmark",
+      "title": "Beslutning om nye fregatter udskydes",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Beslutning om nye fregatter udskydes - vil levetidsforlænge de nuværende",
+          "url": "https://www.dr.dk/nyheder/indland/live-stor-ekstraregning-paa-nye-arktiske-krigsskibe?focusId=13022082#liveblog-embed",
+          "published": "Fri, 11 Dec 2026 15:36:40 GMT",
+          "description": null
+        }
+      ],
+      "summary": "De nuværende fregatters levetid ønskes forlænget.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 105
+    },
+    {
+      "section": "Verden",
+      "title": "Børn må beholde guldsmykker fundet i tysk skov",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+          "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 15:11:21 GMT",
+          "description": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
+        }
+      ],
+      "summary": "Smykkerne til en værdi af 28.000 euro blev fundet i maj i et glas pakket ind i to plastikposer.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 129
+    },
+    {
+      "section": "Danmark",
+      "title": "Messerschmidt og DF oplever fremgang",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Messerschmidt og DF brager frem: 'Det er han god til'",
+          "url": "https://www.dr.dk/nyheder/politik/reels/messerschmidt-og-df-brager-frem-det-er-han-god-til",
+          "published": "Fri, 11 Dec 2026 14:35:51 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Overskriften omtaler fremgang for Messerschmidt og DF.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 106
+    },
+    {
+      "section": "Danmark",
+      "title": "Politikreds intensiverer jagten på pirattaxaer",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Politikreds sætter jagten ind på pirattaxaer",
+          "url": "https://www.dr.dk/nyheder/seneste/politikreds-saetter-jagten-ind-paa-pirattaxaer",
+          "published": "Fri, 11 Dec 2026 14:20:36 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Politikredsen sætter ind mod pirattaxaer.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 151
+    },
+    {
+      "section": "Danmark",
+      "title": "Fire dræbt i eksplosion i Kyiv",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
+          "url": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv",
+          "published": "Fri, 11 Dec 2026 14:01:54 GMT",
+          "description": null
+        }
+      ],
+      "summary": "En eksplosion i Ukraines hovedstad har kostet fire mennesker livet.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 152
     }
   ],
   "frasorteringsforslag": [
@@ -641,6 +833,126 @@
         }
       ],
       "reason": "Generisk undervisningsmateriale fra NASA om vindtunneller."
+    },
+    {
+      "input_index": 170,
+      "section": "Videnskab",
+      "title": "Basic Object Motion",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Basic Object Motion",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+          "published": "Fri, 11 Dec 2026 17:05:34 +0000",
+          "description": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]"
+        }
+      ],
+      "reason": "Generisk undervisningsmateriale i aeronautik."
+    },
+    {
+      "input_index": 171,
+      "section": "Videnskab",
+      "title": "Motion of Free Falling Object",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Motion of Free Falling Object",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+          "published": "Fri, 11 Dec 2026 17:04:57 +0000",
+          "description": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]"
+        }
+      ],
+      "reason": "Generisk undervisningsmateriale i aeronautik."
+    },
+    {
+      "input_index": 172,
+      "section": "Videnskab",
+      "title": "Free Fall without Air Resistance",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Free Fall without Air Resistance",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+          "published": "Fri, 11 Dec 2026 17:04:40 +0000",
+          "description": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 […]"
+        }
+      ],
+      "reason": "Generisk undervisningsmateriale i aeronautik."
+    },
+    {
+      "input_index": 173,
+      "section": "Videnskab",
+      "title": "Falling Object with Air Resistance",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Falling Object with Air Resistance",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+          "published": "Fri, 11 Dec 2026 17:04:24 +0000",
+          "description": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]"
+        }
+      ],
+      "reason": "Generisk undervisningsmateriale i aeronautik."
+    },
+    {
+      "input_index": 174,
+      "section": "Videnskab",
+      "title": "Aircraft Motion – Newton’s first law",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Aircraft Motion – Newton’s first law",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+          "published": "Fri, 11 Dec 2026 17:03:30 +0000",
+          "description": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]"
+        }
+      ],
+      "reason": "Generisk undervisningsmateriale i aeronautik."
+    },
+    {
+      "input_index": 175,
+      "section": "Videnskab",
+      "title": "Aircraft Translations",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Aircraft Translations",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+          "published": "Fri, 11 Dec 2026 17:03:11 +0000",
+          "description": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]"
+        }
+      ],
+      "reason": "Generisk undervisningsmateriale i aeronautik."
+    },
+    {
+      "input_index": 176,
+      "section": "Videnskab",
+      "title": "Airplane Parts and Function",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Airplane Parts and Function",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+          "published": "Fri, 11 Dec 2026 17:02:03 +0000",
+          "description": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]"
+        }
+      ],
+      "reason": "Generisk undervisningsmateriale i aeronautik."
+    },
+    {
+      "input_index": 177,
+      "section": "Videnskab",
+      "title": "Fuselage",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Fuselage",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+          "published": "Fri, 11 Dec 2026 17:01:46 +0000",
+          "description": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]"
+        }
+      ],
+      "reason": "Generisk undervisningsmateriale i aeronautik."
     }
   ]
 }
