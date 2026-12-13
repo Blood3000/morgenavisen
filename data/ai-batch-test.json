@@ -1,1802 +1,328 @@
 {
-  "input_sha": "fb96c923d08bd114476a0deb8aa8216e77defa3e",
-  "updated": "2026-12-12T04:01:55.966Z",
+  "input_sha": "d7102b9948596ada380aa711245348b1290deb77",
+  "updated": "2026-12-13T01:02:18Z",
   "test": true,
   "articles": [
     {
-      "section": "Teknologi",
-      "title": "Mulig læk af pasoplysninger om Harry, Meghan og tidligere premierministre",
+      "section": "Danmark",
+      "title": "Gratis transport for børn og unge kan blive afskaffet",
       "sources": [
         {
-          "name": "BBC Technology",
-          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 17:19:25 GMT"
+          "name": "DR Politik",
+          "title": "Gratis offentlig transport for børn og unge kan være fortid efter næste valg",
+          "url": "https://www.dr.dk/nyheder/politik/gratis-offentlig-transport-boern-og-unge-kan-vaere-fortid-efter-naeste-valg",
+          "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+          "description": "Det er bedre at bruge pengene på at gøre den offentlige transport bedre, mener flere blå partier, der vil rulle den gratis transport for børn og unge tilbage."
         }
       ],
-      "summary": "Pasoplysninger om Harry, Meghan og tidligere premierministre ser ifølge RSS-overskriften ud til at være blevet eksponeret ved et databrud.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 0
-    },
-    {
-      "section": "Teknologi",
-      "title": "Etisk hacker afslører svagheder i it-systemer",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-          "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 16:21:44 GMT"
-        }
-      ],
-      "summary": "Afslørede sikkerhedsbrister sætter fokus på it-systemernes sårbarhed.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 1
-    },
-    {
-      "section": "Teknologi",
-      "title": "Acorn Computers' medstifter Chris Curry er død",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 16:02:35 GMT"
-        }
-      ],
-      "summary": "Chris Curry, der var med til at grundlægge Acorn Computers, er død som 80-årig.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 2
-    },
-    {
-      "section": "Teknologi",
-      "title": "Oliepris på laveste niveau siden august",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 13:53:36 GMT"
-        }
-      ],
-      "summary": "Olieprisen er ifølge overskriften faldet på baggrund af håb om fred mellem USA og Iran.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 3
-    },
-    {
-      "section": "Teknologi",
-      "title": "Huangs vidneudsagn vækker vrede blandt amerikanske politikere",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 11:15:53 GMT"
-        }
-      ],
-      "summary": "Politikere reagerer kritisk trods et løfte om at ændre Nvidias salg af chips.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 4
-    },
-    {
-      "section": "Teknologi",
-      "title": "Dario Amodei kåret til årets person af Time",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Who is Time Person of The Year Dario Amodei?",
-          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 04:44:15 GMT"
-        }
-      ],
-      "summary": "Artiklen sætter fokus på Dario Amodei, som Time har kåret til årets person.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 5
-    },
-    {
-      "section": "Teknologi",
-      "title": "Emballage bliver et samlerobjekt",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Why packaging is becoming collectable",
-          "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 00:02:31 GMT"
-        }
-      ],
-      "summary": "Artiklen undersøger, hvorfor emballage er blevet interessant for samlere.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 6
-    },
-    {
-      "section": "Teknologi",
-      "title": "AI-virksomheder ønsker ændret australsk ophavsret",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 19:28:58 GMT"
-        }
-      ],
-      "summary": "Kunstnere protesterer mod AI-virksomheders ønske om ændringer af Australiens ophavsretslovgivning.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 7
-    },
-    {
-      "section": "Teknologi",
-      "title": "ChatGPT genkender tegn på slagtilfælde under teknisk support",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "ChatGPT spots man is having stroke in chat about tech support",
-          "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 16:09:02 GMT"
-        }
-      ],
-      "summary": "Overskriften beskriver en mand, hvis slagtilfælde blev opdaget under en samtale med ChatGPT om teknisk support.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 8
-    },
-    {
-      "section": "Teknologi",
-      "title": "Cyberangreb giver adgangsproblemer hos Hargreaves Lansdown",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 13:26:22 GMT"
-        }
-      ],
-      "summary": "Kunder har problemer med at få adgang til en kontroltjeneste efter et cyberangreb.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 9
-    },
-    {
-      "section": "Teknologi",
-      "title": "Passagerdata stjålet ved hackerangreb mod Changi-lufthavnen",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 11:25:53 GMT"
-        }
-      ],
-      "summary": "Ifølge overskriften er oplysninger om 1,7 millioner passagerer blevet stjålet ved et hackerangreb i Singapore.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 10
-    },
-    {
-      "section": "Teknologi",
-      "title": "Nvidia sænker Jensen Huangs løn til én dollar",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 10:10:25 GMT"
-        }
-      ],
-      "summary": "Ifølge overskriften advarer Nvidia også om mulige bøder efter en påstået spionagesag med forbindelse til Kina.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 11
-    },
-    {
-      "section": "Teknologi",
-      "title": "Ofcom klar til konflikt om sociale medier for børn",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-          "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 08:18:07 GMT"
-        }
-      ],
-      "summary": "Tilsynet signalerer, at det ikke vil vige tilbage for en konflikt med teknologivirksomheder om et forbud for børn under 16 år.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 12
-    },
-    {
-      "section": "Videnskab",
-      "title": "Bliver himlen klar under Geminidernes maksimum?",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-          "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 17:06:23 GMT"
-        }
-      ],
-      "summary": "Artiklen undersøger udsigten til klart vejr, når Geminidernes meteorregn topper.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 21
-    },
-    {
-      "section": "Videnskab",
-      "title": "Forskere undersøger skeletfund ved Tower of London",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
-          "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 06:02:24 GMT"
-        }
-      ],
-      "summary": "Forskere forsøger at opklare mysteriet om skeletter fundet ved Tower of London.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 22
-    },
-    {
-      "section": "Videnskab",
-      "title": "Anden terminal i Holyhead havn genåbner i det nye år",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Second terminal to reopen at Holyhead Port in the new year",
-          "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 12:09:06 GMT"
-        }
-      ],
-      "summary": "Havnens anden terminal ventes ifølge overskriften at genåbne i det nye år.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 23
-    },
-    {
-      "section": "Videnskab",
-      "title": "Britiske meteorologer overraskede over varmeprognose for 2027",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 11:22:42 GMT"
-        }
-      ],
-      "summary": "Met Office-forskere beskrives som chokerede over prognosen for rekordvarme i 2027.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 24
-    },
-    {
-      "section": "Videnskab",
-      "title": "Skatterabatter skal hjælpe kommuner med ulovlige affaldspladser",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Tax rebates to help councils clear up illegal waste sites",
-          "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 11:10:54 GMT"
-        }
-      ],
-      "summary": "Skatterabatter skal understøtte kommunernes oprydning på ulovlige affaldspladser.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 25
-    },
-    {
-      "section": "Videnskab",
-      "title": "Elefanter deltager i jagten på undsluppet tiger i Indien",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Elephants join search for Indian tiger on the loose for six days",
-          "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 09:53:36 GMT"
-        }
-      ],
-      "summary": "Elefanter er sat ind i eftersøgningen af en tiger, der ifølge overskriften har været på fri fod i seks dage.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 26
-    },
-    {
-      "section": "Videnskab",
-      "title": "Met Office: 2027 bliver næsten sikkert det varmeste år målt",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
-          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 00:31:09 GMT"
-        }
-      ],
-      "summary": "Det britiske meteorologiske institut vurderer ifølge overskriften, at 2027 næsten sikkert bliver det varmeste registrerede år.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 27
-    },
-    {
-      "section": "Videnskab",
-      "title": "Kraftig El Niño rejser nye klimaspørgsmål",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Why this super El Niño is raising new questions about our changing climate",
-          "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 00:27:23 GMT"
-        }
-      ],
-      "summary": "BBC undersøger, hvilke nye spørgsmål den kraftige El Niño rejser om klimaets udvikling.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 28
-    },
-    {
-      "section": "Videnskab",
-      "title": "Elefantgrav giver sjældent indblik i tidlige menneskers liv",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Elephant grave offers rare glimpse into life of early humans",
-          "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 09 Dec 2026 16:15:16 GMT"
-        }
-      ],
-      "summary": "Fundet giver ifølge BBC et sjældent indblik i tidlige menneskers liv.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 29
-    },
-    {
-      "section": "Videnskab",
-      "title": "Små fodspor afslører nye reder fra hasselmus",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Tiny footprints lead to new nests of the elusive dormouse",
-          "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 09 Dec 2026 11:25:28 GMT"
-        }
-      ],
-      "summary": "Fodspor har ført til fund af nye reder fra den svært observerbare hasselmus.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 30
-    },
-    {
-      "section": "Videnskab",
-      "title": "Skotlands klimarisici vokser hurtigere end beredskabet",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Scotland's climate risk outpacing preparedness, advisors warn",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 09 Dec 2026 06:04:41 GMT"
-        }
-      ],
-      "summary": "Rådgivere advarer om, at Skotlands forberedelser ikke følger med klimarisiciene.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 31
-    },
-    {
-      "section": "Videnskab",
-      "title": "E. coli-målinger sår tvivl om oprensning af Themsen",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 09 Dec 2026 01:21:51 GMT"
-        }
-      ],
-      "summary": "Bakteriemålinger udfordrer påstande om effekten af Themsens nye kloaksystem.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 32
-    },
-    {
-      "section": "Videnskab",
-      "title": "Fornyet interesse for sæbe fra træer",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "A resurgence for the soap that grows on trees",
-          "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 09 Dec 2026 00:00:08 GMT"
-        }
-      ],
-      "summary": "BBC beskriver en genopblussen i interessen for sæbe, der vokser på træer.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 33
-    },
-    {
-      "section": "Videnskab",
-      "title": "Frivillig finder glæde ved at fjerne invasive planter",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
-          "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 09:28:48 GMT"
-        }
-      ],
-      "summary": "En person, der fjerner invasive planter langs en flod, beskriver arbejdet som meget tilfredsstillende.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 34
-    },
-    {
-      "section": "Videnskab",
-      "title": "Derfor fylder datacentre meget i Skotland",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Why are data centres such a big deal in Scotland?",
-          "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 18:33:33 GMT"
-        }
-      ],
-      "summary": "BBC undersøger datacentrenes betydning i Skotland.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 35
-    },
-    {
-      "section": "Videnskab",
-      "title": "Store skummasser i flod opstod angiveligt naturligt",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Huge clouds of river foam 'occurred naturally'",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 16:16:32 GMT"
-        }
-      ],
-      "summary": "De store skummasser i en flod beskrives som naturligt opståede.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 36
-    },
-    {
-      "section": "Videnskab",
-      "title": "Alvorlig bekymring over udvidelse af dronefabrik",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "'Serious concerns' over drone factory expansion plans",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 11:07:32 GMT"
-        }
-      ],
-      "summary": "Der er udtrykt alvorlig bekymring over planer om at udvide en dronefabrik.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 37
-    },
-    {
-      "section": "Videnskab",
-      "title": "NASA offentliggør første billeder fra nyt rumteleskop",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Nasa publishes first images of the Universe from new space telescope",
-          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 07 Dec 2026 21:42:06 GMT"
-        }
-      ],
-      "summary": "NASA har offentliggjort de første billeder af universet fra et nyt rumteleskop.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 38
-    },
-    {
-      "section": "Videnskab",
-      "title": "Tesla og SpaceX afbryder fusionsforhandlinger",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 07 Dec 2026 14:50:45 GMT"
-        }
-      ],
-      "summary": "Elon Musks Tesla og SpaceX har ifølge BBC afsluttet samtaler om en stor fusion.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 39
-    },
-    {
-      "section": "Videnskab",
-      "title": "Tidligere NASA-leverandør stjal månebilshjul til salg på Facebook",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 04 Dec 2026 01:41:14 GMT"
-        }
-      ],
-      "summary": "En tidligere NASA-kontraktansat stjal ifølge BBC et hjul fra en månebil med henblik på salg via Facebook.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 40
-    },
-    {
-      "section": "Videnskab",
-      "title": "Hvor kan man se Geminiderne i vest?",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Where to spot Geminid meteor shower in the West",
-          "url": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 03 Dec 2026 12:07:15 GMT"
-        }
-      ],
-      "summary": "BBC omtaler mulighederne for at observere meteorregnen Geminiderne i den vestlige region.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 41
-    },
-    {
-      "section": "Videnskab",
-      "title": "Ildkugle stjæler opmærksomheden ved droneshow i Indiana",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Fireball steals the show during Thanksgiving drone display in Indiana",
-          "url": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 26 Nov 2026 16:18:30 GMT"
-        }
-      ],
-      "summary": "En ildkugle blev bemærket under et droneshow ved Thanksgiving i Indiana.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 42
-    },
-    {
-      "section": "Videnskab",
-      "title": "Wales dropper mål for grøn strøm",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Wales drops green power target as part of new energy strategy",
-          "url": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 15:38:14 GMT"
-        }
-      ],
-      "summary": "Wales har opgivet et mål for grøn strøm som led i en ny energistrategi.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 43
-    },
-    {
-      "section": "Videnskab",
-      "title": "Rekordmange delfinobservationer vest for Skotland",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Dolphin sightings hit record levels off west coast of Scotland",
-          "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 04 Dec 2026 11:36:23 GMT"
-        }
-      ],
-      "summary": "Antallet af observationer af delfiner ud for Skotlands vestkyst har nået rekordniveau.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 44
-    },
-    {
-      "section": "Videnskab",
-      "title": "NASA-sondes sammenstød med asteroide",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Moment Nasa spacecraft hit asteroid - and what happened next",
-          "url": "https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 25 Nov 2026 20:11:46 GMT"
-        }
-      ],
-      "summary": "BBC beskriver en NASA-sondes sammenstød med en asteroide og det efterfølgende forløb.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 49
-    },
-    {
-      "section": "Videnskab",
-      "title": "Billeder afslører krater på størrelse med et stadion",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 25 Nov 2026 17:30:16 GMT"
-        }
-      ],
-      "summary": "Billeder af en asteroide brugt til test af Jordens forsvar viser et stort krater.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 50
-    },
-    {
-      "section": "Videnskab",
-      "title": "Rumsonde når Merkur efter otte års rejse",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Mysterious Mercury gets a visitor - after spacecraft's eight-year epic voyage",
-          "url": "https://www.bbc.co.uk/news/articles/c39w9l4v1p9ro?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 22 Nov 2026 10:44:12 GMT"
-        }
-      ],
-      "summary": "En rumsonde er nået frem til Merkur efter en otte år lang rejse.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 51
-    },
-    {
-      "section": "Videnskab",
-      "title": "SpaceX griber toppen af Starship-raketten for første gang",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "SpaceX successfully catches top of huge Starship rocket for first time",
-          "url": "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 14 Nov 2026 22:15:52 GMT"
-        }
-      ],
-      "summary": "SpaceX har for første gang haft held med at gribe den øverste del af sin store Starship-raket.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 52
-    },
-    {
-      "section": "Videnskab",
-      "title": "Stormagternes energikamp kan påvirke regningerne",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "The superpower battle over energy – and what it means for your bills",
-          "url": "https://www.bbc.co.uk/news/articles/cw62y2z53pg1o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 10 Nov 2026 00:08:28 GMT"
-        }
-      ],
-      "summary": "Artiklen undersøger stormagternes kamp om energi og betydningen for forbrugernes regninger.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 53
-    },
-    {
-      "section": "Videnskab",
-      "title": "Matematikerstrid vækker bekymring om AI i forskning",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "A bust-up between mathematicians is fuelling fears that AI could undermine science",
-          "url": "https://www.bbc.co.uk/news/articles/c6gelgxjwzdzo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 28 Oct 2026 01:01:02 GMT"
-        }
-      ],
-      "summary": "En konflikt mellem matematikere har skabt frygt for, at AI kan underminere videnskaben.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 54
-    },
-    {
-      "section": "Videnskab",
-      "title": "Renere luft kan fremskynde global opvarmning",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "How cleaning up the air is speeding up global warming - and revealing a bigger problem",
-          "url": "https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Sep 2026 23:11:52 GMT"
-        }
-      ],
-      "summary": "Artiklen beskriver, hvordan mindre luftforurening kan øge opvarmningen og afdække et større problem.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 55
-    },
-    {
-      "section": "Videnskab",
-      "title": "Britisk ekstremvarme ændrer debatten om aircondition",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "How the UK's extreme heat is shifting the conversation about air-con",
-          "url": "https://www.bbc.co.uk/news/articles/cy5dw4plzvlo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 29 Jul 2026 23:33:01 GMT"
-        }
-      ],
-      "summary": "Ekstrem varme i Storbritannien har ændret samtalen om brugen af aircondition.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 56
+      "summary": "Flere blå partier vil efter næste valg hellere bruge pengene på at forbedre den offentlige transport.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 102
     },
     {
       "section": "Verden",
-      "title": "Eritrea fordømmer britisk visumforbud",
+      "title": "Eksplosion på serbisk fabrik",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-          "published": "Fri, 11 Dec 2026 11:48:18 GMT"
+          "title": "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "published": "Sat, 12 Dec 2026 07:45:14 GMT",
+          "description": "Firefighters work to stop fire from spreading after explosion near Belgrade A powerful blast at a Serbian explosives factory has injured hundreds of people, damaged homes and torn through an industrial area near Belgrade, authorities say. The explosion early on Saturday could be ⁠heard for several kilometres , ripping through an area housing the defence industry facility of the Prva Iskra-Namenska Proizvodnja company. Continue reading..."
         }
       ],
-      "summary": "Eritrea kritiserer Storbritanniens visumforbud efter uenighed om tilbagesendelse af migranter.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 57
-    },
-    {
-      "section": "Verden",
-      "title": "Storbritannien indfører indrejseforbud for eritreanske besøgende",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-          "published": "Thu, 10 Dec 2026 17:42:51 GMT"
-        }
-      ],
-      "summary": "Det britiske indenrigsministerium har ifølge overskriften forbudt eritreanere at besøge landet.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 58
-    },
-    {
-      "section": "Verden",
-      "title": "Britisk minister fordømmer brug af sult i Sudan",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-          "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-          "published": "Thu, 10 Dec 2026 12:00:27 GMT"
-        }
-      ],
-      "summary": "En britisk minister betegner brugen af sult som våben i Sudans krig som et angreb på menneskeligheden.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 59
-    },
-    {
-      "section": "Verden",
-      "title": "Ægte strudsefjer solgt som kunstige",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-          "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-          "published": "Thu, 10 Dec 2026 06:00:20 GMT"
-        }
-      ],
-      "summary": "En undersøgelse har ifølge overskriften fundet ægte strudsefjer mærket som kunstige hos store detailhandlere.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 60
-    },
-    {
-      "section": "Verden",
-      "title": "Emiraterne beskyldes for pres mod FN-efterforsker",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-          "published": "Thu, 10 Dec 2026 06:00:20 GMT"
-        }
-      ],
-      "summary": "De Forenede Arabiske Emirater beskyldes for at have forsøgt at presse en FN-efterforsker i en sag om våbensmugling til Sudan.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 61
-    },
-    {
-      "section": "Verden",
-      "title": "USA sendte kontanter til Venezuela efter pågribelsen af Maduro",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-          "published": "Fri, 11 Dec 2026 12:00:06 GMT"
-        }
-      ],
-      "summary": "USA sendte ifølge overskriften mere end en halv milliard i kontanter til Venezuela efter pågribelsen af Maduro.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 62
-    },
-    {
-      "section": "Verden",
-      "title": "Colombias præsident melder om dræbte FARC-dissidenter",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-          "published": "Fri, 11 Dec 2026 06:23:16 GMT"
-        }
-      ],
-      "summary": "Præsidenten oplyser, at FARC-dissidenter er blevet dræbt i et luftangreb.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 63
-    },
-    {
-      "section": "Verden",
-      "title": "Køber af prinsesse Dianas berømte kjole afsløret",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-          "published": "Thu, 10 Dec 2026 20:13:00 GMT"
-        },
-        {
-          "name": "BBC",
-          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 21:05:53 GMT"
-        }
-      ],
-      "summary": "Identiteten på køberen af kjolen, der blev solgt på auktion for 5,8 millioner dollar, er blevet afsløret.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 64
-    },
-    {
-      "section": "Verden",
-      "title": "Canada opretter sin første udenlandske efterretningstjeneste",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-          "published": "Thu, 10 Dec 2026 20:12:34 GMT"
-        }
-      ],
-      "summary": "Canada lancerer ifølge overskriften sin første efterretningstjeneste rettet mod udlandet.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 65
-    },
-    {
-      "section": "Verden",
-      "title": "Modstand mod Chiles præsident efter stor valgsejr",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Chileans turn on far-right president who took power after election landslide",
-          "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
-          "published": "Thu, 10 Dec 2026 11:00:26 GMT"
-        }
-      ],
-      "summary": "Artiklen beskriver voksende modstand mod den yderligtgående højreorienterede præsident efter hans store valgsejr.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 66
-    },
-    {
-      "section": "Verden",
-      "title": "Fransk journalist beskyldes for opdigtet Nordkorea-besøg",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "French journalist accused of making up visit to North Korea for new book",
-          "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
-          "published": "Fri, 11 Dec 2026 13:29:19 GMT"
-        }
-      ],
-      "summary": "En journalist beskyldes for at have opdigtet et besøg i Nordkorea til en ny bog.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 67
-    },
-    {
-      "section": "Verden",
-      "title": "Aben Punch er død i Japan",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-          "published": "Fri, 11 Dec 2026 10:32:12 GMT"
-        }
-      ],
-      "summary": "Aben Punch, der blev kendt for sin tilknytning til et tøjdyr, er død.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 68
-    },
-    {
-      "section": "Verden",
-      "title": "Tropisk cyklon skriver meteorologisk historie",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-          "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-          "published": "Fri, 11 Dec 2026 09:37:53 GMT"
-        }
-      ],
-      "summary": "En tropisk cyklon i Det Indiske Ocean beskrives som meteorologisk historisk; overskriften angiver ikke hvorfor.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 69
-    },
-    {
-      "section": "Verden",
-      "title": "Stigende priser dæmper julefejringen i Japan",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
-          "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
-          "published": "Fri, 11 Dec 2026 04:54:06 GMT"
-        }
-      ],
-      "summary": "Artiklen beskriver enklere kager og færre fester i Japan i lyset af stigende priser.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 70
-    },
-    {
-      "section": "Verden",
-      "title": "Kina præsenterer nye ubemandede militærsystemer",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
-          "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
-          "published": "Thu, 10 Dec 2026 01:56:53 GMT"
-        }
-      ],
-      "summary": "Kina har præsenteret dronesværme, ubemandede stealthfly og robotsoldater i et forsøg på at mindske afstanden til USA.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 71
-    },
-    {
-      "section": "Verden",
-      "title": "David Jones ramt af hackerangreb",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-          "published": "Fri, 11 Dec 2026 13:08:44 GMT"
-        }
-      ],
-      "summary": "Den australske regering peger ifølge overskriften på kriminelle gruppers brug af AI.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 72
-    },
-    {
-      "section": "Verden",
-      "title": "Liberale i New South Wales under pres",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
-          "published": "Fri, 11 Dec 2026 06:45:24 GMT"
-        }
-      ],
-      "summary": "Partiet beskrives som økonomisk og organisatorisk svækket.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 73
-    },
-    {
-      "section": "Verden",
-      "title": "Australsk debat om cyberangreb",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-          "published": "Fri, 11 Dec 2026 06:16:00 GMT"
-        }
-      ],
-      "summary": "Taylor kritiserer regeringens beskyttelse mod cyberangreb, mens Burke peger på kriminelles brug af AI.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 74
-    },
-    {
-      "section": "Verden",
-      "title": "Forsvaret afviser motiver bag anklager mod Alan Jones",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
-          "published": "Fri, 11 Dec 2026 06:05:18 GMT"
-        }
-      ],
-      "summary": "Forsvaret hævder i sin afsluttende procedure, at penge, desperation og opportunisme ligger bag anklagerne.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 75
-    },
-    {
-      "section": "Verden",
-      "title": "Australsk budgetopdatering med nedskæringer",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
-          "published": "Fri, 11 Dec 2026 05:39:56 GMT"
-        }
-      ],
-      "summary": "Jim Chalmers’ budgetopdatering omfatter ifølge overskriften nedskæringer i NDIS, ingen leveomkostningsstøtte og ingen gasafgift.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 76
-    },
-    {
-      "section": "Verden",
-      "title": "Vilhelm Erobrerens lårben skal graves frem",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
-          "published": "Fri, 11 Dec 2026 17:51:37 GMT"
-        }
-      ],
-      "summary": "Det planlægges i anledning af tusindåret for hans fødsel.",
-      "summary_type": "ai_rss_headline_digest",
+      "summary": "En eksplosion nær Beograd har ifølge myndighederne såret hundredvis og beskadiget boliger og et industriområde.",
+      "summary_type": "ai_rss_description_digest",
       "input_index": 77
     },
     {
       "section": "Verden",
-      "title": "Tyske kristendemokrater stemmer for eksklusion",
+      "title": "Gotye sagsøger Doechii",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-          "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
-          "published": "Fri, 11 Dec 2026 17:26:22 GMT"
+          "name": "BBC",
+          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 07:42:08 GMT",
+          "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
         }
       ],
-      "summary": "Et medlem har påtaget sig en rolle under en delstatsleder fra AfD.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 78
+      "summary": "Sangeren hævder, at brugen af hans musik i nummeret Anxiety ikke var korrekt licenseret.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 125
+    },
+    {
+      "section": "Teknologi",
+      "title": "Databrud rammer 575.000 flypassagerer",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 07:37:42 GMT",
+          "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+        }
+      ],
+      "summary": "Ryanair oplyser, at omkring 500.000 passagerer er berørt, mens Jet2 angiver 75.000 kunder med begrænsede personoplysninger berørt.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 0
+    },
+    {
+      "section": "Videnskab",
+      "title": "Sjældne flagermus får forbedrede levesteder",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Rare bats get £260,000 home renovation to protect species",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 07:12:44 GMT",
+          "description": "A stone building and an old cottage are being renovated to make them better homes for rare bats."
+        }
+      ],
+      "summary": "En stenbygning og et gammelt hus renoveres for 260.000 pund for at beskytte sjældne flagermus.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 21
     },
     {
       "section": "Verden",
-      "title": "Russiske angreb rammer busser i Zaporizjzja",
+      "title": "Britiske naturorganisationer kritiserer pesticidgodkendelser",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-          "published": "Fri, 11 Dec 2026 16:40:42 GMT"
+          "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
+          "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+          "published": "Sat, 12 Dec 2026 07:00:30 GMT",
+          "description": "Wildlife Trusts call for transparency and raise alarm over gaps in Labour’s plans for ‘complete ban’ on neonicotinoids The use of bee-killing pesticides in the UK is being approved “in secret” say campaigners, as the number of requests to use them has risen in the last 10 years. When Labour came to power in July 2024, one of its first moves was to issue what it described as a “complete ban” on neonicotinoid pesticides that are toxic to pollinators. The plans were in response to widespread outrage over the previous Conservative government’s decision to authorise one specific pesticide, Cruiser SB, which contains the active ingredient thiamethoxam, for use on sugar beet crops during the preceding four years, via a process known as emergency authorisation. Continue reading..."
         }
       ],
-      "summary": "Overskriften omtaler også en ukrainsk generals død i Kyiv.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 79
-    },
-    {
-      "section": "Verden",
-      "title": "Russisk angreb rammer ukrainsk bus",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-          "published": "Fri, 11 Dec 2026 15:48:47 GMT"
-        }
-      ],
-      "summary": "Overskriften omtaler også en højtstående generals død i Kyiv.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 80
-    },
-    {
-      "section": "Verden",
-      "title": "BAE Systems vinder britisk forsvarskontrakt",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
-          "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
-          "published": "Fri, 11 Dec 2026 08:53:06 GMT"
-        }
-      ],
-      "summary": "Aftalen med RAF er på 3,9 mia. pund og følger efter annoncerede planer om jobnedskæringer.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 81
-    },
-    {
-      "section": "Verden",
-      "title": "Ehud Olmert kritiserer Netanyahus eftermæle",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
-          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
-          "published": "Fri, 11 Dec 2026 06:44:48 GMT"
-        }
-      ],
-      "summary": "Den tidligere israelske leder udtrykker bekymring for skaden på Israel og håb for Eisenkot.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 82
-    },
-    {
-      "section": "Verden",
-      "title": "Burnham kan blive involveret i kampen om FN-toppost",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Burnham expected to be drawn into battle over new UN secretary general",
-          "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
-          "published": "Fri, 11 Dec 2026 05:00:47 GMT"
-        }
-      ],
-      "summary": "Han ventes ifølge overskriften at blive inddraget i spørgsmålet om den næste generalsekretær.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 83
-    },
-    {
-      "section": "Verden",
-      "title": "Verdensledere byder Eisenkots valg velkommen",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "World leaders welcome Eisenkot’s election – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-          "published": "Fri, 11 Dec 2026 02:40:37 GMT"
-        }
-      ],
-      "summary": "RSS-overskriften omtaler internationale reaktioner på valget.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 84
-    },
-    {
-      "section": "Verden",
-      "title": "Gadi Eisenkot indsat som Israels premierminister",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
-          "published": "Thu, 10 Dec 2026 22:55:10 GMT"
-        }
-      ],
-      "summary": "Han afløser Benjamin Netanyahu ifølge overskriften.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 85
-    },
-    {
-      "section": "Verden",
-      "title": "Analyse: Er Netanyahus politiske karriere slut?",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-          "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-          "published": "Thu, 10 Dec 2026 20:24:24 GMT"
-        }
-      ],
-      "summary": "Artiklen rejser spørgsmålet efter tre årtier og to politiske comebacks.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 86
-    },
-    {
-      "section": "Verden",
-      "title": "Undsluppet tiger i Indien stadig på fri fod",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
-          "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
-          "published": "Fri, 11 Dec 2026 08:36:51 GMT"
-        }
-      ],
-      "summary": "Tigeren er endnu ikke indfanget trods en bedøvelsespil.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 87
-    },
-    {
-      "section": "Verden",
-      "title": "Indiske virksomheder ventes at skabe britiske job",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
-          "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
-          "published": "Thu, 10 Dec 2026 07:58:30 GMT"
-        }
-      ],
-      "summary": "Healey siger, at mere end 2.600 job vil blive skabt efter en handelsrejse.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 88
-    },
-    {
-      "section": "Verden",
-      "title": "Elefanter indsat i eftersøgning af tiger i Indien",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
-          "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
-          "published": "Wed, 09 Dec 2026 06:37:56 GMT"
-        }
-      ],
-      "summary": "En tiger er undsluppet fra en zoologisk have, og en større eftersøgning er i gang.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 89
-    },
-    {
-      "section": "Verden",
-      "title": "Analyse af Modis nye valgkredsinddeling",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
-          "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
-          "published": "Tue, 08 Dec 2026 07:30:53 GMT"
-        }
-      ],
-      "summary": "Artiklen undersøger betydningen for det indiske demokrati.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 90
-    },
-    {
-      "section": "Verden",
-      "title": "Indisk skilsmissedom vækker bekymring i Storbritannien",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
-          "published": "Sun, 06 Dec 2026 13:00:57 GMT"
-        }
-      ],
-      "summary": "Dommen har ifølge overskriften skabt frygt for sager om bigami blandt personer med indisk baggrund.",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 91
-    },
-    {
-      "section": "Verden",
-      "title": "Burnham lover mærkbare forbedringer for pressede familier i tiårsplan",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Burnham promises ‘tangible benefits’ for struggling families in 10-year plan",
-          "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
-          "published": "Fri, 11 Dec 2026 18:34:46 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
+      "summary": "Naturorganisationer efterlyser åbenhed om godkendelser af pesticider, der skader bestøvere, og peger på huller i planerne om et forbud.",
+      "summary_type": "ai_rss_description_digest",
       "input_index": 92
     },
     {
       "section": "Verden",
-      "title": "Downing Street offentliggør dokumentation om Burnhams møder med Manchester City",
+      "title": "Britiske lejere efterspørger boliger til eksotiske kæledyr",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – latest updates",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
-          "published": "Fri, 11 Dec 2026 18:33:41 GMT"
+          "title": "Axolotls to pythons: UK tenants ask landlords to house increasingly exotic pets",
+          "url": "https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
+          "published": "Sat, 12 Dec 2026 07:00:29 GMT",
+          "description": "Introduction of Renters’ Rights Act in May has given tenants a stronger hand when asking to keep animals New rights for tenants have led to a rise in demand for pet-friendly properties, including “unusual” requests from the owners of everything from pythons and geckos to African land snails and axolotls. The Renters’ Rights Act, which took effect on 1 May, aims to give England’s 11 million private tenants a better deal, and includes “strengthened rights” to request to keep a pet. Continue reading..."
         }
       ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
+      "summary": "Nye lejerettigheder i England styrker muligheden for at anmode om at holde dyr, blandt andet slanger og axolotler.",
+      "summary_type": "ai_rss_description_digest",
       "input_index": 93
     },
     {
       "section": "Verden",
-      "title": "Politiet søger mand efter formodet bortførelsesforsøg mod treårig pige i Sydlondon",
+      "title": "Britisk lærer frikendt i disciplinærsag",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Police hunt man after alleged attempted abduction of three-year-old girl in south London",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/11/police-hunt-man-alleged-attempted-abduction-girl-3-south-london",
-          "published": "Fri, 11 Dec 2026 18:12:48 GMT"
+          "title": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct",
+          "url": "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
+          "published": "Sat, 12 Dec 2026 07:00:28 GMT",
+          "description": "Exclusive: Marieha Hussain, who held up placard at pro-Palestine rally, describes proceedings against her as cruel A teacher who depicted Rishi Sunak and Suella Braverman as coconuts on a placard at a pro-Palestine demonstration has been cleared of misconduct by the teaching regulator. Marieha Hussain was referred to the regulator after she carried the sign featuring the depictions of the then prime minister and home secretary at a pro-Palestine rally on 11 November 2023. Continue reading..."
         }
       ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
+      "summary": "En lærer er blevet frikendt af tilsynsmyndigheden efter at have båret en karikatur af Sunak og Braverman ved en demonstration i 2023.",
+      "summary_type": "ai_rss_description_digest",
       "input_index": 94
     },
     {
       "section": "Verden",
-      "title": "Tre britiske byggemarkedskæders hjemmesider lukket efter muligt cyberangreb",
+      "title": "Ukraine og Rusland signalerer støtte til våbenhviler",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 06:02:14 GMT",
+          "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+        }
+      ],
+      "summary": "Putin og Zelenskyj har hver især talt med Trump om en planlagt fangeudveksling og forslag til våbenhviler omkring jul og nytår.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 122
+    },
+    {
+      "section": "Verden",
+      "title": "Analyse: Israelsk regeringsskifte kan give kortvarig lettelse",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
-          "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-          "published": "Fri, 11 Dec 2026 17:36:59 GMT"
+          "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+          "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+          "published": "Sat, 12 Dec 2026 06:00:30 GMT",
+          "description": "Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whether from militias in the occupied West Bank or through the siege and military strikes in Gaza. The change of government offers little hope for political progress on ending Israel’s illegal occupation of Palestine, however, or even for a significant reversal of the ethnic cleansing and land theft of the past three years. Continue reading..."
         }
       ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
+      "summary": "En analyse vurderer, at regeringsskiftet kan mindske presset på palæstinenserne på kort sigt, men udtrykker tvivl om fremskridt mod at afslutte besættelsen.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 82
+    },
+    {
+      "section": "Verden",
+      "title": "Kong Charles sælger kunsttryk",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Charles, ‘king of kitsch’, touts copies of his art for £10,000 a time",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/12/charles-king-of-kitsch-touts-copies-of-his-art",
+          "published": "Sat, 12 Dec 2026 06:00:27 GMT",
+          "description": "His works give watercolours a bad name – but at least they are earning big sums for his charity Perhaps watercolours have a poorly chosen name, one that makes the whole enterprise sound wet even though Turner and Dürer used them to create blazingly beautiful storms and sunsets. But King Charles is the sort of watercolourist who gives watercolours a bad name. He steadfastly putters about producing uninspired, careful views of his castles and estates and favourite bits of Scotland, one after another, and expects them to be taken seriously. As an artist, this king has no clothes. That may seem harsh on someone who simply paints for pleasure – except he doesn’t. With an eye to the Christmas market, Charles has launched an online sales enterprise called Highgrove Gallery, flogging limited-edition lithographic prints of his watercolours priced at £2,950 to £10,000. They come in a gold-coloured frame with Charles’s signature scrawled across the bottom. Continue reading..."
+        }
+      ],
+      "summary": "En ny netbutik sælger tryk af kongens akvareller i begrænsede oplag til priser mellem 2.950 og 10.000 pund.",
+      "summary_type": "ai_rss_description_digest",
       "input_index": 95
     },
     {
       "section": "Verden",
-      "title": "Britiske skoleeksamener kan få flere multiple choice-spørgsmål",
+      "title": "Hedebølge rammer Australien",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "A-level and GCSE exams could feature more multiple-choice questions",
-          "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
-          "published": "Fri, 11 Dec 2026 17:30:11 GMT"
+          "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
+          "published": "Sat, 12 Dec 2026 05:41:26 GMT",
+          "description": "Maximum temperatures expected to reach into the 40s across NSW, Victoria, WA and the NT, with cooler weather unlikely until mid next week Get our breaking news email , free app or daily news podcast The second major heatwave of the summer is in full swing, with all of mainland Australia resigned to sweltering conditions. Heatwave warnings have been issued for every state and territory except Tasmania as temperatures climb well into the 30s. Continue reading..."
         }
       ],
-      "summary": "",
+      "summary": "Der er udsendt hedebølgevarsler i alle delstater og territorier undtagen Tasmanien, med forventede temperaturer over 40 grader flere steder.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 72
+    },
+    {
+      "section": "Danmark",
+      "title": "USA godkender vægttabspille fra Novo-konkurrent",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "USA godkender Novo-rivals vægttabspille",
+          "url": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
+          "published": "Sat, 12 Dec 2026 05:35:26 GMT",
+          "description": null
+        }
+      ],
+      "summary": "En vægttabspille fra en konkurrent til Novo er blevet godkendt i USA.",
       "summary_type": "ai_rss_headline_digest",
-      "input_index": 96
+      "input_index": 148
+    },
+    {
+      "section": "Videnskab",
+      "title": "Dagens astronomibillede: Phaethons afkom",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+          "published": "Sat, 12 Dec 2026 05:05:00 +0000",
+          "description": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]"
+        }
+      ],
+      "summary": "Dagens astronomibillede har titlen Phaethons afkom. RSS-teksten indeholder ingen nærmere forklaring af motivet.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 168
     },
     {
       "section": "Verden",
-      "title": "Mysteriet om en ugle, der angriber mennesker, fortsætter efter den mistænkte ugles død",
+      "title": "Borgmester i Cannes udfordrer Marine Le Pen",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Hoo-dunnit? Mystery of people-blitzing owl deepens after prime suspect’s death",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/owl-attacks-humans-massachusetts",
-          "published": "Fri, 11 Dec 2026 18:27:25 GMT"
+          "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+          "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+          "published": "Sat, 12 Dec 2026 05:00:25 GMT",
+          "description": "The rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le Pen. David Lisnard, the conservative mayor of Cannes, will hold his first big presidential election rally on Sunday as he tries to build on a sudden rise in the polls and his belief that the “French welfare state is dead”. Continue reading..."
         }
       ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
+      "summary": "David Lisnard, konservativ borgmester i Cannes, vil reducere offentlige udgifter og planlægger et større præsidentvalgsmøde.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 78
+    },
+    {
+      "section": "Verden",
+      "title": "USA's senat vedtager finansieringslov",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 03:54:14 GMT",
+          "description": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+        }
+      ],
+      "summary": "Senatet har vedtaget en lov om offentlige udgifter, som allerede er godkendt af Repræsentanternes Hus, og sendt den videre til Trump.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 124
+    },
+    {
+      "section": "Verden",
+      "title": "Nigeriansk politisk bevægelse står over for udfordringer",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+          "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 03:26:49 GMT",
+          "description": "Peter Obi races for president with a fractured movement and a country under economic strain."
+        }
+      ],
+      "summary": "Peter Obi stiller op til præsidentvalget med en splittet bevægelse i et land under økonomisk pres.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 145
+    },
+    {
+      "section": "Verden",
+      "title": "Maryland erklærer undtagelsestilstand efter cyberangreb",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+          "published": "Sat, 12 Dec 2026 03:13:27 GMT",
+          "description": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading..."
+        }
+      ],
+      "summary": "Guvernør Wes Moore har erklæret undtagelsestilstand efter cyberangreb, der har tvunget flere amerikanske delstater til at lukke offentlige hjemmesider.",
+      "summary_type": "ai_rss_description_digest",
       "input_index": 97
     },
     {
       "section": "Verden",
-      "title": "USA's Senat fremmer midlertidig finansiering; Trump og Putin drøfter våbenhvile i Ukraine",
+      "title": "USA's senat vedtager midlertidig finansiering",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+          "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-          "published": "Fri, 11 Dec 2026 18:17:22 GMT"
+          "published": "Sat, 12 Dec 2026 02:59:35 GMT",
+          "description": "This live blog is now closed. US Senate passes short-term measure to avoid government shutdown Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring and ⁠demoting the retired navy captain. Our laws are clear: You can refuse illegal orders. Continue reading..."
         }
       ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
+      "summary": "En afsluttet liveblog omtaler også en appeldomstols afgørelse, der blokerer sanktioner mod senator Mark Kelly for udtalelser om ulovlige ordrer.",
+      "summary_type": "ai_rss_description_digest",
       "input_index": 98
     },
     {
       "section": "Verden",
-      "title": "USA's Senat fremmer midlertidig finansiering for at undgå nedlukning",
+      "title": "Angreb på moské i Milwaukee",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "US Senate advances short-term funding bill to avert government shutdown",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
-          "published": "Fri, 11 Dec 2026 17:42:50 GMT"
+          "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+          "published": "Sat, 12 Dec 2026 02:48:22 GMT",
+          "description": "Police say 19-year-old man wearing ballistic armor with a swastika on it carried out the attack and was later shot by an armed individual One person was killed and another wounded after being shot on Friday by an attacker at the Islamic Da’wa Center in Milwaukee, Wisconsin, in what police said appears to be a “targeted attack on the Muslim community”. Police said that a 19-year-old man wearing ballistic armor with a swastika on it carried out the attack at about 1.15pm after the mosque’s weekly Friday afternoon prayers. Continue reading..."
         }
       ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
+      "summary": "Politiet beskriver angrebet på Islamic Da’wa Center som tilsyneladende målrettet det muslimske samfund.",
+      "summary_type": "ai_rss_description_digest",
       "input_index": 99
-    },
-    {
-      "section": "Verden",
-      "title": "Føderalt forbud mod hampbaserede produkter skaber uro i THC-industrien",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
-          "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
-          "published": "Fri, 11 Dec 2026 17:42:11 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 100
-    },
-    {
-      "section": "Verden",
-      "title": "Medier: Elon Musk bygger knap 20 meter høj mur omkring datacenter efter støjklager",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Elon Musk building 64ft wall around datacenter campus after noise complaints – reports",
-          "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-wall-data-center-noise-complaints",
-          "published": "Fri, 11 Dec 2026 17:36:25 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 101
-    },
-    {
-      "section": "Danmark",
-      "title": "Analyse: DF åbner døren på klem til en mulig alliance",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "ANALYSE: Mens Messerschmidts målinger skyder i vejret, åbner DF'erne døren på klem til en (u)mulig alliance",
-          "url": "https://www.dr.dk/nyheder/politik/analyse-mens-messerschmidts-maalinger-skyder-i-vejret-aabner-df-erne-doeren-paa-klem-til-en-u-mulig",
-          "published": "Fri, 11 Dec 2026 17:04:00 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 102
-    },
-    {
-      "section": "Danmark",
-      "title": "Pia Olsen Dyhr forklarer, hvorfor hun ikke vil undskylde i krænkersag",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Pia Olsen Dyhr om krænkersag: Derfor vil jeg ikke sige undskyld",
-          "url": "https://www.dr.dk/nyheder/politik/pia-olsen-dyhr-om-kraenkersag-derfor-vil-jeg-ikke-sige-undskyld",
-          "published": "Fri, 11 Dec 2026 16:31:19 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 103
-    },
-    {
-      "section": "Danmark",
-      "title": "Beslutning om nye fregatter udskydes",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Beslutning om nye fregatter udskydes - vil levetidsforlænge de nuværende",
-          "url": "https://www.dr.dk/nyheder/indland/live-stor-ekstraregning-paa-nye-arktiske-krigsskibe?focusId=13022082#liveblog-embed",
-          "published": "Fri, 11 Dec 2026 15:36:40 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 104
-    },
-    {
-      "section": "Danmark",
-      "title": "Messerschmidt og DF går frem",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Messerschmidt og DF brager frem: 'Det er han god til'",
-          "url": "https://www.dr.dk/nyheder/politik/reels/messerschmidt-og-df-brager-frem-det-er-han-god-til",
-          "published": "Fri, 11 Dec 2026 14:35:51 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 105
-    },
-    {
-      "section": "Danmark",
-      "title": "Rasmus-skandale trækkes ind i afgørende politiske forhandlinger",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "'Alle elsker Rasmus'-skandalen bliver trukket helt ind i afgørende forhandlinger på Christiansborg",
-          "url": "https://www.dr.dk/nyheder/politik/alle-elsker-rasmus-skandalen-bliver-trukket-helt-ind-i-afgoerende-forhandlinger-paa-christiansborg",
-          "published": "Fri, 11 Dec 2026 06:30:00 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 106
-    },
-    {
-      "section": "Danmark",
-      "title": "DF får bedste måling under Messerschmidts formandskab",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "DF får den bedste måling i al den tid, Morten Messerschmidt har været formand",
-          "url": "https://www.dr.dk/nyheder/politik/df-faar-den-bedste-maaling-i-al-den-tid-morten-messerschmidt-har-vaeret-formand",
-          "published": "Fri, 11 Dec 2026 05:01:00 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 107
-    },
-    {
-      "section": "Danmark",
-      "title": "Minister: Cybertruslen mod Danmark er mere alvorlig end nogensinde",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Minister: Cybertruslen mod Danmark er den mest alvorlige nogensinde",
-          "url": "https://www.dr.dk/nyheder/indland/minister-cybertruslen-mod-danmark-er-den-mest-alvorlige-nogensinde",
-          "published": "Thu, 10 Dec 2026 14:21:23 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 108
-    },
-    {
-      "section": "Danmark",
-      "title": "Pressemøde om cybertruslen mod Danmark",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "LIVE Pressemøde om cybertruslen mod Danmark",
-          "url": "https://www.dr.dk/nyheder/politik/live-pressemoede-om-cybertruslen-mod-danmark",
-          "published": "Thu, 10 Dec 2026 13:30:00 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 109
-    },
-    {
-      "section": "Danmark",
-      "title": "Eksperter efterlyser samlet strategi for milliardoprustning",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Eksperter efterlyser samlet strategi for historisk milliardoprustning",
-          "url": "https://www.dr.dk/nyheder/politik/eksperter-efterlyser-samlet-strategi-historisk-milliardoprustning",
-          "published": "Thu, 10 Dec 2026 10:29:34 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 110
-    },
-    {
-      "section": "Danmark",
-      "title": "Forsvarschefen får IT-afdeling til digital krigsførelse",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Forsvarschef får IT-afdeling for at styrke digital krigsførelse",
-          "url": "https://www.dr.dk/nyheder/politik/forsvarschef-faar-it-afdeling-styrke-digital-krigsfoerelse",
-          "published": "Thu, 10 Dec 2026 09:49:05 GMT"
-        }
-      ],
-      "summary": "",
-      "summary_type": "ai_rss_headline_digest",
-      "input_index": 111
     }
   ],
-  "frasorteringsforslag": [
-    {
-      "input_index": 13,
-      "title": "Tech Life",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Tech Life",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 21:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 14,
-      "title": "Tech Life",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Tech Life",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 01 Dec 2026 20:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 15,
-      "title": "Tech Life",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Tech Life",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 24 Nov 2026 21:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 16,
-      "title": "Tech Life",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Tech Life",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 17 Nov 2026 20:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 17,
-      "title": "Tech Now",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Tech Now",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 05 Dec 2026 01:00:17 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 18,
-      "title": "Tech Now",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Tech Now",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 28 Nov 2026 01:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 19,
-      "title": "Tech Now",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Tech Now",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 21 Nov 2026 01:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 20,
-      "title": "Tech Now",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Tech Now",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 14 Nov 2026 01:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 45,
-      "title": "BBC Inside Science",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "BBC Inside Science",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 21:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 46,
-      "title": "BBC Inside Science",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "BBC Inside Science",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 03 Dec 2026 21:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 47,
-      "title": "BBC Inside Science",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "BBC Inside Science",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct978n?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 26 Nov 2026 21:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 48,
-      "title": "BBC Inside Science",
-      "reason": "Generisk programtitel uden konkret emne",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "BBC Inside Science",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct978m?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 19 Nov 2026 21:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "input_index": 164,
-      "title": "Basic Object Motion",
-      "reason": "Undervisningsmateriale frem for aktuel nyhed",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Basic Object Motion",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-          "published": "Fri, 11 Dec 2026 17:05:34 +0000"
-        }
-      ]
-    },
-    {
-      "input_index": 165,
-      "title": "Motion of Free Falling Object",
-      "reason": "Undervisningsmateriale frem for aktuel nyhed",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Motion of Free Falling Object",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-          "published": "Fri, 11 Dec 2026 17:04:57 +0000"
-        }
-      ]
-    },
-    {
-      "input_index": 166,
-      "title": "Free Fall without Air Resistance",
-      "reason": "Undervisningsmateriale frem for aktuel nyhed",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Free Fall without Air Resistance",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-          "published": "Fri, 11 Dec 2026 17:04:40 +0000"
-        }
-      ]
-    },
-    {
-      "input_index": 167,
-      "title": "Falling Object with Air Resistance",
-      "reason": "Undervisningsmateriale frem for aktuel nyhed",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Falling Object with Air Resistance",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-          "published": "Fri, 11 Dec 2026 17:04:24 +0000"
-        }
-      ]
-    },
-    {
-      "input_index": 168,
-      "title": "Aircraft Motion – Newton’s first law",
-      "reason": "Undervisningsmateriale frem for aktuel nyhed",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Aircraft Motion – Newton’s first law",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-          "published": "Fri, 11 Dec 2026 17:03:30 +0000"
-        }
-      ]
-    },
-    {
-      "input_index": 169,
-      "title": "Aircraft Translations",
-      "reason": "Undervisningsmateriale frem for aktuel nyhed",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Aircraft Translations",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-          "published": "Fri, 11 Dec 2026 17:03:11 +0000"
-        }
-      ]
-    },
-    {
-      "input_index": 170,
-      "title": "Airplane Parts and Function",
-      "reason": "Undervisningsmateriale frem for aktuel nyhed",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Airplane Parts and Function",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-          "published": "Fri, 11 Dec 2026 17:02:03 +0000"
-        }
-      ]
-    },
-    {
-      "input_index": 171,
-      "title": "Fuselage",
-      "reason": "Undervisningsmateriale frem for aktuel nyhed",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Fuselage",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-          "published": "Fri, 11 Dec 2026 17:01:46 +0000"
-        }
-      ]
-    },
-    {
-      "input_index": 172,
-      "title": "Winglets",
-      "reason": "Undervisningsmateriale frem for aktuel nyhed",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Winglets",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-          "published": "Fri, 11 Dec 2026 17:01:11 +0000"
-        }
-      ]
-    },
-    {
-      "input_index": 173,
-      "title": "Ailerons",
-      "reason": "Undervisningsmateriale frem for aktuel nyhed",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Ailerons",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/",
-          "published": "Fri, 11 Dec 2026 17:00:31 +0000"
-        }
-      ]
-    }
-  ],
-  "next_input_index": 112
+  "frasorteringsforslag": []
 }
