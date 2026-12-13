@@ -1,6 +1,6 @@
 {
   "input_sha": "d7102b9948596ada380aa711245348b1290deb77",
-  "updated": "2026-12-13T01:02:18Z",
+  "updated": "2026-12-13T02:05:15.269Z",
   "test": true,
   "articles": [
     {
@@ -322,7 +322,325 @@
       "summary": "Politiet beskriver angrebet på Islamic Da’wa Center som tilsyneladende målrettet det muslimske samfund.",
       "summary_type": "ai_rss_description_digest",
       "input_index": 99
+    },
+    {
+      "section": "Verden",
+      "title": "USA's Senat vedtager midlertidig finansiering",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "US Senate passes short-term measure to avoid government shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+          "published": "Sat, 12 Dec 2026 02:00:15 GMT",
+          "description": "Bill continuing government operations until March passed Senate by a bipartisan 82-14 vote after House approved it earlier this week The US government narrowly dodged a shutdown on Friday, after the Senate passed a short-term measure that will keep funding flowing for the next three months and hand future spending battles off to the Democrats who will soon take control of Congress. The bill continuing government operations until 19 March passed the Senate by a bipartisan 82-14 vote. The House of Representatives approved the bill on Wednesday, and Donald Trump is expected to quickly sign it. Continue reading..."
+        }
+      ],
+      "summary": "Senatet vedtog med 82 mod 14 stemmer en finansieringslov frem til 19. marts. Repræsentanternes Hus har allerede godkendt den.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 100
+    },
+    {
+      "section": "Verden",
+      "title": "Borgerrettighedsaktivisten Robert Singleton er død",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Robert Singleton, civil rights activist and Freedom Rider, dies aged 90",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies",
+          "published": "Sat, 12 Dec 2026 01:43:43 GMT",
+          "description": "The educator died in California after battling cancer and Alzheimer’s disease, according to a statement from his family Robert Singleton, an educator and civil rights activist who spearheaded Freedom Rides as a University of California, Los Angeles student and later helped create the school’s Center for African American Studies, has died. He was 90. Singleton died Sunday in Inglewood, California, and had been dealing with cancer and Alzheimer’s disease, according to a statement from his family. Continue reading..."
+        }
+      ],
+      "summary": "Singleton blev 90 år. Han deltog i Freedom Rides og var med til at etablere et center for afroamerikanske studier ved UCLA.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 101
+    },
+    {
+      "section": "Verden",
+      "title": "Angreb mod moské i Milwaukee",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 01:25:30 GMT",
+          "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+        }
+      ],
+      "summary": "BBC beskriver hændelsen som et målrettet angreb mod det muslimske samfund.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 123
+    },
+    {
+      "section": "Teknologi",
+      "title": "Teknologi hjælper finske rensdyrhyrder",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Tech Now",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 01:00:00 GMT",
+          "description": "Adrienne Murray is in Finland to see how tech is helping reindeer herders."
+        }
+      ],
+      "summary": "Adrienne Murray undersøger i Tech Now, hvordan teknologi hjælper rensdyrhyrder i Finland.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 17
+    },
+    {
+      "section": "Verden",
+      "title": "Kvinde dømt for drab på sin mand er flygtet fra fængsel",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 00:32:35 GMT",
+          "description": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday."
+        }
+      ],
+      "summary": "Jessica Lancini afsonede en dom på 30 år og har ifølge BBC været på flugt siden søndag.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 143
+    },
+    {
+      "section": "Verden",
+      "title": "Andy Burnham offentliggør møder med Manchester City",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
+          "url": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
+          "published": "Sat, 12 Dec 2026 00:01:12 GMT",
+          "description": "The prime minister had more than 5o encounters, including with the club’s chair, and public interest is mounting about what was discussed Andy Burnham has released a long-awaited list of his meetings and engagements with officials at Manchester City from his time as mayor of the region. The disclosure, published on Friday night on the UK prime minister’s personal website , includes 54 engagements between 2017 and 2025. Continue reading..."
+        }
+      ],
+      "summary": "Den britiske premierminister har offentliggjort en liste over 54 møder og arrangementer fra 2017 til 2025.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 96
+    },
+    {
+      "section": "Verden",
+      "title": "Canada og Indien forsøger at forbedre forholdet",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 23:37:14 GMT",
+          "description": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade."
+        }
+      ],
+      "summary": "Carney og Modi prioriterer handelsforbindelser under Modis første officielle besøg i Canada i over et årti.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 144
+    },
+    {
+      "section": "Verden",
+      "title": "Stray Kids ser tilbage på ni år i K-pop",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "We feel really old after nine years in K-pop, say Stray Kids who are all under 30",
+          "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 23:09:01 GMT",
+          "description": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service."
+        }
+      ],
+      "summary": "Den otte medlemmer store gruppe taler med BBC om hitlister og kommende værnepligt.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 136
+    },
+    {
+      "section": "Teknologi",
+      "title": "Spørgsmål om Nvidia-chefens sikkerhedsgodkendelse",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 21:49:15 GMT",
+          "description": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+        }
+      ],
+      "summary": "Jensen Huangs vidneudsagn til amerikanske lovgivere har rejst spørgsmål om hans tilgang til national sikkerhed.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 1
+    },
+    {
+      "section": "Verden",
+      "title": "Israelske angreb i Gaza på ny premierministers første dag",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+          "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+          "published": "Fri, 11 Dec 2026 21:41:24 GMT",
+          "description": "Former national basketball team player and married couple among those killed in series of strikes across strip Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approve a new government led by Israel’s former military chief, who has pledged to implement Donald Trump’s plan for Gaza . Continue reading..."
+        }
+      ],
+      "summary": "Lokale og medicinske kilder melder om dræbte efter israelske angreb på Gadi Eisenkots første hele dag som premierminister.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 83
+    },
+    {
+      "section": "Teknologi",
+      "title": "Pasoplysninger kan være afsløret i sikkerhedsbrud",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 20:56:01 GMT",
+          "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
+        }
+      ],
+      "summary": "En sikkerhedsforsker siger, at fejl i seks landes immigrationssystemer gav adgang til millioner af pas og visa.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 2
+    },
+    {
+      "section": "Danmark",
+      "title": "Verdens ældste person er død",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Verdens ældste person er død",
+          "url": "https://www.dr.dk/nyheder/seneste/verdens-aeldste-nulevende-person-er-doed",
+          "published": "Fri, 11 Dec 2026 20:15:09 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Verdens ældste person er død.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 149
+    },
+    {
+      "section": "Verden",
+      "title": "Eritrea truer Storbritannien med modforanstaltninger",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 19:32:10 GMT",
+          "description": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns."
+        }
+      ],
+      "summary": "Eritreas regering beskylder den britiske indenrigsminister for at fremstille landets holdning til hjemsendelse af migranter forkert.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 127
+    },
+    {
+      "section": "Verden",
+      "title": "Eritreanere flygter fra intensiveret militærindkaldelse",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 18:56:18 GMT",
+          "description": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
+        }
+      ],
+      "summary": "Myndighedernes indkaldelser omfatter ifølge BBC både unge, der har forladt skolen, og personer i 70'erne.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 146
+    },
+    {
+      "section": "Danmark",
+      "title": "Kompensation på vej til pendlere ramt af togbusser",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Plaster på såret på vej til pendlere ramt af togbusser",
+          "url": "https://www.dr.dk/nyheder/seneste/plaster-paa-saaret-paa-vej-til-pendlere-ramt-af-togbusser",
+          "published": "Fri, 11 Dec 2026 17:52:48 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Der er kompensation på vej til pendlere, som er ramt af togbusser.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 150
+    },
+    {
+      "section": "Verden",
+      "title": "Vilhelm Erobrerens lårben skal undersøges",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+          "published": "Fri, 11 Dec 2026 17:51:37 GMT",
+          "description": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark the 1,000th birthday of William the Conqueror by unearthing what little remains of the man who crossed the Channel in 1066 to become the first Norman king of England. Forensic pathologist Philippe Charlier, who previously examined Adolf Hitler’s teeth to lay to rest persistent rumours that the Nazi leader had survived the second world war, said on Friday the exhumation would take place next March. Continue reading..."
+        }
+      ],
+      "summary": "Frankrig markerer 1.000-året for kongens fødsel næste år. En undersøgelse af knoglen kan afsløre hans hår-, hud- og øjenfarve.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 79
+    },
+    {
+      "section": "Verden",
+      "title": "Napoleons sværd solgt for 3,16 millioner euro",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+          "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 17:48:41 GMT",
+          "description": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor."
+        }
+      ],
+      "summary": "Sværdet skal forblive i Frankrig og menes at have været båret af Napoleon ved slaget ved Marengo.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 126
+    },
+    {
+      "section": "Verden",
+      "title": "CDU vil ekskludere medlem efter udnævnelse i AfD-ledet regering",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+          "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+          "published": "Fri, 11 Dec 2026 17:26:22 GMT",
+          "description": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and regional leader after he took up a position in the new government of the far-right populist Ulrich Siegmund. The federal executive committee of the CDU, the party of the chancellor, Friedrich Merz, voted unanimously to exclude Mike Mohring, a former state party chair, after he accepted the invitation from the Alternative für Deutschland’s (AfD) first ever state leader, and the first far-right head in Germany since 1945. Continue reading..."
+        }
+      ],
+      "summary": "CDU's ledelse stemte enstemmigt for at ekskludere Mike Mohring efter hans accept af en post som statssekretær.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 80
+    },
+    {
+      "section": "Videnskab",
+      "title": "Geminiderne nærmer sig deres maksimum",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+          "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 17:06:23 GMT",
+          "description": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?"
+        }
+      ],
+      "summary": "BBC ser på mulighederne for at opleve meteorregnen, når den topper.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 22
     }
   ],
-  "frasorteringsforslag": []
+  "frasorteringsforslag": [
+    {
+      "input_index": 169,
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Historical Wind Tunnel Gallery",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+          "published": "Fri, 11 Dec 2026 19:22:28 +0000",
+          "description": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]"
+        }
+      ],
+      "reason": "Generisk undervisningsmateriale fra NASA om vindtunneller."
+    }
+  ]
 }
