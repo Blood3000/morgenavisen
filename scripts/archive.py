@@ -3,7 +3,17 @@ import json, hashlib, re
 from pathlib import Path
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
-from collect import related
+from collect import related, tokens
+
+def possible_duplicate(a, b):
+    x, y = tokens(a['title']), tokens(b['title'])
+    shared = x & y
+    if len(shared) < 3 or len(shared)/max(1,min(len(x),len(y))) < .5:
+        return False
+    try:
+        return abs((parsedate_to_datetime(a['sources'][0]['published'])-parsedate_to_datetime(b['sources'][0]['published'])).total_seconds()) <= 172800
+    except (ValueError, TypeError, KeyError):
+        return False
 
 def digest(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
@@ -58,6 +68,8 @@ def merge(snapshot, archive):
         body = ' '.join([record['title']] + [str(s.get('description') or '') for s in record['sources']])
         record['themes'] = [day for day, pattern in RULES.items() if re.search(pattern, body, re.I)]
         record['daily_candidate'] = record['section'] in ('Danmark','Verden','Teknologi')
+    archive['possible_duplicates'] = [{'a':a['id'],'b':b['id']} for i,a in enumerate(records) for b in records[i+1:] if possible_duplicate(a,b)]
+    stats['possible_duplicates'] = len(archive['possible_duplicates'])
     return stats
 
 if __name__ == '__main__':
