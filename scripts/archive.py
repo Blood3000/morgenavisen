@@ -8,7 +8,14 @@ from collect import related, tokens
 def possible_duplicate(a, b):
     x, y = tokens(a['title']), tokens(b['title'])
     shared = x & y
-    if len(shared) < 3 or len(shared)/max(1,min(len(x),len(y))) < .5:
+    title_match = len(shared) >= 3 and len(shared)/max(1,min(len(x),len(y))) >= .5
+    def description_words(record):
+        return tokens(' '.join(str(s.get('description') or '') for s in record['sources']))
+    dx, dy = description_words(a), description_words(b)
+    common = dx & dy
+    description_match = len(common) >= 6 and len(common)/max(1,min(len(dx),len(dy))) >= .35
+    combined_match = len(shared) >= 2 and len(common) >= 4 and len(common)/max(1,min(len(dx),len(dy))) >= .2
+    if not (title_match or description_match or combined_match):
         return False
     try:
         return abs((parsedate_to_datetime(a['sources'][0]['published'])-parsedate_to_datetime(b['sources'][0]['published'])).total_seconds()) <= 172800
