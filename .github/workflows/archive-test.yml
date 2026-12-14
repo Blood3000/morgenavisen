@@ -4,6 +4,7 @@ on:
     paths:
       - 'scripts/archive.py'
       - 'scripts/edition.py'
+      - 'scripts/test_edition.py'
       - 'scripts/test_archive.py'
       - '.github/workflows/archive-test.yml'
   workflow_dispatch:
@@ -20,3 +21,5 @@ jobs:
           python scripts/archive.py --archive /tmp/archive-test.json
 
       - run: python scripts/edition.py
+
+      - run: python -m unittest discover -s scripts -p 'test_edition.py'
