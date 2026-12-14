@@ -764,7 +764,31 @@
       "baseline_status": "success",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "reported_words": 185,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Den daterede billedforklaring hos NASA bekræfter farver og vinkeludstrækning.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-14",
+          "title": "APOD: 2026 December 14 - Wings of the Seagull Nebula - NASA Science",
+          "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/"
+        }
+      ],
+      "summary_da": "På NASAs billede af Mågetågen ses et ekstra sæt vinger af lysende brint. De røde strukturer fylder mere end ti fuldmånediametre på himlen og rækker langt ud over de kendte gule vinger.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/"
+      ]
     },
     {
       "index": 244,
@@ -774,7 +798,26 @@
       "baseline_status": "success",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Beskrivelsen af målingerne og forklaringen hænger sammen. Navigationslinks udeladt.",
+      "text_length": 4939,
+      "reported_words": 787,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Beskrivelsen af målingerne og forklaringen hænger sammen. Navigationslinks udeladt.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-14",
+          "title": "Record Heat in California’s Coastal Waters",
+          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+        }
+      ],
+      "summary_da": "Havet ud for Californien nåede rekordhøje overfladetemperaturer i efteråret 2026. NASA peger på kombinationen af El Niño, en langvarig marin hedebølge og den generelle opvarmning. Varmeudvidelse fik lokalt vandstanden til at stige midlertidigt.",
+      "errors": []
     },
     {
       "index": 245,
@@ -784,7 +827,26 @@
       "baseline_status": "success",
       "baseline_method": "direct",
       "date": "2026-12-13",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Pressemeddelelsen angiver både det samlede antal lande og årets tilslutning. Kontaktoplysninger udeladt.",
+      "text_length": 3531,
+      "reported_words": 530,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Pressemeddelelsen angiver både det samlede antal lande og årets tilslutning. Kontaktoplysninger udeladt.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-13",
+          "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+          "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+        }
+      ],
+      "summary_da": "Kasakhstan underskrev Artemis-aftalerne under G20-mødet i Miami Beach. Landet blev det 79. i samarbejdet om rumudforskning og det 20. nye medlem i 2026, hvilket er årsrekord.",
+      "errors": []
     },
     {
       "index": 246,
@@ -794,7 +856,33 @@
       "baseline_status": "success",
       "baseline_method": "direct",
       "date": "2026-12-13",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "reported_words": 221,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "NASA beskriver, hvordan billedet blev sammensat, og hvor sporene udspringer.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-13",
+          "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+        }
+      ],
+      "summary_da": "På NASAs billede over MAGIC-teleskoperne ser stjerneskuddene ud til at strømme ud fra Tvillingerne. Billedet samler optagelser fra fem decembernætter året før, så man også ser Mælkevejen og tåger i Orion.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://science.nasa.gov/apod/archive/",
+        "https://science.nasa.gov/2026/12/13/",
+        "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+      ]
     },
     {
       "index": 247,
@@ -804,17 +892,41 @@
       "baseline_status": "success",
       "baseline_method": "direct",
       "date": "2026-12-12",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "reported_words": 223,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "NASAs billedtekst identificerer de forskellige spor og optagelsestiden.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-12",
+          "title": "APOD: 2026 December 12 - Phaethon's Brood - NASA Science",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+        }
+      ],
+      "summary_da": "En to minutter lang eksponering viser asteroiden Phaethon som et kort spor foran stjernerne i Perseus. De parallelle lysstriber skyldes hurtige meteorer fra Geminiderne, som har deres ophav i asteroiden.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+      ]
     }
   ],
   "counts": {
     "baseline": 18,
-    "success": 20,
-    "python": 17,
-    "fallback": 8,
-    "fallback_success": 3,
+    "success": 25,
+    "python": 19,
+    "fallback": 11,
+    "fallback_success": 6,
     "failed": 5,
-    "pending": 5,
+    "pending": 0,
     "publishers": {
       "BBC": {
         "baseline": 3,
@@ -863,12 +975,12 @@
       },
       "NASA": {
         "baseline": 5,
-        "success": 0,
-        "python": 0,
-        "fallback": 0,
-        "fallback_success": 0,
+        "success": 5,
+        "python": 2,
+        "fallback": 3,
+        "fallback_success": 3,
         "failed": 0,
-        "pending": 5
+        "pending": 0
       }
     },
     "gained": [
@@ -883,5 +995,12 @@
     "lost": []
   },
   "parser_job_seconds": 4.9,
-  "extraction_step_seconds_approx": 2.47
+  "extraction_step_seconds_approx": 2.47,
+  "end_utc": "2026-12-14T19:28:10.928Z",
+  "duration_seconds": 195.269,
+  "delta_pp": {
+    "success": 23.333333333333332,
+    "fallback": -36.666666666666664,
+    "direct": 36.666666666666664
+  }
 }
