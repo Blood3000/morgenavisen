@@ -622,7 +622,27 @@
       "publisher": "NASA",
       "date": "2026-12-14",
       "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-      "status": "pending"
+      "status": "success",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "NASAs alternative APOD-side viste det daterede billede og forklaringen ved opslaget. Siden kan skifte indhold.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-14",
+          "title": "Wings of the Seagull Nebula",
+          "url": "https://science.nasa.gov/apod/?date=2612"
+        }
+      ],
+      "summary_da": "Et billede af Mågetågen viser to sæt vinger. De yderste røde strukturer lyser fra brint og spænder på himlen over mere end ti gange fuldmånens diameter.",
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag."
+      ],
+      "alternatives_checked": [
+        "https://apod.com/en/ap261214.html",
+        "https://science.nasa.gov/apod/?date=2612"
+      ]
     },
     {
       "index": 244,
@@ -630,7 +650,26 @@
       "publisher": "NASA",
       "date": "2026-12-14",
       "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "status": "pending"
+      "status": "success",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Første åbning fejlede. Individuel søgning gav læsbar originaltekst på samme URL med dato og målinger.",
+      "sources": [
+        {
+          "publisher": "NASA Earth Observatory",
+          "date": "2026-12-14",
+          "title": "Record Heat in California’s Coastal Waters - NASA Science",
+          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+        }
+      ],
+      "summary_da": "Ved flere målestationer ud for det sydlige Californien satte havoverfladens temperatur dagsrekord på over 100 dage i 2026 frem til begyndelsen af december. Ifølge NASA bidrog El Niño efter en langvarig marin hedebølge.",
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag."
+      ],
+      "alternatives_checked": [
+        "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+      ]
     },
     {
       "index": 245,
@@ -638,7 +677,21 @@
       "publisher": "NASA",
       "date": "2026-12-13",
       "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "status": "pending"
+      "status": "success",
+      "method": "direct",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "NASA angiver begge tal og stedet for underskrivelsen.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-13",
+          "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+          "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+        }
+      ],
+      "summary_da": "Kasakhstan har som land nummer 79 tilsluttet sig Artemis-aftalerne om sikker og åben udforskning af rummet. Dermed nåede antallet af nye underskrivere i 2026 op på 20, det hidtil højeste på ét år.",
+      "errors": []
     },
     {
       "index": 246,
@@ -646,7 +699,21 @@
       "publisher": "NASA",
       "date": "2026-12-13",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-      "status": "pending"
+      "status": "success",
+      "method": "direct",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Originalteksten beskriver optagelsernes periode og meteorernes udstrålingspunkt.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-13",
+          "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+        }
+      ],
+      "summary_da": "NASA viser Geminiderne over MAGIC-teleskoperne på et billede sammensat af tusindvis af eksponeringer fra fem nætter i december 2025. Meteorernes spor ser ud til at udgå fra stjernebilledet Tvillingerne.",
+      "errors": []
     },
     {
       "index": 247,
@@ -654,16 +721,32 @@
       "publisher": "NASA",
       "date": "2026-12-12",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-      "status": "pending"
+      "status": "success",
+      "method": "direct",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "NASA forklarer sammenhængen ud fra asteroidens bane.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-12",
+          "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+        }
+      ],
+      "summary_da": "Geminiderne stammer fra materiale fra asteroiden 3200 Phaethon. Det er usædvanligt, fordi de fleste meteorsværme har en komet som ophav. Phaethon bruger cirka 1,4 år på et omløb om Solen.",
+      "errors": []
     }
   ],
   "counts": {
     "total": 30,
-    "pending": 5,
-    "success": 13,
-    "direct": 5,
-    "fallback": 20,
-    "fallback_success": 8,
+    "pending": 0,
+    "success": 18,
+    "direct": 8,
+    "fallback": 22,
+    "fallback_success": 10,
     "failed": 12
-  }
+  },
+  "end_utc": "2026-12-14T18:53:23.876Z",
+  "duration_seconds": 251.717
 }
