@@ -460,7 +460,26 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "reported_words": 148,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Septembers debat om forskningsreserven underbygger ikke det konkrete decemberindlæg om dansk produktion.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "insufficient_text",
+        "Septembers debat om forskningsreserven underbygger ikke det konkrete decemberindlæg om dansk produktion."
+      ],
+      "checked_urls": [
+        "https://sciencereport.dk/debat/fabriksgulvet-er-blevet-glemt-i-dansk-forskningspolitik/",
+        "https://www.trae.dk/artikel/det-skriver-andre-medier-om-trae/"
+      ]
     },
     {
       "index": 161,
@@ -470,7 +489,28 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "delvis",
+      "parser_reason": "Første spørgsmål og hele svaret kan læses. Resten af interviewet er afkortet. Abonnementstekst og læserkommentarer er udeladt.",
+      "text_length": 2923,
+      "reported_words": 472,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Første spørgsmål og hele svaret kan læses. Resten af interviewet er afkortet. Abonnementstekst og læserkommentarer er udeladt.",
+      "sources": [
+        {
+          "publisher": "Ingeniøren",
+          "date": "2026-12-14",
+          "title": "Atomkraft-rapport udskældt af Ingeniørens læsere: Nu svarer forfatteren igen",
+          "url": "https://ing.dk/artikel/atomkraft-rapport-udskaeldt-af-ingenioerens-laesere-nu-svarer-forfatteren-igen"
+        }
+      ],
+      "summary_da": "Anton Såmark-Roth afviser, at Quantified Carbon er betalt af atomkraftlobbyen. Han oplyser, at Kernekraftalliancen bestilte den omdiskuterede analyse af mulige besparelser ved dansk atomkraft, og at firmaet afregner projektvis.",
+      "errors": [
+        "Afkortet efter første svar. Kun dette svar er dækket."
+      ]
     },
     {
       "index": 162,
@@ -480,7 +520,32 @@
       "baseline_status": "success",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "reported_words": 155,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Fagmediet gengiver virksomhedens tal. Resuméet omfatter ikke den danske forskers reaktion.",
+      "sources": [
+        {
+          "publisher": "Genetic Engineering & Biotechnology News",
+          "date": "2026-11-06",
+          "title": "Novartis Confirms Nine Cases of Tumors in Children Treated with Gene Therapy Zolgensma",
+          "url": "https://www.genengnews.com/topics/genome-editing/novartis-confirms-nine-cases-of-tumors-in-children-treated-with-gene-therapy-zolgensma/"
+        }
+      ],
+      "summary_da": "Novartis har bekræftet ni tilfælde af tumorer hos børn efter behandling med Zolgensma mod spinal muskelatrofi. Syv af tilfældene var nyligt offentliggjort. Oplysningerne dokumenterer ikke, at behandlingen forårsagede alle ni tilfælde.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-investigating-serious-risk-malignancy-linked-zolgensma-gene-therapy",
+        "https://www.genengnews.com/topics/genome-editing/novartis-confirms-nine-cases-of-tumors-in-children-treated-with-gene-therapy-zolgensma/"
+      ]
     },
     {
       "index": 163,
@@ -490,7 +555,27 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "reported_words": 156,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Omtalen af en fælles svensk-dansk flyvning bekræfter ikke, at det er den samme formation og det konkrete pilotinterview.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "insufficient_text",
+        "Omtalen af en fælles svensk-dansk flyvning bekræfter ikke, at det er den samme formation og det konkrete pilotinterview."
+      ],
+      "checked_urls": [
+        "https://fjordtavlen.dk/da/nyheder/kampfly-juletraesformation-bornholm-koebenhavn/",
+        "https://gokoebenhavn.dk/nyheder/kampfly-danner-juletrae-over-bornholm-og-kobenhavn-mandag/",
+        "https://presse-fotos.dk/flyvende-juletrae-se-billederne-af-kampflyene/"
+      ]
     },
     {
       "index": 164,
@@ -500,7 +585,31 @@
       "baseline_status": "success",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "reported_words": 153,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Branchemediet identificerer begge virksomheder og beskriver udvidelsen af forretningen.",
+      "sources": [
+        {
+          "publisher": "Defence Nordic",
+          "date": "2026-12-14",
+          "title": "Danish powerhouse acquires satellite maker with more than 100 employees",
+          "url": "https://www.defencenordic.com/article/view/1261915/danish_powerhouse_acquires_satellite_maker_with_more_than_100_employees"
+        }
+      ],
+      "summary_da": "Med overtagelsen af Aalborg-virksomheden Space Inventor kan Terma nu levere komplette satellitplatforme. Hidtil har selskabet leveret komponenter og delsystemer til satellitter.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://www.defencenordic.com/article/view/1261915/danish_powerhouse_acquires_satellite_maker_with_more_than_100_employees"
+      ]
     },
     {
       "index": 210,
@@ -605,12 +714,12 @@
   ],
   "counts": {
     "baseline": 18,
-    "success": 13,
-    "python": 12,
-    "fallback": 3,
-    "fallback_success": 1,
-    "failed": 2,
-    "pending": 15,
+    "success": 16,
+    "python": 13,
+    "fallback": 7,
+    "fallback_success": 3,
+    "failed": 4,
+    "pending": 10,
     "publishers": {
       "BBC": {
         "baseline": 3,
@@ -641,12 +750,12 @@
       },
       "Ingeniøren": {
         "baseline": 2,
-        "success": 0,
-        "python": 0,
-        "fallback": 0,
-        "fallback_success": 0,
-        "failed": 0,
-        "pending": 5
+        "success": 3,
+        "python": 1,
+        "fallback": 4,
+        "fallback_success": 2,
+        "failed": 2,
+        "pending": 0
       },
       "Version2": {
         "baseline": 2,
@@ -671,7 +780,8 @@
       1,
       22,
       100,
-      101
+      101,
+      161
     ],
     "lost": []
   },
