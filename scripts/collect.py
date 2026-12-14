@@ -45,6 +45,13 @@ def related(a, b):
     if any(s.get('name') == 'Nordsjællands Politi (døgnrapport)'
            for record in (a, b) for s in record['sources']):
         return False
+    def ritzau_base(record):
+        return {urldefrag(s['url'])[0] for s in record['sources']
+                if s.get('name') == 'Nordsjællands Politi (Ritzau)'
+                and urlparse(s['url']).hostname == 'via.ritzau.dk'}
+    ra, rb = ritzau_base(a), ritzau_base(b)
+    if ra and rb:
+        return bool(ra & rb)
     x, y = tokens(a['title']), tokens(b['title'])
     if len(x & y) < 4 or len(x & y) / max(1, len(x | y)) < .65:
         return False
