@@ -162,7 +162,26 @@
       "baseline_status": "success",
       "baseline_method": "direct",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Nekrologen dækker både regeringsperiode og senere virke.",
+      "text_length": 3030,
+      "reported_words": 496,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Nekrologen dækker både regeringsperiode og senere virke.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-14",
+          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+        }
+      ],
+      "summary_da": "Paul Martin, der stod i spidsen for Canadas regering fra 2003 til 2006, er død som 88-årig. Den liberale politiker var en af drivkræfterne bag G20 og oprettede senere en fond for unge fra oprindelige folk.",
+      "errors": []
     },
     {
       "index": 61,
@@ -172,7 +191,26 @@
       "baseline_status": "success",
       "baseline_method": "direct",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Teksten forbinder beløb, periode og olieindtægter.",
+      "text_length": 5492,
+      "reported_words": 887,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Teksten forbinder beløb, periode og olieindtægter.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-11",
+          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions"
+        }
+      ],
+      "summary_da": "Fra juli til september 2026 modtog Venezuelas centralbank over en halv milliard dollar i kontanter fra USA. Pengene kom fra olieindtægter, som USA havde overtaget styringen af efter tilfangetagelsen af Nicolás Maduro.",
+      "errors": []
     },
     {
       "index": 62,
@@ -182,7 +220,26 @@
       "baseline_status": "success",
       "baseline_method": "direct",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Præsidenten er tydeligt angivet som afsender af oplysningerne.",
+      "text_length": 1654,
+      "reported_words": 271,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Præsidenten er tydeligt angivet som afsender af oplysningerne.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-11",
+          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
+        }
+      ],
+      "summary_da": "Colombias præsident Abelardo de la Espriella siger, at regeringsstyrker dræbte 20 Farc-udbrydere i et luftangreb. Ifølge ham arbejdede gruppen sammen med landets største narkokartel.",
+      "errors": []
     },
     {
       "index": 63,
@@ -192,7 +249,26 @@
       "baseline_status": "success",
       "baseline_method": "direct",
       "date": "2026-12-10",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Købsprisen og museets bekræftelse står i brødteksten.",
+      "text_length": 1588,
+      "reported_words": 285,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Købsprisen og museets bekræftelse står i brødteksten.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-10",
+          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed"
+        }
+      ],
+      "summary_da": "Et modemuseum i Chiles hovedstad Santiago har meldt sig som køber af prinsesse Dianas såkaldte hævnkjole. Museo de la Moda bekræftede handlen på 5,8 millioner dollar over for The Guardian.",
+      "errors": []
     },
     {
       "index": 64,
@@ -202,7 +278,26 @@
       "baseline_status": "success",
       "baseline_method": "direct",
       "date": "2026-12-10",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Plan og politisk begrundelse fremgår uden væsentlig støj.",
+      "text_length": 4085,
+      "reported_words": 636,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Plan og politisk begrundelse fremgår uden væsentlig støj.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-10",
+          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+        }
+      ],
+      "summary_da": "Canada vil oprette en tjeneste til at indsamle efterretninger i udlandet. Premierminister Mark Carney vil give landet større handlefrihed efter årtiers afhængighed af USA.",
+      "errors": []
     },
     {
       "index": 100,
@@ -407,12 +502,12 @@
   ],
   "counts": {
     "baseline": 18,
-    "success": 5,
-    "python": 5,
+    "success": 10,
+    "python": 10,
     "fallback": 0,
     "fallback_success": 0,
     "failed": 0,
-    "pending": 25,
+    "pending": 20,
     "publishers": {
       "BBC": {
         "baseline": 3,
@@ -425,12 +520,12 @@
       },
       "The Guardian": {
         "baseline": 5,
-        "success": 0,
-        "python": 0,
+        "success": 5,
+        "python": 5,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0,
-        "pending": 5
+        "pending": 0
       },
       "DR": {
         "baseline": 1,
