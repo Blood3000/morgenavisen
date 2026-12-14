@@ -14,9 +14,9 @@ def select(archive, day, policy):
         age = (day - datetime.fromisoformat(r['first_seen']).astimezone(ZoneInfo(policy['timezone'])).date()).days
         if age < 0:
             continue
-        daily = r.get('daily_candidate') and age <= 1
+        daily = r.get('daily_candidate') and not r.get('themes') and age <= 1
         themed = weekday in r.get('themes', []) and age <= 7
-        overview = weekday == 'Sunday' and bool(r.get('themes')) and age <= 7
+        overview = weekday == 'Sunday' and bool(r.get('themes')) and 6 <= age <= 7
         if daily or themed or overview:
             selected.append(r)
     return selected
