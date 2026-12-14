@@ -374,7 +374,20 @@
       "publisher": "Ingeniøren",
       "date": "2026-12-14",
       "url": "https://ing.dk/holdning/politikerne-vil-have-mere-ud-af-dansk-produktion-men-det-koster-faa-forskning-ud-paa-fabriksgulvet",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "DI-indlæg fra september vedrører samme tema, men dokumenterer ikke dette synspunkt fra december.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "DI-indlæg fra september vedrører samme tema, men dokumenterer ikke dette synspunkt fra december."
+      ],
+      "alternatives_checked": [
+        "https://sciencereport.dk/debat/fabriksgulvet-er-blevet-glemt-i-dansk-forskningspolitik/"
+      ]
     },
     {
       "index": 161,
@@ -382,7 +395,21 @@
       "publisher": "Ingeniøren",
       "date": "2026-12-14",
       "url": "https://ing.dk/artikel/atomkraft-rapport-udskaeldt-af-ingenioerens-laesere-nu-svarer-forfatteren-igen",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Kilder om atomkraftens økonomi dokumenterer ikke den finske rapportforfatters svar til læserne.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "Kilder om atomkraftens økonomi dokumenterer ikke den finske rapportforfatters svar til læserne."
+      ],
+      "alternatives_checked": [
+        "https://feeder.co/nl/discover/581aa7c9d5/ing-dk-rss-nyheder",
+        "https://www.doi.dk/havenergi/artikel/vismaend-atomkraft-vil-blive-for-dyr-i-danmark"
+      ]
     },
     {
       "index": 162,
@@ -390,7 +417,27 @@
       "publisher": "Ingeniøren",
       "date": "2026-12-14",
       "url": "https://ing.dk/artikel/ni-boern-har-faaet-kraeft-efter-genterapi-rammer-hele-behandlingsfeltet-haardt",
-      "status": "pending"
+      "status": "success",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Fagmediet gengiver Novartis’ oplysninger om de ni tilfælde. Den danske ekspertkommentar er ikke verificeret.",
+      "sources": [
+        {
+          "publisher": "Genetic Engineering & Biotechnology News",
+          "date": "2026-11-06",
+          "title": "Novartis Confirms Nine Cases of Tumors in Children Treated with Gene Therapy Zolgensma",
+          "url": "https://www.genengnews.com/topics/genome-editing/novartis-confirms-nine-cases-of-tumors-in-children-treated-with-gene-therapy-zolgensma/"
+        }
+      ],
+      "summary_da": "Novartis har bekræftet ni indberetninger om tumorer hos børn, der fik genterapien Zolgensma mod spinal muskelatrofi. Indberetningerne alene fastslår ikke, om behandlingen var årsagen.",
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag."
+      ],
+      "alternatives_checked": [
+        "https://www.cancer.dk/nyheder-og-fortaellinger/",
+        "https://www.genengnews.com/topics/genome-editing/novartis-confirms-nine-cases-of-tumors-in-children-treated-with-gene-therapy-zolgensma/"
+      ]
     },
     {
       "index": 163,
@@ -398,7 +445,23 @@
       "publisher": "Ingeniøren",
       "date": "2026-12-14",
       "url": "https://ing.dk/artikel/jagerpiloter-flyver-som-et-juletrae-med-500-kmt-nogle-har-det-svaerere-end-andre",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Ritzau beskriver en svenskledet juleflyvning. Det kunne ikke fastslås, at det var den samme danske formation med 14 fly som i pilotinterviewet.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "Ritzau beskriver en svenskledet juleflyvning. Det kunne ikke fastslås, at det var den samme danske formation med 14 fly som i pilotinterviewet."
+      ],
+      "alternatives_checked": [
+        "https://mynewsreader.aplusz.app/da/a/17773",
+        "https://luftfart.dk/svenske-og-danske-jaegerfly-flyver-i-juletraesformation-over-bornholm-og-sjaelland/",
+        "https://flyvere.dk/f-35-gripen-juletraesformation-2026/",
+        "https://www.dknyt.dk/ritzau/e36d33e7-655c-420b-ae75-514ed24b3bef"
+      ]
     },
     {
       "index": 164,
@@ -406,7 +469,27 @@
       "publisher": "Ingeniøren",
       "date": "2026-12-14",
       "url": "https://ing.dk/artikel/terma-koeber-stor-nordjysk-satellitproducent",
-      "status": "pending"
+      "status": "success",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Branchemediet bekræfter parterne, byen og købets betydning.",
+      "sources": [
+        {
+          "publisher": "Defence Nordic",
+          "date": "2026-12-14",
+          "title": "Danish powerhouse acquires satellite maker with more than 100 employees",
+          "url": "https://www.defencenordic.com/article/view/1261915/danish_powerhouse_acquires_satellite_maker_with_more_than_100_employees"
+        }
+      ],
+      "summary_da": "Terma har købt satellitproducenten Space Inventor i Aalborg. Købet udvider Termas forretning fra komponenter og delsystemer til komplette satellitplatforme.",
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag."
+      ],
+      "alternatives_checked": [
+        "https://api.via.ritzau.dk/pressemeddelelse/15347132/terma-kober-space-inventor-og-vil-vaere-en-af-nordeuropas-forende-satellitvirksomheder?lang=da&publisherId=10609237",
+        "https://www.defencenordic.com/article/view/1261915/danish_powerhouse_acquires_satellite_maker_with_more_than_100_employees"
+      ]
     },
     {
       "index": 210,
@@ -491,11 +574,11 @@
   ],
   "counts": {
     "total": 30,
-    "pending": 15,
-    "success": 9,
+    "pending": 10,
+    "success": 11,
     "direct": 5,
-    "fallback": 10,
-    "fallback_success": 4,
-    "failed": 6
+    "fallback": 15,
+    "fallback_success": 6,
+    "failed": 9
   }
 }
