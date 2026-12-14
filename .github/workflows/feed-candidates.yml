@@ -1,0 +1,16 @@
+name: Feed candidate validation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/validate_feeds.py
+      - data/feed-candidates.json
+      - .github/workflows/feed-candidates.yml
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/validate_feeds.py data/feed-candidates.json
