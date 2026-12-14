@@ -17,6 +17,8 @@ FEEDS = [
     ('DR Politik', 'https://www.dr.dk/nyheder/service/feeds/politik', 'Danmark'),
     ('BBC', 'https://feeds.bbci.co.uk/news/world/rss.xml', 'Verden'),
     ('DR', 'https://www.dr.dk/nyheder/service/feeds/allenyheder', 'Danmark'),
+    ('Ingeniøren', 'https://ing.dk/rss/nyheder', 'Teknologi'),
+    ('Version2', 'https://www.version2.dk/rss', 'Teknologi'),
     ('NASA', 'https://www.nasa.gov/news-release/feed/', 'Videnskab'),
 ]
 
