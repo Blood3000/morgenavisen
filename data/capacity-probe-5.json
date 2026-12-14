@@ -1,0 +1,77 @@
+{
+  "input_timestamp": "2026-12-14T14:28:01.271813+00:00",
+  "input_count": 260,
+  "input_characters": 241904,
+  "github_read": "passed",
+  "attempted": 5,
+  "direct": 1,
+  "fallback": 4,
+  "high_quality": 3,
+  "medium_quality": 2,
+  "summary_count": 5,
+  "results": [
+    {
+      "title": "Meta outage",
+      "original_url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+      "sources": [
+        "https://tech.yahoo.com/social-media/articles/meta-resolves-outage-instagram-facebook-095554883.html",
+        "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
+      ],
+      "method": "syndicated_original_and_corroboration",
+      "quality": "high",
+      "summary_da": "Meta har genoprettet Instagram, Facebook og WhatsApp efter et internationalt nedbrud 14. december. Titusinder rapporterede problemer. Virksomheden oplyser, at en intern teknisk fejl var årsagen, og afviser et cyberangreb.",
+      "original_error": "URL is not accessible via this tool.",
+      "limitation": null
+    },
+    {
+      "title": "Geminiderne",
+      "original_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
+      "sources": [
+        "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/?linkId=1053710458"
+      ],
+      "method": "primary_fallback",
+      "quality": "high",
+      "summary_da": "Geminiderne toppede natten mellem 13. og 14. december. NASA forventede omkring 50 meteorer i timen under mørke, klare forhold. Meteorregnen fortsætter til 17. december, dog med lavere aktivitet efter toppen.",
+      "original_error": "URL is not accessible via this tool.",
+      "limitation": "Originalens lokale vejrudsigt ikke verificeret"
+    },
+    {
+      "title": "Kasakhstan og Artemis",
+      "original_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "sources": [
+        "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+      ],
+      "method": "direct",
+      "quality": "high",
+      "summary_da": "Kasakhstan blev 13. december det 79. land i Artemis-aftalerne. Med 20 nye underskrivere i 2026 er der sat årsrekord. Aftalerne fastlægger principper for sikker og koordineret rumudforskning.",
+      "original_error": null,
+      "limitation": null
+    },
+    {
+      "title": "Pirattaxaer",
+      "original_url": "https://www.dr.dk/nyheder/seneste/endnu-en-politikreds-advarer-mod-pirattaxaer",
+      "sources": [
+        "https://politi.dk/oestjyllands-politi/doegnrapporter/doegnrapport14122026/2026/12/14",
+        "https://politi.dk/politi-update?district=90721"
+      ],
+      "method": "primary_fallback_related",
+      "quality": "medium",
+      "summary_da": "Østjyllands Politi advarer mod pirattaxaer efter anmeldelser om tyveri, bedrageri og vold. Ved en taxakontrol i Aarhus blev der ikke fundet pirattaxaer. Politiet opfordrer til at bruge autoriserede taxaer og kontakte 114 med konkrete oplysninger.",
+      "original_error": "URL is not accessible via this tool.",
+      "limitation": "Originalens præcise vinkel ikke verificeret"
+    },
+    {
+      "title": "Genterapi og kræft",
+      "original_url": "https://ing.dk/artikel/ni-boern-har-faaet-kraeft-efter-genterapi-rammer-hele-behandlingsfeltet-haardt",
+      "sources": [
+        "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-investigating-serious-risk-malignancy-linked-zolgensma-gene-therapy",
+        "https://www.nature.com/articles/s41587-026-03413-9"
+      ],
+      "method": "primary_fallback_related",
+      "quality": "medium",
+      "summary_da": "FDA undersøger kræftrisiko efter genterapien Zolgensma mod spinal muskelatrofi. Nature Biotechnology omtaler ni mulige kræfttilfælde blandt 6.000 behandlede. FDA har fundet molekylær evidens for sammenhæng i to tilfælde, men vurderer fortsat, at fordelene overstiger risiciene ved godkendt brug.",
+      "original_error": "URL is not accessible via this tool.",
+      "limitation": "Originalens præcise vinkel ikke verificeret"
+    }
+  ]
+}
