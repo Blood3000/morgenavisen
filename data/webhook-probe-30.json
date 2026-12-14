@@ -497,7 +497,28 @@
       "publisher": "Version2",
       "date": "2026-12-12",
       "url": "https://www.version2.dk/holdning/mikrofilms-genkomst",
-      "status": "pending"
+      "status": "success",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Kodaks egen meddelelse bekræfter nyheden bag indlægget. Bloggens vurdering er udeladt.",
+      "sources": [
+        {
+          "publisher": "Kodak",
+          "date": "2026-12-08",
+          "title": "Kodak Revives Microfilm for Long-Term Records Preservation | Kodak",
+          "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+        }
+      ],
+      "summary_da": "Kodak genoptager produktionen af mikrofilm. Virksomheden peger på, at biblioteker og myndigheder kan kombinere film med digitale arkiver for at beskytte dokumenter mod datatab og cyberangreb.",
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag."
+      ],
+      "alternatives_checked": [
+        "https://mynewsreader.aplusz.app/da/a/80237",
+        "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+        "https://kirschmeyer.dk/"
+      ]
     },
     {
       "index": 211,
@@ -505,7 +526,22 @@
       "publisher": "Version2",
       "date": "2026-12-11",
       "url": "https://www.version2.dk/holdning/hoert-spaf",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Feedlister og forfatterprofil giver ikke en verificerbar gengivelse af Spafs pointe.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "Feedlister og forfatterprofil giver ikke en verificerbar gengivelse af Spafs pointe."
+      ],
+      "alternatives_checked": [
+        "https://feeder.co/de/discover/71920137f5/version2-dk-it-nyheder-rss",
+        "https://muckrack.com/poul-henning-kamp/articles",
+        "https://areyouroger.com/regions/EU-DK"
+      ]
     },
     {
       "index": 212,
@@ -513,7 +549,22 @@
       "publisher": "Version2",
       "date": "2026-12-09",
       "url": "https://www.version2.dk/holdning/kvinder-vs-anonyme-roevhuller",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Kun et uddrag af indlægget. Thetas egen beskrivelse kan ikke bekræfte forfatterens argument.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "Kun et uddrag af indlægget. Thetas egen beskrivelse kan ikke bekræfte forfatterens argument."
+      ],
+      "alternatives_checked": [
+        "https://mynewsreader.aplusz.app/da/a/72221",
+        "https://app.theta.dk/om",
+        "https://muckrack.com/poul-henning-kamp/articles"
+      ]
     },
     {
       "index": 213,
@@ -521,7 +572,22 @@
       "publisher": "Version2",
       "date": "2026-12-09",
       "url": "https://www.version2.dk/artikel/netcompany-rapport-skabte-debat-om-ai-besparelser-i-det-offentlige-nu-advarer-forsker-mod-en-udbredt",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "CPH AI Hub oplyser udtrykkeligt, at teksten stopper før forskerens konklusion. Tidligere kritik af rapporten bekræfter ikke hans pointe.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "CPH AI Hub oplyser udtrykkeligt, at teksten stopper før forskerens konklusion. Tidligere kritik af rapporten bekræfter ikke hans pointe."
+      ],
+      "alternatives_checked": [
+        "https://www.hk.dk/aktuelt/nyheder/2026/11/11/professorer-netcompanys-aiberegninger-er-mangelfulde",
+        "https://cphaihub.com/news/4325-netcompany-report-sparked-ai-savings-debate-researcher-warns",
+        "https://syfeed.com/da-dk/news-details/netcompany-rapport-skabte-debat-om-ai-besparelser-i-det-offentlige-nu-advarer-forsker-mod-en-udbredt-misforstaelse_40307717.html"
+      ]
     },
     {
       "index": 214,
@@ -529,7 +595,26 @@
       "publisher": "Version2",
       "date": "2026-12-09",
       "url": "https://www.version2.dk/holdning/kommunernes-ai-gevinster-udebliver-mens-andre-kloger-sig-paa-de-teoretiske-potentialer",
-      "status": "pending"
+      "status": "success",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Dateret sekundær gengivelse med forfatter og konkrete argumenter. Vurderingen er tilskrevet og tal er udeladt.",
+      "sources": [
+        {
+          "publisher": "CPH AI Hub",
+          "date": "2026-12-09",
+          "title": "Municipalities' AI gains fall short while others tout theoretical potentials — summary | CPH AI Hub",
+          "url": "https://cphaihub.com/news/4378-municipalities-ai-gains-fall-short-while-others-tout"
+        }
+      ],
+      "summary_da": "Ifølge CPH AI Hubs gengivelse advarer Martin J. Ernst mod at omregne sparede minutter direkte til frigjorte årsværk. Han mener, at man også skal dokumentere ændringer i arbejdet og medregne udgifter til at indføre teknologien.",
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag."
+      ],
+      "alternatives_checked": [
+        "https://cphaihub.com/news/4378-municipalities-ai-gains-fall-short-while-others-tout"
+      ]
     },
     {
       "index": 243,
@@ -574,11 +659,11 @@
   ],
   "counts": {
     "total": 30,
-    "pending": 10,
-    "success": 11,
+    "pending": 5,
+    "success": 13,
     "direct": 5,
-    "fallback": 15,
-    "fallback_success": 6,
-    "failed": 9
+    "fallback": 20,
+    "fallback_success": 8,
+    "failed": 12
   }
 }
