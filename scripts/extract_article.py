@@ -37,6 +37,11 @@ def extract_html(raw):
 
 def extract(source):
     result={'source':source['name'],'url':source['url'],'title':source['title']}
+    # DR's rolling news pages can contain unrelated articles.
+    # Until a reliable item-level selector is verified, use search fallback.
+    if source['name'] == 'DR' and '/nyheder/seneste/' in source['url']:
+        result.update(status='search_needed',reason='dr_live_feed_unverified')
+        return result
     try:
         with urlopen(Request(source['url'],headers={'User-Agent':'Morgenavisen article prototype/0.1'}),timeout=15) as r:
             result['final_url']=r.geturl()
