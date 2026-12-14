@@ -1,0 +1,42 @@
+{
+  "pr_number": 1,
+  "input_sha": "6bd28d57b8e6898cbc19e33ed44ed92c55c9bea5",
+  "generated_at_utc": "2026-12-14T18:16:26.807Z",
+  "articles": [
+    {
+      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "summary_da": "Ifølge en undersøgelse fra Odipo Dev bruger kenyanske bander TikTok til at tilbyde politikere at intimidere rivaler og forstyrre politiske møder.",
+      "source": "The Guardian",
+      "date": "2026-12-14",
+      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services"
+    },
+    {
+      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+      "summary_da": "Somali Airlines er tilbage efter 35 års pause. Søndag fløj 164 passagerer fra Mogadishu til Nairobi med det nationale flyselskab, som indstillede driften i 1991, da borgerkrigen brød ud.",
+      "source": "The Guardian",
+      "date": "2026-12-14",
+      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu"
+    },
+    {
+      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+      "summary_da": "Op til et sikkerhedsmøde i Bruxelles opfordrede menneskerettighedsforkæmpere EU til at presse Golfstaterne på behandlingen af politiske fanger og migrantarbejdere.",
+      "source": "The Guardian",
+      "date": "2026-12-14",
+      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told"
+    },
+    {
+      "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+      "summary_da": "Eritrea fordømte Storbritanniens visumstop. Informationsminister Yemane Meskel sagde, at regeringen afviser tvangshjemsendelse af flygtninge, og kritiserede britisk asylpolitik.",
+      "source": "The Guardian",
+      "date": "2026-12-11",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
+    },
+    {
+      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "summary_da": "Storbritannien har stoppet udstedelsen af besøgsvisa til eritreere, også til familiebesøg og forretningsrejser. Det britiske indenrigsministerium begrundede beslutningen med Eritreas afvisning af at modtage udviste kriminelle og afviste asylansøgere.",
+      "source": "The Guardian",
+      "date": "2026-12-10",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+    }
+  ]
+}
