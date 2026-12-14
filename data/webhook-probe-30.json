@@ -1,0 +1,248 @@
+{
+  "pr": 2,
+  "input_sha": "6bd28d57b8e6898cbc19e33ed44ed92c55c9bea5",
+  "start_utc": "2026-12-14T18:49:12.159Z",
+  "delivery_id": "fde89dba-f7ee-11f1-8742-2a9f782635af",
+  "articles": [
+    {
+      "index": 0,
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "publisher": "BBC",
+      "date": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "status": "pending"
+    },
+    {
+      "index": 1,
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "publisher": "BBC",
+      "date": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "status": "pending"
+    },
+    {
+      "index": 21,
+      "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+      "publisher": "BBC",
+      "date": "2026-12-14",
+      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "status": "pending"
+    },
+    {
+      "index": 22,
+      "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+      "publisher": "BBC",
+      "date": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+      "status": "pending"
+    },
+    {
+      "index": 120,
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "publisher": "BBC",
+      "date": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "status": "pending"
+    },
+    {
+      "index": 60,
+      "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+      "publisher": "The Guardian",
+      "date": "2026-12-14",
+      "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+      "status": "pending"
+    },
+    {
+      "index": 61,
+      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "publisher": "The Guardian",
+      "date": "2026-12-11",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "status": "pending"
+    },
+    {
+      "index": 62,
+      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "publisher": "The Guardian",
+      "date": "2026-12-11",
+      "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+      "status": "pending"
+    },
+    {
+      "index": 63,
+      "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+      "publisher": "The Guardian",
+      "date": "2026-12-10",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+      "status": "pending"
+    },
+    {
+      "index": 64,
+      "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+      "publisher": "The Guardian",
+      "date": "2026-12-10",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "status": "pending"
+    },
+    {
+      "index": 100,
+      "title": "Gratis offentlig transport for børn og unge kan være fortid efter næste valg",
+      "publisher": "DR",
+      "date": "2026-12-12",
+      "url": "https://www.dr.dk/nyheder/politik/gratis-offentlig-transport-boern-og-unge-kan-vaere-fortid-efter-naeste-valg",
+      "status": "pending"
+    },
+    {
+      "index": 101,
+      "title": "ANALYSE: Mens Messerschmidts målinger skyder i vejret, åbner DF'erne døren på klem til en (u)mulig alliance",
+      "publisher": "DR",
+      "date": "2026-12-11",
+      "url": "https://www.dr.dk/nyheder/politik/analyse-mens-messerschmidts-maalinger-skyder-i-vejret-aabner-df-erne-doeren-paa-klem-til-en-u-mulig",
+      "status": "pending"
+    },
+    {
+      "index": 140,
+      "title": "Endnu en politikreds advarer mod pirattaxaer",
+      "publisher": "DR",
+      "date": "2026-12-14",
+      "url": "https://www.dr.dk/nyheder/seneste/endnu-en-politikreds-advarer-mod-pirattaxaer",
+      "status": "pending"
+    },
+    {
+      "index": 141,
+      "title": "Evakuering på Den Danske Filmskole efter brand",
+      "publisher": "DR",
+      "date": "2026-12-14",
+      "url": "https://www.dr.dk/nyheder/seneste/evakuering-paa-den-danske-filmskole-efter-brand",
+      "status": "pending"
+    },
+    {
+      "index": 142,
+      "title": "Seks anholdt ved julemarked i København",
+      "publisher": "DR",
+      "date": "2026-12-14",
+      "url": "https://www.dr.dk/nyheder/seneste/seks-anholdt-ved-julemarked-i-koebenhavn",
+      "status": "pending"
+    },
+    {
+      "index": 160,
+      "title": "Synspunkt: Politikerne vil have mere ud af dansk produktion – men det koster at få forskning ud på fabriksgulvet",
+      "publisher": "Ingeniøren",
+      "date": "2026-12-14",
+      "url": "https://ing.dk/holdning/politikerne-vil-have-mere-ud-af-dansk-produktion-men-det-koster-faa-forskning-ud-paa-fabriksgulvet",
+      "status": "pending"
+    },
+    {
+      "index": 161,
+      "title": "Atomkraft-rapport udskældt af Ingeniørens læsere: Nu svarer forfatteren igen",
+      "publisher": "Ingeniøren",
+      "date": "2026-12-14",
+      "url": "https://ing.dk/artikel/atomkraft-rapport-udskaeldt-af-ingenioerens-laesere-nu-svarer-forfatteren-igen",
+      "status": "pending"
+    },
+    {
+      "index": 162,
+      "title": "Ni børn har fået kræft efter genterapi: »Rammer hele behandlingsfeltet hårdt«",
+      "publisher": "Ingeniøren",
+      "date": "2026-12-14",
+      "url": "https://ing.dk/artikel/ni-boern-har-faaet-kraeft-efter-genterapi-rammer-hele-behandlingsfeltet-haardt",
+      "status": "pending"
+    },
+    {
+      "index": 163,
+      "title": "Jagerpiloter flyver som et juletræ med 500 km/t: Nogle har det sværere end andre",
+      "publisher": "Ingeniøren",
+      "date": "2026-12-14",
+      "url": "https://ing.dk/artikel/jagerpiloter-flyver-som-et-juletrae-med-500-kmt-nogle-har-det-svaerere-end-andre",
+      "status": "pending"
+    },
+    {
+      "index": 164,
+      "title": "Terma køber stor nordjysk satellitproducent",
+      "publisher": "Ingeniøren",
+      "date": "2026-12-14",
+      "url": "https://ing.dk/artikel/terma-koeber-stor-nordjysk-satellitproducent",
+      "status": "pending"
+    },
+    {
+      "index": 210,
+      "title": "Blogindlæg: Mikrofilms genkomst",
+      "publisher": "Version2",
+      "date": "2026-12-12",
+      "url": "https://www.version2.dk/holdning/mikrofilms-genkomst",
+      "status": "pending"
+    },
+    {
+      "index": 211,
+      "title": "Blogindlæg: Hørt Spaf!",
+      "publisher": "Version2",
+      "date": "2026-12-11",
+      "url": "https://www.version2.dk/holdning/hoert-spaf",
+      "status": "pending"
+    },
+    {
+      "index": 212,
+      "title": "Blogindlæg: Kvinder vs.  Anonyme Røvhuller ?",
+      "publisher": "Version2",
+      "date": "2026-12-09",
+      "url": "https://www.version2.dk/holdning/kvinder-vs-anonyme-roevhuller",
+      "status": "pending"
+    },
+    {
+      "index": 213,
+      "title": "Netcompany-rapport skabte debat om AI-besparelser i det offentlige: Nu advarer forsker mod en udbredt misforståelse",
+      "publisher": "Version2",
+      "date": "2026-12-09",
+      "url": "https://www.version2.dk/artikel/netcompany-rapport-skabte-debat-om-ai-besparelser-i-det-offentlige-nu-advarer-forsker-mod-en-udbredt",
+      "status": "pending"
+    },
+    {
+      "index": 214,
+      "title": "Blogindlæg: Kommunernes AI-gevinster udebliver – mens andre kloger sig på de teoretiske potentialer",
+      "publisher": "Version2",
+      "date": "2026-12-09",
+      "url": "https://www.version2.dk/holdning/kommunernes-ai-gevinster-udebliver-mens-andre-kloger-sig-paa-de-teoretiske-potentialer",
+      "status": "pending"
+    },
+    {
+      "index": 243,
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "publisher": "NASA",
+      "date": "2026-12-14",
+      "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "status": "pending"
+    },
+    {
+      "index": 244,
+      "title": "Record Heat in California’s Coastal Waters",
+      "publisher": "NASA",
+      "date": "2026-12-14",
+      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "status": "pending"
+    },
+    {
+      "index": 245,
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "publisher": "NASA",
+      "date": "2026-12-13",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "status": "pending"
+    },
+    {
+      "index": 246,
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "publisher": "NASA",
+      "date": "2026-12-13",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "status": "pending"
+    },
+    {
+      "index": 247,
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "publisher": "NASA",
+      "date": "2026-12-12",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "status": "pending"
+    }
+  ]
+}
