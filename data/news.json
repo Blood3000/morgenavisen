@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:03:00.989686+00:00",
+  "updated": "2026-12-14T14:18:37.569374+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -9,7 +9,7 @@
           "name": "BBC Technology",
           "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
           "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 14 Dec 2026 09:52:15 GMT",
+          "published": "Mon, 14 Dec 2026 12:53:07 GMT",
           "description": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
         }
       ],
@@ -828,6 +828,21 @@
     },
     {
       "section": "Verden",
+      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+          "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+          "published": "Mon, 14 Dec 2026 13:33:39 GMT",
+          "description": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August. Continue reading..."
+        }
+      ],
+      "summary": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
       "sources": [
         {
@@ -846,21 +861,6 @@
         }
       ],
       "summary": "Somalia’s national airline takes off again 35 years after outbreak of civil war / Somalia's national airline takes off again after 35 years on the ground",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-          "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-          "published": "Mon, 14 Dec 2026 06:00:27 GMT",
-          "description": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August. Continue reading..."
-        }
-      ],
-      "summary": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
       "summary_type": "headline_digest"
     },
     {
@@ -985,17 +985,32 @@
     },
     {
       "section": "Verden",
-      "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+      "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "published": "Mon, 14 Dec 2026 04:56:11 GMT",
-          "description": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched collapsed buildings in mountainous rural areas of Gansu province. Dozens of people are thought to be trapped beneath the rubble. Continue reading..."
+          "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
+          "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+          "published": "Mon, 14 Dec 2026 13:45:09 GMT",
+          "description": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed, calling his crimes “extremely despicable”. The public broadcaster NHK said it was the first time the death sentence had been imposed for robberies resulting in one rather than a number of deaths. Continue reading..."
         }
       ],
-      "summary": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+      "summary": "Japan sentences remote ringleader of tokuryū crime gang to death",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "published": "Mon, 14 Dec 2026 12:09:25 GMT",
+          "description": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading..."
+        }
+      ],
+      "summary": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
       "summary_type": "headline_digest"
     },
     {
@@ -1045,17 +1060,47 @@
     },
     {
       "section": "Verden",
-      "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
+      "title": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
-          "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
-          "published": "Fri, 11 Dec 2026 04:54:06 GMT",
-          "description": "Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence Japan is preparing for Christmas with more “Bah humbug” than “Ho, ho, ho”, as inflationary pressures take the seasonal cheer out of everything from cakes to partying. Surging consumer prices in the world’s fourth-biggest economy are forcing households and workplaces to tighten their belts for what promises to be a more frugal festive season. Continue reading..."
+          "title": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
+          "url": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
+          "published": "Mon, 14 Dec 2026 14:00:56 GMT",
+          "description": "The pair were arrested at Sydney airport over what the FBI claims is a multimillion dollar crypto crime operation Two Russian cryptocurrency operators arrested in Australia after being alleged by the FBI to have helped North Korean state-sponsored cybercriminals steal hundreds of millions of dollars are fighting extradition to the US. Little is known about the arrest of the two men, Roman Vitalyevich Ostapenko and Alexander Evgenievich Oleynik, why they were in Australia, and the role of the Australian federal police in their capture. Continue reading..."
         }
       ],
-      "summary": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
+      "summary": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
+          "url": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
+          "published": "Mon, 14 Dec 2026 14:00:54 GMT",
+          "description": "Pups and adults will receive the jab to protect the endangered population from ‘potentially catastrophic risk’ of H5N1 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A group of Australian sea lions and their “irresistibly cute” pups will receive their first shot of H5 bird flu vaccine this week on South Australia’s picturesque Kangaroo Island. The trial on 15 animals at Seal Bay will test the vaccine, which was initially licensed for use in cattle, as a tool to protect the endangered sea lion population. Continue reading..."
+        }
+      ],
+      "summary": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
+          "published": "Mon, 14 Dec 2026 14:00:53 GMT",
+          "description": "State of the Climate says every decade since 1950 was warmer than one before and 10 of 11 hottest years have been since 2013 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Temperatures across land and ocean in Australia have smashed records while dangerous heat is worsening, ocean levels and extreme tides are rising, bushfire-friendly weather is increasing and rainfall patterns are shifting, according to the government’s flagship State of the Climate report. Since 1950, every decade in Australia has been warmer than the one before and 10 of the 11 hottest years on record have come since 2013, according to the report produced every two years by the CSIRO and the Bureau of Meteorology. Continue reading..."
+        }
+      ],
+      "summary": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
       "summary_type": "headline_digest"
     },
     {
@@ -1090,58 +1135,13 @@
     },
     {
       "section": "Verden",
-      "title": "Hundreds observe minute’s silence at Bondi beach to mark one year since terror attack – as it happened",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Hundreds observe minute’s silence at Bondi beach to mark one year since terror attack – as it happened",
-          "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-          "published": "Mon, 14 Dec 2026 08:32:52 GMT",
-          "description": "This blog is now closed Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading..."
-        }
-      ],
-      "summary": "Hundreds observe minute’s silence at Bondi beach to mark one year since terror attack – as it happened",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Big Build inquiry hears CFMEU became ‘more akin to a bikie club’ than union, as Mick Gatto attends as spectator",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Big Build inquiry hears CFMEU became ‘more akin to a bikie club’ than union, as Mick Gatto attends as spectator",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
-          "published": "Mon, 14 Dec 2026 08:07:21 GMT",
-          "description": "Union administrator Michael Crosby gives frank assessment to royal commission into alleged corruption in Victoria’s construction sector Get our breaking news email , free app or daily news podcast The man tasked with reforming the CFMEU has told Victoria’s Big Build royal commission it had begun to resemble a bikie club more than a union. The union administrator, Michael Crosby, gave a frank assessment of the CFMEU’s organised crime links to the royal commission into alleged corruption in Victoria’s construction sector on Monday. Continue reading..."
-        }
-      ],
-      "summary": "Big Build inquiry hears CFMEU became ‘more akin to a bikie club’ than union, as Mick Gatto attends as spectator",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Nacc finds ‘serious corrupt conduct’ by agency head who gave $77,000 contract to friend he had ‘romantic’ feelings for",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Nacc finds ‘serious corrupt conduct’ by agency head who gave $77,000 contract to friend he had ‘romantic’ feelings for",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
-          "published": "Mon, 14 Dec 2026 07:21:16 GMT",
-          "description": "Former health official John Dicer did not declare conflict of interest with consultant despite lending her $46,000 to buy property, anti-corruption watchdog report finds Get our breaking news email , free app or daily news podcast A former aged care agency head engaged in “serious corrupt conduct” after rubber stamping a $77,000 consultancy contract for a close personal friend, and then offering her a role as his deputy, the anti-corruption watchdog has found. The former aged care pricing commissioner (ACPC), John Dicer, had also not declared any conflicts of interest with the consultant, despite loaning her $46,000 to buy a property in Sydney and confessing of his “romantic” feelings for her. Continue reading..."
-        }
-      ],
-      "summary": "Nacc finds ‘serious corrupt conduct’ by agency head who gave $77,000 contract to friend he had ‘romantic’ feelings for",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Finland and Norway call for Russian tourist visa bans as EU meets to discuss sanctions – Europe live",
       "sources": [
         {
           "name": "The Guardian",
           "title": "Finland and Norway call for Russian tourist visa bans as EU meets to discuss sanctions – Europe live",
           "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-          "published": "Mon, 14 Dec 2026 11:49:33 GMT",
+          "published": "Mon, 14 Dec 2026 13:56:19 GMT",
           "description": "EU foreign ministers meet in Brussels to finalise 22nd sanctions package as G20 summit begins in US without Ukraine Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments from some other ministers. “ It’s great that it’s now going through because obviously we can’t have Russia participate in hockey or other tournaments just like that , because their own behaviour is far away from the spirit of sports, which is peace and … the friendly settlement of disputes, which clearly is, far away from what the Russia is showing in Ukraine.” Continue reading..."
         }
       ],
@@ -1150,17 +1150,47 @@
     },
     {
       "section": "Verden",
-      "title": "Corleone to fine tourists who film themselves at graves of mafia bosses",
+      "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Corleone to fine tourists who film themselves at graves of mafia bosses",
-          "url": "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
-          "published": "Mon, 14 Dec 2026 11:26:05 GMT",
-          "description": "Mayor of Sicilian town immortalised in The Godfather says fines of up to €500 are to halt ‘macabre tourism’ Tourists who take selfies at the graves of mafia bosses in Corleone’s cemetery will face fines of up to €500 (£420), the mayor of the Sicilian town has announced. Italian media reported last week that hundreds of selfies and live streams of tourists posing at the graves of some of Cosa Nostra’s most notorious bosses, including Totò Riina and Bernardo Provenzano, had been circulating on social media. Continue reading..."
+          "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
+          "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
+          "published": "Mon, 14 Dec 2026 13:44:43 GMT",
+          "description": "Can the AfD’s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor. Ask a question: log in or sign up here Since the end of the second world war Germany has sought to maintain a firewall against the return of the far right. In what Chancellor Friedrich Merz called a “profound turning point” the AfD’s Ulrich Siegmund was elected leader of the state of Saxony-Anhalt last week. Continue reading..."
         }
       ],
-      "summary": "Corleone to fine tourists who film themselves at graves of mafia bosses",
+      "summary": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
+          "url": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
+          "published": "Mon, 14 Dec 2026 12:26:24 GMT",
+          "description": "Berlin says ‘abrupt’ change in how countries can be found in breach of duty to prevent genocide exposes it to legal claims over Gaza Germany, one of Israel’s main arms suppliers, has rounded on the international court of justice, arguing that its ruling that Myanmar was responsible for committing genocide has unfairly exposed Berlin to legal claims that it failed to act to prevent a genocide in Gaza. The court ruled last month that countries can be found to be in breach of their obligation to prevent a genocide even when a genocide is not ultimately found to have taken place. The ruling was part of the ICJ judgment on 19 November that the Myanmar government had committed a genocide against the Rohingya people, and had breached its obligation to prevent it. Continue reading..."
+        }
+      ],
+      "summary": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Corleone cracks down on ‘macabre’ selfie tourism at graves of mafia bosses",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Corleone cracks down on ‘macabre’ selfie tourism at graves of mafia bosses",
+          "url": "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
+          "published": "Mon, 14 Dec 2026 11:26:05 GMT",
+          "description": "Mayor of Sicilian town, birthplace of notorious mob bosses, says tourists taking selfies face fines of up to €500 Tourists who take selfies at the graves of mafia bosses in Corleone’s cemetery will face fines of up to €500 (£420), the mayor of the Sicilian town has announced. Italian media reported last week that hundreds of selfies and live streams of tourists posing at the graves of some of Cosa Nostra’s most notorious bosses, including Totò Riina and Bernardo Provenzano, had been circulating on social media. Continue reading..."
+        }
+      ],
+      "summary": "Corleone cracks down on ‘macabre’ selfie tourism at graves of mafia bosses",
       "summary_type": "headline_digest"
     },
     {
@@ -1180,32 +1210,17 @@
     },
     {
       "section": "Verden",
-      "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
+      "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
-          "url": "https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
-          "published": "Mon, 14 Dec 2026 06:00:26 GMT",
-          "description": "Architect Renzo Piano backs €4.3m restoration project ‘to build a more open and supportive city’ When Valerio Carocci and his fellow former squatters re-entered an abandoned, 1950s cinema in Trastevere, they found it exactly as they had left it when they were evicted, even finding underwear, socks and postcards from supporters. The activists had occupied Cinema America between 2012 and 2014 – fighting against plans for it to be bulldozed and transformed into luxury flats. And, as young people from the poorer outskirts of Rome, they were seeking access to the historic centre and its cultural life. Continue reading..."
+          "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+          "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+          "published": "Mon, 14 Dec 2026 14:00:53 GMT",
+          "description": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami The UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates-backed candidate. The leaders of the five permanent members of the security council will try to thrash out a deal on a candidate during the summit in Miami or agree to appoint a caretaker for an indefinite period. Continue reading..."
         }
       ],
-      "summary": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
-          "published": "Sun, 13 Dec 2026 20:00:12 GMT",
-          "description": "UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intends not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the Russian president and call for a ceasefire in Ukraine, after thousands were killed in Russia’s recent heavy bombardment of Ukrainian cities. Continue reading..."
-        }
-      ],
-      "summary": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+      "summary": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
       "summary_type": "headline_digest"
     },
     {
@@ -1266,21 +1281,6 @@
         }
       ],
       "summary": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
-          "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
-          "published": "Sat, 12 Dec 2026 06:00:30 GMT",
-          "description": "Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whether from militias in the occupied West Bank or through the siege and military strikes in Gaza. The change of government offers little hope for political progress on ending Israel’s illegal occupation of Palestine, however, or even for a significant reversal of the ethnic cleansing and land theft of the past three years. Continue reading..."
-        }
-      ],
-      "summary": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
       "summary_type": "headline_digest"
     },
     {
@@ -1360,17 +1360,62 @@
     },
     {
       "section": "Verden",
-      "title": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
+      "title": "Badenoch claims Burnham not being transparent about dealings with Man City – UK politics live",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
+          "title": "Badenoch claims Burnham not being transparent about dealings with Man City – UK politics live",
           "url": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
-          "published": "Mon, 14 Dec 2026 11:46:24 GMT",
-          "description": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Kemi Badenoch is speaking at her press conference now. She starts by thanking everyone for waiting. She was meant to start at 11am. She goes on to say, although the government says it is publishing a 10-year plan on Thursday, it won’t be that – because the government won’t be in power for 10 years. What it actually will be is an expensive and time-consuming socialist wishlist, a wishlist drawn up by a man who forced himself into the job of prime minister before he was ready and six months later [he] has no serious ideas on what to do with the job. The last day of the parliamentary term is known in Westminster as take out the trash day , and the fact that Andy Burnham is publishing this document on the last day of term tells you what they really think about it. We have been alarmed at how many would prefer not to talk about this – or even recognise the term ‘grooming gangs’. But there will be no squeamishness and no denial in this inquiry. These heinous crimes happened and confronting them is why we are here … We also need to confront what we do not know. Continue reading..."
+          "published": "Mon, 14 Dec 2026 13:52:16 GMT",
+          "description": "Conservative leader claims without evidence ‘clearly something being hidden’ after documents released on PM’s meetings with football club Kemi Badenoch is speaking at her press conference now. She starts by thanking everyone for waiting. She was meant to start at 11am. She goes on to say, although the government says it is publishing a 10-year plan on Thursday, it won’t be that – because the government won’t be in power for 10 years. What it actually will be is an expensive and time-consuming socialist wishlist, a wishlist drawn up by a man who forced himself into the job of prime minister before he was ready and six months later [he] has no serious ideas on what to do with the job. The last day of the parliamentary term is known in Westminster as take out the trash day , and the fact that Andy Burnham is publishing this document on the last day of term tells you what they really think about it. We have been alarmed at how many would prefer not to talk about this – or even recognise the term ‘grooming gangs’. But there will be no squeamishness and no denial in this inquiry. These heinous crimes happened and confronting them is why we are here … We also need to confront what we do not know. Continue reading..."
         }
       ],
-      "summary": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
+      "summary": "Badenoch claims Burnham not being transparent about dealings with Man City – UK politics live",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
+          "url": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
+          "published": "Mon, 14 Dec 2026 13:31:00 GMT",
+          "description": "Study shows under-pressure chains reducing prices and turning to novel offers such as ‘Breakfast with Santa’ Almost half of the UK’s biggest restaurants and pub businesses have slashed or frozen Christmas menu prices in an effort to win back customers after festive footfall was forecast to drop to its lowest level since 2023, industry research shows. The study showed 49% of the top 100 restaurant chains and pub groups have either cut (27%) or frozen (22%) the cost of three-course meals in the run-up to Christmas, according to research by the food service industry analysts Meaningful Vision. Continue reading..."
+        }
+      ],
+      "summary": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Manchester residents to be at heart of city’s discussions on reparatory justice",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Manchester residents to be at heart of city’s discussions on reparatory justice",
+          "url": "https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations",
+          "published": "Mon, 14 Dec 2026 12:45:55 GMT",
+          "description": "City council last month formally acknowledged role enslavement and colonialism played in city’s development Mancunians will be able to shape the city’s new reparatory agenda after a groundbreaking council motion. Manchester city council has formally acknowledged the role enslavement and colonialism played in the city’s development after a motion by the Moss Side Green councillor Thirza Amina Asanga-Rae passed last month . Continue reading..."
+        }
+      ],
+      "summary": "Manchester residents to be at heart of city’s discussions on reparatory justice",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "AJ Bell investment platform says customers’ data accessed in cyber-attack",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "AJ Bell investment platform says customers’ data accessed in cyber-attack",
+          "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
+          "published": "Mon, 14 Dec 2026 12:45:01 GMT",
+          "description": "Hacking of firm, which says assets or investments remain secure, follows incident at Hargreaves Lansdown Business live – latest updates AJ Bell has said its customers’ data has been accessed after it was targeted by a cyber-attack over the weekend, as the investment platform becomes the latest business to be hit by hackers. The company, which manages billions of pounds of assets for clients, said the incident resulted in a “small number” of customers being accessed by a third party. However, it added that no customer assets or investments were accessed. Continue reading..."
+        }
+      ],
+      "summary": "AJ Bell investment platform says customers’ data accessed in cyber-attack",
       "summary_type": "headline_digest"
     },
     {
@@ -1390,47 +1435,17 @@
     },
     {
       "section": "Verden",
-      "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+      "title": "Journey drummer Deen Castronovo, 62, dies after performance in Arizona",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-          "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-          "published": "Mon, 14 Dec 2026 09:03:06 GMT",
-          "description": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates The oil group BP has announced the sale of its remaining North Sea business to the British company Serica Energy in a deal valued at up to $3.6bn (£2.7bn), ending six decades of work in UK waters. It said the deal was initially worth $2.45bn, along with up to $1.15bn in further payments based on future production and project milestones. Continue reading..."
+          "title": "Journey drummer Deen Castronovo, 62, dies after performance in Arizona",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/journey-drummer-deen-castronovo-dies",
+          "published": "Mon, 14 Dec 2026 14:03:13 GMT",
+          "description": "Musician had recently announced he would be leaving the band to focus on health concerns and family The US drummer Deen Castronovo – who had recently announced he would be stepping away from the rock band Journey amid health concerns – died over the weekend shortly after performing at a private event in Arizona . Castronovo, 62, had a medical emergency while at a gig at a baseball stadium in the Phoenix suburb of Scottsdale shortly before 9pm on Saturday, local police said in a statement to the news media. First responders who were called to the stadium’s clubhouse brought him to a hospital where he later died. Continue reading..."
         }
       ],
-      "summary": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Group of MPs urge Mahmood to review Prince Harry security arrangements",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Group of MPs urge Mahmood to review Prince Harry security arrangements",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood",
-          "published": "Mon, 14 Dec 2026 08:32:41 GMT",
-          "description": "Home secretary asked to intervene after Duke of Sussex is told he and family do not qualify for police protection A cross-party group of MPs has written to Shabana Mahmood, the home secretary, calling for an urgent review into security for the Duke of Sussex after he and his family were refused police protection following his return to the UK. The letter has been organised by Mike Tapp, a Labour MP and former Home Office minister under Mahmood, and signed by Nigel Farage, the Reform UK leader. Continue reading..."
-        }
-      ],
-      "summary": "Group of MPs urge Mahmood to review Prince Harry security arrangements",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
-          "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
-          "published": "Mon, 14 Dec 2026 07:41:12 GMT",
-          "description": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver. In such a “hot” conflict, the destruction comes from missiles and drones, leaving populations stressed and demoralised. But in the cooler “grey zone” conflict that many analysts believe Russia is now waging against the west, it deploys more furtive cyber-attacks that intimidate and spread anxiety even when thwarted. The UK government’s announcement that Russia – through a group named FSB Centre 16 – was almost certainly behind a cyber-attack on a British energy target in June is the first time Moscow has been officially blamed for a cyber-attack of that kind. But it is just the latest twist in an ongoing hybrid conflict involving what strategists call “sub-threshold” acts. Continue reading..."
-        }
-      ],
-      "summary": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+      "summary": "Journey drummer Deen Castronovo, 62, dies after performance in Arizona",
       "summary_type": "headline_digest"
     },
     {
@@ -1441,8 +1456,8 @@
           "name": "The Guardian",
           "title": "Putin to address G20 by video link but will not speak about Ukraine – latest updates",
           "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-          "published": "Mon, 14 Dec 2026 11:31:00 GMT",
-          "description": "Kremlin confirms appearance of Russian president but says speech will focus on the economy Burnham hopes to confront Putin over Ukraine at G20 summit EU foreign policy chief Kaja Kallas has insisted Ukraine’s Volodymyr Zelenskyy “should be there” at the G20 summit in Miami starting later today, as the war in Ukraine continues to affect not just Europe, but also other continents and continues to be an urgent global issue. The EU is frustrated that Ukraine’s Volodymyr Zelenskyy has not been invited by Donald Trump to join given the summit would offer an opportunity for talks on the war in Ukraine – and given the presence of the Russian delegation. You can read more about the EU’s response to Russia’s presence at the G20 summit in our Europe live blog here: To bring this war to a lasting end, we must not forget who the aggressor really is … when they warmly welcome Russia on to the international stage while it tries to cause a blackout in Ukraine during freezing weather . Continue reading..."
+          "published": "Mon, 14 Dec 2026 13:57:56 GMT",
+          "description": "Kremlin confirms appearance of Russian president but says speech will focus on the economy Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump. Continue reading..."
         }
       ],
       "summary": "Putin to address G20 by video link but will not speak about Ukraine – latest updates",
@@ -1450,62 +1465,47 @@
     },
     {
       "section": "Verden",
-      "title": "One person killed in shooting at Indiana mall, with suspect still at large",
+      "title": "House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "One person killed in shooting at Indiana mall, with suspect still at large",
-          "url": "https://www.theguardian.com/us-news/2026/dec/13/bloomington-indiana-shooting-report-mall-police",
-          "published": "Mon, 14 Dec 2026 01:30:34 GMT",
-          "description": "Police say 19-year-old man was killed after shooting at College Mall in Bloomington and investigation is ongoing Police responded to reports of a shooting on Sunday afternoon at an Indiana shopping mall as alerts warned people to shelter in place. They later said one person had been killed in the violence. Campus police issued an emergency alert via text and email shortly before 5pm, saying there were reports of an active shooter at the mall and urging people there to take shelter. Police responded but did not locate anyone with a weapon. Continue reading..."
+          "title": "House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+          "published": "Mon, 14 Dec 2026 13:46:24 GMT",
+          "description": "Republican House speaker set to hold votes on Monday or Tuesday on provision to bar Chinese entities from buying US farmland Hello and welcome to the US politics liveblog. The House and Senate both plan to adjourn for the session on Thursday but before that Republican House speaker Mike Johnson plans to hold votes on legislation to “fix problems” in the farm bill recently passed by the chamber. The G20 summit has begun in Miami, Florida , with Vladimir Putin expected to address world leaders via video link Continue reading..."
         }
       ],
-      "summary": "One person killed in shooting at Indiana mall, with suspect still at large",
+      "summary": "House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+      "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
-          "url": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
-          "published": "Mon, 14 Dec 2026 00:40:02 GMT",
-          "description": "Raman, a progressive, says her priorities will be California city’s homelessness crisis, housing costs and public safety Nithya Raman , the progressive city councilor who beat out incumbent Democrat Karen Bass, was sworn in on Sunday as the 44th mayor of Los Angeles . A democratic socialist, she joins the ranks of other progressive mayors such as Zohran Mamdani in New York and Katie Wilson in Seattle now leading major US cities. “It is the honor of my life to be your next mayor,” Raman said, shortly after she was sworn into office, with the oath administered by her twin children on the steps of city hall. Continue reading..."
+          "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+          "published": "Mon, 14 Dec 2026 13:00:52 GMT",
+          "description": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams New testing has found microplastics in every water sample pulled from the Chesapeake Bay over the last two years. The Chesapeake Bay watershed is home to 18 million people who draw their water from it, and its rivers and streams. The region holds a diverse ecosystem that stretches about 200 miles (320km) from northern Maryland to southern Virginia , and is among the world’s most productive estuaries. Its brackish saltwater is renowned for shellfish like oysters and blue crabs, the latter of which largely drives its $600m seafood industry, which sends its catch across the globe. Continue reading..."
         }
       ],
-      "summary": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+      "summary": "Testing finds microplastics in every water sample from Chesapeake Bay",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Democrats choose Philadelphia to host the party's 2028 national convention",
+      "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Democrats choose Philadelphia to host the party's 2028 national convention",
-          "url": "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
-          "published": "Sun, 13 Dec 2026 23:55:24 GMT",
-          "description": "Democratic presidential pick will accept official nomination in city known as birthplace of American independence Philadelphia will host the 2028 Democratic national convention, the Democratic National Committee announced on Sunday. The event, where the party’s next presidential pick will formally accept the nomination, will take place on 7-10 August at Xfinity Mobile Arena. Continue reading..."
+          "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
+          "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
+          "published": "Mon, 14 Dec 2026 12:25:52 GMT",
+          "description": "On first anniversary of parents’ death, Jake says reported argument at Conan O’Brien’s party ‘didn’t happen’ On the first anniversary of the deaths of Rob Reiner and Michele Singer Reiner, their son Jake has said, contrary to initial reports , there was no argument between them and his younger brother Nick, who is set to go on trial for their murder in 2027. In an interview with NBC , Reiner said, referring to the day his parents’ bodies were discovered: “The first day of my new life happened on December 14th, 2025.” Reiner and Singer Reiner had attended a Christmas party with Nick Reiner at Conan O’Brien’s house on the evening of 13 December, where it was suggested Nick’s “erratic” behaviour had resulted in a “heated argument” between him and his father. Continue reading..."
         }
       ],
-      "summary": "Democrats choose Philadelphia to host the party's 2028 national convention",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
-          "url": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
-          "published": "Sun, 13 Dec 2026 19:17:55 GMT",
-          "description": "Olivia Kim Quinn remembered as ‘valued member’ of San Francisco schools after reported road-rage shooting by off-duty agent The woman fatally shot by an off-duty Customs and Border Protection (CBP) officer in San Francisco on Friday was Olivia Kim Quinn, 50, a paraeducator at Lowell high school and mother of two teenagers. “Olivia was a valued member of our [San Francisco United school district] family who dedicated her work to supporting students,” the district said in a statement, adding that Quinn supported students in the special education program and that her husband, Fred Quinn, worked as the athletic director at nearby Hoover middle school. Continue reading..."
-        }
-      ],
-      "summary": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
+      "summary": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
       "summary_type": "headline_digest"
     },
     {
@@ -1831,7 +1831,7 @@
           "name": "BBC",
           "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
           "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 14 Dec 2026 11:03:53 GMT",
+          "published": "Mon, 14 Dec 2026 14:14:09 GMT",
           "description": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
         }
       ],
@@ -1876,11 +1876,41 @@
           "name": "BBC",
           "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
           "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 14 Dec 2026 10:00:36 GMT",
+          "published": "Mon, 14 Dec 2026 14:11:36 GMT",
           "description": "Violence has also raised concerns ahead of the January 2027 presidential election."
         }
       ],
       "summary": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 14 Dec 2026 12:38:03 GMT",
+          "description": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week."
+        }
+      ],
+      "summary": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 14 Dec 2026 12:36:25 GMT",
+          "description": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year."
+        }
+      ],
+      "summary": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
       "summary_type": "headline_digest"
     },
     {
@@ -1971,21 +2001,6 @@
         }
       ],
       "summary": "Journey drummer Deen Castronovo dies aged 62",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "500 applications and no luck: A top student's battle to find a job in China",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 12 Dec 2026 22:59:55 GMT",
-          "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
-        }
-      ],
-      "summary": "500 applications and no luck: A top student's battle to find a job in China",
       "summary_type": "headline_digest"
     },
     {
@@ -2106,6 +2121,36 @@
         }
       ],
       "summary": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Endnu en politikreds advarer mod pirattaxaer",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Endnu en politikreds advarer mod pirattaxaer",
+          "url": "https://www.dr.dk/nyheder/seneste/endnu-en-politikreds-advarer-mod-pirattaxaer",
+          "published": "Mon, 14 Dec 2026 14:08:28 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Endnu en politikreds advarer mod pirattaxaer",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Evakuering på Den Danske Filmskole efter brand",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Evakuering på Den Danske Filmskole efter brand",
+          "url": "https://www.dr.dk/nyheder/seneste/evakuering-paa-den-danske-filmskole-efter-brand",
+          "published": "Mon, 14 Dec 2026 12:16:46 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Evakuering på Den Danske Filmskole efter brand",
       "summary_type": "headline_digest"
     },
     {
@@ -2379,48 +2424,63 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Mistænkelig genstand i Hundested var en ufarlig kuffert",
+      "section": "Teknologi",
+      "title": "Synspunkt: Politikerne vil have mere ud af dansk produktion – men det koster at få forskning ud på fabriksgulvet",
       "sources": [
         {
-          "name": "DR",
-          "title": "Mistænkelig genstand i Hundested var en ufarlig kuffert",
-          "url": "https://www.dr.dk/nyheder/seneste/rykket-ud-til-mistaenkelig-genstand-i-hundested",
-          "published": "Sat, 12 Dec 2026 18:31:13 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Synspunkt: Politikerne vil have mere ud af dansk produktion – men det koster at få forskning ud på fabriksgulvet",
+          "url": "https://ing.dk/holdning/politikerne-vil-have-mere-ud-af-dansk-produktion-men-det-koster-faa-forskning-ud-paa-fabriksgulvet",
+          "published": "Mon, 14 Dec 2026 14:30:00 +0100",
+          "description": "Politikerne har store ambitioner på produktionsindustriens vegne. Industrien skal bidrage til den grønne omstilling, styrke Danmarks konkurrenceevne og mobilisere i en tid, hvor vores sikkerhed og forsyningssikkerhed er under pres.Men politikerne kan ikke blive ved med at skrue op for forventningerne til dansk produktionsindustri uden også at skrue op for ambitionerne for de faglige miljøer, der skal hjælpe industrien med at indfri dem.Under én procent af forskningsårsværkene på de offentlige forskningsinstitutioner ligger inden for maskinkonstruktion og produktionsteknik."
         }
       ],
-      "summary": "Mistænkelig genstand i Hundested var en ufarlig kuffert",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Belgiens premierminister og regering går af",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Belgiens premierminister og regering går af",
-          "url": "https://www.dr.dk/nyheder/seneste/belgiens-premierminister-og-regering-gaar-af",
-          "published": "Sat, 12 Dec 2026 14:53:47 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Belgiens premierminister og regering går af",
+      "summary": "Synspunkt: Politikerne vil have mere ud af dansk produktion – men det koster at få forskning ud på fabriksgulvet",
       "summary_type": "headline_digest"
     },
     {
       "section": "Teknologi",
-      "title": "Jagerpilot om juletræs-flyvning med 500 km/t.: Nogle piloter har det sværere end andre",
+      "title": "Atomkraft-rapport udskældt af Ingeniørens læsere: Nu svarer forfatteren igen",
       "sources": [
         {
           "name": "Ingeniøren",
-          "title": "Jagerpilot om juletræs-flyvning med 500 km/t.: Nogle piloter har det sværere end andre",
-          "url": "https://ing.dk/artikel/jagerpilot-om-juletraes-flyvning-med-500-kmt-nogle-piloter-har-det-svaerere-end-andre",
+          "title": "Atomkraft-rapport udskældt af Ingeniørens læsere: Nu svarer forfatteren igen",
+          "url": "https://ing.dk/artikel/atomkraft-rapport-udskaeldt-af-ingenioerens-laesere-nu-svarer-forfatteren-igen",
+          "published": "Mon, 14 Dec 2026 14:18:29 +0100",
+          "description": "Ingeniørens læsere har revset et finsk konsulenthus, som spår store besparelser ved atomkraft i Danmark."
+        }
+      ],
+      "summary": "Atomkraft-rapport udskældt af Ingeniørens læsere: Nu svarer forfatteren igen",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Ni børn har fået kræft efter genterapi: »Rammer hele behandlingsfeltet hårdt«",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Ni børn har fået kræft efter genterapi: »Rammer hele behandlingsfeltet hårdt«",
+          "url": "https://ing.dk/artikel/ni-boern-har-faaet-kraeft-efter-genterapi-rammer-hele-behandlingsfeltet-haardt",
+          "published": "Mon, 14 Dec 2026 14:00:00 +0100",
+          "description": "En ’teoretisk risiko’ for tumorer ved genterapi mod muskelsvind er desværre blevet virkelighed for en række børn. Dansk genforsker understreger dog vigtigheden af behandlingen."
+        }
+      ],
+      "summary": "Ni børn har fået kræft efter genterapi: »Rammer hele behandlingsfeltet hårdt«",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Jagerpiloter flyver som et juletræ med 500 km/t: Nogle har det sværere end andre",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Jagerpiloter flyver som et juletræ med 500 km/t: Nogle har det sværere end andre",
+          "url": "https://ing.dk/artikel/jagerpiloter-flyver-som-et-juletrae-med-500-kmt-nogle-har-det-svaerere-end-andre",
           "published": "Mon, 14 Dec 2026 12:55:00 +0100",
           "description": "Det er tredje gang, at Forsvaret flyver i juletræsformation henover himlen. Jagerpilot KIN fortæller, at enkelte af de 14 fly har en sværere opgave end andre."
         }
       ],
-      "summary": "Jagerpilot om juletræs-flyvning med 500 km/t.: Nogle piloter har det sværere end andre",
+      "summary": "Jagerpiloter flyver som et juletræ med 500 km/t: Nogle har det sværere end andre",
       "summary_type": "headline_digest"
     },
     {
@@ -2447,6 +2507,13 @@
           "title": "Nye tal afslører: Datacentre vokser i køen til elnettet",
           "url": "https://ing.dk/artikel/nye-tal-afsloerer-datacentre-vokser-i-koeen-til-elnettet",
           "published": "Mon, 14 Dec 2026 12:15:00 +0100",
+          "description": "Håbefulde datacenter-ejere satser på, at nye modeller for tilslutning kan gøre ventetiden kortere. Selvom datacentre har fået dystre fremtidsperspektiver, så ruller ansøgningerne nemlig stadig ind hos Energinet."
+        },
+        {
+          "name": "Version2",
+          "title": "Nye tal afslører: Datacentre vokser i køen til elnettet",
+          "url": "https://www.version2.dk/artikel/nye-tal-afsloerer-datacentre-vokser-i-koeen-til-elnettet",
+          "published": "Mon, 14 Dec 2026 14:00:00 +0100",
           "description": "Håbefulde datacenter-ejere satser på, at nye modeller for tilslutning kan gøre ventetiden kortere. Selvom datacentre har fået dystre fremtidsperspektiver, så ruller ansøgningerne nemlig stadig ind hos Energinet."
         }
       ],
@@ -3227,51 +3294,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Jagerpilot med 20 års erfaring: Iran kan have snydt USA til at skyde på sig selv",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Jagerpilot med 20 års erfaring: Iran kan have snydt USA til at skyde på sig selv",
-          "url": "https://ing.dk/artikel/jagerpilot-med-20-aars-erfaring-iran-kan-have-snydt-usa-til-skyde-paa-sig-selv",
-          "published": "Tue, 08 Dec 2026 10:58:45 +0100",
-          "description": "USA har skudt et af sine egne F-16-fly ned ud for Iran. Erfaren jagerpilot kalder hændelsen for »noget lort«, men forestiller sig samtidig et scenarie, som gør det svært at pege fingre."
-        }
-      ],
-      "summary": "Jagerpilot med 20 års erfaring: Iran kan have snydt USA til at skyde på sig selv",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Se knivskarpe billeder fra NASA's nye rumteleskop: Tag et kig på Mælkevejens kerne",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Se knivskarpe billeder fra NASA's nye rumteleskop: Tag et kig på Mælkevejens kerne",
-          "url": "https://ing.dk/artikel/se-knivskarpe-billeder-fra-nasas-nye-rumteleskop-tag-et-kig-paa-maelkevejens-kerne",
-          "published": "Tue, 08 Dec 2026 10:49:02 +0100",
-          "description": "NASA's nye Nancy Grace Roman-rumteleskop har taget sine første imponerende billeder i en hidtil uset opløsning."
-        }
-      ],
-      "summary": "Se knivskarpe billeder fra NASA's nye rumteleskop: Tag et kig på Mælkevejens kerne",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "»Vi har ikke brug for umodne CO2-støvsugere - vi har brug for det, som virker«",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "»Vi har ikke brug for umodne CO2-støvsugere - vi har brug for det, som virker«",
-          "url": "https://ing.dk/artikel/vi-har-ikke-brug-umodne-co2-stoevsugere-vi-har-brug-det-som-virker",
-          "published": "Tue, 08 Dec 2026 10:01:06 +0100",
-          "description": "Vi når ikke klimamålene uden teknologi. Men det skal være teknologi, der er nået længere end kravlestadiet."
-        }
-      ],
-      "summary": "»Vi har ikke brug for umodne CO2-støvsugere - vi har brug for det, som virker«",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Blogindlæg: Mikrofilms genkomst",
       "sources": [
         {
@@ -3766,21 +3788,6 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Teknologi",
-      "title": "AI ryger på skoleskemaet: »Lærerne ved lige så lidt som eleverne«",
-      "sources": [
-        {
-          "name": "Version2",
-          "title": "AI ryger på skoleskemaet: »Lærerne ved lige så lidt som eleverne«",
-          "url": "https://www.version2.dk/artikel/ai-ryger-paa-skoleskemaet-laererne-ved-lige-saa-lidt-som-eleverne",
-          "published": "Sat, 28 Nov 2026 05:00:00 +0100",
-          "description": "Der skal efteruddannelse til lærerne med i posen, hvis missionen skal lykkes, mener fagfolk."
-        }
-      ],
-      "summary": "AI ryger på skoleskemaet: »Lærerne ved lige så lidt som eleverne«",
-      "summary_type": "headline_digest"
-    },
-    {
       "section": "Videnskab",
       "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
       "sources": [
@@ -3931,5 +3938,14 @@
       "summary_type": "headline_digest"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Nordsjællands Politi (Ritzau)",
+      "error": "No module named 'bs4'"
+    },
+    {
+      "source": "Nordsjællands Politi (døgnrapport)",
+      "error": "No module named 'bs4'"
+    }
+  ]
 }
