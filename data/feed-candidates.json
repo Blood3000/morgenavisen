@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Positive News",
+    "url": "https://www.positive.news/feed/"
+  },
+  {
+    "name": "Verdens Bedste Nyheder",
+    "url": "https://verdensbedstenyheder.dk/feed/"
+  },
+  {
+    "name": "Positive Hacker News",
+    "url": "https://garritfra.github.io/positive_hackernews/feed.xml"
+  },
+  {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/rss/all.xml"
+  },
+  {
+    "name": "Phys.org",
+    "url": "https://phys.org/rss-feed/"
+  },
+  {
+    "name": "Nature",
+    "url": "https://www.nature.com/nature.rss"
+  },
+  {
+    "name": "Ars Technica",
+    "url": "http://feeds.arstechnica.com/arstechnica/index"
+  },
+  {
+    "name": "Guardian Space",
+    "url": "https://www.theguardian.com/science/space/rss"
+  },
+  {
+    "name": "Springwise",
+    "url": "https://www.springwise.com/feed"
+  },
+  {
+    "name": "Ingeniøren",
+    "url": "https://ing.dk/rss/nyheder"
+  },
+  {
+    "name": "Version2",
+    "url": "https://www.version2.dk/rss"
+  }
+]
