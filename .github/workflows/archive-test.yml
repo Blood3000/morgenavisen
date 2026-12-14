@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'scripts/archive.py'
+      - 'scripts/edition.py'
       - 'scripts/test_archive.py'
       - '.github/workflows/archive-test.yml'
   workflow_dispatch:
@@ -17,3 +18,5 @@ jobs:
       - run: |
           python scripts/archive.py --archive /tmp/archive-test.json
           python scripts/archive.py --archive /tmp/archive-test.json
+
+      - run: python scripts/edition.py
