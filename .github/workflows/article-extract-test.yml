@@ -34,7 +34,16 @@ jobs:
           assert len(sample)==30
           with ThreadPoolExecutor(max_workers=4) as pool:
               results=list(pool.map(extract,sample))
+          import hashlib
           for r in results:
+              body=r.get('text','')
+              if body:
+                  r['body_sha256']=hashlib.sha256(body.encode()).hexdigest()
+                  r['paragraph_count']=len(body.split('\n\n'))
+                  import re
+                  words=lambda s:set(re.findall(r'[^\W_]+',s.casefold()))
+                  title_words=words(r['title'])
+                  r['title_overlap']=round(len(title_words & words(body))/max(1,len(title_words)),2)
               r.pop('text',None)
               print(json.dumps(r,ensure_ascii=False))
           print('TOTAL',dict(Counter(r['status'] for r in results)))
