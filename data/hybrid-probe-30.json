@@ -307,7 +307,26 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-12",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Interviewet skelner mellem politiske ønsker og en vedtaget ændring.",
+      "text_length": 6117,
+      "reported_words": 1055,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Interviewet skelner mellem politiske ønsker og en vedtaget ændring.",
+      "sources": [
+        {
+          "publisher": "DR",
+          "date": "2026-12-12",
+          "title": "Gratis offentlig transport for børn og unge kan være fortid efter næste valg",
+          "url": "https://www.dr.dk/nyheder/politik/gratis-offentlig-transport-boern-og-unge-kan-vaere-fortid-efter-naeste-valg"
+        }
+      ],
+      "summary_da": "Flere blå partier vil afskaffe gratis bus- og togrejser for børn og unge, hvis de vinder næste valg. Venstres Stephanie Lose vil hellere bruge pengene på at forbedre den kollektive trafik.",
+      "errors": []
     },
     {
       "index": 101,
@@ -317,7 +336,26 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Måling og politisk analyse kan adskilles i teksten.",
+      "text_length": 4641,
+      "reported_words": 769,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Måling og politisk analyse kan adskilles i teksten.",
+      "sources": [
+        {
+          "publisher": "DR",
+          "date": "2026-12-11",
+          "title": "ANALYSE: Mens Messerschmidts målinger skyder i vejret, åbner DF'erne døren på klem til en (u)mulig alliance",
+          "url": "https://www.dr.dk/nyheder/politik/analyse-mens-messerschmidts-maalinger-skyder-i-vejret-aabner-df-erne-doeren-paa-klem-til-en-u-mulig"
+        }
+      ],
+      "summary_da": "DF står til 15,1 procent i en Epinion-måling. DR vurderer, at fremgangen kan blive svær at omsætte til regeringsmagt, fordi blå blok fortsat kan få brug for Lars Løkke Rasmussens mandater.",
+      "errors": []
     },
     {
       "index": 140,
@@ -327,7 +365,27 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "reported_words": null,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Den aktuelle advarsel kunne ikke bekræftes i læsbar kildetekst. Søgningen gav især uddrag og utilgængelige links.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "dr_live_feed_unverified",
+        "Den aktuelle advarsel kunne ikke bekræftes i læsbar kildetekst. Søgningen gav især uddrag og utilgængelige links."
+      ],
+      "checked_urls": [
+        "https://via.ritzau.dk/pressemeddelelse/15348955/undga-at-tage-en-pirattaxa-hjem-fra-byen?publisherId=90720",
+        "https://112meldinger.dk/alarm/pu_4691/politi-update-sydoestjyllands-politi-en-pirattaxa-kan-virke-som-en-hurtig-og",
+        "https://sydavisen.dk/48-aarig-mistede-sin-telefon-efter-tur-i-pirattaxa-fra-vejle"
+      ]
     },
     {
       "index": 141,
@@ -337,7 +395,27 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "reported_words": null,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Artikler om evakueringen og branden kunne ikke åbnes. Overskrifter alene er utilstrækkelige.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "dr_live_feed_unverified",
+        "Artikler om evakueringen og branden kunne ikke åbnes. Overskrifter alene er utilstrækkelige."
+      ],
+      "checked_urls": [
+        "https://opdateret.dk/krimi/brand-i-biograf-pa-filmskolen-elektronik-i-flammer/",
+        "https://v5.dk/film/2026/evakuering-paa-den-danske-filmskole-efter-brand-nyheder-dr",
+        "https://xn--hndelser-j0a.dk/haendelse/bygningsbrand-koebenhavn-2026-12-14-277eb6b7"
+      ]
     },
     {
       "index": 142,
@@ -347,7 +425,32 @@
       "baseline_status": "success",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "reported_words": null,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Politiets oprindelige melding under sidens automatiske tekst bekræfter dato, antal og udfald.",
+      "sources": [
+        {
+          "publisher": "Københavns Politi via Hændelser.dk",
+          "date": "2026-12-14",
+          "title": "Seks anholdt ved weekendens julemarkeder i København | Hændelser.dk",
+          "url": "https://xn--hndelser-j0a.dk/haendelse/politiindsats-koebenhavn-2026-12-14-5e4fbb64"
+        }
+      ],
+      "summary_da": "Politiet anholdt i weekenden seks personer ved Nyhavn under en indsats mod lommetyveri. De tre, som blev anholdt søndag, fik mandag hver 30 dages fængsel og seks års indrejseforbud, oplyser Københavns Politi.",
+      "errors": [
+        "dr_live_feed_unverified"
+      ],
+      "checked_urls": [
+        "https://112meldinger.dk/alarm/pu_4690/politi-update-koebenhavns-politi-vores-maalrettede-indsats-mod-lomme-og-t",
+        "https://xn--hndelser-j0a.dk/haendelse/politiindsats-koebenhavn-2026-12-14-5e4fbb64"
+      ]
     },
     {
       "index": 160,
@@ -502,12 +605,12 @@
   ],
   "counts": {
     "baseline": 18,
-    "success": 10,
-    "python": 10,
-    "fallback": 0,
-    "fallback_success": 0,
-    "failed": 0,
-    "pending": 20,
+    "success": 13,
+    "python": 12,
+    "fallback": 3,
+    "fallback_success": 1,
+    "failed": 2,
+    "pending": 15,
     "publishers": {
       "BBC": {
         "baseline": 3,
@@ -529,12 +632,12 @@
       },
       "DR": {
         "baseline": 1,
-        "success": 0,
-        "python": 0,
-        "fallback": 0,
-        "fallback_success": 0,
-        "failed": 0,
-        "pending": 5
+        "success": 3,
+        "python": 2,
+        "fallback": 3,
+        "fallback_success": 1,
+        "failed": 2,
+        "pending": 0
       },
       "Ingeniøren": {
         "baseline": 2,
@@ -566,7 +669,9 @@
     },
     "gained": [
       1,
-      22
+      22,
+      100,
+      101
     ],
     "lost": []
   },
