@@ -641,6 +641,326 @@
       "summary": "Miljømyndigheden oplyser, at der for nylig er udført reparationsarbejde ved vandløbet. Årsagen er ikke fastslået i RSS-beskrivelsen.",
       "summary_type": "ai_rss_description_digest",
       "input_index": 34
+    },
+    {
+      "section": "Danmark",
+      "title": "Belgiens regering går af",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Belgiens premierminister og regering går af",
+          "url": "https://www.dr.dk/nyheder/seneste/belgiens-premierminister-og-regering-gaar-af",
+          "published": "Sat, 12 Dec 2026 14:53:47 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Både premierministeren og regeringen træder tilbage.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 152
+    },
+    {
+      "section": "Verden",
+      "title": "Angreb rettet mod muslimsk miljø i Milwaukee",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 14:21:38 GMT",
+          "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+        }
+      ],
+      "summary": "Et angreb ved en moské beskrives som målrettet det muslimske miljø.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 131
+    },
+    {
+      "section": "Danmark",
+      "title": "Oliespærrer udlagt efter dieseludslip",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "16 oliespærrer lagt ud efter dieseludslip i å",
+          "url": "https://www.dr.dk/nyheder/seneste/16-oliespaerrer-lagt-ud-efter-dieseludslip-i-aa",
+          "published": "Sat, 12 Dec 2026 14:04:49 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Der er lagt 16 oliespærrer ud efter et dieseludslip i en å.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 153
+    },
+    {
+      "section": "Verden",
+      "title": "Puigdemont gentager krav om catalansk uafhængighed",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 13:56:31 GMT",
+          "description": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017."
+        }
+      ],
+      "summary": "Den tidligere catalanske præsident er vendt tilbage til Spanien efter eksil i Belgien, hvortil han flygtede efter folkeafstemningen i 2017.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 129
+    },
+    {
+      "section": "Verden",
+      "title": "Læger redder spædbarn efter luftangreb i Gaza",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 12:44:39 GMT",
+          "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
+        }
+      ],
+      "summary": "Barnets mor blev dræbt i et israelsk luftangreb. De seneste angreb har dæmpet optimismen omkring Israels nye premierminister.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 130
+    },
+    {
+      "section": "Verden",
+      "title": "Israelske angreb i Gaza under ny premierminister",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+          "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+          "published": "Sat, 12 Dec 2026 11:50:21 GMT",
+          "description": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approve a new government led by Israel’s former military chief, who has pledged to implement Donald Trump’s plan for Gaza . Continue reading..."
+        }
+      ],
+      "summary": "Angrebene fandt sted på Gadi Eisenkots første hele dag som premierminister. Han har lovet at gennemføre Trumps plan for Gaza.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 83
+    },
+    {
+      "section": "Verden",
+      "title": "Eksplosion rammer serbisk fabrik",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 11:33:13 GMT",
+          "description": "A number of people are dead and hundreds injured, local officials say."
+        }
+      ],
+      "summary": "Lokale myndigheder melder om omkomne og tilskadekomne efter eksplosionen.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 136
+    },
+    {
+      "section": "Teknologi",
+      "title": "Databrud rammer Ryanair og Jet2",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 11:14:55 GMT",
+          "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+        }
+      ],
+      "summary": "Ryanair oplyser, at omkring 500.000 passagerer er berørt, mens Jet2 melder om 75.000 kunder med berørte personoplysninger.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 0
+    },
+    {
+      "section": "Danmark",
+      "title": "Sne flere steder i Danmark",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Sne er faldet flere steder i Danmark",
+          "url": "https://www.dr.dk/nyheder/seneste/sne-er-faldet-flere-steder-i-danmark",
+          "published": "Sat, 12 Dec 2026 11:11:34 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Der er faldet sne flere steder i landet.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 154
+    },
+    {
+      "section": "Danmark",
+      "title": "Norsk stregspiller rejser hjem",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Norsk stregspiller rejser hjem før møde med Danmark",
+          "url": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
+          "published": "Sat, 12 Dec 2026 10:26:26 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Spilleren rejser hjem inden mødet med Danmark.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 155
+    },
+    {
+      "section": "Danmark",
+      "title": "Gratis transport for unge kan blive afskaffet",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Gratis offentlig transport for børn og unge kan være fortid efter næste valg",
+          "url": "https://www.dr.dk/nyheder/politik/gratis-offentlig-transport-boern-og-unge-kan-vaere-fortid-efter-naeste-valg",
+          "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+          "description": "Det er bedre at bruge pengene på at gøre den offentlige transport bedre, mener flere blå partier, der vil rulle den gratis transport for børn og unge tilbage."
+        }
+      ],
+      "summary": "Flere blå partier ønsker at bruge pengene på at forbedre den offentlige transport frem for gratis rejser til børn og unge.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 102
+    },
+    {
+      "section": "Verden",
+      "title": "Gotye sagsøger Doechii",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 07:42:08 GMT",
+          "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
+        }
+      ],
+      "summary": "Sangeren hævder, at brugen af hans sang i rapperens hit Anxiety ikke var korrekt licenseret.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 132
+    },
+    {
+      "section": "Videnskab",
+      "title": "Sjældne flagermus får forbedrede levesteder",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Rare bats get £260,000 home renovation to protect species",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 07:12:44 GMT",
+          "description": "A stone building and an old cottage are being renovated to make them better homes for rare bats."
+        }
+      ],
+      "summary": "En stenbygning og et gammelt hus renoveres for 260.000 pund for at skabe bedre forhold for sjældne flagermus.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 22
+    },
+    {
+      "section": "Verden",
+      "title": "Ukraine og Rusland signalerer støtte til våbenhvile",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 06:02:14 GMT",
+          "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+        }
+      ],
+      "summary": "Putin og Zelenskyj har hver især talt med Trump om en planlagt fangeudveksling og forslag til våbenhviler ved jul og nytår.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 133
+    },
+    {
+      "section": "Verden",
+      "title": "Analyse: Israelsk regeringsskifte giver begrænset håb",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+          "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+          "published": "Sat, 12 Dec 2026 06:00:30 GMT",
+          "description": "Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whether from militias in the occupied West Bank or through the siege and military strikes in Gaza. The change of government offers little hope for political progress on ending Israel’s illegal occupation of Palestine, however, or even for a significant reversal of the ethnic cleansing and land theft of the past three years. Continue reading..."
+        }
+      ],
+      "summary": "Analysen vurderer, at regeringsskiftet kan give kortvarig lettelse for palæstinenserne, men næppe afslutte besættelsen.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 84
+    },
+    {
+      "section": "Danmark",
+      "title": "USA godkender vægttabspille fra Novo-konkurrent",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "USA godkender Novo-rivals vægttabspille",
+          "url": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
+          "published": "Sat, 12 Dec 2026 05:35:26 GMT",
+          "description": null
+        }
+      ],
+      "summary": "En konkurrent til Novo har fået en vægttabspille godkendt i USA.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 156
+    },
+    {
+      "section": "Videnskab",
+      "title": "Dagens astronomibillede: Phaethons afkom",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+          "published": "Sat, 12 Dec 2026 05:05:00 +0000",
+          "description": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]"
+        }
+      ],
+      "summary": "RSS-opslaget præsenterer dagens astronomibillede, men indeholder ikke selve den astronomiske forklaring.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 169
+    },
+    {
+      "section": "Teknologi",
+      "title": "Teknologi hjælper rensdyrhyrder i Finland",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Tech Now",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 01:00:00 GMT",
+          "description": "Adrienne Murray is in Finland to see how tech is helping reindeer herders."
+        }
+      ],
+      "summary": "Adrienne Murray besøger Finland for at undersøge, hvordan teknologi hjælper rensdyrhyrder.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 17
+    },
+    {
+      "section": "Verden",
+      "title": "Kvinde på flugt efter fængselsflugt",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 00:32:35 GMT",
+          "description": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday."
+        }
+      ],
+      "summary": "Jessica Lancini, der afsonede 30 år for drabet på sin mand, er ifølge kilden på flugt efter at have udgivet sig for sin datter.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 146
+    },
+    {
+      "section": "Verden",
+      "title": "Canada og Indien forsøger at forbedre forholdet",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 23:37:14 GMT",
+          "description": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade."
+        }
+      ],
+      "summary": "Landene prioriterer handelsforbindelser under Modis første officielle besøg i Canada i mere end ti år.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 147
     }
   ],
   "frasorteringsforslag": []
