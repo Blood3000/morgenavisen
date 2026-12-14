@@ -41,6 +41,10 @@ def tokens(title):
     return set(re.findall(r"[^\W_]+", title.casefold())) - set("the a an of in on to for and is as at by from with det en et og i på af til med er for".split())
 
 def related(a, b):
+    # Daily reports are separate publications, not duplicate headlines.
+    if any(s.get('name') == 'Nordsjællands Politi (døgnrapport)'
+           for record in (a, b) for s in record['sources']):
+        return False
     x, y = tokens(a['title']), tokens(b['title'])
     if len(x & y) < 4 or len(x & y) / max(1, len(x | y)) < .65:
         return False
