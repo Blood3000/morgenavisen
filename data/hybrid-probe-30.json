@@ -17,7 +17,26 @@
       "baseline_status": "success",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Sammenhængende tidslinje og tal. Relaterede links til sidst frasorteret.",
+      "text_length": 4465,
+      "reported_words": 717,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Sammenhængende tidslinje og tal. Relaterede links til sidst frasorteret.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Meta fik mandag morgen sine tre tjenester Instagram, Facebook og WhatsApp i drift igen. Kort efter kl. 05 GMT modtog Downdetector over 30.000 fejlmeldinger, blandt andet fra USA og Indien.",
+      "errors": []
     },
     {
       "index": 1,
@@ -27,7 +46,26 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Direkte interviewcitater efter en videofejl. Linkliste udeladt.",
+      "text_length": 3264,
+      "reported_words": 547,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Direkte interviewcitater efter en videofejl. Linkliste udeladt.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Anthropics direktør Dario Amodei siger, at selv udviklerne kun delvis forstår, hvordan AI-modeller træffer beslutninger. Han peger på, at modellerne selv finder mønstre i store datamængder.",
+      "errors": []
     },
     {
       "index": 21,
@@ -37,7 +75,26 @@
       "baseline_status": "success",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Dato, kilde og britiske observationstider fremgår af teksten.",
+      "text_length": 2763,
+      "reported_words": 471,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Dato, kilde og britiske observationstider fremgår af teksten.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+          "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Geminiderne når ifølge Royal Museums Greenwich deres maksimum 14. december. I Storbritannien går månen ned omkring kl. 21.20, så himlen er mørk efter midnat, når flest meteorer ventes.",
+      "errors": []
     },
     {
       "index": 22,
@@ -47,7 +104,26 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Modulet og årsagen til stilstanden beskrives udførligt før nyhedsbrevsteksten.",
+      "text_length": 11274,
+      "reported_words": 1904,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Modulet og årsagen til stilstanden beskrives udførligt før nyhedsbrevsteksten.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+          "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "I Stevenage står et modul, der skulle hjælpe et europæisk rumfartøj i kredsløb om Mars. Da den amerikanske kongres skrottede planen om at hente prøver hjem, mistede modulet sin oprindelige opgave.",
+      "errors": []
     },
     {
       "index": 120,
@@ -57,7 +133,26 @@
       "baseline_status": "success",
       "baseline_method": "fallback",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "De første tal er tidsbundne og tilskrevet statsmedier. Videotekst sorteret fra.",
+      "text_length": 2703,
+      "reported_words": 429,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "De første tal er tidsbundne og tilskrevet statsmedier. Videotekst sorteret fra.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Kinesiske statsmedier meldte om mindst 61 døde og over 100 sårede efter et jordskælv med styrke 5,8 i Gansu. Sne vanskeliggjorde redningsarbejdet i bjergområdet.",
+      "errors": []
     },
     {
       "index": 60,
@@ -309,5 +404,77 @@
       "date": "2026-12-12",
       "status": "pending"
     }
-  ]
+  ],
+  "counts": {
+    "baseline": 18,
+    "success": 5,
+    "python": 5,
+    "fallback": 0,
+    "fallback_success": 0,
+    "failed": 0,
+    "pending": 25,
+    "publishers": {
+      "BBC": {
+        "baseline": 3,
+        "success": 5,
+        "python": 5,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0,
+        "pending": 0
+      },
+      "The Guardian": {
+        "baseline": 5,
+        "success": 0,
+        "python": 0,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0,
+        "pending": 5
+      },
+      "DR": {
+        "baseline": 1,
+        "success": 0,
+        "python": 0,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0,
+        "pending": 5
+      },
+      "Ingeniøren": {
+        "baseline": 2,
+        "success": 0,
+        "python": 0,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0,
+        "pending": 5
+      },
+      "Version2": {
+        "baseline": 2,
+        "success": 0,
+        "python": 0,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0,
+        "pending": 5
+      },
+      "NASA": {
+        "baseline": 5,
+        "success": 0,
+        "python": 0,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0,
+        "pending": 5
+      }
+    },
+    "gained": [
+      1,
+      22
+    ],
+    "lost": []
+  },
+  "parser_job_seconds": 4.9,
+  "extraction_step_seconds_approx": 2.47
 }
