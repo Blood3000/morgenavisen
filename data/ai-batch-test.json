@@ -321,6 +321,326 @@
       "summary": "Republikanerne har sikret sig de sidste to mandater i Repræsentanternes Hus.",
       "summary_type": "ai_rss_headline_digest",
       "input_index": 150
+    },
+    {
+      "section": "Videnskab",
+      "title": "Undsluppet tiger indfanget i Indien",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Escaped tiger recaptured alive in India after a week on loose",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 02:25:54 GMT",
+          "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats."
+        }
+      ],
+      "summary": "Tigeren blev indfanget levende efter en uge på fri fod og en omfattende eftersøgning.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 21
+    },
+    {
+      "section": "Verden",
+      "title": "Eksplosion på serbisk fabrik",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "published": "Sun, 13 Dec 2026 01:18:17 GMT",
+          "description": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions. Continue reading..."
+        }
+      ],
+      "summary": "Eksplosionen ramte også boliger i et industriområde nær Beograd.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 80
+    },
+    {
+      "section": "Verden",
+      "title": "Vance advarer mod voksende økonomisk ulighed",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+          "published": "Sun, 13 Dec 2026 01:07:39 GMT",
+          "description": "US vice-president makes speech to executives from IBM, Anthropic and JPMorgan Chase before G20 summit in Florida JD Vance called on corporate executives Saturday to “share in the prosperity” by offering workers “good wages, good paychecks and an opportunity to advance”, warning that widening economic inequality would create socialism in the US, as part of his latest swerve towards populist messaging. “Either industry leaders, like all of you, will allow your countrymen to share in the prosperity they helped you create, or we’re going to get socialism,” Vance urged a group of Fortune 100 leaders gathered for the Business Roundtable (BRT) in Doral, Florida, before the G20 summit . “I think that is really the path before us.” Continue reading..."
+        }
+      ],
+      "summary": "USA's vicepræsident opfordrede erhvervsledere til at tilbyde bedre løn og udviklingsmuligheder for ansatte.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 98
+    },
+    {
+      "section": "Verden",
+      "title": "Bollywood-familiedrama fylder 25 år",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+          "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 00:33:20 GMT",
+          "description": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary."
+        }
+      ],
+      "summary": "BBC interviewer instruktøren Karan Johar i anledning af jubilæet for Kabhi Khushi Kabhie Gham.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 145
+    },
+    {
+      "section": "Verden",
+      "title": "Eftersøgningen af MH370 genoptages",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+          "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 00:27:57 GMT",
+          "description": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?"
+        }
+      ],
+      "summary": "Malaysia Airlines-flyet forsvandt i 2014. Det er usikkert, om et fund af vraget kan forklare forsvindingen.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 143
+    },
+    {
+      "section": "Verden",
+      "title": "Bror mindes dræbt moskévagt i Milwaukee",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Brother of security guard killed at Milwaukee mosque: ‘That was my baby’",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
+          "published": "Sun, 13 Dec 2026 00:16:43 GMT",
+          "description": "Ismael, whose last name was not given, says volunteer David Alston ‘was the best version of me’ On Friday morning, hours before a 19-year-old garbed in Nazi regalia sprayed gunfire outside a Milwaukee mosque, the volunteer security guard who was fatally shot had been with his older brother. David Alston – who was also referred to as Dawud, the Arabic version of his name – was a loving person, according to his brother, Ismael. Milwaukee police have praised him for thwarting the shooter from breaching the mosque. Continue reading..."
+        }
+      ],
+      "summary": "David Alstons bror beskriver ham som et kærligt menneske. Politiet har rost hans indsats for at beskytte moskéen.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 99
+    },
+    {
+      "section": "Verden",
+      "title": "Demonstrationer til minde om dræbt kok i USA",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 00:13:23 GMT",
+          "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+        }
+      ],
+      "summary": "Over 100 demonstrationer i mindst 84 byer krævede ansvarlighed og bedre offentlig sikkerhed efter drabet på Liang Jie Cai.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 124
+    },
+    {
+      "section": "Verden",
+      "title": "Frivillige hjælper evakuerede efter serbisk eksplosion",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+          "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 00:02:27 GMT",
+          "description": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
+        }
+      ],
+      "summary": "Evakuerede får mad og madrasser. Tusinder er blevet bedt om at holde sig væk fra deres hjem på grund af risikoen for yderligere eksplosioner.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 135
+    },
+    {
+      "section": "Verden",
+      "title": "Kinesisk topstuderende kæmper for at finde arbejde",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "500 applications and no luck: A top student's battle to find a job in China",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 22:59:55 GMT",
+          "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
+        }
+      ],
+      "summary": "Efter 500 ansøgninger er jobbet stadig udeblevet. En svagere økonomi udfordrer kinesiske dimittenders forventninger.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 126
+    },
+    {
+      "section": "Verden",
+      "title": "Burnham lover biblioteker og grønne områder",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Burnham pledges youth clubs, libraries and green spaces for deprived English towns",
+          "url": "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns",
+          "published": "Sat, 12 Dec 2026 22:30:46 GMT",
+          "description": "Areas most in need will have access by 2030 under 10-year plan set to be unveiled next week Deprived towns will get dedicated funding for a youth club, a library and green space under Andy Burnham’s 10-year plan to revitalise Britain. The most deprived areas of England have the least access to green space . In the 200 most disadvantaged local areas in urban settings, 97% have no access to green space within a 15-minute walk from home. A fifth of people countrywide live more than a 15-minute walk from any park, forest or other green space. Continue reading..."
+        }
+      ],
+      "summary": "En tiårsplan skal give udsatte engelske byer finansiering til ungdomsklubber, biblioteker og grønne områder.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 95
+    },
+    {
+      "section": "Verden",
+      "title": "Verdensledere samles til G20 i Miami",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "published": "Sat, 12 Dec 2026 21:48:48 GMT",
+          "description": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress . Preparatory negotiations began on Friday for the end-of-year economic summit, and leaders or senior officials from about 35 countries will begin to arrive before a summit at Trump National Doral Miami resort on Monday followed by a dinner at his Mar-a-Lago club in Palm Beach. Continue reading..."
+        }
+      ],
+      "summary": "Repræsentanter fra omkring 35 lande skal drøfte blandt andet krigene i Iran og Ukraine, handel, AI-regulering og told.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 100
+    },
+    {
+      "section": "Verden",
+      "title": "Medie: Trump presser Zelenskyj i telefonsamtale",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+          "published": "Sat, 12 Dec 2026 20:15:54 GMT",
+          "description": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being waged by Russia in his country. In a tense 50-minute phone call, reported by the Financial Times, Trump pressed Zelenskyy to “go to Moscow” to strike a deal with Vladimir Putin, the Russian president who instigated the attempted, ongoing invasion of Ukraine in 2022. Continue reading..."
+        }
+      ],
+      "summary": "Financial Times rapporterer, at Trump opfordrede Zelenskyj til at rejse til Moskva for at indgå en aftale med Putin.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 81
+    },
+    {
+      "section": "Verden",
+      "title": "Overlevende fortæller om eksplosionen i Serbien",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 19:36:43 GMT",
+          "description": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade."
+        }
+      ],
+      "summary": "Der er erklæret tre dages landesorg efter eksplosionen i Barič nær Beograd.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 144
+    },
+    {
+      "section": "Verden",
+      "title": "Belgiens premierminister træder tilbage",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 19:03:04 GMT",
+          "description": "Bart De Wever quits after months of failed negotiations over the country's budget."
+        }
+      ],
+      "summary": "Bart De Wever går af efter måneders resultatløse budgetforhandlinger.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 128
+    },
+    {
+      "section": "Verden",
+      "title": "Senatet vedtager finansiering af USA's regering",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 18:35:31 GMT",
+          "description": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\"."
+        }
+      ],
+      "summary": "Trump bekræfter, at regeringen fortsat vil være finansieret, og at en nedlukning undgås.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 134
+    },
+    {
+      "section": "Danmark",
+      "title": "Mistænkelig genstand i Hundested var ufarlig",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Mistænkelig genstand i Hundested var en ufarlig kuffert",
+          "url": "https://www.dr.dk/nyheder/seneste/rykket-ud-til-mistaenkelig-genstand-i-hundested",
+          "published": "Sat, 12 Dec 2026 18:31:13 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Genstanden viste sig at være en ufarlig kuffert.",
+      "summary_type": "ai_rss_headline_digest",
+      "input_index": 151
+    },
+    {
+      "section": "Verden",
+      "title": "Domstol afviser anmodning i Boston Marathon-sagen",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
+          "published": "Sat, 12 Dec 2026 17:09:59 GMT",
+          "description": "Defense claimed potential bias of jurors, which could have led to death sentence being overturned A federal court has denied a request by the Boston Marathon bombing ’s surviving perpetrator, Dzhokhar Tsarnaev , to retroactively remove two jurors from his case, accusing them of bias – a move that would have led to his death sentence being overturned. An appeals court sent the case back in 2024 to the US district judge George O’Toole Jr to investigate potential bias of two of the jurors, identified as Juror 138 and Juror 286, over discrepancies between their answers during jury selection and their social media posts. Continue reading..."
+        }
+      ],
+      "summary": "En føderal domstol afviste at fjerne to nævninge fra sagen med tilbagevirkende kraft efter påstande om partiskhed.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 101
+    },
+    {
+      "section": "Verden",
+      "title": "Burnham rejser til G20 i Miami",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+          "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+          "published": "Sat, 12 Dec 2026 17:00:40 GMT",
+          "description": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be anything but relaxing. Andy Burnham joked this week he was practising his golf swing in preparation for the G20 summit, which begins next week. For that – and for much during the trip – he can take tips from the national security adviser, Jonathan Powell, who is a keen golfer. Continue reading..."
+        }
+      ],
+      "summary": "Den britiske premierminister rejser til topmødet på Trumps golfresort.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 96
+    },
+    {
+      "section": "Verden",
+      "title": "Spædbarn reddet ved kejsersnit i Gaza",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+          "published": "Sat, 12 Dec 2026 16:35:24 GMT",
+          "description": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed an emergency surgery to save the baby, who has not yet been given a name, after 37-year-old Rawya Abu Musa succumbed to her injuries from the Israeli strike. Her husband, Tawfiq Abu Musa, was also killed in the attack. Continue reading..."
+        }
+      ],
+      "summary": "Læger foretog et akut kejsersnit efter et israelsk luftangreb, der kostede barnets forældre livet.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 82
+    },
+    {
+      "section": "Videnskab",
+      "title": "Hundredvis af døde fisk undersøges",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Investigation after hundreds of fish found dead",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 15:02:22 GMT",
+          "description": "The Environment Agency says there has been recent third party repair work to the watercourse."
+        }
+      ],
+      "summary": "Miljømyndigheden oplyser, at der for nylig er udført reparationsarbejde ved vandløbet. Årsagen er ikke fastslået i RSS-beskrivelsen.",
+      "summary_type": "ai_rss_description_digest",
+      "input_index": 34
     }
   ],
   "frasorteringsforslag": []
