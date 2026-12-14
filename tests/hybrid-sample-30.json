@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "name": "BBC",
+    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+    "baseline_status": "success",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 1,
+    "name": "BBC",
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 21,
+    "name": "BBC",
+    "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+    "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+    "baseline_status": "success",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 22,
+    "name": "BBC",
+    "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+    "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 120,
+    "name": "BBC",
+    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "baseline_status": "success",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 60,
+    "name": "The Guardian",
+    "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+    "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+    "baseline_status": "success",
+    "baseline_method": "direct"
+  },
+  {
+    "index": 61,
+    "name": "The Guardian",
+    "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+    "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+    "baseline_status": "success",
+    "baseline_method": "direct"
+  },
+  {
+    "index": 62,
+    "name": "The Guardian",
+    "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+    "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+    "baseline_status": "success",
+    "baseline_method": "direct"
+  },
+  {
+    "index": 63,
+    "name": "The Guardian",
+    "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+    "baseline_status": "success",
+    "baseline_method": "direct"
+  },
+  {
+    "index": 64,
+    "name": "The Guardian",
+    "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+    "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+    "baseline_status": "success",
+    "baseline_method": "direct"
+  },
+  {
+    "index": 100,
+    "name": "DR",
+    "title": "Gratis offentlig transport for børn og unge kan være fortid efter næste valg",
+    "url": "https://www.dr.dk/nyheder/politik/gratis-offentlig-transport-boern-og-unge-kan-vaere-fortid-efter-naeste-valg",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 101,
+    "name": "DR",
+    "title": "ANALYSE: Mens Messerschmidts målinger skyder i vejret, åbner DF'erne døren på klem til en (u)mulig alliance",
+    "url": "https://www.dr.dk/nyheder/politik/analyse-mens-messerschmidts-maalinger-skyder-i-vejret-aabner-df-erne-doeren-paa-klem-til-en-u-mulig",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 140,
+    "name": "DR",
+    "title": "Endnu en politikreds advarer mod pirattaxaer",
+    "url": "https://www.dr.dk/nyheder/seneste/endnu-en-politikreds-advarer-mod-pirattaxaer",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 141,
+    "name": "DR",
+    "title": "Evakuering på Den Danske Filmskole efter brand",
+    "url": "https://www.dr.dk/nyheder/seneste/evakuering-paa-den-danske-filmskole-efter-brand",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 142,
+    "name": "DR",
+    "title": "Seks anholdt ved julemarked i København",
+    "url": "https://www.dr.dk/nyheder/seneste/seks-anholdt-ved-julemarked-i-koebenhavn",
+    "baseline_status": "success",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 160,
+    "name": "Ingeniøren",
+    "title": "Synspunkt: Politikerne vil have mere ud af dansk produktion – men det koster at få forskning ud på fabriksgulvet",
+    "url": "https://ing.dk/holdning/politikerne-vil-have-mere-ud-af-dansk-produktion-men-det-koster-faa-forskning-ud-paa-fabriksgulvet",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 161,
+    "name": "Ingeniøren",
+    "title": "Atomkraft-rapport udskældt af Ingeniørens læsere: Nu svarer forfatteren igen",
+    "url": "https://ing.dk/artikel/atomkraft-rapport-udskaeldt-af-ingenioerens-laesere-nu-svarer-forfatteren-igen",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 162,
+    "name": "Ingeniøren",
+    "title": "Ni børn har fået kræft efter genterapi: »Rammer hele behandlingsfeltet hårdt«",
+    "url": "https://ing.dk/artikel/ni-boern-har-faaet-kraeft-efter-genterapi-rammer-hele-behandlingsfeltet-haardt",
+    "baseline_status": "success",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 163,
+    "name": "Ingeniøren",
+    "title": "Jagerpiloter flyver som et juletræ med 500 km/t: Nogle har det sværere end andre",
+    "url": "https://ing.dk/artikel/jagerpiloter-flyver-som-et-juletrae-med-500-kmt-nogle-har-det-svaerere-end-andre",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 164,
+    "name": "Ingeniøren",
+    "title": "Terma køber stor nordjysk satellitproducent",
+    "url": "https://ing.dk/artikel/terma-koeber-stor-nordjysk-satellitproducent",
+    "baseline_status": "success",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 210,
+    "name": "Version2",
+    "title": "Blogindlæg: Mikrofilms genkomst",
+    "url": "https://www.version2.dk/holdning/mikrofilms-genkomst",
+    "baseline_status": "success",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 211,
+    "name": "Version2",
+    "title": "Blogindlæg: Hørt Spaf!",
+    "url": "https://www.version2.dk/holdning/hoert-spaf",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 212,
+    "name": "Version2",
+    "title": "Blogindlæg: Kvinder vs.  Anonyme Røvhuller ?",
+    "url": "https://www.version2.dk/holdning/kvinder-vs-anonyme-roevhuller",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 213,
+    "name": "Version2",
+    "title": "Netcompany-rapport skabte debat om AI-besparelser i det offentlige: Nu advarer forsker mod en udbredt misforståelse",
+    "url": "https://www.version2.dk/artikel/netcompany-rapport-skabte-debat-om-ai-besparelser-i-det-offentlige-nu-advarer-forsker-mod-en-udbredt",
+    "baseline_status": "failed",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 214,
+    "name": "Version2",
+    "title": "Blogindlæg: Kommunernes AI-gevinster udebliver – mens andre kloger sig på de teoretiske potentialer",
+    "url": "https://www.version2.dk/holdning/kommunernes-ai-gevinster-udebliver-mens-andre-kloger-sig-paa-de-teoretiske-potentialer",
+    "baseline_status": "success",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 243,
+    "name": "NASA",
+    "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+    "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+    "baseline_status": "success",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 244,
+    "name": "NASA",
+    "title": "Record Heat in California’s Coastal Waters",
+    "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+    "baseline_status": "success",
+    "baseline_method": "fallback"
+  },
+  {
+    "index": 245,
+    "name": "NASA",
+    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+    "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+    "baseline_status": "success",
+    "baseline_method": "direct"
+  },
+  {
+    "index": 246,
+    "name": "NASA",
+    "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+    "baseline_status": "success",
+    "baseline_method": "direct"
+  },
+  {
+    "index": 247,
+    "name": "NASA",
+    "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+    "baseline_status": "success",
+    "baseline_method": "direct"
+  }
+]
