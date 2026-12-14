@@ -42,5 +42,21 @@
   {
     "name": "Version2",
     "url": "https://www.version2.dk/rss"
+  },
+  {
+    "name": "Version2 blogs",
+    "url": "https://www.version2.dk/blogs/rss"
+  },
+  {
+    "name": "Ingeniøren RSS",
+    "url": "https://ing.dk/rss"
+  },
+  {
+    "name": "Ingeniøren blogs",
+    "url": "https://ing.dk/blogs/rss"
+  },
+  {
+    "name": "Wallnot",
+    "url": "https://wallnot.dk/rss"
   }
 ]
