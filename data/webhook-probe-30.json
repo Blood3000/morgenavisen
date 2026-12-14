@@ -10,7 +10,27 @@
       "publisher": "BBC",
       "date": "2026-12-14",
       "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "status": "pending"
+      "status": "success",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Reuters bekræfter tjenesterne og genoprettelsen.",
+      "sources": [
+        {
+          "publisher": "Reuters via MarketScreener",
+          "date": "2026-12-14",
+          "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users | MarketScreener",
+          "url": "https://www.marketscreener.com/news/meta-s-instagram-facebook-whatsapp-recover-after-outage-hits-thousands-of-users-ce7850d9df8af026"
+        }
+      ],
+      "summary_da": "Instagram, Facebook og WhatsApp virkede igen mandag efter et nedbrud, som ramte tusindvis af brugere. Også Metas AI-tjeneste Muse var berørt.",
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag."
+      ],
+      "alternatives_checked": [
+        "https://tech.yahoo.com/social-media/articles/meta-resolves-outage-instagram-facebook-095554883.html",
+        "https://www.marketscreener.com/news/meta-s-instagram-facebook-whatsapp-recover-after-outage-hits-thousands-of-users-ce7850d9df8af026"
+      ]
     },
     {
       "index": 1,
@@ -18,7 +38,23 @@
       "publisher": "BBC",
       "date": "2026-12-14",
       "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Interviewet med Amodei kunne ikke åbnes hos alternative udgivere.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "Interviewet med Amodei kunne ikke åbnes hos alternative udgivere."
+      ],
+      "alternatives_checked": [
+        "https://tech.yahoo.com/ai/claude/articles/anthropic-boss-says-dont-know-044703497.html",
+        "https://egazette.ai/article/anthropic-chief-says-the-inner-workings-of-ai-models-are-not-fully-understood-2c2aea?lang=en",
+        "https://www.sme-insights.co.uk/anthropic-boss-says-we-dont-know-how-ai-models-work/",
+        "https://www.youtube.com/watch?v=LOCOTj6S21Y"
+      ]
     },
     {
       "index": 21,
@@ -26,7 +62,26 @@
       "publisher": "BBC",
       "date": "2026-12-14",
       "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "status": "pending"
+      "status": "success",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Britisk astronomiforening angiver tidsrum og observationsforhold.",
+      "sources": [
+        {
+          "publisher": "British Astronomical Association",
+          "date": "2026-12-09",
+          "title": "Here Comes the 2026 Geminid Meteor Shower – British Astronomical Association",
+          "url": "https://britastro.org/section_news_item/here-comes-the-2026-geminid-meteor-shower"
+        }
+      ],
+      "summary_da": "Geminiderne toppede 14. december. Den brede top og det svage månelys gav også gode muligheder for at se stjerneskud nætterne omkring maksimum.",
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag."
+      ],
+      "alternatives_checked": [
+        "https://britastro.org/section_news_item/here-comes-the-2026-geminid-meteor-shower"
+      ]
     },
     {
       "index": 22,
@@ -34,7 +89,22 @@
       "publisher": "BBC",
       "date": "2026-12-14",
       "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Ingen læsbar, pålidelig kilde bekræftede den konkrete rumfartskomponent i Stevenage.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "Ingen læsbar, pålidelig kilde bekræftede den konkrete rumfartskomponent i Stevenage."
+      ],
+      "alternatives_checked": [
+        "https://bbclatestnews.pages.dev/news/articles/cwyvd0j1ml0lo",
+        "https://kompromatmedia.com/site/article.php?id=2470342",
+        "https://tafs.uz/en/2026/12/14/europe-faces-a-space-choice-independence-for-10-billion-or-dependence-on-nasa-and-spacex"
+      ]
     },
     {
       "index": 120,
@@ -42,7 +112,26 @@
       "publisher": "BBC",
       "date": "2026-12-14",
       "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "status": "pending"
+      "status": "success",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "AP beskriver samme hændelse med et opdateret dødstal på 62 mod 61 i inputtitlen.",
+      "sources": [
+        {
+          "publisher": "Associated Press",
+          "date": "2026-12-14",
+          "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+          "url": "https://apnews.com/article/17c515ea2df9f7b137cbeb358d00471f"
+        }
+      ],
+      "summary_da": "Et jordskælv i Gansu i det nordvestlige Kina fik stenhuse til at styrte sammen. AP meldte om mindst 62 døde og over 120 sårede. Redningsfolk arbejdede i frostvejr.",
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag."
+      ],
+      "alternatives_checked": [
+        "https://apnews.com/article/17c515ea2df9f7b137cbeb358d00471f"
+      ]
     },
     {
       "index": 60,
@@ -244,5 +333,14 @@
       "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
       "status": "pending"
     }
-  ]
+  ],
+  "counts": {
+    "total": 30,
+    "pending": 25,
+    "success": 3,
+    "direct": 0,
+    "fallback": 5,
+    "fallback_success": 3,
+    "failed": 2
+  }
 }
