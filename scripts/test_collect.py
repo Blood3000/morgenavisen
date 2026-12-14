@@ -20,6 +20,17 @@ class GroupTests(unittest.TestCase):
             x['section'] = 'Lokalt'
             x['sources'][0]['name'] = 'Nordsjællands Politi (døgnrapport)'
         self.assertEqual(len(group([a,b])),2)
+    def test_ritzau_updates(self):
+        base = 'https://via.ritzau.dk/pressemeddelelse/123/story?lang=da'
+        a = article('Tværsektoriel indsats i Hundested',base+'#sm-123')
+        b = article('Tværsektoriel indsats i Hundested',base+'#sm-124')
+        other = article(a['title'],'https://via.ritzau.dk/pressemeddelelse/456/story?lang=da#sm-456')
+        for x in (a,b,other):
+            x['section'] = 'Lokalt'
+            x['sources'][0]['name'] = 'Nordsjællands Politi (Ritzau)'
+        result = group([a,b,other])
+        self.assertEqual(len(result),2)
+        self.assertEqual({s['url'] for s in result[0]['sources']},{base+'#sm-123',base+'#sm-124'})
     def test_old(self):
         self.assertEqual(len(group([article('European leaders approve new climate agreement','https://a.example'),article('European leaders approve new climate agreement','https://b.example','Mon, 07 Dec 2026 10:00:00 GMT')])),2)
 
