@@ -1,0 +1,64 @@
+name: Police text extraction test
+on:
+  push:
+    paths:
+      - .github/workflows/police-text-test.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install beautifulsoup4
+      - run: |
+          python - <<'PY'
+          from urllib.request import urlopen, Request
+          from urllib.parse import urljoin, urldefrag
+          import xml.etree.ElementTree as ET
+          from bs4 import BeautifulSoup
+          import re
+          def fetch(url):
+              with urlopen(Request(url,headers={'User-Agent':'Morgenavisen text test/0.1'}),timeout=30) as r:
+                  return r.read(5000000)
+          def page(url):
+              return BeautifulSoup(fetch(url),'html.parser')
+          def clean(node):
+              for x in node.select('script,style,nav,footer,header,aside,form,button'): x.decompose()
+              return ' '.join(node.stripped_strings)
+          failures=[]
+          try:
+              root=ET.fromstring(fetch('https://via.ritzau.dk/rss/short-messages/latest?publisherId=90719'))
+              items=root.findall('./channel/item')
+              assert len(items)>=3
+              for item in items[:3]:
+                  link=item.findtext('link'); fragment=link.partition('#')[2]
+                  soup=page(urldefrag(link)[0])
+                  node=soup.find(id=fragment) if fragment else None
+                  if node and len(clean(node))<40: node=node.parent
+                  if node is None:
+                      print('Ritzau fragment missing',fragment,'candidate ids', [x.get('id') for x in soup.select('[id]') if 'sm-' in x.get('id','')][:20])
+                      raise ValueError('Cannot identify individual short message')
+                  body=clean(node)
+                  print('Ritzau',fragment,'chars',len(body),'sample',body[:250])
+                  assert len(body)>=40 and len(body)<15000
+          except Exception as e:
+              failures.append('Ritzau: '+repr(e))
+          try:
+              base='https://politi.dk/nordsjaelland'
+              soup=page(base)
+              links=list(dict.fromkeys(urljoin(base,a['href']) for a in soup.select('a[href]') if '/doegnrapporter/' in a['href'] and re.search(r'/20\d\d/\d\d/\d\d$',a['href'])))
+              assert len(links)>=3
+              for link in links[:3]:
+                  soup=page(link)
+                  node=soup.select_one('article') or soup.select_one('main')
+                  assert node is not None
+                  body=clean(node)
+                  headings=[x.get_text(' ',strip=True) for x in node.select('h2,h3')]
+                  print('Politi',link,'chars',len(body),'headings',headings[:8],'sample',body[:350])
+                  assert len(body)>300 and len(headings)>=2
+          except Exception as e:
+              failures.append('Politi: '+repr(e))
+          print('Failures:',failures)
+          if failures: raise SystemExit(1)
+          PY
