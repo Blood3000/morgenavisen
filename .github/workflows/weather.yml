@@ -22,6 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m pip install beautifulsoup4
       - run: python -m unittest discover -s scripts -p 'test_*.py'
       - run: python scripts/collect.py
       - run: python scripts/weather.py
