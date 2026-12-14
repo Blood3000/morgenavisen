@@ -139,7 +139,21 @@
       "publisher": "The Guardian",
       "date": "2026-12-14",
       "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-      "status": "pending"
+      "status": "success",
+      "method": "direct",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Originalen bekræfter alder, embedsperiode og rolle i G20.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-14",
+          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+        }
+      ],
+      "summary_da": "Canadas tidligere premierminister Paul Martin er død, 88 år gammel. Han ledede landet fra 2003 til 2006 og var med til at skabe G20-samarbejdet.",
+      "errors": []
     },
     {
       "index": 61,
@@ -147,7 +161,21 @@
       "publisher": "The Guardian",
       "date": "2026-12-11",
       "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-      "status": "pending"
+      "status": "success",
+      "method": "direct",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Originalen angiver beløb, periode og modtager.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-11",
+          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions"
+        }
+      ],
+      "summary_da": "USA sendte over en halv milliard dollar i kontanter til Venezuelas centralbank fra juli til september 2026. Overførslerne fulgte efter USA’s overtagelse af kontrollen med landets olieindtægter.",
+      "errors": []
     },
     {
       "index": 62,
@@ -155,7 +183,21 @@
       "publisher": "The Guardian",
       "date": "2026-12-11",
       "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-      "status": "pending"
+      "status": "success",
+      "method": "direct",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Originalen tilskriver dødstallet præsidenten.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-11",
+          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
+        }
+      ],
+      "summary_da": "Ifølge Colombias præsident dræbte et luftangreb 20 udbrydere fra Farc. Angrebet var rettet mod en lejr i det nordvestlige Colombia.",
+      "errors": []
     },
     {
       "index": 63,
@@ -163,7 +205,21 @@
       "publisher": "The Guardian",
       "date": "2026-12-10",
       "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-      "status": "pending"
+      "status": "success",
+      "method": "direct",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Museet bekræfter selv købet over for avisen.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-10",
+          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed"
+        }
+      ],
+      "summary_da": "Museo de la Moda i Santiago i Chile har bekræftet, at museet købte prinsesse Dianas berømte sorte kjole for 5,8 millioner dollar. Den skal indgå i museets faste samling.",
+      "errors": []
     },
     {
       "index": 64,
@@ -171,7 +227,21 @@
       "publisher": "The Guardian",
       "date": "2026-12-10",
       "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-      "status": "pending"
+      "status": "success",
+      "method": "direct",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Avisen gengiver Carneys udmelding og begrundelse.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-10",
+          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+        }
+      ],
+      "summary_da": "Premierminister Mark Carney har fremlagt planer om Canadas første udenrigsefterretningstjeneste. Han begrundede beslutningen med behovet for større selvstændighed i en tid med skiftende alliancer.",
+      "errors": []
     },
     {
       "index": 100,
@@ -336,9 +406,9 @@
   ],
   "counts": {
     "total": 30,
-    "pending": 25,
-    "success": 3,
-    "direct": 0,
+    "pending": 20,
+    "success": 8,
+    "direct": 5,
     "fallback": 5,
     "fallback_success": 3,
     "failed": 2
