@@ -1,0 +1,16 @@
+name: AI fallback validation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/fallback_import.py
+      - scripts/test_fallback_import.py
+      - .github/workflows/fallback-test.yml
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m unittest discover -s scripts -p 'test_fallback_import.py'
