@@ -619,7 +619,26 @@
       "baseline_status": "success",
       "baseline_method": "fallback",
       "date": "2026-12-12",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Indledningen knytter Kodak til langtidsbevaring. Efterfølgende læserbidrag er udeladt.",
+      "text_length": 18067,
+      "reported_words": 3058,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Indledningen knytter Kodak til langtidsbevaring. Efterfølgende læserbidrag er udeladt.",
+      "sources": [
+        {
+          "publisher": "Version2",
+          "date": "2026-12-12",
+          "title": "Blogindlæg: Mikrofilms genkomst",
+          "url": "https://www.version2.dk/holdning/mikrofilms-genkomst"
+        }
+      ],
+      "summary_da": "Kodaks beslutning om igen at fremstille mikrofilm giver mening for arkiverne, mener skribenten. Han fremhæver, at digitale bånd kræver nøje styrede opbevaringsforhold, og at der er få producenter af det nødvendige læseudstyr.",
+      "errors": []
     },
     {
       "index": 211,
@@ -629,7 +648,26 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Henvisningen til Spaffords artikel og skribentens begrundelse fremgår før kommentarerne.",
+      "text_length": 13485,
+      "reported_words": 2353,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Henvisningen til Spaffords artikel og skribentens begrundelse fremgår før kommentarerne.",
+      "sources": [
+        {
+          "publisher": "Version2",
+          "date": "2026-12-11",
+          "title": "Blogindlæg: Hørt Spaf!",
+          "url": "https://www.version2.dk/holdning/hoert-spaf"
+        }
+      ],
+      "summary_da": "Skribenten anbefaler Gene Spaffords artikel om ansvar og revision i it-branchen. Han fremhæver Spaffords grundige dokumentation og beskriver deres mangeårige enighed om fagetik og kvalitetssikring.",
+      "errors": []
     },
     {
       "index": 212,
@@ -639,7 +677,26 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-09",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Forfatterens spørgsmål til organisationerne fremgår før underskriften. Debattråden er udeladt.",
+      "text_length": 6154,
+      "reported_words": 1086,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Forfatterens spørgsmål til organisationerne fremgår før underskriften. Debattråden er udeladt.",
+      "sources": [
+        {
+          "publisher": "Version2",
+          "date": "2026-12-09",
+          "title": "Blogindlæg: Kvinder vs.  Anonyme Røvhuller ?",
+          "url": "https://www.version2.dk/holdning/kvinder-vs-anonyme-roevhuller"
+        }
+      ],
+      "summary_da": "Blogskribenten efterlyser en klar holdning fra Dansk IT, PROSA og IT-Politisk Forening til platformen Theta. Især vil han have dem til at tage stilling til brugerverificering som middel mod anonym chikane.",
+      "errors": []
     },
     {
       "index": 213,
@@ -649,7 +706,26 @@
       "baseline_status": "failed",
       "baseline_method": "fallback",
       "date": "2026-12-09",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "reported_words": 177,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Den alternative omtale stopper før forskerens konklusion. Tidligere kritik af Netcompany fra andre forskere kan ikke bruges i stedet.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "insufficient_text",
+        "Den alternative omtale stopper før forskerens konklusion. Tidligere kritik af Netcompany fra andre forskere kan ikke bruges i stedet."
+      ],
+      "checked_urls": [
+        "https://www.hk.dk/aktuelt/nyheder/2026/11/11/professorer-netcompanys-aiberegninger-er-mangelfulde",
+        "https://cphaihub.com/news/4325-netcompany-report-sparked-ai-savings-debate-researcher-warns"
+      ]
     },
     {
       "index": 214,
@@ -659,7 +735,26 @@
       "baseline_status": "success",
       "baseline_method": "fallback",
       "date": "2026-12-09",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Forfatteren adskiller indberetninger fra et politisk mål. Kommentarer er udeladt.",
+      "text_length": 16688,
+      "reported_words": 2644,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "høj",
+      "reason": "Forfatteren adskiller indberetninger fra et politisk mål. Kommentarer er udeladt.",
+      "sources": [
+        {
+          "publisher": "Version2",
+          "date": "2026-12-09",
+          "title": "Blogindlæg: Kommunernes AI-gevinster udebliver – mens andre kloger sig på de teoretiske potentialer",
+          "url": "https://www.version2.dk/holdning/kommunernes-ai-gevinster-udebliver-mens-andre-kloger-sig-paa-de-teoretiske-potentialer"
+        }
+      ],
+      "summary_da": "Ifølge blogindlægget har ni kommuner rapporteret i alt 52,58 frigjorte årsværk med AI. Forfatteren betvivler tallenes præcision og påpeger, at regeringens mål om 30.000 årsværk omfatter hele den offentlige sektor.",
+      "errors": []
     },
     {
       "index": 243,
@@ -714,12 +809,12 @@
   ],
   "counts": {
     "baseline": 18,
-    "success": 16,
-    "python": 13,
-    "fallback": 7,
+    "success": 20,
+    "python": 17,
+    "fallback": 8,
     "fallback_success": 3,
-    "failed": 4,
-    "pending": 10,
+    "failed": 5,
+    "pending": 5,
     "publishers": {
       "BBC": {
         "baseline": 3,
@@ -759,12 +854,12 @@
       },
       "Version2": {
         "baseline": 2,
-        "success": 0,
-        "python": 0,
-        "fallback": 0,
+        "success": 4,
+        "python": 4,
+        "fallback": 1,
         "fallback_success": 0,
-        "failed": 0,
-        "pending": 5
+        "failed": 1,
+        "pending": 0
       },
       "NASA": {
         "baseline": 5,
@@ -781,7 +876,9 @@
       22,
       100,
       101,
-      161
+      161,
+      211,
+      212
     ],
     "lost": []
   },
