@@ -249,7 +249,21 @@
       "publisher": "DR",
       "date": "2026-12-12",
       "url": "https://www.dr.dk/nyheder/politik/gratis-offentlig-transport-boern-og-unge-kan-vaere-fortid-efter-naeste-valg",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Finanslovsaftalen beskriver ordningen, men dokumenterer ikke partiernes planer efter næste valg.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "Finanslovsaftalen beskriver ordningen, men dokumenterer ikke partiernes planer efter næste valg."
+      ],
+      "alternatives_checked": [
+        "https://fm.dk/media/kijcih3a/aftale-om-finansloven-2027.pdf#page=4",
+        "https://lovsnak.dk/da/regeringen/aftaler/aftale-om-finansloven-for-2027-20261129/"
+      ]
     },
     {
       "index": 101,
@@ -257,7 +271,23 @@
       "publisher": "DR",
       "date": "2026-12-11",
       "url": "https://www.dr.dk/nyheder/politik/analyse-mens-messerschmidts-maalinger-skyder-i-vejret-aabner-df-erne-doeren-paa-klem-til-en-u-mulig",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Den læsbare omtale af Løkke og Messerschmidt var fra marts og bekræfter ikke decemberanalysen.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "Den læsbare omtale af Løkke og Messerschmidt var fra marts og bekræfter ikke decemberanalysen."
+      ],
+      "alternatives_checked": [
+        "https://mynewsreader.aplusz.app/da/a/78696",
+        "https://theintelligent.dk/politik/2026/df-stormer-frem-i-ny-epinion-maaling-151-procent-og-taet-paa-socialdemokratiet",
+        "https://ni.dk/ni-news/id/f216369f-79a0-421b-9477-ed2285026d05/Messerschmidt-r%C3%A6kker-ud-til-Lars-L%C3%B8kke-men-f%C3%A5r-kold-skulder",
+        "https://www.dkteknikogmiljoe.dk/ritzau/0971f08b-a57e-4703-890b-de293b5190d6"
+      ]
     },
     {
       "index": 140,
@@ -265,7 +295,25 @@
       "publisher": "DR",
       "date": "2026-12-14",
       "url": "https://www.dr.dk/nyheder/seneste/endnu-en-politikreds-advarer-mod-pirattaxaer",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Østjyllands advarsel kunne læses, men den nye advarsel fra en anden politikreds kunne ikke bekræftes i åbnet tekst.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "Østjyllands advarsel kunne læses, men den nye advarsel fra en anden politikreds kunne ikke bekræftes i åbnet tekst."
+      ],
+      "alternatives_checked": [
+        "https://janengelbrechtpedersen.dk/nyheder/?r=1794578394&sources=dr%2Ceb%2Ctv2%2Cdroest%2Caarhus%2Clokal%2Cdrmusik%2Ckomputer%2Cvejr%2Ctv2vejr%2Cvid%2Cpolitiken%2Cberlinske%2Chorsens%2Cnordjyske%2Cfynsstifttidende%2Cjyskevestkysten",
+        "https://112meldinger.dk/alarm/pu_4691/politi-update-sydoestjyllands-politi-en-pirattaxa-kan-virke-som-en-hurtig-og",
+        "https://politi.dk/oestjyllands-politi/doegnrapporter/doegnrapport14122026/2026/12/14",
+        "https://politi.dk/Sydoestjylland",
+        "https://via.ritzau.dk/pressemeddelelse/15345047/kom-sikkert-hjem-undga-pirattaxaer?publisherId=90721",
+        "https://politi.dk/da"
+      ]
     },
     {
       "index": 141,
@@ -273,7 +321,23 @@
       "publisher": "DR",
       "date": "2026-12-14",
       "url": "https://www.dr.dk/nyheder/seneste/evakuering-paa-den-danske-filmskole-efter-brand",
-      "status": "pending"
+      "status": "failed",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Ingen åbnet kilde dokumenterede evakueringen på Filmskolen. Søgeuddrag alene.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag.",
+        "Ingen åbnet kilde dokumenterede evakueringen på Filmskolen. Søgeuddrag alene."
+      ],
+      "alternatives_checked": [
+        "https://opdateret.dk/krimi/brand-i-biograf-pa-filmskolen-elektronik-i-flammer/",
+        "https://denmarkdigest.dk/general/national-film-school-of-denmark-evacuated-after-fire",
+        "https://v5.dk/film/2026/evakuering-paa-den-danske-filmskole-efter-brand-nyheder-dr",
+        "https://112meldinger.dk/alarm/om_89684/hovedstadens-beredskab-vesterbro-bygnbrand-etageejendom"
+      ]
     },
     {
       "index": 142,
@@ -281,7 +345,28 @@
       "publisher": "DR",
       "date": "2026-12-14",
       "url": "https://www.dr.dk/nyheder/seneste/seks-anholdt-ved-julemarked-i-koebenhavn",
-      "status": "pending"
+      "status": "success",
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Dateret gengivelse af politiets meddelelse bekræfter sted, sigtelsernes baggrund og antal.",
+      "sources": [
+        {
+          "publisher": "Københavns Politi via 112 Meldinger",
+          "date": "2026-12-14",
+          "title": "Politi Update — Københavns Politi, 14. dec. 2026 kl. 11:35 | 112 Meldinger",
+          "url": "https://112meldinger.dk/alarm/pu_4690/politi-update-koebenhavns-politi-vores-maalrettede-indsats-mod-lomme-og-t"
+        }
+      ],
+      "summary_da": "Københavns Politi oplyser, at seks personer blev anholdt for forsøg på tyveri ved Nyhavn i weekenden. Tre blev anholdt lørdag og tre søndag under politiets indsats ved julemarkederne.",
+      "errors": [
+        "Original-URL utilgængelig ved direkte opslag."
+      ],
+      "alternatives_checked": [
+        "https://politi.dk/politikredse/koebenhavns-politi",
+        "https://xn--hndelser-j0a.dk/haendelse/politiindsats-koebenhavn-2026-12-14-5e4fbb64",
+        "https://112meldinger.dk/alarm/pu_4690/politi-update-koebenhavns-politi-vores-maalrettede-indsats-mod-lomme-og-t"
+      ]
     },
     {
       "index": 160,
@@ -406,11 +491,11 @@
   ],
   "counts": {
     "total": 30,
-    "pending": 20,
-    "success": 8,
+    "pending": 15,
+    "success": 9,
     "direct": 5,
-    "fallback": 5,
-    "fallback_success": 3,
-    "failed": 2
+    "fallback": 10,
+    "fallback_success": 4,
+    "failed": 6
   }
 }
