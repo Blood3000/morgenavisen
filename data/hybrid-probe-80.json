@@ -558,7 +558,30 @@
       "title": "Seks anholdt ved julemarked i København",
       "url": "https://www.dr.dk/nyheder/seneste/seks-anholdt-ved-julemarked-i-koebenhavn",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Politiets oprindelige melding er gengivet.",
+      "sources": [
+        {
+          "publisher": "Københavns Politi via Hændelser.dk",
+          "date": "2026-12-14",
+          "title": "Seks anholdt ved weekendens julemarkeder i København | Hændelser.dk",
+          "url": "https://xn--hndelser-j0a.dk/haendelse/politiindsats-koebenhavn-2026-12-14-5e4fbb64"
+        }
+      ],
+      "summary_da": "Politiet anholdt tre personer lørdag og tre søndag ved Nyhavn for forsøg på tyveri. Indsatsen var rettet mod lommetyve ved julemarkederne.",
+      "errors": [
+        "dr_live_feed_unverified"
+      ],
+      "checked_urls": [
+        "https://xn--hndelser-j0a.dk/haendelse/politiindsats-koebenhavn-2026-12-14-5e4fbb64"
+      ]
     },
     {
       "index": 21,
@@ -566,7 +589,30 @@
       "title": "Ni børn har fået kræft efter genterapi: »Rammer hele behandlingsfeltet hårdt«",
       "url": "https://ing.dk/artikel/ni-boern-har-faaet-kraeft-efter-genterapi-rammer-hele-behandlingsfeltet-haardt",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "delvis",
+      "reason": "Fagkilden bekræfter tallet, men ikke den danske kommentar.",
+      "sources": [
+        {
+          "publisher": "Genetic Engineering & Biotechnology News",
+          "date": "2026-11-06",
+          "title": "Novartis Confirms Nine Cases of Tumors in Children Treated with Gene Therapy Zolgensma",
+          "url": "https://www.genengnews.com/topics/genome-editing/novartis-confirms-nine-cases-of-tumors-in-children-treated-with-gene-therapy-zolgensma/"
+        }
+      ],
+      "summary_da": "Novartis har bekræftet ni tilfælde af tumorer hos børn efter genterapi med Zolgensma. Syv tilfælde var nyligt offentliggjort. Det fastslår ikke årsagen i alle tilfælde.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://www.genengnews.com/topics/genome-editing/novartis-confirms-nine-cases-of-tumors-in-children-treated-with-gene-therapy-zolgensma/"
+      ]
     },
     {
       "index": 22,
@@ -574,7 +620,24 @@
       "title": "Sådan opstod panikken om kvantecomputere og vores kryptering",
       "url": "https://www.version2.dk/artikel/saadan-opstod-panikken-om-kvantecomputere-og-vores-kryptering",
       "date": "2026-12-13",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "review_required",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "Afkortet før abonnementstekst",
+      "text_length": 1796,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Retningslinjer om kvantesikkerhed kan læses, men forklaringen på mediepanikken mangler.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Afkortet før abonnementstekst",
+        "Retningslinjer om kvantesikkerhed kan læses, men forklaringen på mediepanikken mangler."
+      ],
+      "checked_urls": [
+        "https://mssb.dk/nyheder/nyhedsarkiv/2026/november/lisbeth-bech-nielsen-vi-skal-tage-kvantetruslen-serioest/"
+      ]
     },
     {
       "index": 23,
@@ -582,7 +645,25 @@
       "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
       "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
       "date": "2026-12-13",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Begge optællinger står i pressemeddelelsen.",
+      "text_length": 3531,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Begge optællinger står i pressemeddelelsen.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-13",
+          "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+          "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+        }
+      ],
+      "summary_da": "Kasakhstan er land nummer 79 i Artemis-samarbejdet om rumudforskning. Med underskriften nåede antallet af nye deltagere i 2026 op på rekordhøje 20.",
+      "errors": []
     },
     {
       "index": 24,
@@ -590,7 +671,25 @@
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-12",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Selskabernes forskellige oplysninger er adskilt.",
+      "text_length": 6516,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Selskabernes forskellige oplysninger er adskilt.",
+      "sources": [
+        {
+          "publisher": "BBC Technology",
+          "date": "2026-12-12",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Et databrud hos betalingstjenesten Apexx ramte omkring 500.000 Ryanair-passagerer og 75.000 Jet2-kunder. Jet2 oplyser, at 23 kunder fik betalingsoplysninger eksponeret.",
+      "errors": []
     },
     {
       "index": 25,
@@ -1035,22 +1134,22 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 60,
-    "success": 18,
-    "full": 16,
-    "partial": 2,
-    "python": 15,
-    "fallback": 5,
-    "fallback_success": 3,
-    "failed": 2,
+    "pending": 55,
+    "success": 22,
+    "full": 19,
+    "partial": 3,
+    "python": 17,
+    "fallback": 8,
+    "fallback_success": 5,
+    "failed": 3,
     "sources": {
       "BBC Technology": {
         "total": 10,
-        "pending": 7,
-        "success": 3,
-        "full": 3,
+        "pending": 6,
+        "success": 4,
+        "full": 4,
         "partial": 0,
-        "python": 3,
+        "python": 4,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
@@ -1090,44 +1189,44 @@
       },
       "DR": {
         "total": 10,
-        "pending": 8,
-        "success": 2,
-        "full": 2,
+        "pending": 7,
+        "success": 3,
+        "full": 3,
         "partial": 0,
         "python": 0,
-        "fallback": 2,
-        "fallback_success": 2,
+        "fallback": 3,
+        "fallback_success": 3,
         "failed": 0
       },
       "Ingeniøren": {
         "total": 10,
-        "pending": 8,
-        "success": 1,
+        "pending": 7,
+        "success": 2,
         "full": 0,
-        "partial": 1,
+        "partial": 2,
         "python": 1,
-        "fallback": 1,
-        "fallback_success": 0,
+        "fallback": 2,
+        "fallback_success": 1,
         "failed": 1
       },
       "Version2": {
         "total": 10,
-        "pending": 8,
+        "pending": 7,
         "success": 1,
         "full": 0,
         "partial": 1,
         "python": 1,
-        "fallback": 1,
+        "fallback": 2,
         "fallback_success": 0,
-        "failed": 1
+        "failed": 2
       },
       "NASA": {
         "total": 10,
-        "pending": 8,
-        "success": 2,
-        "full": 2,
+        "pending": 7,
+        "success": 3,
+        "full": 3,
         "partial": 0,
-        "python": 1,
+        "python": 2,
         "fallback": 1,
         "fallback_success": 1,
         "failed": 0
