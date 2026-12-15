@@ -12,6 +12,14 @@ def layout():
     def replace_between(text, first, last, new):
         start = text.index(first)
         return text[:start] + new + text[text.index(last,start):]
+    html = replace_between(html, 'function exportFeedback()', 'const $=id', '')
+    html = html.replace('</style>', '''.context{margin:20px 0;padding:14px;background:#222b32;border-left:3px solid #e5d6b8;border-radius:8px}
+.context summary{cursor:pointer;color:#e5d6b8;font-weight:600;padding:10px 0}
+.context small,.context label:not([hidden]){display:block;font-size:15px;margin-top:12px}
+.context textarea{display:block;width:100%;margin:8px 0;background:#151719;color:inherit;font:inherit;padding:10px;border:1px solid #aaa;border-radius:8px}
+.context button{white-space:normal;background:#394654;min-height:44px}
+.context p{font-size:17px}</style>''')
+    html = html.replace("a,summary'))", "a,summary,textarea,label'))")
     html = replace_between(html, 'let saved=', 'let cats=', 'let saved=[],read=[];')
     html = replace_between(html, 'function ids()', 'function render()', """function ids(){
         return records.map((r,i)=>i).filter(i=>cat==='Gemt'?saved.includes(i):

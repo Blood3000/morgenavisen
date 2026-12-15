@@ -12,3 +12,5 @@
 - Tilføjet mobil læseprøve med lokalt gemte artikler og fem nye tests. Den eksisterende forside er uændret.
 
 - Mobilprøve med separat arkivprognose, lokal prioritering, Godt nyt og baggrundstekster. Ingen produktionsændring.
+
+- Mobilprøve: Sammenklappet AI-baggrund. Markering og valgfri kommentar gemmes lokalt pr. tekstversion og medtages i feedbackeksport v2.
