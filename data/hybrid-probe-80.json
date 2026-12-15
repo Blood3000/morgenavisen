@@ -154,7 +154,24 @@
       "title": "Synspunkt: Politikerne vil have mere ud af dansk produktion – men det koster at få forskning ud på fabriksgulvet",
       "url": "https://ing.dk/holdning/politikerne-vil-have-mere-ud-af-dansk-produktion-men-det-koster-faa-forskning-ud-paa-fabriksgulvet",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Septembers debat om industriforskning dokumenterer ikke dette decemberindlæg.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "insufficient_text",
+        "Septembers debat om industriforskning dokumenterer ikke dette decemberindlæg."
+      ],
+      "checked_urls": [
+        "https://sciencereport.dk/debat/fabriksgulvet-er-blevet-glemt-i-dansk-forskningspolitik/"
+      ]
     },
     {
       "index": 6,
@@ -162,7 +179,25 @@
       "title": "Nye tal afslører: Datacentre vokser i køen til elnettet",
       "url": "https://www.version2.dk/artikel/nye-tal-afsloerer-datacentre-vokser-i-koeen-til-elnettet",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "review_required",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "Afkortet før abonnementstekst",
+      "text_length": 3096,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Teksten stopper før de nye køtal. Kilder om tilslutningsstop dokumenterer ikke ændringen i køen.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Afkortet før abonnementstekst",
+        "Teksten stopper før de nye køtal. Kilder om tilslutningsstop dokumenterer ikke ændringen i køen."
+      ],
+      "checked_urls": [
+        "https://danskfjernvarme.dk/aktuelt/presseklip/2026/261209-dagens-overblik",
+        "https://danskfjernvarme.dk/aktuelt/nyheder/2026/der-er-her-og-nu-ingen-kapacitet-til-fordeling-i-kategori-3-og-4"
+      ]
     },
     {
       "index": 7,
@@ -170,7 +205,30 @@
       "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
       "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Dateret billedforklaring hos NASA.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-14",
+          "title": "APOD - NASA Science",
+          "url": "https://science.nasa.gov/apod/?date=2612"
+        }
+      ],
+      "summary_da": "NASA viser to sæt vinger i Mågetågen. De røde strukturer lyser fra brint og spænder over mere end ti fuldmånediametre på himlen.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://science.nasa.gov/apod/?date=2612"
+      ]
     },
     {
       "index": 8,
@@ -178,7 +236,25 @@
       "title": "Anthropic boss says 'we don't know how' AI models work",
       "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Interview efter videomeddelelse.",
+      "text_length": 3264,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Interview efter videomeddelelse.",
+      "sources": [
+        {
+          "publisher": "BBC Technology",
+          "date": "2026-12-14",
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Anthropics direktør Dario Amodei siger, at udviklerne ikke fuldt ud forstår de processer, som fører til en AI-models beslutninger.",
+      "errors": []
     },
     {
       "index": 9,
@@ -186,7 +262,25 @@
       "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
       "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Modulets funktion og projektets skæbne er beskrevet.",
+      "text_length": 11274,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Modulets funktion og projektets skæbne er beskrevet.",
+      "sources": [
+        {
+          "publisher": "BBC Science",
+          "date": "2026-12-14",
+          "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+          "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Et modul i Stevenage skulle hjælpe Europas rumsonde i kredsløb om Mars. Det står nu ubrugt, efter at USA opgav planen om at hente prøver hjem.",
+      "errors": []
     },
     {
       "index": 10,
@@ -751,33 +845,33 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 75,
-    "success": 5,
-    "full": 5,
+    "pending": 70,
+    "success": 8,
+    "full": 8,
     "partial": 0,
-    "python": 4,
-    "fallback": 1,
-    "fallback_success": 1,
-    "failed": 0,
+    "python": 6,
+    "fallback": 4,
+    "fallback_success": 2,
+    "failed": 2,
     "sources": {
       "BBC Technology": {
         "total": 10,
-        "pending": 9,
-        "success": 1,
-        "full": 1,
+        "pending": 8,
+        "success": 2,
+        "full": 2,
         "partial": 0,
-        "python": 1,
+        "python": 2,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC Science": {
         "total": 10,
-        "pending": 9,
-        "success": 1,
-        "full": 1,
+        "pending": 8,
+        "success": 2,
+        "full": 2,
         "partial": 0,
-        "python": 1,
+        "python": 2,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
@@ -817,35 +911,35 @@
       },
       "Ingeniøren": {
         "total": 10,
-        "pending": 10,
+        "pending": 9,
         "success": 0,
         "full": 0,
         "partial": 0,
         "python": 0,
-        "fallback": 0,
+        "fallback": 1,
         "fallback_success": 0,
-        "failed": 0
+        "failed": 1
       },
       "Version2": {
         "total": 10,
-        "pending": 10,
+        "pending": 9,
         "success": 0,
         "full": 0,
         "partial": 0,
         "python": 0,
-        "fallback": 0,
+        "fallback": 1,
         "fallback_success": 0,
-        "failed": 0
+        "failed": 1
       },
       "NASA": {
         "total": 10,
-        "pending": 10,
-        "success": 0,
-        "full": 0,
+        "pending": 9,
+        "success": 1,
+        "full": 1,
         "partial": 0,
         "python": 0,
-        "fallback": 0,
-        "fallback_success": 0,
+        "fallback": 1,
+        "fallback_success": 1,
         "failed": 0
       }
     }
