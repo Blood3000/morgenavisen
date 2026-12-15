@@ -833,7 +833,25 @@
       "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
       "url": "https://www.version2.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Forfatteroversigt og omtaler dokumenterer ikke de konkrete erfaringer med agentudvikling.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "insufficient_text",
+        "Forfatteroversigt og omtaler dokumenterer ikke de konkrete erfaringer med agentudvikling."
+      ],
+      "checked_urls": [
+        "https://muckrack.com/christian-hollbaum",
+        "https://aipulsen.com/dag/2026-12-12?lang=da"
+      ]
     },
     {
       "index": 31,
@@ -841,7 +859,30 @@
       "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
       "date": "2026-12-13",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Dateret billedtekst læst.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-13",
+          "title": "APOD: 2026 December 13 - Geminid Meteors over MAGIC Telescopes - NASA Science",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+        }
+      ],
+      "summary_da": "NASA forklarer, hvordan støv fra asteroiden Phaethon skabte Geminidernes lysende spor over MAGIC-teleskoperne i december året før.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+      ]
     },
     {
       "index": 32,
@@ -849,7 +890,25 @@
       "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
       "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Huang citeres om egen usikkerhed.",
+      "text_length": 6231,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Huang citeres om egen usikkerhed.",
+      "sources": [
+        {
+          "publisher": "BBC Technology",
+          "date": "2026-12-11",
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Nvidias direktør Jensen Huang undskyldte sin håndtering af sikkerhedsspørgsmål over for amerikanske politikere. Han sagde, at han var usikker på, hvornår han havde sikkerhedsgodkendelse.",
+      "errors": []
     },
     {
       "index": 33,
@@ -857,7 +916,25 @@
       "title": "Rare bats get £260,000 home renovation to protect species",
       "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-12",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Præcist beløb fra brødtekst frem for afrundet titel.",
+      "text_length": 2750,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Præcist beløb fra brødtekst frem for afrundet titel.",
+      "sources": [
+        {
+          "publisher": "BBC Science",
+          "date": "2026-12-12",
+          "title": "Rare bats get £260,000 home renovation to protect species",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Et projekt til 257.000 pund skal beskytte små hesteskonæser i Nordwales ved at indrette bygninger til de sjældne flagermus.",
+      "errors": []
     },
     {
       "index": 34,
@@ -865,7 +942,25 @@
       "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
       "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
       "date": "2026-12-10",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Baggrund og beslutning fremgår af teksten.",
+      "text_length": 6053,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Baggrund og beslutning fremgår af teksten.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-10",
+          "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+        }
+      ],
+      "summary_da": "Storbritannien har indstillet udstedelsen af besøgsvisa til eritreere. Beslutningen fulgte efter Eritreas afvisning af at modtage udviste kriminelle og afviste asylansøgere.",
+      "errors": []
     },
     {
       "index": 35,
@@ -1230,44 +1325,44 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 50,
-    "success": 26,
-    "full": 23,
+    "pending": 45,
+    "success": 30,
+    "full": 27,
     "partial": 3,
-    "python": 20,
-    "fallback": 10,
-    "fallback_success": 6,
-    "failed": 4,
+    "python": 23,
+    "fallback": 12,
+    "fallback_success": 7,
+    "failed": 5,
     "sources": {
       "BBC Technology": {
         "total": 10,
-        "pending": 6,
-        "success": 4,
-        "full": 4,
+        "pending": 5,
+        "success": 5,
+        "full": 5,
         "partial": 0,
-        "python": 4,
+        "python": 5,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC Science": {
         "total": 10,
-        "pending": 6,
-        "success": 4,
-        "full": 4,
+        "pending": 5,
+        "success": 5,
+        "full": 5,
         "partial": 0,
-        "python": 4,
+        "python": 5,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "The Guardian": {
         "total": 10,
-        "pending": 6,
-        "success": 4,
-        "full": 4,
+        "pending": 5,
+        "success": 5,
+        "full": 5,
         "partial": 0,
-        "python": 4,
+        "python": 5,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
@@ -1307,24 +1402,24 @@
       },
       "Version2": {
         "total": 10,
-        "pending": 7,
+        "pending": 6,
         "success": 1,
         "full": 0,
         "partial": 1,
         "python": 1,
-        "fallback": 2,
+        "fallback": 3,
         "fallback_success": 0,
-        "failed": 2
+        "failed": 3
       },
       "NASA": {
         "total": 10,
-        "pending": 7,
-        "success": 3,
-        "full": 3,
+        "pending": 6,
+        "success": 4,
+        "full": 4,
         "partial": 0,
         "python": 2,
-        "fallback": 1,
-        "fallback_success": 1,
+        "fallback": 2,
+        "fallback_success": 2,
         "failed": 0
       }
     }
