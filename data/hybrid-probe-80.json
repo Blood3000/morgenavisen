@@ -1942,7 +1942,33 @@
       "title": "Bølge af cyberangreb overbelaster it-leverandører: »Vi har sagt nej til nye kunder nærmest hver eneste dag i flere uger«",
       "url": "https://www.version2.dk/artikel/boelge-af-cyberangreb-overbelaster-it-leverandoerer-vi-har-sagt-nej-til-nye-kunder-naermest-hver",
       "date": "2026-12-10",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "delvis",
+      "reason": "Journalistens indlæg gengiver det konkrete interview. Kun relativ dato for opslaget, originalens dato verificeret separat.",
+      "sources": [
+        {
+          "publisher": "Frederik Therkildsen på LinkedIn",
+          "date": null,
+          "date_relative": "3d ved opslag 2026-12-15. Originalens dato er verificeret via news.json.",
+          "title": "Hackerramte virksomheder bliver afvist på stribe: »Vi har sagt nej til nye kunder nærmest hver eneste dag i flere uger i træk« | SecurityTech | Frederik Therkildsen | 11 kommentarer",
+          "url": "https://dk.linkedin.com/posts/frederik-therkildsen-3b5a82247_hackerramte-virksomheder-bliver-afvist-p%C3%A5-activity-7536757284341743616-rQIm"
+        }
+      ],
+      "summary_da": "Truesecs Morten von Seelen fortæller, at virksomheden i flere uger næsten dagligt måtte afvise nye kunder efter cyberangreb. Ifølge journalisten mangler flere af de specialiserede firmaer medarbejdere.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://mynewsreader.aplusz.app/da/a/75271",
+        "https://dk.linkedin.com/posts/thea-veidiksen-0a5457164_hackerramte-virksomheder-bliver-afvist-p%C3%A5-activity-7536763061525917697-9lvt",
+        "https://dk.linkedin.com/posts/frederik-therkildsen-3b5a82247_hackerramte-virksomheder-bliver-afvist-p%C3%A5-activity-7536757284341743616-rQIm"
+      ]
     },
     {
       "index": 71,
@@ -1950,7 +1976,25 @@
       "title": "Free Fall without Air Resistance",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Forudsætningen om vakuum er eksplicit.",
+      "text_length": 3108,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Forudsætningen om vakuum er eksplicit.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-11",
+          "title": "Free Fall without Air Resistance",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/"
+        }
+      ],
+      "summary_da": "Når luftmodstand ses bort fra, er tyngdekraften den eneste kraft på et frit faldende legeme. Nær Jordens overflade kan tyngdeaccelerationen regnes som omtrent konstant.",
+      "errors": []
     },
     {
       "index": 72,
@@ -1958,7 +2002,25 @@
       "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Høring og løfte fremgår.",
+      "text_length": 5719,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Høring og løfte fremgår.",
+      "sources": [
+        {
+          "publisher": "BBC Technology",
+          "date": "2026-12-11",
+          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Nvidias Jensen Huang lovede amerikanske politikere at ændre salget af AI-systemer til udlandet. Hans forklaring udløste kritik fra begge sider af det politiske skel.",
+      "errors": []
     },
     {
       "index": 73,
@@ -1966,7 +2028,25 @@
       "title": "Elephants join search for Indian tiger on the loose for six days",
       "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-10",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Teksten beskriver eftersøgningen på udgivelsestidspunktet.",
+      "text_length": 3368,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Teksten beskriver eftersøgningen på udgivelsestidspunktet.",
+      "sources": [
+        {
+          "publisher": "BBC Science",
+          "date": "2026-12-10",
+          "title": "Elephants join search for Indian tiger on the loose for six days",
+          "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "To trænede elefanter blev sat ind i eftersøgningen af en bengalsk tiger, som var undsluppet fra et redningscenter i Tamil Nadu i Indien.",
+      "errors": []
     },
     {
       "index": 74,
@@ -1974,7 +2054,25 @@
       "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
       "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
       "date": "2026-12-10",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Premierministerens begrundelse er angivet.",
+      "text_length": 4085,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Premierministerens begrundelse er angivet.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-10",
+          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+        }
+      ],
+      "summary_da": "Canada vil oprette sin første udenrigsefterretningstjeneste. Mark Carney vil mindske afhængigheden af USA og give Canada større strategisk handlefrihed.",
+      "errors": []
     },
     {
       "index": 75,
@@ -2019,44 +2117,44 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 10,
-    "success": 62,
-    "full": 55,
-    "partial": 7,
-    "python": 45,
-    "fallback": 25,
-    "fallback_success": 17,
+    "pending": 5,
+    "success": 67,
+    "full": 59,
+    "partial": 8,
+    "python": 49,
+    "fallback": 26,
+    "fallback_success": 18,
     "failed": 8,
     "sources": {
       "BBC Technology": {
         "total": 10,
-        "pending": 1,
-        "success": 9,
-        "full": 9,
+        "pending": 0,
+        "success": 10,
+        "full": 10,
         "partial": 0,
-        "python": 9,
+        "python": 10,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC Science": {
         "total": 10,
-        "pending": 1,
-        "success": 9,
-        "full": 9,
+        "pending": 0,
+        "success": 10,
+        "full": 10,
         "partial": 0,
-        "python": 9,
+        "python": 10,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "The Guardian": {
         "total": 10,
-        "pending": 1,
-        "success": 9,
-        "full": 9,
+        "pending": 0,
+        "success": 10,
+        "full": 10,
         "partial": 0,
-        "python": 9,
+        "python": 10,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
@@ -2096,22 +2194,22 @@
       },
       "Version2": {
         "total": 10,
-        "pending": 2,
-        "success": 3,
+        "pending": 1,
+        "success": 4,
         "full": 1,
-        "partial": 2,
+        "partial": 3,
         "python": 2,
-        "fallback": 6,
-        "fallback_success": 1,
+        "fallback": 7,
+        "fallback_success": 2,
         "failed": 5
       },
       "NASA": {
         "total": 10,
-        "pending": 2,
-        "success": 8,
-        "full": 8,
+        "pending": 1,
+        "success": 9,
+        "full": 9,
         "partial": 0,
-        "python": 4,
+        "python": 5,
         "fallback": 4,
         "fallback_success": 4,
         "failed": 0
