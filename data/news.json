@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-15T17:59:50.882946+00:00",
+  "updated": "2026-12-15T23:41:02.144135+00:00",
   "articles": [
+    {
+      "section": "Teknologi",
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Watch: Trying out South Korea's free official AI chatbot",
+          "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 23:08:57 GMT",
+          "description": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go."
+        }
+      ],
+      "summary": "Watch: Trying out South Korea's free official AI chatbot",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 18:02:43 GMT",
+          "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+        }
+      ],
+      "summary": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "summary_type": "headline_digest"
+    },
     {
       "section": "Teknologi",
       "title": "Tesla's self-driving system approved for whole of EU",
@@ -168,32 +198,17 @@
     },
     {
       "section": "Teknologi",
-      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "title": "Tech Life",
       "sources": [
         {
           "name": "BBC Technology",
-          "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-          "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 16:21:44 GMT",
-          "description": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game."
+          "title": "Tech Life",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 21:00:00 GMT",
+          "description": "A music streaming platform is banning fully AI-generated content."
         }
       ],
-      "summary": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 16:02:35 GMT",
-          "description": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT."
-        }
-      ],
-      "summary": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "summary": "Tech Life",
       "summary_type": "headline_digest"
     },
     {
@@ -236,21 +251,6 @@
           "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
           "published": "Tue, 24 Nov 2026 21:00:00 GMT",
           "description": "Experts from around the world plot the progress of AI development every five years."
-        }
-      ],
-      "summary": "Tech Life",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Tech Life",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Tech Life",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 17 Nov 2026 20:30:00 GMT",
-          "description": "Video gaming is huge - it's more lucrative than the movies and music combined."
         }
       ],
       "summary": "Tech Life",
@@ -903,17 +903,17 @@
     },
     {
       "section": "Verden",
-      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
           "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
           "published": "Tue, 15 Dec 2026 13:52:00 GMT",
-          "description": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. The acting leader had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin. Continue reading..."
+          "description": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. Delcy Rodríguez had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin. Continue reading..."
         }
       ],
-      "summary": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "summary": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
       "summary_type": "headline_digest"
     },
     {
@@ -1023,6 +1023,36 @@
     },
     {
       "section": "Verden",
+      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+          "published": "Tue, 15 Dec 2026 22:06:06 GMT",
+          "description": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee in New South Wales has been rejected by the state’s planning commission because of unacceptable risks to human health. Residents of the village of Lue, who have fought the proposal for years, said the Independent Planning Commission had made “the right decision” in rejecting the Bowdens silver project, which sought to extract and process up to 30m tonnes of ore over 23 years. Continue reading..."
+        }
+      ],
+      "summary": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Australia’s most complained about commercials revealed",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Australia’s most complained about commercials revealed",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
+          "published": "Tue, 15 Dec 2026 21:44:15 GMT",
+          "description": "Lyka’s ad for dog food depicting a messy poo pickup garnered the most individual complaints Get our breaking news email , free app or daily news podcast Australians do not want to see dog poo at dinner or laugh with a telco, according to newly revealed viewer feedback. Commercials regulator Ad Standards received nearly 6,000 complaints this year, with gripes covering hygiene, violence and simply unpleasant imagery. Continue reading..."
+        }
+      ],
+      "summary": "Australia’s most complained about commercials revealed",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
       "sources": [
         {
@@ -1045,7 +1075,7 @@
           "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
           "url": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
           "published": "Tue, 15 Dec 2026 14:00:03 GMT",
-          "description": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians end 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries. Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be worse again. But in a rare silver lining for Labor, the vast majority of Australians want house prices to keep falling or level out, with only a slim minority wanting property to increase again. Continue reading..."
+          "description": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries. Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be worse again. But in a rare silver lining for Labor, the vast majority of Australians want house prices to keep falling or level out, with only a slim minority wanting property to increase again. Continue reading..."
         }
       ],
       "summary": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
@@ -1068,47 +1098,62 @@
     },
     {
       "section": "Verden",
-      "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
+      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions",
-          "published": "Tue, 15 Dec 2026 09:45:43 GMT",
-          "description": "A number of people have become ‘severely ill’ in NSW and Victoria after having the unapproved treatments, the TGA and Ahpra say Get our breaking news email , free app or daily news podcast Federal health agencies have issued a national safety warning after a number of reported hospitalisations in New South Wales and Victoria among people who became “severely ill” after receiving IV “wellness” infusions. The Therapeutic Goods Administration (TGA) and the Australian Health Practitioner Regulation Agency (Ahpra) warned the solutions have been created through a process called pharmacy compounding, meaning they are custom-made, unapproved medicines. Continue reading..."
+          "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+          "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+          "published": "Tue, 15 Dec 2026 21:00:08 GMT",
+          "description": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasion of the country – hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister Sergei Lavrov. Donald Trump scrambled to get the summit back on track after rambling speeches and a late night at his Mar-a-Lago club on Monday, where Rubio, the US secretary of state, and the US vice-president had friendly exchanges with Lavrov that attracted widespread criticism. Continue reading..."
         }
       ],
-      "summary": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
+      "summary": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
+      "title": "New Israeli foreign minister promises to crack down on settler violence",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement",
-          "published": "Tue, 15 Dec 2026 09:21:28 GMT",
-          "description": "New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already Full Victorian election results: votes tracker and seat counts Get our daily political email , free app or daily news podcast The Greens said they would replace Labor. Now they have – becoming the official opposition in Victorian parliament. On Tuesday, they marked the moment at a venue steeped in Labor history. The opposition leader, Ellen Sandell , addressed about 850 people gathered at Trades Hall, the spiritual home of the labour movement, vowing to be the “people’s opposition” to loud applause. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading..."
-        }
-      ],
-      "summary": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
+          "title": "New Israeli foreign minister promises to crack down on settler violence",
           "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-          "published": "Tue, 15 Dec 2026 17:13:39 GMT",
-          "description": "Yair Lapid hopes to rebuild relations with EU and says Netanyahu government did not do enough to stop attacks Israel’s new foreign minister promised to crack down on militant Israeli extremists, as he sought to rebuild relations with the EU, but did not distance himself from state-backed settlements that are still expanding across occupied Palestine. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing. Continue reading..."
+          "published": "Tue, 15 Dec 2026 20:31:46 GMT",
+          "description": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing. Continue reading..."
         }
       ],
-      "summary": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
+      "summary": "New Israeli foreign minister promises to crack down on settler violence",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Europe takes €260m step towards becoming independent space power",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Europe takes €260m step towards becoming independent space power",
+          "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
+          "published": "Tue, 15 Dec 2026 18:24:28 GMT",
+          "description": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to become an independent space power amid geopolitical and security tensions. They gave the green light to a €260m fund during a summit of ministers from member states of the European Space Agency (Esa), including the UK, in Rome on Tuesday. Continue reading..."
+        }
+      ],
+      "summary": "Europe takes €260m step towards becoming independent space power",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+          "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+          "published": "Tue, 15 Dec 2026 17:42:51 GMT",
+          "description": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for suggesting it was a weakening of the UK’s position. Burnham insisted he took a firm line against Russia’s invasion of Ukraine during the G20 summit and said the former prime minister was not correct to interpret it as a softening of language. Continue reading..."
+        }
+      ],
+      "summary": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
       "summary_type": "headline_digest"
     },
     {
@@ -1124,51 +1169,6 @@
         }
       ],
       "summary": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "‘The AfD is a completely irrational party’ – Kate Connolly and Philip Oltermann answered your quesitons",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "‘The AfD is a completely irrational party’ – Kate Connolly and Philip Oltermann answered your quesitons",
-          "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-          "published": "Tue, 15 Dec 2026 15:31:32 GMT",
-          "description": "Can the AfD’s victory in Saxony-Anhalt be contained? Our Berlin correspondent and European culture editor answered your questions. Ask a question: log in or sign up here Mikeyboy asks : There seems to be split happening between the East and West of Germany now with the East having sympathy for autocratic Russian like leadership, why is this and could it lead to the old pre wall divisions. meaningfulvote adds: Is this still a legacy of re-unification in 1989? Hi Mikeyboy and meaningfulvote , I thought I’d try to answer your questions together as they’ve landed in the same area. While it’s undeniably the case that the AfD has experienced its electoral breakthrough in the eastern states, I think we’ve got to a place now where we can no longer say: this is just a GDR hangover. The AfD was founded in western Germany by western Germans, and it’s currently polling in second place across the west: in Lower Saxony, North-Rhine Westphalia, Rhineland Palatinate, Baden-Württemberg, Hesse, the Saarland and Bavaria. You can’t explain that away with the mistakes of re-unification. That said, I think it’s also right to say the authority of the big established parties of the political centre, the Volksparteien , has crumbled quicker in the east than in the west. This is in part because these had shorter roots in these parts of the country or less credibility – the Social Democrats were banned in the GDR, after all. And my impression is that to many eastern Germans political authority looks different to how it looks to many voters in the west: engaging yourself politically doesn’t mean joining a party, a union or a Verein , but going to a rally or a march (the AfD still has the lowest membership numbers of all the parties in the Bundestag). And it means that the AfD’s anarchic, disorganised appearance is perceived as a plus. As to the question of whether there was enough integration after the wall came down, to meet the aspirations of those in east: let’s remember that just before the AfD entered the Bundestag for the first time, the German chancellor, the German president, and the leader of the opposition in parliament were all politicians who had grown up in the east. I think the problem with the “they will eat themselves from within” view is that that is exactly what we have seen happening to the AfD for the last thirteen years. But in practice that seems to mean the more moderate figures in the AfD get eaten by the hardliners, and the nativists become ever stronger. Continue reading..."
-        }
-      ],
-      "summary": "‘The AfD is a completely irrational party’ – Kate Connolly and Philip Oltermann answered your quesitons",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Germany’s first far-right state leader vows to open office to oversee mass deportations",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Germany’s first far-right state leader vows to open office to oversee mass deportations",
-          "url": "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations",
-          "published": "Tue, 15 Dec 2026 14:46:27 GMT",
-          "description": "Saxony-Anhalt premier Ulrich Siegmund also promises compulsory work for asylum seekers in inaugural address to state parliament Europe live – latest updates Germany’s first far-right state leader since the second world war has said his new administration will immediately set up an office to oversee the mass deportation of unauthorised migrants and enforce mandatory work for asylum seekers. Ulrich Siegmund , the Alternative für Deutschland’s (AfD) premier of Saxony-Anhalt, claimed in his inaugural address to the state parliament in Magdeburg on Tuesday that his narrow victory in September’s state elections showed “a level of desire for change not seen since 1990”, the year of German reunification. Continue reading..."
-        }
-      ],
-      "summary": "Germany’s first far-right state leader vows to open office to oversee mass deportations",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
-          "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
-          "published": "Tue, 15 Dec 2026 14:31:26 GMT",
-          "description": "The PM’s line at the G20 was reassurance on western goals, in terms already used by the head of MI6 and Nato Andy Burnham had intended to arrive at the G20 in Miami having landed a tough message blaming Russia for a cyber-attack on the UK energy sector in June, and to be at the forefront of European leaders criticising Putin. So he will have been shocked to find himself criticised for going soft on Russia by the former prime minister Boris Johnson. He was also criticised by Johnson’s close ally, the former defence secretary Ben Wallace. Continue reading..."
-        }
-      ],
-      "summary": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
       "summary_type": "headline_digest"
     },
     {
@@ -1323,152 +1323,152 @@
     },
     {
       "section": "Verden",
-      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+      "title": "Andy Burnham prepares to cut licence fee cost in plan to secure BBC’s future",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-          "published": "Tue, 15 Dec 2026 17:22:10 GMT",
-          "description": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here is the readout from Mao Ning , spokesperson for the Chinese foreign ministry. President Xi noted that historical experience shows that to advance mutually beneficial cooperation on the basis of mutual respect best serves the common interests of both China and the U.K. Next year marks the 55th anniversary of the establishment of China-U.K. ambassadorial-level diplomatic relations. The two sides should take it as an opportunity to build on the momentum, strengthen strategic mutual trust, deepen mutually beneficial cooperation, and enhance people-to-people exchanges, so as to keep taking the long-term and consistent comprehensive strategic partnership between China and the U.K. to a higher level. The leaders noted next year marked 55 years of ambassadorial relations between China and the UK and agreed a consistent approach benefited both countries, with Premier Li due to visit the UK in January. There were common areas where the countries could work with mutual trust and respect, whilst maintaining open dialogue on areas of disagreement, the leaders agreed. The prime minister raised areas of concern to the UK. Continue reading..."
+          "title": "Andy Burnham prepares to cut licence fee cost in plan to secure BBC’s future",
+          "url": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
+          "published": "Tue, 15 Dec 2026 23:09:12 GMT",
+          "description": "PM expected to back reducing £180-a-year fee after weeks of speculation over broadcaster’s funding Andy Burnham is expected to cut the cost of the licence fee for millions of households, as part of a BBC funding settlement set to require further cuts at the broadcaster. The prime minister has said he wants to use proposals to secure the BBC’s long-term funding to show he is running a “cost of living” government. Continue reading..."
         }
       ],
-      "summary": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+      "summary": "Andy Burnham prepares to cut licence fee cost in plan to secure BBC’s future",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Deaths of mother and four children in Manchester arson attack probably preventable, coroner rules",
+      "title": "London tube drivers’ strike called off after last-minute talks",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Deaths of mother and four children in Manchester arson attack probably preventable, coroner rules",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/15/michelle-pearson-children-deaths-arson-manchester-probably-preventable-coroner",
-          "published": "Tue, 15 Dec 2026 17:01:52 GMT",
-          "description": "Inquest told state agencies involved with Michelle Pearson and her family missed opportunities to intervene before fire The deaths of a mother and her four youngest children in an arson attack were probably preventable, a coroner has ruled. State agencies involved with Michelle Pearson and her family missed several opportunities in the months leading up to the fire, the senior coroner for Greater Manchester West, Timothy Brennand, said. Continue reading..."
+          "title": "London tube drivers’ strike called off after last-minute talks",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
+          "published": "Tue, 15 Dec 2026 22:26:25 GMT",
+          "description": "Planned industrial action threatened to cause widespread disruption in capital during last weekend before Christmas Strikes by tube drivers that threatened to cause widespread transport disruption in London for four days before Christmas have been called off. The RMT union announced it had suspended industrial action planned for December, as well as January, after talks with London Underground management at Acas. Continue reading..."
         }
       ],
-      "summary": "Deaths of mother and four children in Manchester arson attack probably preventable, coroner rules",
+      "summary": "London tube drivers’ strike called off after last-minute talks",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham",
+      "title": "Mother of Henry Nowak’s killer faces deportation from UK",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
-          "published": "Tue, 15 Dec 2026 17:00:36 GMT",
-          "description": "In private memo to the prime minister, Christian Turner said US president would be ‘angry bird’ rather than lame duck after midterms defeat UK politics live – latest updates The UK’s ambassador to the US, Christian Turner, expressed concern over Donald Trump’s “friendship” with Vladimir Putin, and cautioned he would be “more angry bird than lame duck” after the midterms, in a private memo to Andy Burnham. The briefing from Turner, first reported by the Times , said that the US president was facing a stalemate in both the Ukraine and Iran conflicts. Continue reading..."
+          "title": "Mother of Henry Nowak’s killer faces deportation from UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk",
+          "published": "Tue, 15 Dec 2026 21:31:58 GMT",
+          "description": "Kiran Kaur was jailed for removing ceremonial knife Vickrum Digwa used to stab university student from scene The mother of the man who killed the university student Henry Nowak is scheduled to be deported from the UK next month. Kiran Kaur, an Indian national, is set to be deported on 9 January 2027, according to legal papers seen by the BBC. Continue reading..."
         }
       ],
-      "summary": "Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham",
+      "summary": "Mother of Henry Nowak’s killer faces deportation from UK",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Treating grooming gang victims as perpetrators led to abuse epidemic, inquiry told",
+      "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Treating grooming gang victims as perpetrators led to abuse epidemic, inquiry told",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/15/grooming-gang-inquiry-england-and-wales-victim-blaming-adultification",
-          "published": "Tue, 15 Dec 2026 16:27:10 GMT",
-          "description": "Victim blaming and adultification of girls in care in England and Wales contributed to continued exploitation, lawyers say Treating vulnerable children in care as co-conspirators of grooming gangs rather than victims has contributed to an “epidemic of child abuse and exploitation”, their lawyers have said. The legal representatives of several participants in the independent grooming gangs inquiry shared how lessons had failed to be learned from the harrowing experiences of their clients. Continue reading..."
+          "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
+          "url": "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
+          "published": "Tue, 15 Dec 2026 19:24:45 GMT",
+          "description": "Government review raises concerns over strength of products, prescribing practices and lack of evidence of effectiveness Millions of cannabis products being used by patients via private prescription in the UK may carry even greater risks than taking the drug illegally, the government’s drug advisers have warned. Dozens of private clinics are offering powerful cannabis products to people with conditions ranging from anxiety and chronic pain to post-traumatic stress disorder, despite little or no evidence they are effective or safe, according to a review by the Advisory Council on the Misuse of Drugs. Continue reading..."
         }
       ],
-      "summary": "Treating grooming gang victims as perpetrators led to abuse epidemic, inquiry told",
+      "summary": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+      "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-          "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-          "published": "Tue, 15 Dec 2026 16:08:57 GMT",
-          "description": "UK’s second biggest supermarket chain says breach linked to specialist site used to pre-order Christmas food Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed including names and addresses. The UK’s second biggest supermarket chain said the hack was linked to its Christmas food pre-ordering site, where shoppers can order turkey, cheeses and desserts for pick-up in store. Continue reading..."
+          "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
+          "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
+          "published": "Tue, 15 Dec 2026 18:40:27 GMT",
+          "description": "Exclusive: Proposals hang in the balance as they need approval from all UK legislatures to take effect Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance after the Scottish government decided to oppose them, putting Downing Street on a collision course with Holyrood. Scotland’s economy and transport secretary, Stephen Flynn, said proposals from the UK government to cut the proportion of EVs that car companies had to sell from 80% to 53% by 2030 were “not credible”. He said Westminster had failed to provide any justification for the proposed cut and had also failed to gain support from the UK’s devolved governments before leaking the revised target to the media. “The UK government’s watering down of the ZEV mandate, and blatant disregard of the four nations policy, is wholly unacceptable. Any changes to the mandate requires agreement from all four of the UK’s government and parliaments and is dependent on devolved legislation,” Flynn said. A Scottish government source said it would not introduce the necessary legislation to change the target at Holyrood, preventing Burnham from implementing it. One suggested the Welsh and Northern Irish governments would also block it. “The consultation was an opportunity to consider evidence and strengthen the transition to cleaner vehicles,” Flynn said. “Instead, the UK government plans to reduce headline targets to 53%, despite this not being consulted upon or proposed by any of the respondents. That is not a credible basis for such a fundamental change in policy. “Scottish ministers are unequivocal: we will not support any attempt to weaken the mandate at the expense of consumers, industry or our climate ambitions.” One Scottish government source said: “Our view is this decision has nothing to do with climate change and nothing to do with the cost of living. This is about Burnham being afraid of far-right commentators. Continue reading..."
         }
       ],
-      "summary": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+      "summary": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+      "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+          "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+          "published": "Tue, 15 Dec 2026 23:23:42 GMT",
+          "description": "Failure could mean that must-pass defense bill legislation might not be approved for first time in 65 years Republican infighting has thrown passage of a colossal $1.14tn defense bill into jeopardy, after a failed vote on Tuesday raised the possibility that Congress might not approve the must-pass legislation for the first time in 65 years. A band of conservatives revolted, joining Democrats in opposing a procedural rule that would have allowed for debate and a final vote on the National Defense Authorization Act (NDAA), a blueprint for how the US military conducts business. Continue reading..."
+        }
+      ],
+      "summary": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-          "published": "Tue, 15 Dec 2026 17:28:59 GMT",
-          "description": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war Trump faces criticism for hosting G20 at his own resorts European leaders at G20 summit confront Vladimir Putin over Ukraine Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading..."
+          "published": "Tue, 15 Dec 2026 23:11:12 GMT",
+          "description": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading..."
         }
       ],
-      "summary": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+      "summary": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
+      "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
-          "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
-          "published": "Tue, 15 Dec 2026 17:03:47 GMT",
-          "description": "Instead of joint communiques, multilateral declarations or policies, this summit was largely a commercial transaction Away from the video call with Vladimir Putin denying he had ever invaded Ukraine and the insistence by Xi Jinping that China’s dominance of world manufacturing was a contribution to multilateralism, Donald Trump had an array of profitable side hustles going at the G20 summit at his Florida estates all designed to benefit the US. It is a far cry from when such summits discussed development, debt or the climate crisis. Indeed this was not really a summit about joint communiques, multilateral declarations or policies (reflected in the US’s late preparation of summit papers for visiting delegations) but one about bilateral deals – peace deals, trade deals, arms deals and infrastructure deals. The summit just provided a convenient backdrop to getting everyone to sign on the relevant dotted line. Continue reading..."
+          "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+          "published": "Tue, 15 Dec 2026 23:03:14 GMT",
+          "description": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings The Food and Drug Administration (FDA) has approved the first screening test for cancer that uses a blood draw. The Galleri test, created by Grail, searches for cancer signals in “cell-free DNA”, or fragments of DNA that float freely in the bloodstream. Even as doctors expressed cautious optimism about the new test – most types of cancer have no screening – it remains unclear whether the new test will translate to improved cancer survival. Continue reading..."
         }
       ],
-      "summary": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
+      "summary": "Food and Drug Administration approves first blood-draw cancer-screening test",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "New York becomes second US city to ban surveillance pricing",
+      "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "New York becomes second US city to ban surveillance pricing",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/new-york-surveillance-pricing-ban",
-          "published": "Tue, 15 Dec 2026 16:04:01 GMT",
-          "description": "New law prohibits companies from offering consumers different prices based on personal information New York City banned companies from using personal information to set different prices for different shoppers on Monday, a practice known as surveillance pricing or personalized pricing. Other parts of the US have made similar moves to restrict the AI-fueled differentiation, calling it detrimental to consumers. The new law, which follows a similar ⁠ban in Seattle, ⁠is among the first ​wave of personalized pricing bans taking effect in US cities and states in 2027, as consumers grapple with a rising cost of living ⁠and higher food prices. Continue reading..."
+          "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+          "published": "Tue, 15 Dec 2026 22:18:24 GMT",
+          "description": "Charges against Jesus Ochoa, a Customs and Border Protection agent, come nearly a year after Pretti was killed Minnesota prosecutors have charged a federal agent with second-degree murder in the death of Alex Pretti , a Minneapolis nurse who was shot and killed nearly a year ago on the streets of Minneapolis. The Hennepin county attorney, Mary Moriarty, filed the charges on Tuesday against Jesus Ochoa, a federal Customs and Border Protection agent from Texas. Continue reading..."
         }
       ],
-      "summary": "New York becomes second US city to ban surveillance pricing",
+      "summary": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Couple running unlicensed daycare arrested after baby fatally mauled by raccoon",
+      "title": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Couple running unlicensed daycare arrested after baby fatally mauled by raccoon",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/unlicensed-daycare-baby-mauled-raccoon",
-          "published": "Tue, 15 Dec 2026 15:26:40 GMT",
-          "description": "Investigators found 13 other children younger than four in home, with only one adult supervising them A husband and wife operating an evidently unlicensed childcare facility in Florida were arrested after a four-month-old girl was fatally mauled by a raccoon the couple kept in their home, authorities said. Cynthia Marie Roe, 43, and her husband, 42-year-old Robert Roe, were charged with child neglect with great bodily harm or disfigurement as well as aggravated manslaughter of a child, said Paul Blackman, the Highlands county sheriff, at a news conference on Monday. Continue reading..."
+          "title": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
+          "published": "Tue, 15 Dec 2026 21:58:49 GMT",
+          "description": "Kathy Hochul announces investment in additional gates, after three teenagers entered subway illegally before attack Kathy Hochul has pledged $350m towards additional fare gates across New York City’s subway stations amid growing public safety concerns following last month’s brutal killing of Jacky Jie Cai Liang , a Brooklyn chef who was attacked on the subway while returning home. On Tuesday, the New York governor made the announcement alongside officials from the Metropolitan Transportation Authority at Manhattan’s Broadway-Lafayette Street station, saying: “I’m announcing $350m for these gates in the MTA plan. This will bring these modern gates to yet another 50 stations. That means by just a couple of short years, and we’re speeding it up, 200 stations will have these modern gates serving more than 80% of our riders.” Continue reading..."
         }
       ],
-      "summary": "Couple running unlicensed daycare arrested after baby fatally mauled by raccoon",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "California court indicates it may block commutation of more than 500 death sentences",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "California court indicates it may block commutation of more than 500 death sentences",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/california-supreme-court-death-sentence-commutations",
-          "published": "Tue, 15 Dec 2026 14:58:05 GMT",
-          "description": "Chief justice gives governor Gavin Newsom until Friday to submit additional details as proposal is one vote short California’s supreme court indicated on Monday evening that the governor, Gavin Newsom , is one vote short of being granted the authority to commute , in one fell swoop, hundreds of death sentences to life in prison without the possibility of parole. In a letter to Newsom, Chief Justice Patricia Guerrero said three justices support his proposal for universal commutation, while two oppose it. Four justices must agree for the clemency plan to go forward. Guerrero gave the governor and other parties who gave testimony until noon on Friday to submit additional information for the court’s consideration. Continue reading..."
-        }
-      ],
-      "summary": "California court indicates it may block commutation of more than 500 death sentences",
+      "summary": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
       "summary_type": "headline_digest"
     },
     {
@@ -1773,43 +1773,13 @@
     },
     {
       "section": "Verden",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 10:24:52 GMT",
-          "description": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
-        }
-      ],
-      "summary": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 08:47:52 GMT",
-          "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
-        }
-      ],
-      "summary": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
       "sources": [
         {
           "name": "BBC",
           "title": "Russia and Ukraine begin largest prisoner exchange of the war",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 17:38:11 GMT",
+          "published": "Tue, 15 Dec 2026 21:32:38 GMT",
           "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
         }
       ],
@@ -1824,7 +1794,7 @@
           "name": "BBC",
           "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
           "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 17:45:32 GMT",
+          "published": "Tue, 15 Dec 2026 18:22:58 GMT",
           "description": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
         }
       ],
@@ -1863,6 +1833,21 @@
     },
     {
       "section": "Verden",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+          "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 19:32:53 GMT",
+          "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices."
+        }
+      ],
+      "summary": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Belgium confirms raids on houses linked to DR Congo president",
       "sources": [
         {
@@ -1878,17 +1863,17 @@
     },
     {
       "section": "Verden",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
       "sources": [
         {
           "name": "BBC",
-          "title": "Venezuela pardons more than 1,000 people detained over political protests",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 11:21:45 GMT",
-          "description": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed."
+          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 11:32:52 GMT",
+          "description": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice."
         }
       ],
-      "summary": "Venezuela pardons more than 1,000 people detained over political protests",
+      "summary": "South Africa's top court strikes down rape law in landmark ruling on consent",
       "summary_type": "headline_digest"
     },
     {
@@ -1904,21 +1889,6 @@
         }
       ],
       "summary": "Three people injured after planes clip tails at JFK airport in New York",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 11:32:52 GMT",
-          "description": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice."
-        }
-      ],
-      "summary": "South Africa's top court strikes down rape law in landmark ruling on consent",
       "summary_type": "headline_digest"
     },
     {
@@ -1949,6 +1919,21 @@
         }
       ],
       "summary": "Top court asks for Air India crash report to be submitted confidentially",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 11:21:45 GMT",
+          "description": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed."
+        }
+      ],
+      "summary": "Venezuela pardons more than 1,000 people detained over political protests",
       "summary_type": "headline_digest"
     },
     {
@@ -1998,6 +1983,21 @@
     },
     {
       "section": "Verden",
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 17:42:03 GMT",
+          "description": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days."
+        }
+      ],
+      "summary": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Massive search operation after mine explosion in West Bengal",
       "sources": [
         {
@@ -2009,21 +2009,6 @@
         }
       ],
       "summary": "Massive search operation after mine explosion in West Bengal",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Diplomacy and Trump branding collide at G20 summit",
-          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 14 Dec 2026 21:38:18 GMT",
-          "description": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami."
-        }
-      ],
-      "summary": "Diplomacy and Trump branding collide at G20 summit",
       "summary_type": "headline_digest"
     },
     {
@@ -2043,17 +2028,17 @@
     },
     {
       "section": "Verden",
-      "title": "Satellite images reveal scale of Serbia blast damage",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
       "sources": [
         {
           "name": "BBC",
-          "title": "Satellite images reveal scale of Serbia blast damage",
-          "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 14 Dec 2026 18:07:22 GMT",
-          "description": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows."
+          "title": "Diplomacy and Trump branding collide at G20 summit",
+          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 14 Dec 2026 21:38:18 GMT",
+          "description": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami."
         }
       ],
-      "summary": "Satellite images reveal scale of Serbia blast damage",
+      "summary": "Diplomacy and Trump branding collide at G20 summit",
       "summary_type": "headline_digest"
     },
     {
@@ -2073,6 +2058,21 @@
     },
     {
       "section": "Verden",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 08:47:52 GMT",
+          "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
+        }
+      ],
+      "summary": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "How India became the world's 'protest capital'",
       "sources": [
         {
@@ -2084,21 +2084,6 @@
         }
       ],
       "summary": "How India became the world's 'protest capital'",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 13 Dec 2026 19:02:42 GMT",
-          "description": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy."
-        }
-      ],
-      "summary": "A year on from Bondi shooting, a divided Australia looks for hope",
       "summary_type": "headline_digest"
     },
     {
@@ -3798,6 +3783,21 @@
     },
     {
       "section": "Videnskab",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+          "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+          "published": "Tue, 15 Dec 2026 18:21:41 +0000",
+          "description": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]"
+        }
+      ],
+      "summary": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "Great Egret at NASA Kennedy",
       "sources": [
         {
@@ -3932,21 +3932,6 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Videnskab",
-      "title": "Record Heat in California’s Coastal Waters",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Record Heat in California’s Coastal Waters",
-          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-          "published": "Mon, 14 Dec 2026 05:01:00 +0000",
-          "description": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs."
-        }
-      ],
-      "summary": "Record Heat in California’s Coastal Waters",
-      "summary_type": "headline_digest"
-    },
-    {
       "section": "Lokalt",
       "title": "Anholdelsesaktion mod falske bankbude",
       "sources": [
@@ -4012,12 +3997,52 @@
       ],
       "summary": "Fire fængslet - mistænkt for indbrud",
       "summary_type": "headline_digest"
+    },
+    {
+      "section": "Lokalt",
+      "title": "Nordsjællands Politi: Uddrag af døgnrapporten 14.-15. december 2026",
+      "sources": [
+        {
+          "name": "Nordsjællands Politi (døgnrapport)",
+          "title": "Nordsjællands Politi: Uddrag af døgnrapporten 14.-15. december 2026",
+          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-14-15-december-2026/2026/12/15",
+          "published": "Tue, 15 Dec 2026 00:00:00 +0100",
+          "description": "Nordsjællands Politi: Uddrag af døgnrapporten 14.-15. december 2026 Kontaktbedragerier, anholdelsesaktion, skøjteri på tynd is og biler forulykkede på grund af glat føre. Hermed et uddrag af døgnrapporten fra Nordsjællands Politi 14. -15. december. Tyveri fra byggeplads, Rudersdal Mandag formiddag klokken 08.01 modtog Nordsjællands Politi en anmeldelse om tyveri fra en byggeplads i Rudersdal. Tyveriet var sket i løbet af weekenden, men blev først opdaget mandag morgen. Her var en del værktøj – heriblandt flere slagboremaskiner af mærket Hilti, blevet stjålet fra byggepladsen. Det var ukendt, hvordan tyvene havde skaffet sig adgang til området, hvor der både skulle bruges nøgle og var vagter. Forsøg på kontaktbedrageri, Hørsholm En 83-årig kvinde fra Hørsholm blev mandag formiddag forsøgt bedraget af en person, som udgav sig for at være fra Køge Politi. Personen, som udgav sig for at være betjent, kaldte sig Annika Nordahl og oplyste, at der var hævet 26.000 kroner fra anmelders konto. I den forbindelse ønskede betjenten at få oplysninger om den 83-åriges kvindes MitID, hvilket hun afviste. Kvinden anmeldte herefter forholdet til politiet, som i øvrigt oplyste, at politiet aldrig kunne finde på at bede om den slags oplysninger – hverken telefonisk eller ved personligt fremmøde. Anholdelsesaktion, kontaktbedragere Nordsjællands Politi gennemførte mandag en koordineret anholdelsesaktion i samarbejde med andre politikredse mod en række såkaldte ”bankbude”, som har begået bedragerier særligt mod ældre i Nordsjællands Politikreds. I alt blev fire personer anholdt og sigtet for bedrageri af særlig grov beskaffenhed efter straffelovens § 279 og § 286 stk. 2. Alle personer blev afhørt og sigtet og kan nu se frem til en indkaldelse for retten eller en bøde for forholdene. Skøjtede på sø med tynd is, Kgs. Lyngby En 47-årig mand kontaktede mandag eftermiddag politiet, da han havde set en ung mand skøjte på en sø, hvor isen endnu ikke var særlig tyk. Manden oplyste, at søens vand havde været flydende for få dage siden, og at det derfor forekom for farligt at skøjte på søen allerede nu. Indbrud i villa, Værløse En 17-årig mand anmeldte mandag kort før klokken 18 indbrud i en villa, som havde fundet sted natten mellem lørdag og søndag, mens han havde holdt fest for venner og bekendte. Under festen var tre uindbudte gæster mødt op. Fra videoovervågning uden for huset kunne det høres, at de tre personer planlagde at tage nogle ting med fra huset og forlade festen. Den 17-årige mand fortalte, at der var blevet stjålet AirPods og hudplejeprodukter. Via en Snapcharprofil havde de tre gerningspersoner indrømmet, at de havde stjålet tingene, men også at de ikke havde i sinde at aflevere tingene tilbage. Kontaktbedrageri, Hørsholm Mandag aften anmeldte en 83-årig kvinde et kontaktbedrageri fra fredag omkring klokken 15. Kvinden var blevet kontaktet telefonisk af “Erling Torsky”, som udgav sig for at være fra Nordsjællands politi. Erling havde oplyst, at kvindens bankoplysninger for i fare for at blive misbrugt, og at han ville sende en mand ud til at hente hendes dankort. Manden beskrives af kvinden som ca. 20-30 år,170-180 cm høj, spinkel, hvid i huden og talte flydende dansk. Han var iklædt lysebrun basketball-kasket, sort vinterjakke, sorte bukser og sorte sko. Der var blevet hævet i alt 88.000. kr. fra to forskellige bankkonti. Flere bilister mistede kontrollen over deres biler pga. glat føre, Hillerød Politiet modtog i løbet af mandag flere anmeldelser om færdselsuheld på grund af glat føre. Eksempelvis kontaktede en 30-årig kvinde kort før midtnat politiet, hvor hun kom kørende ad Helsingevej i nordgående retning, hvor hun mistede kontrollen over sin bil på grund af vejrforholdene. Bilen rullede rundt og kørte ned i en grøft, hvor bilen landede på hjulene nede i grøften. Kvinden fik lidt småskrammer, men kunne stå og gå ved patruijens ankomst. Del Del"
+        }
+      ],
+      "summary": "Nordsjællands Politi: Uddrag af døgnrapporten 14.-15. december 2026",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Lokalt",
+      "title": "Nordsjællands Politi: Uddrag af døgnrapporten 13.- 14. december 2026",
+      "sources": [
+        {
+          "name": "Nordsjællands Politi (døgnrapport)",
+          "title": "Nordsjællands Politi: Uddrag af døgnrapporten 13.- 14. december 2026",
+          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-13-14-december-2026/2026/12/14",
+          "published": "Mon, 14 Dec 2026 00:00:00 +0100",
+          "description": "Nordsjællands Politi: Uddrag af døgnrapporten 13.- 14. december 2026 Hermed et uddrag af døgnrapporten fra Nordsjællands Politi fra 13.-14. december 2026. Tyveri af forsendelse, Vedbæk En 63-årig mand anmeldte søndag morgen et tyveri af forsendelse,  en pakke, som stod foran hans hoveddør. Manden oplyste, at to unge mænd havde stjålet pakken. Den ene beskrives af den 63-årige som 15-18 år, 170-175 cm, almindelig kropsbygning, iklædt mørkeblå jakke med hætte, mørkeblå cowboybukser og sorte sko, mens den anden beskrives som 15-18 år, 170-175 cm. og almindelig kropsbygning. Bedrageri, Hørsholm En 86-årig kvinde blev i sidste uge ringet op af en person med hemmeligt nummer, der udgav sig for at være fra Køge Politi. Gerningspersonen fortalte, at hendes computer var blevet hacket, og at man ville komme og afhente hendes kreditkort. Tre timer senere mødte en person op på adressen og havde afhentet to kreditkort. Kvinden havde ikke oplyst kode til kreditkortene. Siden var der blevet ringet til hende hver 3. time fredag, lørdag havde der været fem opkald, mens der søndag havde været tre opkald, og de ville ringe igen kl. 15 søndag eftermiddag. Den 86-årige kunne se på sin netbank, at der var blevet hævet over 35.000 kroner. Brand i skur, Espergærde Nordsjællands Politi modtog natten til mandag klokken 02.34 en anmeldelse om brand i et skur ved privat beboelse i Espergærde. Ved politi og beredskabs fremkomst var skuret overtændt, og der stod høje flammer fra træbeklædningen. Beboerne fra huset havde evakueret sig selv, men på grund af spredningsfare blev beboerne i huset ved siden af også evakueret. Godt en time senere kunne beboerne returnere til deres hjem. En brandundersøgelse skal nu fastslå, hvad der var årsagen til branden. Del Del"
+        }
+      ],
+      "summary": "Nordsjællands Politi: Uddrag af døgnrapporten 13.- 14. december 2026",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Lokalt",
+      "title": "Nordsjællands politi: uddrag af døgnrapporten 10.-11. december 2026",
+      "sources": [
+        {
+          "name": "Nordsjællands Politi (døgnrapport)",
+          "title": "Nordsjællands politi: uddrag af døgnrapporten 10.-11. december 2026",
+          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-10-11-december-2026/2026/12/11",
+          "published": "Fri, 11 Dec 2026 00:00:00 +0100",
+          "description": "Nordsjællands politi: uddrag af døgnrapporten 10.-11. december 2026 Indbrud i campingvogn, kontaktbedragerier og brand i garage. Her er et uddrag af døgnrapporten. Indbrud i campingvogn, Hundested En 52-årig kvinde anmeldte torsdag formiddag et indbrud, som havde fundet sted mellem  den 11. og 7. december. Kvinden oplyste, at de havde haft indbrud i deres campingvogn, og at der var spor efter indstigning via bagklappen, hvor låsen var trukket ud af hængslet og slået af. Gerningspersonen var umiddelbart kun sluppet afsted med en gasflaske på 10 liter fra campingvognen. Kontaktbedrageri, Hørsholm En 80-årig kvinde blev midt på ugen kontaktet af en kvinde, der udgav sig for at hedde Signe og arbejde i en it-afdeling. Hun fortalte den 80-årige, at hun havde været udsat for svindel, og at politiet ville ringe hende op. Efterfølgende ringede en mand ved navn Jens Quist fra politiet til hende og fortalte, at de skulle bruge chippene i hendes betalingskort, idet hun var blevet hacket. Senere på dagen mødte en person op på adressen, som hun udleverede betalingskortene til. Han fik også her adgang til kvindens MitID. Dagen efter indså den 80-årige, at det var svindel, og at der var hævet omkring 24.000 kr. fra hendes konti. Brand, Frederiksværk Torsdag formiddag omkring klokken 10 modtog politiet en anmeldelse om, at der var opstået brand i en garage. I garagen var en gasovn tilsluttet en gasflaske, som stod i flammer, som var opstået på ukendt vis. Flammerne spredte sig til den øvrige del af garagen. Anmelderen, en 36-årig kvinde, forsøgte at slukke ilden uden held. Kontaktbedrageri, Hørsholm En 59-årig kvinde anmeldte torsdag eftermiddag et kontaktbedrageri. Kvinden oplyste, at hun var blevet kontaktet af en mand, som udgav sig for at være fra politiet. En person kom senere på dagen omkring klokken 18 hjem til kvinden, hvor han fik udleveret hendes kreditkort. Der blev efterfølgende hævet 16.000 fra hendes konti ad to omgange. Kontaktbedrageri, Hellerup En 70-årig kvinde blev torsdag sidst på eftermiddagen udsat for et kontaktbedrageri, hvor hun var blevet ringet op af en mand, som udgav sig for at være fra Københavns Politi. Han oplyste, at en “Adam Larsen” fra Københavns Politi ville komme hjem til hende for at lave en opgørelse over hendes ting. “Adam Larsen” dukkede efterfølgende op og fik udleveret smykker og 20.000 euro i kontanter. “Adam Larsen” beskrives af kvinden som mellemøstlig af udseende, 20-30 år, 175-185 cm, almindelig kropsbygning, sort, kort og krøllet hår og skægstubbe. Manden talte dansk og var iført sorte sko, sorte bukser, sort jakke og et armbånd på venstre arm, Del Del"
+        }
+      ],
+      "summary": "Nordsjællands politi: uddrag af døgnrapporten 10.-11. december 2026",
+      "summary_type": "headline_digest"
     }
   ],
-  "errors": [
-    {
-      "source": "Nordsjællands Politi (døgnrapport)",
-      "error": "<urlopen error timed out>"
-    }
-  ]
+  "errors": []
 }
