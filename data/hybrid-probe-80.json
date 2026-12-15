@@ -1062,7 +1062,7 @@
       "parser_reason": "Brugertallet fremgår, men ekspertens vurdering mangler.",
       "text_length": 3906,
       "method": "python",
-      "fallback_attempted": false,
+      "fallback_attempted": true,
       "quality": "delvis",
       "reason": "Brugertallet fremgår, men ekspertens vurdering mangler.",
       "sources": [
@@ -1075,7 +1075,12 @@
       ],
       "summary_da": "Det danske sociale medie Theta fik ifølge Version2 over 150.000 brugere på få dage. Platformen præsenteres som et alternativ til de store teknologiselskaber.",
       "errors": [
-        "Afkortet før abonnementstekst"
+        "Afkortet før abonnementstekst",
+        "Supplerende søgning fandt ikke ekspertens pointe. Delresuméet bygger alene på Python-teksten."
+      ],
+      "checked_urls": [
+        "https://www.mandesiden.dk/nyheder/theta-faar-skarp-kritik-endnu-mere-splittelse-og-slut-med-ytringsfriheden/",
+        "https://muckrack.com/media-outlet/version2"
       ]
     },
     {
@@ -2218,7 +2223,7 @@
     "full": 62,
     "partial": 8,
     "python": 51,
-    "fallback": 29,
+    "fallback": 30,
     "fallback_success": 19,
     "failed": 10,
     "sources": {
@@ -2295,7 +2300,7 @@
         "full": 1,
         "partial": 3,
         "python": 2,
-        "fallback": 8,
+        "fallback": 9,
         "fallback_success": 2,
         "failed": 6
       },
@@ -2312,6 +2317,6 @@
       }
     }
   },
-  "end_utc": "2026-12-15T04:51:06.380Z",
-  "duration_seconds": 304.183
+  "end_utc": "2026-12-15T04:51:28.346Z",
+  "duration_seconds": 326.149
 }
