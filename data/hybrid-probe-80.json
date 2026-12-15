@@ -1385,7 +1385,25 @@
       "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
       "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Beløb, periode og modtager fremgår.",
+      "text_length": 5492,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Beløb, periode og modtager fremgår.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-11",
+          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions"
+        }
+      ],
+      "summary_da": "USA sendte fra juli til september 2026 over en halv milliard dollar i kontanter til Venezuelas centralbank. Pengene stammede fra landets oliesalg.",
+      "errors": []
     },
     {
       "index": 51,
@@ -1393,7 +1411,25 @@
       "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
       "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Opdateret indledning handler om en anden hændelse. Begge angreb og tallene bekræftes længere nede.",
+      "text_length": 3645,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Opdateret indledning handler om en anden hændelse. Begge angreb og tallene bekræftes længere nede.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Den colombianske hær oplyser, at to separate droneangreb i det nordlige Colombia kostede seks soldater livet og sårede ni.",
+      "errors": []
     },
     {
       "index": 52,
@@ -1401,7 +1437,30 @@
       "title": "Knap en fjerdedel af borgerne i Danmark vil i 2070 være indvandrere eller efterkommere",
       "url": "https://www.dr.dk/nyheder/seneste/knap-en-fjerdedel-af-borgerene-i-danmark-vil-i-2070-vaere-indvandrere-eller-efterkommere",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Dateret omtale af fremskrivningen.",
+      "sources": [
+        {
+          "publisher": "DK Nyt",
+          "date": "2026-12-14",
+          "title": "Knap hver fjerde ventes at være indvandrer eller efterkommer i 2070",
+          "url": "https://www.dknyt.dk/artikel/knap-hver-fjerde-ventes-at-vaere-indvandrer-eller-efterkommer-i-2070"
+        }
+      ],
+      "summary_da": "Danmarks Statistik fremskriver andelen af indvandrere og efterkommere fra 16,8 procent i begyndelsen af 2026 til knap en fjerdedel i 2070. Det svarer til godt halvanden million personer.",
+      "errors": [
+        "dr_live_feed_unverified"
+      ],
+      "checked_urls": [
+        "https://www.dknyt.dk/artikel/knap-hver-fjerde-ventes-at-vaere-indvandrer-eller-efterkommer-i-2070"
+      ]
     },
     {
       "index": 53,
@@ -1409,7 +1468,31 @@
       "title": "Kraftig eksplosion på sprængstoffabrik koster 14 livet: Ekspert peger på mulige årsager",
       "url": "https://ing.dk/artikel/kraftig-eksplosion-paa-spraengstoffabrik-koster-14-livet-ekspert-peger-paa-mulige-aarsager",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "Afkortet før abonnementstekst",
+      "text_length": 1507,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "delvis",
+      "reason": "Reuters bekræfter det opdaterede dødstal. Den konkrete ekspertvurdering mangler.",
+      "sources": [
+        {
+          "publisher": "Reuters via MarketScreener",
+          "date": "2026-12-14",
+          "title": "Serbian explosives plant blast threatens already tight European TNT supply | MarketScreener",
+          "url": "https://www.marketscreener.com/news/serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply-ce7850deda88ff2c"
+        }
+      ],
+      "summary_da": "Eksplosioner på en fabrik i Serbien kostede 14 mennesker livet og beskadigede hundredvis af boliger, skriver Reuters. Årsagen var fortsat uafklaret mandag.",
+      "errors": [
+        "Afkortet før abonnementstekst"
+      ],
+      "checked_urls": [
+        "https://www.marketscreener.com/news/serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply-ce7850deda88ff2c",
+        "https://www.svt.se/nyheter/utrikes/experten-om-explosionen-borde-aldrig-ha-hant"
+      ]
     },
     {
       "index": 54,
@@ -1417,7 +1500,33 @@
       "title": "Ny ungdomsuddannelse koster ekstra it-regning på over 300 millioner",
       "url": "https://www.version2.dk/artikel/ny-ungdomsuddannelse-koster-ekstra-it-regning-paa-over-300-millioner",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Afgørelse og partiets egen beløbsangivelse i aktstykke 103.",
+      "sources": [
+        {
+          "publisher": "Folketinget",
+          "date": "2026-12-10",
+          "title": "Aktstk. 103 - 2026-27 (oversigt): Aktstykke om igangsættelsen af it- og dataunderstøttelsen af epx-programmet / Folketinget",
+          "url": "https://www.ft.dk/samling/20261/aktstykke/aktstk.103/index.htm"
+        }
+      ],
+      "summary_da": "Finansudvalget har godkendt igangsættelsen af it-arbejdet til epx. Liberal Alliance stemte imod og opgjorde i sin bemærkning regningen inklusive renter til 372,5 millioner kroner.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://www.ft.dk/da/udvalg/udvalgene/fiu/dokumenter/seneste_udvalgsdokumenter?committeeAbbreviation=FIU&pageSize=100&sortOrder=desc&totalNumberOfRecords=1034",
+        "https://www.finanslov.dk/203",
+        "https://www.ft.dk/samling/20261/aktstykke/aktstk.103/afgjort.htm",
+        "https://www.ft.dk/samling/20261/aktstykke/aktstk.103/index.htm"
+      ]
     },
     {
       "index": 55,
@@ -1622,13 +1731,13 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 30,
-    "success": 43,
-    "full": 39,
-    "partial": 4,
-    "python": 31,
-    "fallback": 19,
-    "fallback_success": 12,
+    "pending": 25,
+    "success": 48,
+    "full": 43,
+    "partial": 5,
+    "python": 33,
+    "fallback": 22,
+    "fallback_success": 15,
     "failed": 7,
     "sources": {
       "BBC Technology": {
@@ -1655,57 +1764,57 @@
       },
       "The Guardian": {
         "total": 10,
-        "pending": 4,
-        "success": 6,
-        "full": 6,
+        "pending": 3,
+        "success": 7,
+        "full": 7,
         "partial": 0,
-        "python": 6,
+        "python": 7,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC": {
         "total": 10,
-        "pending": 4,
-        "success": 6,
-        "full": 6,
+        "pending": 3,
+        "success": 7,
+        "full": 7,
         "partial": 0,
-        "python": 6,
+        "python": 7,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "DR": {
         "total": 10,
-        "pending": 4,
-        "success": 6,
-        "full": 6,
+        "pending": 3,
+        "success": 7,
+        "full": 7,
         "partial": 0,
         "python": 0,
-        "fallback": 6,
-        "fallback_success": 6,
+        "fallback": 7,
+        "fallback_success": 7,
         "failed": 0
       },
       "Ingeniøren": {
         "total": 10,
-        "pending": 4,
-        "success": 3,
+        "pending": 3,
+        "success": 4,
         "full": 1,
-        "partial": 2,
+        "partial": 3,
         "python": 1,
-        "fallback": 5,
-        "fallback_success": 2,
+        "fallback": 6,
+        "fallback_success": 3,
         "failed": 3
       },
       "Version2": {
         "total": 10,
-        "pending": 4,
-        "success": 2,
-        "full": 0,
+        "pending": 3,
+        "success": 3,
+        "full": 1,
         "partial": 2,
         "python": 2,
-        "fallback": 4,
-        "fallback_success": 0,
+        "fallback": 5,
+        "fallback_success": 1,
         "failed": 4
       },
       "NASA": {
