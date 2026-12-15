@@ -288,7 +288,25 @@
       "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
       "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Rute og passagertal er angivet.",
+      "text_length": 2995,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Rute og passagertal er angivet.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-14",
+          "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu"
+        }
+      ],
+      "summary_da": "Somali Airlines genoptog driften efter 35 år med en flyvning fra Mogadishu til Nairobi med 164 passagerer.",
+      "errors": []
     },
     {
       "index": 11,
@@ -296,7 +314,25 @@
       "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
       "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Beslutning og hændelse identificeret.",
+      "text_length": 5762,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Beslutning og hændelse identificeret.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Israels nye regering har enstemmigt godkendt en undersøgelse på højeste niveau af det Hamas-ledede angreb den 7. oktober 2023.",
+      "errors": []
     },
     {
       "index": 12,
@@ -304,7 +340,31 @@
       "title": "Evakuering på Den Danske Filmskole efter brand",
       "url": "https://www.dr.dk/nyheder/seneste/evakuering-paa-den-danske-filmskole-efter-brand",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Dateret udtalelse fra vagtchefen.",
+      "sources": [
+        {
+          "publisher": "Ritzau via Pulsnyt",
+          "date": "2026-12-14",
+          "title": "Brandvæsnet til stede ved brand på Filmskolen",
+          "url": "https://pulsnyt.dk/brand-paa-filmskolen/"
+        }
+      ],
+      "summary_da": "En brand i elektronik i en biograf på Den Danske Filmskole førte til evakuering. Ifølge politiet kom ingen til skade, og branden spredte sig ikke.",
+      "errors": [
+        "dr_live_feed_unverified"
+      ],
+      "checked_urls": [
+        "https://ni.dk/ni-news/id/8ce7263b-a361-4a8b-8f9c-f580f76846bd/Elektronik-startede-brand-i-biograf-p%C3%A5-Filmskolen",
+        "https://pulsnyt.dk/brand-paa-filmskolen/"
+      ]
     },
     {
       "index": 13,
@@ -312,7 +372,27 @@
       "title": "Atomkraft-rapport udskældt af Ingeniørens læsere: Nu svarer forfatteren igen",
       "url": "https://ing.dk/artikel/atomkraft-rapport-udskaeldt-af-ingenioerens-laesere-nu-svarer-forfatteren-igen",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "delvis",
+      "parser_reason": "Kun første svar er intakt. Øvrig kritik er udeladt.",
+      "text_length": 2923,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "delvis",
+      "reason": "Kun første svar er intakt. Øvrig kritik er udeladt.",
+      "sources": [
+        {
+          "publisher": "Ingeniøren",
+          "date": "2026-12-14",
+          "title": "Atomkraft-rapport udskældt af Ingeniørens læsere: Nu svarer forfatteren igen",
+          "url": "https://ing.dk/artikel/atomkraft-rapport-udskaeldt-af-ingenioerens-laesere-nu-svarer-forfatteren-igen"
+        }
+      ],
+      "summary_da": "Anton Såmark-Roth afviser, at Quantified Carbon er betalt af atomkraftlobbyen. Han oplyser, at Kernekraftalliancen bestilte analysen af atomkraftens økonomi.",
+      "errors": [
+        "Afkortet før abonnementstekst"
+      ]
     },
     {
       "index": 14,
@@ -320,7 +400,27 @@
       "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
       "url": "https://www.version2.dk/artikel/cpr-systemet-ramt-af-nyt-massivt-angreb-nyt-system-kan-tage-aarevis-udvikle",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "delvis",
+      "parser_reason": "Hændelsen er dokumenteret, men tidsplanen for et nyt system mangler.",
+      "text_length": 8038,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "delvis",
+      "reason": "Hændelsen er dokumenteret, men tidsplanen for et nyt system mangler.",
+      "sources": [
+        {
+          "publisher": "Version2",
+          "date": "2026-12-14",
+          "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
+          "url": "https://www.version2.dk/artikel/cpr-systemet-ramt-af-nyt-massivt-angreb-nyt-system-kan-tage-aarevis-udvikle"
+        }
+      ],
+      "summary_da": "Ministeriet oplyser, at 250 personers CPR-numre blev stjålet natten til lørdag. Det var det tredje angreb på fire måneder.",
+      "errors": [
+        "Afkortet før abonnementstekst"
+      ]
     },
     {
       "index": 15,
@@ -845,13 +945,13 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 70,
-    "success": 8,
-    "full": 8,
-    "partial": 0,
-    "python": 6,
-    "fallback": 4,
-    "fallback_success": 2,
+    "pending": 65,
+    "success": 13,
+    "full": 11,
+    "partial": 2,
+    "python": 10,
+    "fallback": 5,
+    "fallback_success": 3,
     "failed": 2,
     "sources": {
       "BBC Technology": {
@@ -878,55 +978,55 @@
       },
       "The Guardian": {
         "total": 10,
-        "pending": 9,
-        "success": 1,
-        "full": 1,
+        "pending": 8,
+        "success": 2,
+        "full": 2,
         "partial": 0,
-        "python": 1,
+        "python": 2,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC": {
         "total": 10,
-        "pending": 9,
-        "success": 1,
-        "full": 1,
+        "pending": 8,
+        "success": 2,
+        "full": 2,
         "partial": 0,
-        "python": 1,
+        "python": 2,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "DR": {
         "total": 10,
-        "pending": 9,
-        "success": 1,
-        "full": 1,
+        "pending": 8,
+        "success": 2,
+        "full": 2,
         "partial": 0,
         "python": 0,
-        "fallback": 1,
-        "fallback_success": 1,
+        "fallback": 2,
+        "fallback_success": 2,
         "failed": 0
       },
       "Ingeniøren": {
         "total": 10,
-        "pending": 9,
-        "success": 0,
+        "pending": 8,
+        "success": 1,
         "full": 0,
-        "partial": 0,
-        "python": 0,
+        "partial": 1,
+        "python": 1,
         "fallback": 1,
         "fallback_success": 0,
         "failed": 1
       },
       "Version2": {
         "total": 10,
-        "pending": 9,
-        "success": 0,
+        "pending": 8,
+        "success": 1,
         "full": 0,
-        "partial": 0,
-        "python": 0,
+        "partial": 1,
+        "python": 1,
         "fallback": 1,
         "fallback_success": 0,
         "failed": 1
