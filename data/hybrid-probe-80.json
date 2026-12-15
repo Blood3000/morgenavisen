@@ -1115,7 +1115,25 @@
       "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
       "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Identiteten er ikke uafhængigt bekræftet i teksten og omtales med forbehold.",
+      "text_length": 7467,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Identiteten er ikke uafhængigt bekræftet i teksten og omtales med forbehold.",
+      "sources": [
+        {
+          "publisher": "BBC Technology",
+          "date": "2026-12-11",
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "En sikkerhedsforsker har offentliggjort slørede billeder af pas, der angiveligt tilhører blandt andre Harry og Meghan. Han siger, at de berørte systemfejl nu er rettet.",
+      "errors": []
     },
     {
       "index": 41,
@@ -1123,7 +1141,25 @@
       "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
       "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Fund og omfang fremgår.",
+      "text_length": 5576,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Fund og omfang fremgår.",
+      "sources": [
+        {
+          "publisher": "BBC Science",
+          "date": "2026-12-11",
+          "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+          "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Arkæologer undersøger rester af over 20 mennesker fundet ved Tower of London. Udgravningen er den største på det kongelige anlæg i 30 år.",
+      "errors": []
     },
     {
       "index": 42,
@@ -1131,7 +1167,25 @@
       "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
       "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Biografiske oplysninger i nekrologen.",
+      "text_length": 3030,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Biografiske oplysninger i nekrologen.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-14",
+          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+        }
+      ],
+      "summary_da": "Paul Martin er død som 88-årig. Han var canadisk premierminister fra 2003 til 2006 og spillede en central rolle i oprettelsen af G20.",
+      "errors": []
     },
     {
       "index": 43,
@@ -1139,7 +1193,25 @@
       "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
       "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Rapportens periode og tal er angivet.",
+      "text_length": 5775,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Rapportens periode og tal er angivet.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "En opgørelse placerer Nigeria efter Ukraine som landet med flest konfliktdræbte. Over 15.400 mennesker blev dræbt i Nigeria fra december 2025 til november 2026.",
+      "errors": []
     },
     {
       "index": 44,
@@ -1147,7 +1219,30 @@
       "title": "'Farlig eskalering' siger Kuwait om iransk droneangreb",
       "url": "https://www.dr.dk/nyheder/seneste/farlig-eskalering-siger-kuwait-om-iransk-droneangreb",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Artiklen skelner mellem parternes udmeldinger.",
+      "sources": [
+        {
+          "publisher": "ABC Nyheter",
+          "date": "2026-12-14",
+          "title": "Iran tar på seg ansvaret for droneangrep i Kuwait – Kuwait kaller det farlig eskalering",
+          "url": "https://www.abcnyheter.no/nyheter/iran-tar-pa-seg-ansvaret-for-droneangrep-i-kuwait-kuwait-kaller-det-farlig-eskalering/1762635"
+        }
+      ],
+      "summary_da": "Iran siger, at det angreb en amerikansk base i Kuwait. Kuwait meldte om droner og advarede om en farlig eskalering, der truer sikkerheden i regionen.",
+      "errors": [
+        "dr_live_feed_unverified"
+      ],
+      "checked_urls": [
+        "https://www.abcnyheter.no/nyheter/iran-tar-pa-seg-ansvaret-for-droneangrep-i-kuwait-kuwait-kaller-det-farlig-eskalering/1762635"
+      ]
     },
     {
       "index": 45,
@@ -1432,68 +1527,68 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 40,
-    "success": 35,
-    "full": 31,
+    "pending": 35,
+    "success": 40,
+    "full": 36,
     "partial": 4,
-    "python": 25,
-    "fallback": 15,
-    "fallback_success": 10,
+    "python": 29,
+    "fallback": 16,
+    "fallback_success": 11,
     "failed": 5,
     "sources": {
       "BBC Technology": {
         "total": 10,
-        "pending": 5,
-        "success": 5,
-        "full": 5,
+        "pending": 4,
+        "success": 6,
+        "full": 6,
         "partial": 0,
-        "python": 5,
+        "python": 6,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC Science": {
         "total": 10,
-        "pending": 5,
-        "success": 5,
-        "full": 5,
+        "pending": 4,
+        "success": 6,
+        "full": 6,
         "partial": 0,
-        "python": 5,
+        "python": 6,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "The Guardian": {
         "total": 10,
-        "pending": 5,
-        "success": 5,
-        "full": 5,
+        "pending": 4,
+        "success": 6,
+        "full": 6,
         "partial": 0,
-        "python": 5,
+        "python": 6,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC": {
         "total": 10,
-        "pending": 5,
-        "success": 5,
-        "full": 5,
+        "pending": 4,
+        "success": 6,
+        "full": 6,
         "partial": 0,
-        "python": 5,
+        "python": 6,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "DR": {
         "total": 10,
-        "pending": 5,
-        "success": 5,
-        "full": 5,
+        "pending": 4,
+        "success": 6,
+        "full": 6,
         "partial": 0,
         "python": 0,
-        "fallback": 5,
-        "fallback_success": 5,
+        "fallback": 6,
+        "fallback_success": 6,
         "failed": 0
       },
       "Ingeniøren": {
