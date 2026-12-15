@@ -1250,7 +1250,25 @@
       "title": "Nye tal afslører: Datacentre vokser i køen til elnettet",
       "url": "https://ing.dk/artikel/nye-tal-afsloerer-datacentre-vokser-i-koeen-til-elnettet",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "review_required",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "Afkortet før abonnementstekst",
+      "text_length": 3096,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Ingeniørens brødtekst stopper før opgørelsen. Cerius beskriver kapacitetsmangel, men dokumenterer ikke køens vækst.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Afkortet før abonnementstekst",
+        "Ingeniørens brødtekst stopper før opgørelsen. Cerius beskriver kapacitetsmangel, men dokumenterer ikke køens vækst."
+      ],
+      "checked_urls": [
+        "https://itb.dk/wp-content/uploads/2026/12/datacentre-i-danmark.pdf#page=7",
+        "https://cerius.dk/energinet-finder-ikke-plads-til-batterier-og-datacentre/"
+      ]
     },
     {
       "index": 46,
@@ -1258,7 +1276,25 @@
       "title": "Kommunerne kæmper med at få lukket alvorligt Microsoft-hul: »Kan ikke gå hurtigt nok med at få patchet«",
       "url": "https://www.version2.dk/artikel/kommunerne-kaemper-med-faa-lukket-alvorligt-microsoft-hul-kan-ikke-gaa-hurtigt-nok-med-faa-patchet",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "review_required",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "Afkortet før abonnementstekst",
+      "text_length": 1941,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Microsoft-opdateringen er bekræftet, men kommunernes fremdrift kan ikke verificeres.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Afkortet før abonnementstekst",
+        "Microsoft-opdateringen er bekræftet, men kommunernes fremdrift kan ikke verificeres."
+      ],
+      "checked_urls": [
+        "https://www.hk.dk/aktuelt/nyheder/2025/09/30/kommuner-mangler-alternative-strategier-til-big-tech-loesninger",
+        "https://prod.optimizely.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/ny-sarbarhed-i-udbredt-software-fa-overblik-og-opdater-berorte-systemer/"
+      ]
     },
     {
       "index": 47,
@@ -1266,7 +1302,30 @@
       "title": "Historical Wind Tunnel Gallery",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "NASA beskriver galleriets formål og konkrete eksempler.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-11",
+          "title": "Historical Wind Tunnel Gallery",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/"
+        }
+      ],
+      "summary_da": "NASA har samlet historiske fotografier af vindtunneler til undervisning i aerodynamik. Galleriet viser blandt andet anlægget til supersoniske forsøg ved Glenn Research Center.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/"
+      ]
     },
     {
       "index": 48,
@@ -1274,7 +1333,25 @@
       "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
       "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Analysens eksempler kan adskilles fra videobeskeder.",
+      "text_length": 4824,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Analysens eksempler kan adskilles fra videobeskeder.",
+      "sources": [
+        {
+          "publisher": "BBC Technology",
+          "date": "2026-12-11",
+          "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "BBC bruger en forskers adgang til pasoplysninger i seks lande til at belyse, hvordan identitetsoplysninger kan misbruges længe efter et datatab.",
+      "errors": []
     },
     {
       "index": 49,
@@ -1282,7 +1359,25 @@
       "title": "Second terminal to reopen at Holyhead Port in the new year",
       "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-10",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Tidshorisont og årsag fremgår.",
+      "text_length": 3401,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Tidshorisont og årsag fremgår.",
+      "sources": [
+        {
+          "publisher": "BBC Science",
+          "date": "2026-12-10",
+          "title": "Second terminal to reopen at Holyhead Port in the new year",
+          "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Holyhead på Anglesey ventes igen at kunne bruge to færgelejer i det nye år. Stormskader har forstyrret driften i mere end to år.",
+      "errors": []
     },
     {
       "index": 50,
@@ -1527,33 +1622,33 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 35,
-    "success": 40,
-    "full": 36,
+    "pending": 30,
+    "success": 43,
+    "full": 39,
     "partial": 4,
-    "python": 29,
-    "fallback": 16,
-    "fallback_success": 11,
-    "failed": 5,
+    "python": 31,
+    "fallback": 19,
+    "fallback_success": 12,
+    "failed": 7,
     "sources": {
       "BBC Technology": {
         "total": 10,
-        "pending": 4,
-        "success": 6,
-        "full": 6,
+        "pending": 3,
+        "success": 7,
+        "full": 7,
         "partial": 0,
-        "python": 6,
+        "python": 7,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC Science": {
         "total": 10,
-        "pending": 4,
-        "success": 6,
-        "full": 6,
+        "pending": 3,
+        "success": 7,
+        "full": 7,
         "partial": 0,
-        "python": 6,
+        "python": 7,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
@@ -1593,35 +1688,35 @@
       },
       "Ingeniøren": {
         "total": 10,
-        "pending": 5,
+        "pending": 4,
         "success": 3,
         "full": 1,
         "partial": 2,
         "python": 1,
-        "fallback": 4,
+        "fallback": 5,
         "fallback_success": 2,
-        "failed": 2
+        "failed": 3
       },
       "Version2": {
         "total": 10,
-        "pending": 5,
+        "pending": 4,
         "success": 2,
         "full": 0,
         "partial": 2,
         "python": 2,
-        "fallback": 3,
+        "fallback": 4,
         "fallback_success": 0,
-        "failed": 3
+        "failed": 4
       },
       "NASA": {
         "total": 10,
-        "pending": 5,
-        "success": 5,
-        "full": 5,
+        "pending": 4,
+        "success": 6,
+        "full": 6,
         "partial": 0,
         "python": 2,
-        "fallback": 3,
-        "fallback_success": 3,
+        "fallback": 4,
+        "fallback_success": 4,
         "failed": 0
       }
     }
