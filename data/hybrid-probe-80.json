@@ -1802,7 +1802,25 @@
       "title": "Tax rebates to help councils clear up illegal waste sites",
       "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-10",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Beløb og målgruppe er angivet.",
+      "text_length": 4282,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Beløb og målgruppe er angivet.",
+      "sources": [
+        {
+          "publisher": "BBC Science",
+          "date": "2026-12-10",
+          "title": "Tax rebates to help councils clear up illegal waste sites",
+          "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Engelske kommuner kan få refunderet deponeringsafgift ved oprydning på ulovlige lossepladser. Ordningen på 37,5 millioner pund skal mindske kommunernes udgifter.",
+      "errors": []
     },
     {
       "index": 66,
@@ -1810,7 +1828,25 @@
       "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
       "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
       "date": "2026-12-10",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Bekræftelse fra køberen.",
+      "text_length": 1588,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Bekræftelse fra køberen.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-10",
+          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed"
+        }
+      ],
+      "summary_da": "Museo de la Moda i Santiago i Chile har købt prinsesse Dianas berømte sorte kjole for 5,8 millioner dollar. Museet bekræftede købet over for avisen.",
+      "errors": []
     },
     {
       "index": 67,
@@ -1818,7 +1854,25 @@
       "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
       "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Kongens udtalelse er identificeret.",
+      "text_length": 3799,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Kongens udtalelse er identificeret.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+          "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Marokkos kong Mohammed VI bød udnævnelsen af Gadi Eisenkot som israelsk premierminister velkommen og fremhævede familiens marokkansk-jødiske rødder.",
+      "errors": []
     },
     {
       "index": 68,
@@ -1826,7 +1880,33 @@
       "title": "Rekordmange pensionister i arbejde",
       "url": "https://www.dr.dk/nyheder/seneste/rekordmange-pensionister-i-arbejde",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Dateret omtale med præcise tal, periode og henvisning til DR og STAR.",
+      "sources": [
+        {
+          "publisher": "Polonia.dk",
+          "date": "2026-12-14",
+          "title": "Ponad 100 000 emerytów w Danii pracuje, a folkepension im nie spada - Polonia.dk",
+          "url": "https://polonia.dk/news/view/2029"
+        }
+      ],
+      "summary_da": "I oktober 2026 arbejdede 100.488 danskere samtidig med, at de fik folkepension. Det er rekord og 6,8 procent flere end året før, viser tal fra Styrelsen for Arbejdsmarked og Rekruttering.",
+      "errors": [
+        "dr_live_feed_unverified"
+      ],
+      "checked_urls": [
+        "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/januar/kommentar-rekordmange-seniorer-er-i-job-efter-de-har-krydset-folkepensionsalderen/",
+        "https://polonia.dk/news/view/2029",
+        "https://www.dknyt.dk/ritzau/e2d82a7f-212e-4f06-adfa-6033fad6beee",
+        "https://syfeed.com/da-dk/news-details/rekordmange-pensionister-i-arbejde-nyheder-dr_40556859.html"
+      ]
     },
     {
       "index": 69,
@@ -1834,7 +1914,27 @@
       "title": "Ny brøler på skandaleramt københavnerhospital: Dele af spritnyt byggeri må rives ned",
       "url": "https://ing.dk/artikel/ny-broeler-paa-skandaleramt-koebenhavnerhospital-dele-af-spritnyt-byggeri-maa-rives-ned",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "delvis",
+      "parser_reason": "Pladsmanglen er dokumenteret, men omfanget af nedrivning fremgår ikke.",
+      "text_length": 4641,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "delvis",
+      "reason": "Pladsmanglen er dokumenteret, men omfanget af nedrivning fremgår ikke.",
+      "sources": [
+        {
+          "publisher": "Ingeniøren",
+          "date": "2026-12-14",
+          "title": "Ny brøler på skandaleramt københavnerhospital: Dele af spritnyt byggeri må rives ned",
+          "url": "https://ing.dk/artikel/ny-broeler-paa-skandaleramt-koebenhavnerhospital-dele-af-spritnyt-byggeri-maa-rives-ned"
+        }
+      ],
+      "summary_da": "Under byggeriet af Nyt Hospital Bispebjerg er der igen konstateret for lidt plads til tekniske installationer. Ingeniøren henviser til materiale fra Region Hovedstaden omtalt af Licitationen.",
+      "errors": [
+        "Afkortet før abonnementstekst"
+      ]
     },
     {
       "index": 70,
@@ -1919,13 +2019,13 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 15,
-    "success": 57,
-    "full": 51,
-    "partial": 6,
-    "python": 41,
-    "fallback": 24,
-    "fallback_success": 16,
+    "pending": 10,
+    "success": 62,
+    "full": 55,
+    "partial": 7,
+    "python": 45,
+    "fallback": 25,
+    "fallback_success": 17,
     "failed": 8,
     "sources": {
       "BBC Technology": {
@@ -1941,55 +2041,55 @@
       },
       "BBC Science": {
         "total": 10,
-        "pending": 2,
-        "success": 8,
-        "full": 8,
+        "pending": 1,
+        "success": 9,
+        "full": 9,
         "partial": 0,
-        "python": 8,
+        "python": 9,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "The Guardian": {
         "total": 10,
-        "pending": 2,
-        "success": 8,
-        "full": 8,
+        "pending": 1,
+        "success": 9,
+        "full": 9,
         "partial": 0,
-        "python": 8,
+        "python": 9,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC": {
         "total": 10,
-        "pending": 2,
-        "success": 8,
-        "full": 8,
+        "pending": 1,
+        "success": 9,
+        "full": 9,
         "partial": 0,
-        "python": 8,
+        "python": 9,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "DR": {
         "total": 10,
-        "pending": 2,
-        "success": 8,
-        "full": 8,
+        "pending": 1,
+        "success": 9,
+        "full": 9,
         "partial": 0,
         "python": 0,
-        "fallback": 8,
-        "fallback_success": 8,
+        "fallback": 9,
+        "fallback_success": 9,
         "failed": 0
       },
       "Ingeniøren": {
         "total": 10,
-        "pending": 2,
-        "success": 5,
+        "pending": 1,
+        "success": 6,
         "full": 1,
-        "partial": 4,
-        "python": 2,
+        "partial": 5,
+        "python": 3,
         "fallback": 6,
         "fallback_success": 3,
         "failed": 3
