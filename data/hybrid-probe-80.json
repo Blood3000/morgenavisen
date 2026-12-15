@@ -1664,7 +1664,32 @@
       "title": "'Næsten sikkert', at Rusland stod bag cyberangreb",
       "url": "https://www.dr.dk/nyheder/seneste/naesten-sikkert-rusland-stod-bag-cyberangreb",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Officiel udmelding med tidspunkt og sikkerhedsgrad.",
+      "sources": [
+        {
+          "publisher": "Den britiske regering",
+          "date": "2026-12-14",
+          "title": "UK sanctions Russian spies behind cyber-attack on Britain - GOV.UK",
+          "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+        }
+      ],
+      "summary_da": "Storbritannien vurderer, at den russiske efterretningstjeneste FSB næsten sikkert stod bag et cyberangreb mod landets energisektor i juni. Vurderingen blev offentliggjort sammen med Polen.",
+      "errors": [
+        "dr_live_feed_unverified"
+      ],
+      "checked_urls": [
+        "https://prepper.dk/nyheder/britisk-premierminister-rusland-stod-bag-angreb-paa-energisektoren",
+        "https://v5.dk/cybersecurity/2026/naesten-sikkert-at-rusland-stod-bag-cyberangreb-nyheder-dr",
+        "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+      ]
     },
     {
       "index": 61,
@@ -1672,7 +1697,27 @@
       "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
       "url": "https://ing.dk/artikel/cpr-systemet-ramt-af-nyt-massivt-angreb-nyt-system-kan-tage-aarevis-udvikle",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "delvis",
+      "parser_reason": "Angrebet fremgår, men afsnittet om udviklingstid er utilgængeligt.",
+      "text_length": 8038,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "delvis",
+      "reason": "Angrebet fremgår, men afsnittet om udviklingstid er utilgængeligt.",
+      "sources": [
+        {
+          "publisher": "Ingeniøren",
+          "date": "2026-12-14",
+          "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
+          "url": "https://ing.dk/artikel/cpr-systemet-ramt-af-nyt-massivt-angreb-nyt-system-kan-tage-aarevis-udvikle"
+        }
+      ],
+      "summary_da": "Ved weekendens angreb på CPR-systemet blev 250 personers CPR-numre stjålet, oplyser ministeriet. Systemet har været ramt tre gange på fire måneder.",
+      "errors": [
+        "Afkortet før abonnementstekst"
+      ]
     },
     {
       "index": 62,
@@ -1680,7 +1725,24 @@
       "title": "Efter måneders uvished: Så mange patienters data blev delt med »ulovlig« amerikansk AI",
       "url": "https://www.version2.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Alternativ kilde angiver fire hospitaler, men siger eksplicit, at antallet af patienter ikke er tilgængeligt.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "insufficient_text",
+        "Alternativ kilde angiver fire hospitaler, men siger eksplicit, at antallet af patienter ikke er tilgængeligt."
+      ],
+      "checked_urls": [
+        "https://ainews.dk/rigshospitalet-delte-patientdata-med-amerikansk-ai-uden-samtykke/"
+      ]
     },
     {
       "index": 63,
@@ -1688,7 +1750,25 @@
       "title": "Motion of Free Falling Object",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Betingelser og enheder er tydelige.",
+      "text_length": 2678,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Betingelser og enheder er tydelige.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-11",
+          "title": "Motion of Free Falling Object",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/"
+        }
+      ],
+      "summary_da": "I vakuum falder en badebold og en tungere genstand med samme acceleration. Nær Jordens overflade er den cirka 9,8 meter pr. sekund i anden, uanset størrelse og form.",
+      "errors": []
     },
     {
       "index": 64,
@@ -1696,7 +1776,25 @@
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Pris og tidspunkt fremgår som intradagsobservation.",
+      "text_length": 3578,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Pris og tidspunkt fremgår som intradagsobservation.",
+      "sources": [
+        {
+          "publisher": "BBC Technology",
+          "date": "2026-12-11",
+          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Prisen på Brent-olie faldt fredag på et tidspunkt seks procent til under 85 dollar pr. tønde. Håb om en løsning på krigen i Iran sendte prisen til det laveste niveau siden august.",
+      "errors": []
     },
     {
       "index": 65,
@@ -1821,22 +1919,22 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 20,
-    "success": 53,
-    "full": 48,
-    "partial": 5,
-    "python": 38,
-    "fallback": 22,
-    "fallback_success": 15,
-    "failed": 7,
+    "pending": 15,
+    "success": 57,
+    "full": 51,
+    "partial": 6,
+    "python": 41,
+    "fallback": 24,
+    "fallback_success": 16,
+    "failed": 8,
     "sources": {
       "BBC Technology": {
         "total": 10,
-        "pending": 2,
-        "success": 8,
-        "full": 8,
+        "pending": 1,
+        "success": 9,
+        "full": 9,
         "partial": 0,
-        "python": 8,
+        "python": 9,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
@@ -1876,44 +1974,44 @@
       },
       "DR": {
         "total": 10,
-        "pending": 3,
-        "success": 7,
-        "full": 7,
+        "pending": 2,
+        "success": 8,
+        "full": 8,
         "partial": 0,
         "python": 0,
-        "fallback": 7,
-        "fallback_success": 7,
+        "fallback": 8,
+        "fallback_success": 8,
         "failed": 0
       },
       "Ingeniøren": {
         "total": 10,
-        "pending": 3,
-        "success": 4,
+        "pending": 2,
+        "success": 5,
         "full": 1,
-        "partial": 3,
-        "python": 1,
+        "partial": 4,
+        "python": 2,
         "fallback": 6,
         "fallback_success": 3,
         "failed": 3
       },
       "Version2": {
         "total": 10,
-        "pending": 3,
+        "pending": 2,
         "success": 3,
         "full": 1,
         "partial": 2,
         "python": 2,
-        "fallback": 5,
+        "fallback": 6,
         "fallback_success": 1,
-        "failed": 4
+        "failed": 5
       },
       "NASA": {
         "total": 10,
-        "pending": 3,
-        "success": 7,
-        "full": 7,
+        "pending": 2,
+        "success": 8,
+        "full": 8,
         "partial": 0,
-        "python": 3,
+        "python": 4,
         "fallback": 4,
         "fallback_success": 4,
         "failed": 0
