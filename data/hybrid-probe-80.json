@@ -2080,7 +2080,25 @@
       "title": "Trump to host new Israeli PM in Florida next week",
       "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Planlagt møde tilskrevet BBC.",
+      "text_length": 3642,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Planlagt møde tilskrevet BBC.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "Trump to host new Israeli PM in Florida next week",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Ifølge BBC skal Donald Trump mødes med Israels nye premierminister Gadi Eisenkot i Florida ugen efter artiklens udgivelse. Det bliver deres første møde efter regeringsdannelsen.",
+      "errors": []
     },
     {
       "index": 76,
@@ -2088,7 +2106,30 @@
       "title": "Tre nye naturområder er nu i spil til at blive naturnationalparker",
       "url": "https://www.dr.dk/nyheder/seneste/tre-nye-naturomraader-er-nu-i-spil-til-blive-naturnationalparker",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Ministeriets pressemeddelelse skelner mellem kandidater og endelig udpegning.",
+      "sources": [
+        {
+          "publisher": "Miljøministeriet via Ritzau",
+          "date": "2026-12-14",
+          "title": "3 nye naturområder i spil til at blive naturnationalparker | Miljøministeriet",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15339579/3-nye-naturomrader-i-spil-til-at-blive-naturnationalparker?publisherId=13560422"
+        }
+      ],
+      "summary_da": "Tisvilde Hegn, Ganløse Ore og Hannenov Skov er nu med i forhandlingerne om seks nye naturnationalparker. Miljøministeriet har føjet dem til listen over mulige områder.",
+      "errors": [
+        "dr_live_feed_unverified"
+      ],
+      "checked_urls": [
+        "https://via.ritzau.dk/pressemeddelelse/15339579/3-nye-naturomrader-i-spil-til-at-blive-naturnationalparker?publisherId=13560422"
+      ]
     },
     {
       "index": 77,
@@ -2096,7 +2137,25 @@
       "title": "Før mudderkrise: Vejdirektoratet blev advaret flere gange om skjulte problemer i Limfjorden",
       "url": "https://ing.dk/artikel/foer-mudderkrise-vejdirektoratet-blev-advaret-flere-gange-om-skjulte-problemer-i-limfjorden",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "review_required",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "Afkortet før abonnementstekst",
+      "text_length": 3793,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "En lokal beretning om blød bund dokumenterer ikke de konkrete advarsler til Vejdirektoratet. Ingen dækkende alternativ kilde.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "Afkortet før abonnementstekst",
+        "En lokal beretning om blød bund dokumenterer ikke de konkrete advarsler til Vejdirektoratet. Ingen dækkende alternativ kilde."
+      ],
+      "checked_urls": [
+        "https://dk.linkedin.com/posts/ingenioeren_f%C3%B8r-mudderkrise-vejdirektoratet-blev-advaret-activity-7538158542499803136-joZW",
+        "https://www.vejdirektoratet.dk/pressemeddelelse/2026/vejdirektoratet-etablerer-adgangsvej-og-anloebsplads-til-forundersoegelser-i"
+      ]
     },
     {
       "index": 78,
@@ -2104,7 +2163,26 @@
       "title": "Flot indpakning legitimerer »vidtgående« dataovervågning",
       "url": "https://www.version2.dk/artikel/flot-indpakning-legitimerer-vidtgaaende-dataovervaagning",
       "date": "2026-12-10",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Søgeresultater om overvågning kunne ikke knyttes til den konkrete historie. Ingen verificerbar brødtekst.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "insufficient_text",
+        "Søgeresultater om overvågning kunne ikke knyttes til den konkrete historie. Ingen verificerbar brødtekst."
+      ],
+      "checked_urls": [
+        "https://radio4.dk/nyheder/pet-vil-ikke-svare-paa-om-de-koeber-overvaagningsdata-af-lyssky-datakoebmaend-rGRZSueLZZNEUVR8KrqF",
+        "https://arcadiagames.net/da/discover/c463a072e5/version2-dk",
+        "https://muckrack.com/mads-oddershede/articles"
+      ]
     },
     {
       "index": 79,
@@ -2112,19 +2190,37 @@
       "title": "Falling Object with Air Resistance",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Kraftbalance og sluthastighed beskrives i undervisningsteksten.",
+      "text_length": 2530,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Kraftbalance og sluthastighed beskrives i undervisningsteksten.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-11",
+          "title": "Falling Object with Air Resistance",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/"
+        }
+      ],
+      "summary_da": "I atmosfæren møder en faldende genstand luftmodstand. Når luftmodstanden balancerer tyngdekraften, ophører accelerationen, og genstanden har nået sin sluthastighed.",
+      "errors": []
     }
   ],
   "counts": {
     "total": 80,
-    "pending": 5,
-    "success": 67,
-    "full": 59,
+    "pending": 0,
+    "success": 70,
+    "full": 62,
     "partial": 8,
-    "python": 49,
-    "fallback": 26,
-    "fallback_success": 18,
-    "failed": 8,
+    "python": 51,
+    "fallback": 29,
+    "fallback_success": 19,
+    "failed": 10,
     "sources": {
       "BBC Technology": {
         "total": 10,
@@ -2161,59 +2257,61 @@
       },
       "BBC": {
         "total": 10,
-        "pending": 1,
-        "success": 9,
-        "full": 9,
+        "pending": 0,
+        "success": 10,
+        "full": 10,
         "partial": 0,
-        "python": 9,
+        "python": 10,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "DR": {
         "total": 10,
-        "pending": 1,
-        "success": 9,
-        "full": 9,
+        "pending": 0,
+        "success": 10,
+        "full": 10,
         "partial": 0,
         "python": 0,
-        "fallback": 9,
-        "fallback_success": 9,
+        "fallback": 10,
+        "fallback_success": 10,
         "failed": 0
       },
       "Ingeniøren": {
         "total": 10,
-        "pending": 1,
+        "pending": 0,
         "success": 6,
         "full": 1,
         "partial": 5,
         "python": 3,
-        "fallback": 6,
+        "fallback": 7,
         "fallback_success": 3,
-        "failed": 3
+        "failed": 4
       },
       "Version2": {
         "total": 10,
-        "pending": 1,
+        "pending": 0,
         "success": 4,
         "full": 1,
         "partial": 3,
         "python": 2,
-        "fallback": 7,
+        "fallback": 8,
         "fallback_success": 2,
-        "failed": 5
+        "failed": 6
       },
       "NASA": {
         "total": 10,
-        "pending": 1,
-        "success": 9,
-        "full": 9,
+        "pending": 0,
+        "success": 10,
+        "full": 10,
         "partial": 0,
-        "python": 5,
+        "python": 6,
         "fallback": 4,
         "fallback_success": 4,
         "failed": 0
       }
     }
-  }
+  },
+  "end_utc": "2026-12-15T04:51:06.380Z",
+  "duration_seconds": 304.183
 }
