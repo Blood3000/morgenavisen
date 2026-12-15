@@ -428,7 +428,25 @@
       "title": "Record Heat in California’s Coastal Waters",
       "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Forklaringen står før navigationslinks.",
+      "text_length": 4939,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Forklaringen står før navigationslinks.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-14",
+          "title": "Record Heat in California’s Coastal Waters",
+          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+        }
+      ],
+      "summary_da": "NASA knytter den rekordvarme havoverflade ud for Californien til El Niño i forlængelse af en langvarig marin hedebølge.",
+      "errors": []
     },
     {
       "index": 16,
@@ -436,7 +454,25 @@
       "title": "Should India's bank customers be worried about their money?",
       "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-13",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Konkret bankeksempel og interviews.",
+      "text_length": 7388,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Konkret bankeksempel og interviews.",
+      "sources": [
+        {
+          "publisher": "BBC Technology",
+          "date": "2026-12-13",
+          "title": "Should India's bank customers be worried about their money?",
+          "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "En hændelse hos Standard Chartered fik banken til midlertidigt at lukke net- og mobilbank i dele af Asien og Afrika, herunder Indien. BBC beskriver kundernes bekymring for svindel.",
+      "errors": []
     },
     {
       "index": 17,
@@ -444,7 +480,25 @@
       "title": "Rare species of spider found in Wales for the first time",
       "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-13",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Art og lokalitet er tydelige.",
+      "text_length": 2335,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Art og lokalitet er tydelige.",
+      "sources": [
+        {
+          "publisher": "BBC Science",
+          "date": "2026-12-13",
+          "title": "Rare species of spider found in Wales for the first time",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Edderkoppen Rosser’s Sac er for første gang fundet i Wales. Den sjældne vådområdeart blev registreret i Crymlyn Bog ved Swansea.",
+      "errors": []
     },
     {
       "index": 18,
@@ -452,7 +506,25 @@
       "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
       "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Kravene er tilskrevet aktivisterne.",
+      "text_length": 3055,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Kravene er tilskrevet aktivisterne.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-14",
+          "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+          "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told"
+        }
+      ],
+      "summary_da": "Menneskerettighedsforkæmpere opfordrede EU til at tage politiske fanger og migrantarbejderes vilkår op ved sikkerhedsdrøftelser med Golfstaterne i Bruxelles.",
+      "errors": []
     },
     {
       "index": 19,
@@ -460,7 +532,25 @@
       "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
       "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Foreløbige tal og kilde er angivet.",
+      "text_length": 2703,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Foreløbige tal og kilde er angivet.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Kinesiske statsmedier meldte om mindst 61 døde og over 100 sårede efter et jordskælv med styrke 5,8 i Gansu. Redningshold arbejdede i sne.",
+      "errors": []
     },
     {
       "index": 20,
@@ -945,55 +1035,55 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 65,
-    "success": 13,
-    "full": 11,
+    "pending": 60,
+    "success": 18,
+    "full": 16,
     "partial": 2,
-    "python": 10,
+    "python": 15,
     "fallback": 5,
     "fallback_success": 3,
     "failed": 2,
     "sources": {
       "BBC Technology": {
         "total": 10,
-        "pending": 8,
-        "success": 2,
-        "full": 2,
+        "pending": 7,
+        "success": 3,
+        "full": 3,
         "partial": 0,
-        "python": 2,
+        "python": 3,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC Science": {
         "total": 10,
-        "pending": 8,
-        "success": 2,
-        "full": 2,
+        "pending": 7,
+        "success": 3,
+        "full": 3,
         "partial": 0,
-        "python": 2,
+        "python": 3,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "The Guardian": {
         "total": 10,
-        "pending": 8,
-        "success": 2,
-        "full": 2,
+        "pending": 7,
+        "success": 3,
+        "full": 3,
         "partial": 0,
-        "python": 2,
+        "python": 3,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC": {
         "total": 10,
-        "pending": 8,
-        "success": 2,
-        "full": 2,
+        "pending": 7,
+        "success": 3,
+        "full": 3,
         "partial": 0,
-        "python": 2,
+        "python": 3,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
@@ -1033,11 +1123,11 @@
       },
       "NASA": {
         "total": 10,
-        "pending": 9,
-        "success": 1,
-        "full": 1,
+        "pending": 8,
+        "success": 2,
+        "full": 2,
         "partial": 0,
-        "python": 0,
+        "python": 1,
         "fallback": 1,
         "fallback_success": 1,
         "failed": 0
