@@ -11,3 +11,11 @@ Første kørsel bygger archive.json og queue.json i state. Manglende godkendelse
 Brug samme event på tværs af kilder for at vælge én udgave af historien. Kontrollér altid kilden inden godkendelse. Sociale tip kræver selvstændig dokumentation og må aldrig markeres som godkendte alene. Arkivet indeholder kildetekst. Begræns adgang og opbevaring. Brug kun én skriveproces.
 
 Demo skriver kun demo.html og README.md. Uden demo kræves desuden 15–20 min ved 200 ord/min, positiv historie, frisk indsamling og ingen rapporterede kildefejl. Begge kræver fem historier og tre kildenavne. Filer udskiftes atomisk. Der er endnu ingen automatisk godkendelse, daglig kørsel eller ændring af den eksisterende avis. Det indbyggede eksempel kan læses direkte i README eller hentes som demo.html og åbnes i en browser. Bogmærker i læseren kræver samme browser og websted med lokal lagring.
+
+## Mobilprøve i det eksisterende layout
+
+Kør fra roden med det gemte datasæt fra 14. december. Angiv en tom, separat outputmappe. Kun til denne arkiverede prøve. Ingen automatiseret udgivelse.
+
+    python scripts/mobile_paper.py data/news.json ../profile.json ../state/reviews.json ../mobil
+
+Hver godkendelse skal også indeholde heading og body (liste af afsnit) til særskilt redaktionel baggrund. Mobilprøven bruger index.html som skabelon. Kontrollér efter ændringer i layout. Avisen viser én kilde pr. historie. Læsetid omfatter brødtekst og titler ved 200 ord/min. Bogmærker gælder kun i samme browser på prøveadressen.

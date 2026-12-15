@@ -16,3 +16,7 @@ Planen er op til 80 unikke artikler fra de seneste 24 timer fordelt på kilder u
 ## 15. december · 1A/1B på dev/avis-1ab
 
 [13 korte RSS-historier](reader/README.md) fra 14. december. 609 ord inkl. titler, ca. tre minutter. Intet aktuelt livefeed. 86 friske kandidater inkl. lokale kilder. 23 test bestået, mobilkontrol ved 360 px. [Byg lokalt](reader/BUILD.md). Lokal prioritering er en første regelbaseret prøve. Næste skridt er bredere kildedækning, en hel læseudgave og måling af godkendte resuméer fra stabilitetstesten. Ingen ændring af planlagte kørsler.
+
+## 15. december · Mobilprøve
+
+16 historier med RSS-resumé og adskilt redaktionel baggrund fra 14/12. 3.200 ord inkl. titler. Separat privat prøve med originalt layout, arkivvejr og lokale bogmærker. 23 Python-test OK. Simuleret DOM i Node kontrollerede sektioner, gem, genindlæs, fjern og vejr. Den nye version mangler visuel mobilkontrol. Næste skridt er læserfeedback og test med ny dagsleverance.

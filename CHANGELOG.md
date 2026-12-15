@@ -10,3 +10,5 @@
 
 - Tilføjet separat arkiv, versionsbestemte godkendelser, profilprioritering og kontrol før udgivelse.
 - Tilføjet mobil læseprøve med lokalt gemte artikler og fem nye tests. Den eksisterende forside er uændret.
+
+- Mobilprøve med separat arkivprognose, lokal prioritering, Godt nyt og baggrundstekster. Ingen produktionsændring.
