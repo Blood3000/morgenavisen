@@ -1534,7 +1534,25 @@
       "title": "Basic Object Motion",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Definitionerne står i undervisningsteksten.",
+      "text_length": 1994,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Definitionerne står i undervisningsteksten.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-11",
+          "title": "Basic Object Motion",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/"
+        }
+      ],
+      "summary_da": "NASA skelner mellem to former for bevægelse. Et objekt kan flytte sig fra ét sted til et andet og dreje, så det skifter orientering.",
+      "errors": []
     },
     {
       "index": 56,
@@ -1542,7 +1560,25 @@
       "title": "Acorn Computers co-founder Chris Curry dies aged 80",
       "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Nekrologen beskriver begge bidrag.",
+      "text_length": 1771,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Nekrologen beskriver begge bidrag.",
+      "sources": [
+        {
+          "publisher": "BBC Technology",
+          "date": "2026-12-11",
+          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Chris Curry er død, 80 år gammel. Han var med til at grundlægge Acorn Computers i slutningen af 1970’erne og udvikle BBC Micro, som introducerede britiske elever til computere.",
+      "errors": []
     },
     {
       "index": 57,
@@ -1550,7 +1586,25 @@
       "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
       "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-10",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Prognose adskilt fra observeret rekord.",
+      "text_length": 5770,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Prognose adskilt fra observeret rekord.",
+      "sources": [
+        {
+          "publisher": "BBC Science",
+          "date": "2026-12-10",
+          "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Met Office forventer, at den globale middeltemperatur i 2027 når 1,7 grader over førindustrielt niveau. Det er 0,15 grader højere end rekorden fra 2024.",
+      "errors": []
     },
     {
       "index": 58,
@@ -1558,7 +1612,25 @@
       "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
       "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Dødstal tilskrevet præsidenten.",
+      "text_length": 1654,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Dødstal tilskrevet præsidenten.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-11",
+          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
+        }
+      ],
+      "summary_da": "Colombias præsident siger, at 20 Farc-udbrydere blev dræbt i et luftangreb. Ifølge præsidenten samarbejdede de med landets største narkokartel.",
+      "errors": []
     },
     {
       "index": 59,
@@ -1566,7 +1638,25 @@
       "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
       "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Vurderingen er afsenderbestemt.",
+      "text_length": 4914,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Vurderingen er afsenderbestemt.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Storbritanniens forsvarschef Richard Knighton anser det for meget sandsynligt, at Rusland snart øger sin hybride indsats mod Europa. Han forventer samtidig midlertidige britiske kapacitetsmangler.",
+      "errors": []
     },
     {
       "index": 60,
@@ -1731,55 +1821,55 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 25,
-    "success": 48,
-    "full": 43,
+    "pending": 20,
+    "success": 53,
+    "full": 48,
     "partial": 5,
-    "python": 33,
+    "python": 38,
     "fallback": 22,
     "fallback_success": 15,
     "failed": 7,
     "sources": {
       "BBC Technology": {
         "total": 10,
-        "pending": 3,
-        "success": 7,
-        "full": 7,
+        "pending": 2,
+        "success": 8,
+        "full": 8,
         "partial": 0,
-        "python": 7,
+        "python": 8,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC Science": {
         "total": 10,
-        "pending": 3,
-        "success": 7,
-        "full": 7,
+        "pending": 2,
+        "success": 8,
+        "full": 8,
         "partial": 0,
-        "python": 7,
+        "python": 8,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "The Guardian": {
         "total": 10,
-        "pending": 3,
-        "success": 7,
-        "full": 7,
+        "pending": 2,
+        "success": 8,
+        "full": 8,
         "partial": 0,
-        "python": 7,
+        "python": 8,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC": {
         "total": 10,
-        "pending": 3,
-        "success": 7,
-        "full": 7,
+        "pending": 2,
+        "success": 8,
+        "full": 8,
         "partial": 0,
-        "python": 7,
+        "python": 8,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
@@ -1819,11 +1909,11 @@
       },
       "NASA": {
         "total": 10,
-        "pending": 4,
-        "success": 6,
-        "full": 6,
+        "pending": 3,
+        "success": 7,
+        "full": 7,
         "partial": 0,
-        "python": 2,
+        "python": 3,
         "fallback": 4,
         "fallback_success": 4,
         "failed": 0
