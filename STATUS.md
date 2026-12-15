@@ -12,3 +12,7 @@ Fase 1 er aktiv. Start med [projektkrav](PROJECT.md) og [udviklingsplan](ROADMAP
 Kontrollér seneste [GitHub Actions](https://github.com/Blood3000/morgenavisen/actions), fallback-validatoren og de planlagte opgavers faktiske status før nye kørsler. Sammenhold RSS-opdateringen kl. 04.30 med planlagt prøve kl. 05.00 dansk tid. Kontrollér friske data og særskilt testgren.
 
 Planen er op til 80 unikke artikler fra de seneste 24 timer fordelt på kilder uden politifeeds i stikprøven. Verificér et reelt kildebaseret batch, herunder evidens og automatisk overførsel af resuméer. Registrér manglende resultater særskilt. Syv dages stabil drift er ikke dokumenteret her.
+
+## 15. december · 1A/1B på dev/avis-1ab
+
+[13 korte RSS-historier](reader/README.md) fra 14. december. 609 ord inkl. titler, ca. tre minutter. Intet aktuelt livefeed. 86 friske kandidater inkl. lokale kilder. 23 test bestået, mobilkontrol ved 360 px. [Byg lokalt](reader/BUILD.md). Lokal prioritering er en første regelbaseret prøve. Næste skridt er bredere kildedækning, en hel læseudgave og måling af godkendte resuméer fra stabilitetstesten. Ingen ændring af planlagte kørsler.

@@ -5,3 +5,8 @@
 - Samlet arbejdsregler, redaktionelle krav, tre udviklingsfaser og status for nye Codex-opgaver.
 - Præciseret geografisk relevans i fase 1. Filteret er endnu ikke ændret som led i denne dokumentation.
 - Ingen ændringer i programkode, nyhedsdata eller automatiseringer.
+
+### Isoleret prøve 1A/1B
+
+- Tilføjet separat arkiv, versionsbestemte godkendelser, profilprioritering og kontrol før udgivelse.
+- Tilføjet mobil læseprøve med lokalt gemte artikler og fem nye tests. Den eksisterende forside er uændret.

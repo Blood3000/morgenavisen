@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="da"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morgenavisen · @@DATE@@</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:760px;padding:0 5vw 6rem;background:#faf7ef;color:#162e32;font:16px system-ui}
+header{border-top:6px solid;padding:20px 0 16px;text-align:center}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.04em;margin:.2em 0;line-height:1.04}
+h1{font-size:clamp(34px,10vw,76px)}h2{font-size:clamp(28px,6vw,42px)}
+small{font:bold 12px system-ui;text-transform:uppercase;letter-spacing:.1em;color:#9e451d}
+header div,footer{font-size:14px;line-height:1.6}
+nav{display:flex;gap:7px;overflow:auto;position:sticky;top:0;background:#faf7ef;padding:10px 0;border-block:1px solid}
+button,a{color:#174c4b;font:600 14px system-ui;cursor:pointer}
+button{border:1px solid #9faeaa;border-radius:22px;background:transparent;white-space:nowrap;min-height:44px;padding:0 16px}
+[aria-pressed=true]{background:#174c4b;color:white}
+article{padding:28px 0;border-bottom:1px solid #abb5ad}
+article:first-child h2{font-size:clamp(35px,8vw,56px)}
+p{font:20px/1.53 Georgia,serif;margin:16px 0}
+footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#notice{color:#90351a}
+</style>
+<header><small>@@DATE@@</small><h1>Morgenavisen</h1><div>@@NOTE@@</div></header>
+<nav aria-label="Sektioner"></nav><div id="notice" role="status"></div><main></main>
+<script>
+const rows=@@ROWS@@;
+const nav=document.querySelector('nav'),main=document.querySelector('main');
+let saved={},section='Alle';
+function warn(){document.querySelector('#notice').textContent='Browseren tillader kun midlertidig lagring her.'}
+try{saved=JSON.parse(localStorage.getItem('avis.saved.v1')||'{}')||{}}catch{warn()}
+function node(parent,tag,value){
+ const n=document.createElement(tag); n.textContent=value;parent.append(n);return n
+}
+for(const label of ['Alle','Gemt',...new Set(rows.map(r=>r.section))]){
+ const b=node(nav,'button',label);
+ b.onclick=()=>{section=label;render();window.scrollTo(0,0)}
+}
+function render(){
+ for(const b of nav.children)b.setAttribute('aria-pressed',b.textContent===section);
+ main.replaceChildren();
+ const list=section==='Gemt'?Object.values(saved):rows.filter(r=>section==='Alle'||r.section===section);
+ if(!list.length)node(main,'p','Her finder du de historier, du gemmer på denne enhed.');
+ for(const r of list){
+  const el=node(main,'article','');
+  node(el,'small',r.section+(r.positive?' · Godt nyt':''));
+  node(el,'h2',r.title);node(el,'p',r.summary);
+  const footer=node(el,'footer','');
+  const link=node(footer,'a',r.source.name+' · '+new Date(r.source.published).toLocaleDateString('da-DK')+' ↗');
+  if(/^https?:\/\//i.test(r.source.url))link.href=r.source.url;
+  link.target='_blank';link.rel='noopener noreferrer';
+  const save=node(footer,'button',saved[r.id]?'★ Gemt':'☆ Gem');
+  save.setAttribute('aria-pressed',!!saved[r.id]);
+  save.onclick=()=>{
+   if(saved[r.id])delete saved[r.id];else saved[r.id]=r;
+   try{localStorage.setItem('avis.saved.v1',JSON.stringify(saved))}catch{warn()}
+   if(section==='Gemt')render();
+   else{save.textContent=saved[r.id]?'★ Gemt':'☆ Gem';save.setAttribute('aria-pressed',!!saved[r.id])}
+  }
+ }
+}
+render()
+</script></html>
