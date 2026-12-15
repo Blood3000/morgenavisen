@@ -1,0 +1,38 @@
+name: Hybrid 80 extraction test
+on:
+  push:
+    branches:
+      - test/hybrid-80-20261214
+    paths:
+      - .github/workflows/hybrid-80-test.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m unittest discover -s scripts -p 'test_extract_article.py'
+      - run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json, hashlib
+          from concurrent.futures import ThreadPoolExecutor
+          from extract_article import extract
+          sample=json.load(open('tests/hybrid-sample-80.json'))
+          assert len(sample)==len(set(a['url'] for a in sample))==80
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              results=list(pool.map(extract,sample))
+          for a,r in zip(sample,results):
+              r['index']=a['index']
+              if r.get('text'):
+                  r['body_sha256']=hashlib.sha256(r['text'].encode()).hexdigest()
+              print(json.dumps({k:v for k,v in r.items() if k!='text'},ensure_ascii=False))
+          with open('hybrid-extract-80.json','w') as f:
+              json.dump(results,f,ensure_ascii=False,indent=2)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-extract-80
+          path: hybrid-extract-80.json
+          retention-days: 1
