@@ -19,3 +19,5 @@ Kør fra roden med det gemte datasæt fra 14. december. Angiv en tom, separat ou
     python scripts/mobile_paper.py data/news.json ../profile.json ../state/reviews.json ../mobil
 
 Hver godkendelse skal også indeholde heading og body (liste af afsnit) til særskilt redaktionel baggrund. Mobilprøven bruger index.html som skabelon. Kontrollér efter ændringer i layout. Avisen viser én kilde pr. historie. Læsetid omfatter brødtekst og titler ved 200 ord/min. Bogmærker gælder kun i samme browser på prøveadressen.
+
+Fra den byggede mobilmappe kan reader/test_navigation.cjs køres med Node 24 og jsdom i testmiljøet. Testen bruger de 16 historier i decemberprøven og kontrollerer dialogens reservevisning.

@@ -14,3 +14,5 @@
 - Mobilprøve med separat arkivprognose, lokal prioritering, Godt nyt og baggrundstekster. Ingen produktionsændring.
 
 - Mobilprøve: Sammenklappet AI-baggrund. Markering og valgfri kommentar gemmes lokalt pr. tekstversion og medtages i feedbackeksport v2.
+
+- Fast bundmenu, avisikoner med tommelfingre, hus med retur til læseposition, kildepopup og dansk publiceringstid i mobilprøven.

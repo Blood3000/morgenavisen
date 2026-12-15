@@ -8,6 +8,7 @@ function toggleBookmark(){
  try{localStorage.setItem(savedKey,JSON.stringify(book))}
  catch{alert('Der er ikke plads til flere gemte historier.');return}
  saved=records.map((r,i)=>book[r.id]?i:-1).filter(i=>i>=0);
+ dock(current);
  $('save').textContent=book[item.id]?'★':'☆';
 }
 const commentKey='paper.background.v1';
@@ -64,7 +65,7 @@ function background(i){
  mark.onclick=()=>update(false);
  field.oninput=()=>update(false);
  remove.onclick=()=>{if(!field.value||confirm('Slet din kommentar og markering?'))update(true)};
- $('article').insertBefore(box,$('article').querySelector('.foot'))
+ $('article').append(box)
 }
 async function load(){
  try{
@@ -73,7 +74,7 @@ async function load(){
   const edition=await response.json(), book=bookmarks();
   const live=edition.articles, keys=new Set(live.map(a=>a.id));
   records=live.concat(Object.values(book).filter(a=>!keys.has(a.id)));
-  records.forEach((a,i)=>{a.sources=[a.source];a.old=i>=live.length});
+  records.forEach((a,i)=>{a.sources=a.sources?.length?a.sources:[a.source];a.old=i>=live.length});
   saved=records.map((a,i)=>book[a.id]?i:-1).filter(i=>i>=0);
   stories=records.map(a=>[esc(a.section),esc(a.title),esc(a.summary),'📰',
     'Kort nyhed fra '+esc(a.source.name)+' · RSS. Baggrunden er redaktionens forklaring.']);

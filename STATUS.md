@@ -22,3 +22,5 @@ Planen er op til 80 unikke artikler fra de seneste 24 timer fordelt på kilder u
 16 historier med RSS-resumé og adskilt redaktionel baggrund fra 14/12. 3.200 ord inkl. titler. Separat privat prøve med originalt layout, arkivvejr og lokale bogmærker. 23 Python-test OK. Simuleret DOM i Node kontrollerede sektioner, gem, genindlæs, fjern og vejr. Den nye version mangler visuel mobilkontrol. Næste skridt er læserfeedback og test med ny dagsleverance.
 
 Mobilprøven bruger nu sammenklappet redaktionel baggrund. Test i simuleret DOM dækkede markering, kommentar, artikelskift, eksport og sletning. Ingen automatisk overførsel.
+
+Mobilprøven har ny navigation. 23 Python-test og jsdom-prøve med de 16 historier bestod, herunder sommertid, datofelt, feedback, dialogens reservevisning og returposition. Visuel test på telefon udestår.
