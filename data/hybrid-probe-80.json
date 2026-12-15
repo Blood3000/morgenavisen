@@ -968,7 +968,25 @@
       "title": "Race to find survivors as dozens feared trapped in India coal mine",
       "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Tal og forbehold er angivet.",
+      "text_length": 3426,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Tal og forbehold er angivet.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "Race to find survivors as dozens feared trapped in India coal mine",
+          "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Efter en eksplosion i en kulmine i Vestbengalen frygtes over 50 arbejdere fanget. Mindst én er død, og giftige gasser hæmmer redningsarbejdet.",
+      "errors": []
     },
     {
       "index": 36,
@@ -976,7 +994,30 @@
       "title": "Strømafbrydelse på hele Sejerø",
       "url": "https://www.dr.dk/nyheder/seneste/stroemafbrydelse-paa-hele-sejeroe",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "To daterede opdateringer fra politikredsen.",
+      "sources": [
+        {
+          "publisher": "Midt- og Vestsjællands Politi via Ritzau",
+          "date": "2026-12-14",
+          "title": "Strømafbrydelse på Sejerø | Midt- og Vestsjællands Politi",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15348171/stromafbrydelse-pa-sejero?publisherId=13562881"
+        }
+      ],
+      "summary_da": "Sejerø blev ramt af strømsvigt. Mandag aften var dele af øen fortsat uden strøm, mens Cerius arbejdede på fejlen, oplyser politiet.",
+      "errors": [
+        "dr_live_feed_unverified"
+      ],
+      "checked_urls": [
+        "https://via.ritzau.dk/pressemeddelelse/15348171/stromafbrydelse-pa-sejero?publisherId=13562881"
+      ]
     },
     {
       "index": 37,
@@ -984,7 +1025,30 @@
       "title": "Terma køber stor nordjysk satellitproducent",
       "url": "https://ing.dk/artikel/terma-koeber-stor-nordjysk-satellitproducent",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Termas egen meddelelse om købet.",
+      "sources": [
+        {
+          "publisher": "Terma",
+          "date": "2026-12-14",
+          "title": "Terma acquires Space Inventor",
+          "url": "https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/"
+        }
+      ],
+      "summary_da": "Terma har købt Space Inventor. Selskabet vil kombinere satellitplatforme fra Aalborg med egne systemer til styring og drift fra jorden.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/"
+      ]
     },
     {
       "index": 38,
@@ -992,7 +1056,27 @@
       "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
       "url": "https://www.version2.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "delvis",
+      "parser_reason": "Brugertallet fremgår, men ekspertens vurdering mangler.",
+      "text_length": 3906,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "delvis",
+      "reason": "Brugertallet fremgår, men ekspertens vurdering mangler.",
+      "sources": [
+        {
+          "publisher": "Version2",
+          "date": "2026-12-11",
+          "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
+          "url": "https://www.version2.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes"
+        }
+      ],
+      "summary_da": "Det danske sociale medie Theta fik ifølge Version2 over 150.000 brugere på få dage. Platformen præsenteres som et alternativ til de store teknologiselskaber.",
+      "errors": [
+        "Afkortet før abonnementstekst"
+      ]
     },
     {
       "index": 39,
@@ -1000,7 +1084,30 @@
       "title": "APOD: 2026 December 12 – Phaethon’s Brood",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
       "date": "2026-12-12",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Astronomisk forklaring læst på billedsiden.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "date": "2026-12-12",
+          "title": "APOD: 2026 December 12 - Phaethon's Brood - NASA Science",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+        }
+      ],
+      "summary_da": "NASA forklarer, at den årlige meteorsværm Geminiderne kommer fra asteroiden Phaethon. Det er usædvanligt, fordi de fleste meteorsværme stammer fra kometer.",
+      "errors": [
+        "insufficient_text"
+      ],
+      "checked_urls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+      ]
     },
     {
       "index": 40,
@@ -1325,13 +1432,13 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 45,
-    "success": 30,
-    "full": 27,
-    "partial": 3,
-    "python": 23,
-    "fallback": 12,
-    "fallback_success": 7,
+    "pending": 40,
+    "success": 35,
+    "full": 31,
+    "partial": 4,
+    "python": 25,
+    "fallback": 15,
+    "fallback_success": 10,
     "failed": 5,
     "sources": {
       "BBC Technology": {
@@ -1369,57 +1476,57 @@
       },
       "BBC": {
         "total": 10,
-        "pending": 6,
-        "success": 4,
-        "full": 4,
+        "pending": 5,
+        "success": 5,
+        "full": 5,
         "partial": 0,
-        "python": 4,
+        "python": 5,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "DR": {
         "total": 10,
-        "pending": 6,
-        "success": 4,
-        "full": 4,
+        "pending": 5,
+        "success": 5,
+        "full": 5,
         "partial": 0,
         "python": 0,
-        "fallback": 4,
-        "fallback_success": 4,
+        "fallback": 5,
+        "fallback_success": 5,
         "failed": 0
       },
       "Ingeniøren": {
         "total": 10,
-        "pending": 6,
-        "success": 2,
-        "full": 0,
+        "pending": 5,
+        "success": 3,
+        "full": 1,
         "partial": 2,
         "python": 1,
-        "fallback": 3,
-        "fallback_success": 1,
+        "fallback": 4,
+        "fallback_success": 2,
         "failed": 2
       },
       "Version2": {
         "total": 10,
-        "pending": 6,
-        "success": 1,
+        "pending": 5,
+        "success": 2,
         "full": 0,
-        "partial": 1,
-        "python": 1,
+        "partial": 2,
+        "python": 2,
         "fallback": 3,
         "fallback_success": 0,
         "failed": 3
       },
       "NASA": {
         "total": 10,
-        "pending": 6,
-        "success": 4,
-        "full": 4,
+        "pending": 5,
+        "success": 5,
+        "full": 5,
         "partial": 0,
         "python": 2,
-        "fallback": 2,
-        "fallback_success": 2,
+        "fallback": 3,
+        "fallback_success": 3,
         "failed": 0
       }
     }
