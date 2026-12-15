@@ -697,7 +697,25 @@
       "title": "Escaped tiger recaptured alive in India after a week on loose",
       "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-13",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Alder, sted og udfald er oplyst.",
+      "text_length": 2113,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Alder, sted og udfald er oplyst.",
+      "sources": [
+        {
+          "publisher": "BBC Science",
+          "date": "2026-12-13",
+          "title": "Escaped tiger recaptured alive in India after a week on loose",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Myndigheder i den indiske delstat Tamil Nadu oplyser, at en 12-årig bengalsk hantiger er indfanget i live efter flugt fra et redningscenter nær Chennai.",
+      "errors": []
     },
     {
       "index": 26,
@@ -705,7 +723,25 @@
       "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
       "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
       "date": "2026-12-11",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Reaktionen er adskilt fra briternes begrundelse.",
+      "text_length": 3570,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Reaktionen er adskilt fra briternes begrundelse.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-11",
+          "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
+        }
+      ],
+      "summary_da": "Eritrea kritiserer Storbritanniens visumstop for eritreere. Striden handler om hjemsendelse af afviste asylansøgere.",
+      "errors": []
     },
     {
       "index": 27,
@@ -713,7 +749,25 @@
       "title": "Burnham says he will call out Putin if he joins G20 via video",
       "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Udtalelsen handler om en plan, ikke en gennemført konfrontation.",
+      "text_length": 5791,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Udtalelsen handler om en plan, ikke en gennemført konfrontation.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "Burnham says he will call out Putin if he joins G20 via video",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Andy Burnham vil blive i mødelokalet og kritisere Vladimir Putin direkte, hvis den russiske præsident deltager via video på G20-mødet.",
+      "errors": []
     },
     {
       "index": 28,
@@ -721,7 +775,31 @@
       "title": "19-årig kendt skyldig for våbenbesiddelse og medvirken til drabsforsøg",
       "url": "https://www.dr.dk/nyheder/seneste/19-aarig-kendt-skyldig-vaabenbesiddelse-og-medvirken-til-drabsforsoeg",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Dateret meddelelse fra anklagemyndigheden.",
+      "sources": [
+        {
+          "publisher": "Anklagemyndigheden via 112 Meldinger",
+          "date": "2026-12-14",
+          "title": "Anklager Update — Københavns Politi, 14. dec. 2026 kl. 11:41 | 112 Meldinger",
+          "url": "https://112meldinger.dk/alarm/au_929/anklager-update-koebenhavns-politi-retten-paa-frederiksberg-har-idoemt-en-19"
+        }
+      ],
+      "summary_da": "Retten på Frederiksberg har idømt en 19-årig ti års fængsel for medvirken til drabsforsøg og ulovlig våbenbesiddelse.",
+      "errors": [
+        "dr_live_feed_unverified"
+      ],
+      "checked_urls": [
+        "https://ni.dk/ni-news/id/89083af5-340d-4279-9003-b4b25e012bac/Fejlslagen-likvidering-udl%C3%B8ser-ti-%C3%A5rs-f%C3%A6ngsel-til-19-%C3%A5rig",
+        "https://112meldinger.dk/alarm/au_929/anklager-update-koebenhavns-politi-retten-paa-frederiksberg-har-idoemt-en-19"
+      ]
     },
     {
       "index": 29,
@@ -729,7 +807,25 @@
       "title": "Jagerpiloter flyver som et juletræ med 500 km/t: Nogle har det sværere end andre",
       "url": "https://ing.dk/artikel/jagerpiloter-flyver-som-et-juletrae-med-500-kmt-nogle-har-det-svaerere-end-andre",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "failed",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "insufficient_text",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "utilstrækkelig",
+      "reason": "Omtale af svensk-dansk flyvning bekræfter ikke det konkrete interview om piloternes forskellige opgaver.",
+      "sources": [],
+      "summary_da": null,
+      "errors": [
+        "insufficient_text",
+        "Omtale af svensk-dansk flyvning bekræfter ikke det konkrete interview om piloternes forskellige opgaver."
+      ],
+      "checked_urls": [
+        "https://luftfart.dk/svenske-og-danske-jaegerfly-flyver-i-juletraesformation-over-bornholm-og-sjaelland/",
+        "https://www.nordiskbil.com/danish-and-swedish-jets-to-fly-in-a-christmas-tree-over-denmark/"
+      ]
     },
     {
       "index": 30,
@@ -1134,14 +1230,14 @@
   ],
   "counts": {
     "total": 80,
-    "pending": 55,
-    "success": 22,
-    "full": 19,
+    "pending": 50,
+    "success": 26,
+    "full": 23,
     "partial": 3,
-    "python": 17,
-    "fallback": 8,
-    "fallback_success": 5,
-    "failed": 3,
+    "python": 20,
+    "fallback": 10,
+    "fallback_success": 6,
+    "failed": 4,
     "sources": {
       "BBC Technology": {
         "total": 10,
@@ -1156,58 +1252,58 @@
       },
       "BBC Science": {
         "total": 10,
-        "pending": 7,
-        "success": 3,
-        "full": 3,
+        "pending": 6,
+        "success": 4,
+        "full": 4,
         "partial": 0,
-        "python": 3,
+        "python": 4,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "The Guardian": {
         "total": 10,
-        "pending": 7,
-        "success": 3,
-        "full": 3,
+        "pending": 6,
+        "success": 4,
+        "full": 4,
         "partial": 0,
-        "python": 3,
+        "python": 4,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "BBC": {
         "total": 10,
-        "pending": 7,
-        "success": 3,
-        "full": 3,
+        "pending": 6,
+        "success": 4,
+        "full": 4,
         "partial": 0,
-        "python": 3,
+        "python": 4,
         "fallback": 0,
         "fallback_success": 0,
         "failed": 0
       },
       "DR": {
         "total": 10,
-        "pending": 7,
-        "success": 3,
-        "full": 3,
+        "pending": 6,
+        "success": 4,
+        "full": 4,
         "partial": 0,
         "python": 0,
-        "fallback": 3,
-        "fallback_success": 3,
+        "fallback": 4,
+        "fallback_success": 4,
         "failed": 0
       },
       "Ingeniøren": {
         "total": 10,
-        "pending": 7,
+        "pending": 6,
         "success": 2,
         "full": 0,
         "partial": 2,
         "python": 1,
-        "fallback": 2,
+        "fallback": 3,
         "fallback_success": 1,
-        "failed": 1
+        "failed": 2
       },
       "Version2": {
         "total": 10,
