@@ -19,7 +19,25 @@
       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
       "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Tal og genoprettelse fremgår før linklisten.",
+      "text_length": 4465,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Tal og genoprettelse fremgår før linklisten.",
+      "sources": [
+        {
+          "publisher": "BBC Technology",
+          "date": "2026-12-14",
+          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Instagram, Facebook og WhatsApp fungerer igen efter mandagens nedbrud. Downdetector registrerede over 30.000 fejlmeldinger.",
+      "errors": []
     },
     {
       "index": 1,
@@ -27,7 +45,25 @@
       "title": "Geminid meteor shower peaks in one of the most active displays of the year",
       "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Dato, sted og måneforhold er angivet.",
+      "text_length": 2763,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Dato, sted og måneforhold er angivet.",
+      "sources": [
+        {
+          "publisher": "BBC Science",
+          "date": "2026-12-14",
+          "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+          "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Geminiderne topper 14. december. I Storbritannien går månen ned omkring kl. 21.20, hvilket giver mørke observationsforhold senere på natten.",
+      "errors": []
     },
     {
       "index": 2,
@@ -35,7 +71,25 @@
       "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
       "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Undersøgelsens hovedfund er tydeligt tilskrevet.",
+      "text_length": 5633,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Undersøgelsens hovedfund er tydeligt tilskrevet.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "date": "2026-12-14",
+          "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+          "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services"
+        }
+      ],
+      "summary_da": "En undersøgelse peger på, at kenyanske bander bruger TikTok til at tilbyde politikere hjælp til at skræmme modstandere og forstyrre arrangementer.",
+      "errors": []
     },
     {
       "index": 3,
@@ -43,7 +97,25 @@
       "title": "Somalia's national airline takes off again after 35 years on the ground",
       "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "review_required",
+      "parser_quality": "brugbar",
+      "parser_reason": "Historik og genstart fremgår før navigation.",
+      "text_length": 3191,
+      "method": "python",
+      "fallback_attempted": false,
+      "quality": "god",
+      "reason": "Historik og genstart fremgår før navigation.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "date": "2026-12-14",
+          "title": "Somalia's national airline takes off again after 35 years on the ground",
+          "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary_da": "Somali Airlines flyver igen efter mere end tre årtiers pause. Selskabet forbandt tidligere Somalia med lande i Afrika, Mellemøsten og Europa.",
+      "errors": []
     },
     {
       "index": 4,
@@ -51,7 +123,30 @@
       "title": "Endnu en politikreds advarer mod pirattaxaer",
       "url": "https://www.dr.dk/nyheder/seneste/endnu-en-politikreds-advarer-mod-pirattaxaer",
       "date": "2026-12-14",
-      "status": "pending"
+      "status": "success",
+      "parser_status": "search_needed",
+      "parser_quality": "utilstrækkelig",
+      "parser_reason": "dr_live_feed_unverified",
+      "text_length": 0,
+      "method": "fallback",
+      "fallback_attempted": true,
+      "quality": "god",
+      "reason": "Politikredsens egen daterede advarsel.",
+      "sources": [
+        {
+          "publisher": "Sydøstjyllands Politi via Ritzau",
+          "date": "2026-12-14",
+          "title": "Undgå at tage en pirattaxa hjem fra byen | Sydøstjyllands Politi",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15348955/undga-at-tage-en-pirattaxa-hjem-fra-byen?publisherId=90720"
+        }
+      ],
+      "summary_da": "Sydøstjyllands Politi advarer mod pirattaxaer efter byture og opfordrer passagerer til kun at benytte autoriserede taxaer.",
+      "errors": [
+        "dr_live_feed_unverified"
+      ],
+      "checked_urls": [
+        "https://via.ritzau.dk/pressemeddelelse/15348955/undga-at-tage-en-pirattaxa-hjem-fra-byen?publisherId=90720"
+      ]
     },
     {
       "index": 5,
@@ -653,5 +748,106 @@
       "date": "2026-12-11",
       "status": "pending"
     }
-  ]
+  ],
+  "counts": {
+    "total": 80,
+    "pending": 75,
+    "success": 5,
+    "full": 5,
+    "partial": 0,
+    "python": 4,
+    "fallback": 1,
+    "fallback_success": 1,
+    "failed": 0,
+    "sources": {
+      "BBC Technology": {
+        "total": 10,
+        "pending": 9,
+        "success": 1,
+        "full": 1,
+        "partial": 0,
+        "python": 1,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0
+      },
+      "BBC Science": {
+        "total": 10,
+        "pending": 9,
+        "success": 1,
+        "full": 1,
+        "partial": 0,
+        "python": 1,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0
+      },
+      "The Guardian": {
+        "total": 10,
+        "pending": 9,
+        "success": 1,
+        "full": 1,
+        "partial": 0,
+        "python": 1,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0
+      },
+      "BBC": {
+        "total": 10,
+        "pending": 9,
+        "success": 1,
+        "full": 1,
+        "partial": 0,
+        "python": 1,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0
+      },
+      "DR": {
+        "total": 10,
+        "pending": 9,
+        "success": 1,
+        "full": 1,
+        "partial": 0,
+        "python": 0,
+        "fallback": 1,
+        "fallback_success": 1,
+        "failed": 0
+      },
+      "Ingeniøren": {
+        "total": 10,
+        "pending": 10,
+        "success": 0,
+        "full": 0,
+        "partial": 0,
+        "python": 0,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0
+      },
+      "Version2": {
+        "total": 10,
+        "pending": 10,
+        "success": 0,
+        "full": 0,
+        "partial": 0,
+        "python": 0,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0
+      },
+      "NASA": {
+        "total": 10,
+        "pending": 10,
+        "success": 0,
+        "full": 0,
+        "partial": 0,
+        "python": 0,
+        "fallback": 0,
+        "fallback_success": 0,
+        "failed": 0
+      }
+    }
+  }
 }
