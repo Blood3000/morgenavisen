@@ -97,3 +97,13 @@ Oprindeligt blev alle fem tilbageholdt. Efter forkortelse og fornyet vurdering e
 - Genterapi er et referat af Ingeniøren. Indhent medicinsk primærkilde før brug. Udelad udokumenteret årsag, antal behandlede og FDA-vurdering.
 
 62 test bestod. Gamle vurderinger kunne ikke godkende omskrivninger. En ændret prognose og en ny kausal overskrift mistede godkendelsen. Næste trin er en adskilt prøve på nye historier med selvstændig efterkontrol og dokumentation for tid og relevans. Ingen ændring af produktion eller syvdagesprøve.
+
+## 16. december 2026 · 04 · Nye historier
+
+Brug udviklingsgrenens data/news.json fra e9b64fa som tidligere grundlag. Hent data/news.json fra 642a966810789ea57633b5e2af22eb17311fb6f1 i en separat fil, og kør `python -B scripts/fresh_review.py FIL`. Filens SHA256 kontrolleres. Første friske URL pr. RSS-feed, som ikke var i den tidligere fil, undtagen politiets særkilder. Ni feeds, seks udgivernavne efter sammenlægning af DR og BBC. En URL er ikke garanti for en ny begivenhed.
+
+Arkivtid 14.44 UTC, ny kontrol 16.58 UTC. Syv kandidater efter Sagas egen kildegennemgang. BBC Science var over 24 timer ved den nye kontrol. DR havde kun en overskrift. Samme CPR-tekst hos Version2 og Ingeniøren tæller ikke som uafhængig bekræftelse. Sammenligningen kan advare om ens tekst, ikke garantere uafhængighed. Kandidat betyder hverken aktuelt publicerbar eller uafhængigt verificeret.
+
+Otte redigerede kopier kontrolleret ved arkivtid før udløb. Eksisterende ordkontrol gav nye advarsler ved tre navne og to tal, men ikke ved uden/med, indsat negation eller små/store. Alle otte mistede deres versionsbundne vurdering. En førstegangsfejl kan stadig godkendes af en uopmærksom læser. Prøven er ikke blind. Ingen model har uafhængigt efterprøvet teksterne. tests/fresh_review.json gemmer prøveformuleringer, ændringer og vurderinger fra samme redaktør.
+
+68 lokale test bestod. Ingen drift eller udgivelse. Næste tekniske trin er prøver med fejl i første udkast før nogen vurdering.

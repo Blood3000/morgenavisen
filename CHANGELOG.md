@@ -42,3 +42,7 @@
 ## 2026-12-16 · 04 · Genkontrol af korte resuméer
 
 - Tilføjet fem historiske omskrivninger, særskilte vurderinger, offlinegennemgang og fem regressionstest. Fire resuméer har komplet tekstbelæg. Ingen udgivelse.
+
+## 2026-12-16 · 04 · Nye historier og udløb
+
+- Tilføjet reproducerbar, isoleret prøve med ni feeds, otte ændrede kopier og seks nye test. Ingen ændring af A/B, produktion eller automatiseringer.

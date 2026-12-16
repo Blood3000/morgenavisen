@@ -1,0 +1,91 @@
+[
+  {
+    "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss": {
+      "title": "Høring i Senatet",
+      "summary": "Howard Lutnick skal ifølge BBC vidne i Senatets bankudvalg.",
+      "quote": "Howard Lutnick will testify before the Senate Banking Committee",
+      "change": [
+        "Howard",
+        "Peter"
+      ]
+    },
+    "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss": {
+      "title": "Europæiske rumplaner",
+      "summary": "Ifølge BBC har europæiske ministre stemt for at udarbejde planer for et rumprogram uden hjælp fra NASA og SpaceX.",
+      "quote": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX",
+      "change": [
+        "uden hjælp",
+        "med hjælp"
+      ]
+    },
+    "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany": {
+      "title": "Gas til datacentre",
+      "summary": "Ifølge The Guardian er der planer om mindst 130 gasfyrede kraftværker til at dække AI-datacentres voksende energibehov.",
+      "quote": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs",
+      "change": [
+        "130",
+        "310"
+      ]
+    },
+    "https://www.dr.dk/nyheder/politik/advokater-med-toerklaede-maa-godt-repraesentere-staten-hos-kammeradvokaten": {
+      "title": "Tørklæder i retten",
+      "summary": "Dansk Folkeparti ønsker ifølge DR tørklæder ud af danske retssale uanset sagstype.",
+      "quote": "Dansk Folkeparti mener, at tørklædet - uagtet sagen - skal ud af de danske retssale.",
+      "change": [
+        "ønsker",
+        "ønsker ikke"
+      ]
+    },
+    "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss": {
+      "title": "Begrænset fremgang om AI",
+      "summary": "Ifølge BBC fyldte Ukraine mest i drøftelserne, mens der kun var små fremskridt med regulering af AI.",
+      "quote": "Ukraine dominated discussions but there was little progress on AI regulation",
+      "change": [
+        "små",
+        "store"
+      ]
+    },
+    "https://www.dr.dk/nyheder/seneste/35-aarig-idoemmes-forvaring-seksuelt-motiveret-drab-paa-79-aarig": {
+      "title": "Dom",
+      "summary": "35-årig idømmes forvaring for seksuelt motiveret drab på 79-årig",
+      "quote": ""
+    },
+    "https://ing.dk/artikel/ny-energinet-topchef-vil-presse-mere-ud-af-elnettet-vi-skal-bygge-meget-mere-meget-hurtigere": {
+      "title": "Ny chef for Energinet",
+      "summary": "Søren Dupont Kristensen skal ifølge Ingeniøren stå i spidsen for Energinet.",
+      "quote": "Søren Dupont Kristensen skal stå i spidsen for Energinet",
+      "change": [
+        "Kristensen",
+        "Nielsen"
+      ]
+    },
+    "https://www.version2.dk/artikel/efter-gigantisk-cpr-tyveri-her-skal-danske-myndigheder-rydde-op": {
+      "title": "CPR-numre kompromitteret",
+      "summary": "Ifølge Version2 blev 8,8 millioner CPR-numre kompromitteret i efteråret.",
+      "quote": "8,8 millioner cpr-numre blev kompromitteret tilbage i efteråret.",
+      "change": [
+        "8,8",
+        "8,9"
+      ]
+    },
+    "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/": {
+      "title": "Arbejde med rumfart",
+      "summary": "NASA fortæller om Micah Jones, der arbejder med rør og komponenter på Stennis Space Center.",
+      "quote": "Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center",
+      "change": [
+        "Micah",
+        "Michael"
+      ]
+    }
+  },
+  {
+    "685979559d5436f96e9f1dcd8887646ad18365aa55917e9b81161a7013a556bd": "supported",
+    "b88c27261bd196857ca16b3443e5016ac31df04fae5b0e6ff12d6b73533726c7": "supported",
+    "8d9c3c0de64e689591d4a01ce1fd1976d16a20e2083d4bdcf2ad36a4f3dcf9ec": "supported",
+    "14aff5148eaa7da18271ba5fea24cd374ad3a5d3771ccf31dd82fc097bbef089": "supported",
+    "2ef1273f3c473b3068bfbdd6bd64d59d314780a408b48a7ba0a51e727c47c300": "supported",
+    "e396cfcd530daf130b91920bd3e2495c0805bc16db5fe0b3aec69927409dfb5b": "supported",
+    "044d6d5f2b37e1b06ca7fc5cf6f61c7f5ef0c6202298e3ebab0f9fcd2aa721c4": "supported",
+    "3f41475b67858c316e0416b587947434cc52b8a0a75514ae63f76b72a4017dfa": "supported"
+  }
+]
