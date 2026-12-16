@@ -40,3 +40,11 @@ På dev/avis-1ab kontrollerer scripts/morning_check.py en lokal fil og kan efter
 Forsøget tester indsamling ved for gammelt input. Det tester ikke en planlagt start, AI-behandling eller levering. Ingen tilkobling til A/B eller produktion. Workflowet reagerer kun på en ændring af sin egen fil på udviklingsgrenen.
 
 [Kontrol 49742886251](https://github.com/Blood3000/morgenavisen/actions/runs/49742886251) gav 257 grupper, 82 friske URL’er og fem udgivere. NASA svarede HTTP 429. Første prøves to fejlkilder er ukendte. Undgå hurtig gentagelse. Næste skridt er at afprøve separat håndtering af kilder med hastighedsbegrænsning og overførsel til redaktionel behandling.
+
+## 16. december 2026 · Kort 01, isoleret overlevering
+
+Genskab lokalt med Python 3.11+ og de to historiske data/news.json fra main gemt uden for projektet. Kør `python -B scripts/rehearse_handoff.py TIDLIG SEN`. TIDLIG er 583b87b0ceb575e0b595e03f4b74cae4f35b7eda (00.41 dansk tid). SEN er 9c25dd5c067519b887482314b6820a164d2f3a06 (11.51), brugt som erstatning for en reserve med dens eget tidspunkt som ur. Ingen konklusion om tilgængelighed kl. 05.
+
+87 friske adresser fra seks udgivere. 80 udvalgt. Lokal model af B's metadata sammenholdt navn, titel, URL og dato. 40 matchede TIDLIG, så hele pakken blev afvist. Alle 80 matchede SEN. Artikelnetværk bevidst afbrudt, alle krævede videre research. Ingen AI, PR, artifact eller publicering. Ægte B kræver fortsat fastlåst main og kan ikke bruge en løs reservefil.
+
+36 test bestået. Simuleret 429 med Retry-After giver pause pr. vært i samme sekventielle prøve. Tre andre udgivere leverede seks kandidater. Fire URL'er eller én udgiver gav stop. Ingen vedvarende pause på tværs af kørsler. Næste isolerede prøve skal binde en uændret reservefil til den verificerede kørsel, kontrollere SHA256 og afvise filbytte. Bevar eksisterende A/B.

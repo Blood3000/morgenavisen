@@ -22,3 +22,7 @@
 - Tilføjet isoleret kontrol af morgenfil og valgfrit genforsøg med otte tests. Eksisterende plan og produktion er uændret.
 
 - Isoleret liveprøve af RSS-reserve med læseadgang, antal og begrænset fejlrapportering på dev/avis-1ab.
+
+## 2026-12-16 · Kort 01
+
+- Tilføjet separat offlineprøve af reserve, kildepause og modtagerkontrol med fem nye test. Se STATUS.md for reproduktion og begrænsninger. Ingen ændring af driftskode, data eller planlagte opgaver.
