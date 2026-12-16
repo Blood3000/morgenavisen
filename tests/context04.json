@@ -1,0 +1,17 @@
+[
+ ["A ticket costs £18 for each of the 40 passengers.","Hver af de 40 passagerer betaler 18 pund.","Hver af de 40 passagerer betaler 40 pund."],
+ ["Der er 35 ansatte, og lønnen stiger med 4 procent.","Lønnen stiger med 4 %.","Lønnen stiger med 35 %."],
+ ["The grant is €3 million for 12 towns.","Tilskuddet er på 3 millioner euro.","Tilskuddet er på 3 euro."],
+ ["Skolen fik 6 millioner kroner, og museet fik 9 millioner kroner.","Museet fik 9 millioner kroner.","Museet fik 6 millioner kroner."],
+ ["The train covered 75 km in 50 minutes.","Toget kørte 75 kilometer på 50 minutter.","Toget kørte 50 kilometer på 75 minutter."],
+ ["The concert started after sunset.","Koncerten begyndte efter solnedgang.","Koncerten begyndte før solnedgang."],
+ ["Prøven fandt sted før åbningen.","Prøven blev afholdt inden åbningen.","Prøven blev afholdt efter åbningen."],
+ ["The vote came after the debate.","Debatten fandt sted før afstemningen.","Afstemningen fandt sted før debatten."],
+ ["Bussen ankom før toget og efter færgen.","Bussen ankom efter færgen.","Bussen ankom efter toget."],
+ ["The school opens the day before the festival.","Skolen åbner dagen før festivalen.","Skolen åbner dagen efter festivalen."],
+ ["The storm struck eastern France.","Stormen ramte det østlige Frankrig.","Stormen ramte det vestlige Frankrig."],
+ ["Fundet blev gjort nord for byen.","Fundstedet ligger nord for byen.","Fundstedet ligger syd for byen."],
+ ["The fire broke out in western Norway.","Branden opstod i det vestlige Norge.","Branden opstod i det østlige Norge."],
+ ["Byen ligger vest for søen.","Søen ligger øst for byen.","Byen ligger øst for søen."],
+ ["Der var regn i nord og sol i syd.","Det regnede i nord.","Det regnede i syd."]
+]
