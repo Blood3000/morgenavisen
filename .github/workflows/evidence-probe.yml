@@ -1,0 +1,16 @@
+name: Isolated editorial source check
+on:
+  push:
+    branches: [dev/avis-1ab]
+    paths: [.github/workflows/evidence-probe.yml]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -B scripts/evidence_probe.py
