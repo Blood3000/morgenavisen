@@ -46,3 +46,7 @@
 ## 2026-12-16 · 04 · Nye historier og udløb
 
 - Tilføjet reproducerbar, isoleret prøve med ni feeds, otte ændrede kopier og seks nye test. Ingen ændring af A/B, produktion eller automatiseringer.
+
+## 2026-12-16 · 04 · Separat sprogmodel
+
+- To isolerede modelprøver på 28 tekster hver. Gemt resultater, optælling og seks regressionstest. Ingen automatisk godkendelse eller ændring af driften.

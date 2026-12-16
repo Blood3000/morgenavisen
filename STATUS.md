@@ -107,3 +107,15 @@ Arkivtid 14.44 UTC, ny kontrol 16.58 UTC. Syv kandidater efter Sagas egen kildeg
 Otte redigerede kopier kontrolleret ved arkivtid før udløb. Eksisterende ordkontrol gav nye advarsler ved tre navne og to tal, men ikke ved uden/med, indsat negation eller små/store. Alle otte mistede deres versionsbundne vurdering. En førstegangsfejl kan stadig godkendes af en uopmærksom læser. Prøven er ikke blind. Ingen model har uafhængigt efterprøvet teksterne. tests/fresh_review.json gemmer prøveformuleringer, ændringer og vurderinger fra samme redaktør.
 
 68 lokale test bestod. Ingen drift eller udgivelse. Næste tekniske trin er prøver med fejl i første udkast før nogen vurdering.
+
+## 16. december 2026 · 04 · Separat efterkontrol af første udkast
+
+Afprøvet med MoritzLaurer/mDeBERTa-v3-base-mnli-xnli på CPU i et særskilt GitHub-job med læseadgang. Kun udviklingsgrenens egen workflowfil udløser prøven. Ingen API-betaling, udgivelse eller ændring af A/B. Kræver download af model og pakker. Daglig drift, kvoter og hastighed ved større mængder er ikke afklaret.
+
+14 par bestående af 8 tidligere RSS-eksempler og 6 konstruerede udfordringer. Hvert af de 28 modelkald ser kun ét uddrag og én tekst. Modellen får ingen facitliste, tidligere godkendelse eller anden version. Den sammenligner tekst med tekst, ikke med virkeligheden. Kun modellens stærkeste kategori "entailment" tæller som støtte. Neutral sendes til kontrol ligesom modsigelse. Dermed er tilbageholdelse ikke nødvendigvis en påvist fejl.
+
+[Første kørsel](https://github.com/Blood3000/morgenavisen/actions/runs/49859395955) uden mediets navn tilbageholdt 7 af 8 ændrede nyhedsudkast og 7 af 8 korrekte. Alle seks konstruerede par blev klassificeret som forventet. Micah blev til Michael uden advarsel. Talreglen alene gav ikke yderligere beskyttelse. En ekstra regel om navne med flere led blev udviklet efter dette fund og skal valideres på nye eksempler.
+
+[Anden kørsel](https://github.com/Blood3000/morgenavisen/actions/runs/49859777984) brugte samme modelrevision 8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c med medienavn fra kildens domæne. Alle 8 korrekte nyhedsudkast gik videre og 6 af 8 fejl blev markeret som modsigelser. 8,8 ændret til 8,9 og Micah ændret til Michael slap igennem. De 6 konstruerede par var uændrede og gav samme resultat. Kombination med tal og navne stoppede alle 14 fejl uden at standse de 14 referenceudkast på dette sæt. Det er en efterfølgende tilpasning på samme data. Ingen garanti for automatisk faktatjek. Afprøv fastlåste regler på en ny stikprøve før beslutning.
+
+Gentag optælling uden modeldownload med `python -B scripts/score_second_read.py tests/nli_plain.txt` og tilsvarende for tests/nli_publisher.txt. Filerne er resultatlinjer fra de to job. ID 0–7 er nyheder, 8–13 konstruerede. Andet tal er 1 for reference og 0 for ændret tekst. 74 lokale test bestod.
