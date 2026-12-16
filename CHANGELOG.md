@@ -20,3 +20,5 @@
 ## 2026-12-16
 
 - Tilføjet isoleret kontrol af morgenfil og valgfrit genforsøg med otte tests. Eksisterende plan og produktion er uændret.
+
+- Isoleret liveprøve af RSS-reserve med læseadgang, antal og begrænset fejlrapportering på dev/avis-1ab.

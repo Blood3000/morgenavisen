@@ -32,3 +32,11 @@ Test A stoppede efter genkontrol kl. 05.05 dansk tid. Ingen daggren eller PR, s�
 På dev/avis-1ab kontrollerer scripts/morning_check.py en lokal fil og kan efter kl. 04.30 dansk tid forsøge én isoleret genindsamling med --retry. Uden flag er det en offlinekontrol. Angiv input og en ledig filsti uden for projektet. Output er private arbejdsdata. Prøvegrænserne er fem unikke URL'er fra tre udgivere inden for 24 timer uden de to lokale politifeeds. Tidsstemplet for indsamlingen beviser ikke alene, at kilderne har nyt indhold. Ingen tilkobling til automatiseringer, ingen publicering.
 
 31 test bestået. Den virkelige fil blev afvist. I en separat simulering med samme indhold og hypotetisk nyt indsamlingstidspunkt kl. 05.05 var 77 URL'er fra seks udgivere inden for tidsvinduet. Ingen frisk indsamling er dokumenteret ved dette forsøg.
+
+## 16. december 2026 · Isoleret liveprøve
+
+[GitHub Actions 49742708805](https://github.com/Blood3000/morgenavisen/actions/runs/49742708805) kørte på dev/avis-1ab med den ældre fil fra udviklingsgrenen som udgangspunkt. Indsamling og kontrol tog 12 sekunder. 227 grupper, 80 unikke URL'er fra de seneste 24 timer efter fravalg af lokale politifeeds og fem udgivernavne efter sammenlægning af DR- og BBC-feeds. To kildefejl. Midlertidige arbejdsdata blev slettet efter optælling. Cloudmiljøets separate lokale forsøg kunne ikke hente feeds. 31 enhedstest bestod.
+
+Forsøget tester indsamling ved for gammelt input. Det tester ikke en planlagt start, AI-behandling eller levering. Ingen tilkobling til A/B eller produktion. Workflowet reagerer kun på en ændring af sin egen fil på udviklingsgrenen.
+
+[Kontrol 49742886251](https://github.com/Blood3000/morgenavisen/actions/runs/49742886251) gav 257 grupper, 82 friske URL’er og fem udgivere. NASA svarede HTTP 429. Første prøves to fejlkilder er ukendte. Undgå hurtig gentagelse. Næste skridt er at afprøve separat håndtering af kilder med hastighedsbegrænsning og overførsel til redaktionel behandling.
