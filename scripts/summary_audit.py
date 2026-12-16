@@ -66,6 +66,15 @@ def inspect(title, summary, source, reviewed=frozenset()):
     return 'reviewed', hints
 
 
+def find_source(sources, url):
+    if url in sources:
+        return sources[url]
+    # Only the observed BBC campaign suffix. Preserve identifiers and fragments.
+    if url.startswith('https://www.bbc.co.uk/') and not any(c in url for c in '?#'):
+        return sources.get(url + '?at_medium=RSS&at_campaign=rss')
+    return None
+
+
 def report(snapshot, probe=None):
     rows = json.loads(Path(snapshot).read_text())['articles']
     sources = {s['url']:s for a in rows for s in a['sources']}
@@ -75,7 +84,7 @@ def report(snapshot, probe=None):
                                         for state, reason in checks))
     if probe:
         for r in json.loads(Path(probe).read_text())['results']:
-            source = sources.get(r['original_url'])
+            source = find_source(sources, r['original_url'])
             state, hints = inspect(r['title'], r['summary_da'], source)
             print(r['title'], state, hints)
             if state == 'hold':

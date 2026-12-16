@@ -34,3 +34,7 @@
 ## 2026-12-16 · 04 · Redaktionel kontrol
 
 - Tilføjet separat kontrol af overskriftsgentagelser, kildegrundlag og ændrede oplysninger med syv nye test. Ingen ændring af drift, planlagte opgaver eller læsevisning.
+
+## 2026-12-16 · 04 · Kildeuddrag
+
+- Rettet BBC-træffere og tilføjet særskilt prøve med fem resuméer, versionsbundne vurderinger, ni test og isoleret kildeopslag. Ingen ændring af A/B eller produktion.

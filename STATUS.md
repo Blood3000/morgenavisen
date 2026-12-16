@@ -68,3 +68,19 @@ Isoleret prøve med scripts/summary_audit.py. Kør `python -B scripts/summary_au
 - I Chromium ved 360 og 390 px med en lokal prøveudgave var resuméet synligt og baggrunden lukket. Ved åbning var AI-mærkning og forklaring synlige. Ingen layoutændring.
 
 Status stop kræver rettelse eller bedre dokumentation. Hold kræver redaktionel gennemgang. Reviewed kræver en separat betroet beslutning om præcis titel, resumé og kildeversion. Et hash dokumenterer kun versionslighed. Ingen status aktiverer udgivelse. Næste trin er at knytte flere konkrete kildeuddrag til påstande fra B og afprøve uafhængig kontrol før integration.
+
+## 16. december 2026 · 04 · Dokumentation pr. udsagn
+
+Rettelse til første kontrol. Begge BBC-originaler findes i arkivet med RSS-parametre. Efter snæver URL-rettelse har fire af fem originaler beskrivelser. DR mangler stadig beskrivelse. Andre parametre, artikel-id og fragmenter bevares.
+
+Genskab fra roden med `git show 61e03ba615db243e2ffc8dbd7af55a901012cb35:data/news.json > /tmp/earlier-04.json` i en klon med historik og derefter `python -B scripts/claim_audit.py /tmp/earlier-04.json`. Brug en ledig fil. tests/claim_reviews.json rummer en redaktionel prøvebedømmelse af 18 tekststykker, hvor nogle rummer flere oplysninger. 2 understøttet, 5 delvist, 11 uden tilknyttet RSS-belæg. Alle fem resuméer holdes tilbage. Det er en lille historisk prøve. Manglende belæg betyder ikke modbevist.
+
+- Meta. BBC og The Guardian dokumenterer genoprettelse. The Guardian underbygger titusinder. Kort prøveformulering: »Meta oplyser, at Instagram, Facebook og WhatsApp virker igen. Ifølge The Guardian meldte titusinder om problemer.« Udelad påstanden om afvist cyberangreb.
+- Geminiderne. BBC forudsagde maksimum 14. december. Det dokumenterer hverken en observeret top eller 50 meteorer i timen.
+- Artemis. NASA bekræfter underskriver nr. 79 og rekord med 20 nye lande i 2026. Tjek den præcise dato særskilt.
+- Pirattaxaer. Ingen brugbar DR-beskrivelse. Politiets supplerende uddrag understøtter, at ingen pirattaxaer blev fundet under indsatsen.
+- Genterapi. RSS nævner risiko, men giver ikke grundlag for FDA-vurderingen eller 6.000 behandlede.
+
+[Supplerende kildeprøve](https://github.com/Blood3000/morgenavisen/actions/runs/49827768687) er adskilt fra RSS-optællingen. Lokalt afviste netværket opslagene. Af syv offentlige referencer gav politiet, NASA om Artemis og BBC korte tekstfund. BBC nævner et teknisk problem. FDA-linket gav 404, Nature omdirigering eller adgangsbegrænsning, Reuters 401 og NASAs meteorside intet match på søgemønstret.
+
+57 test bestod. Koden kontrollerer sammenhængende tekst, eksakte uddrag, kildeversion og særskilt vurdering. Den afgør ikke selv betydning eller kildeuafhængighed. Ingen udgivelse. Næste trin er at gemme tilskrevne uddrag under research i en separat B-prøve og vurdere omskrevne tekster på ny.
