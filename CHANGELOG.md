@@ -58,3 +58,7 @@
 ## 2026-12-16 · 04 · Supplerende kontrol
 
 - Kontrol af enheder, tidsrækkefølge og verdenshjørner. 15 konstruerede par, gemte modelresultater og seks nye regressionstest. 14 fejl fundet, én overset, tre falske alarmer. Kun til redaktionel støtte.
+
+## 2026-12-16 · 04 · Privat generalprøve
+
+- Testede 21 resuméer med scripts/draft04.py mod fastlåst RSS fra 642a9668 i en separat udviklingskørsel. 19 valgt efter gennemgang. Se STATUS.md for resultater og afgrænsning.

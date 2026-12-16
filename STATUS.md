@@ -1,4 +1,4 @@
-# Status 15. december 2026
+# Status 16. december 2026
 
 Fase 1 er aktiv. Start med [projektkrav](PROJECT.md) og [udviklingsplan](ROADMAP.md). README indeholder også en ældre tjekliste.
 
@@ -143,3 +143,9 @@ Særskilt prøve med 15 konstruerede par (5 pr. kategori) i tests/context04.json
 Samlet på de nye par med model og øvrige regler. Før 12 af 15 fejl tilbageholdt og 2 af 15 falske alarmer. Efter 14 af 15 fejl tilbageholdt og 3 af 15 falske alarmer. To ekstra fund var 40 pund i stedet for 18 og ombyttede kilometer og minutter. Fejlen der slap igennem var regn i syd i stedet for nord. Begge steder fandtes i teksten. Korrekte udkast om 4 procent, debatten før afstemningen og søen øst for byen blev standset. Kun sidstnævnte er en ny falsk alarm. Genskab med `python -B scripts/context04.py tests/context04.txt` fra projektroden. Første to linjer er den gamle prøve, sidste to er den nye. 84 lokale test bestod.
 
 Beslutningsgrundlag. Afslut denne runde af regeludvikling. Afprøv som læsestøtte i én isoleret prøveavis. Kontrollér stadig alle udkast mod kilden, også dem uden advarsel. Vis belæg og advarsler separat for redaktionen. Registrér rettelser, fravalg og tidsforbrug. Ingen automatisk godkendelse eller ændring af A/B, produktion eller publiceret layout.
+
+## 16. december 2026 · 04 · Isoleret generalprøve
+
+Af 267 RSS-poster fra 16. december kl. 15.44 blev 21 udvalgte resuméer gennemgået mod titel og uddrag. Modellen fandt støtte til alle 21. Regler gav otte navnemarkeringer og én talmarkering. To resuméer blev justeret efter gennemgang (anke og donation). To uden markering blev fravalgt (uklar musikplatform og uafklaret årsag til vingebrud). 19 historier fra seks afsendere, 3.027 ord med baggrund. Ingen uafhængig fuldtekstkontrol. Modellen vurderede kun første resuméer, ikke baggrund eller slutrettelser.
+
+[Kontrolkørsel](https://github.com/Blood3000/morgenavisen/actions/runs/49873274290) ca. 57 sekunder inkl. installation. Ca. otte minutter fra start til privat prøve inkl. redigering. 84 Python-test bestod. Simuleret læser kontrolleret for 19 kildevinduer, navigation, feedback, bogmærke, vejr og seks positive historier. Visuel mobilprøve udestår. Behold kontrollen som støtte. Ingen automatisk godkendelse, ingen ændring af drift eller A/B.
