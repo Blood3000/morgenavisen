@@ -24,7 +24,8 @@ jobs:
         name: Collect once and check dated URLs without publishing
         run: |
           PYTHONPATH=scripts python -B - <<'PY'
-          import os
+          import os, re
+          from collect import FEEDS
           from morning_check import *
           clock = lambda: datetime.now(timezone.utc)
           source = Path("data/news.json")
@@ -37,6 +38,13 @@ jobs:
               state, count, outlets = assess(data, clock())
               assert state == "ready" and source.read_bytes() == original
               stats = f"{count} recent URLs, {outlets} outlets, {len(data['errors'])} feed errors, {len(data['articles'])} total stories"
+              names = {name for name, _, _ in FEEDS}
+              names.update(["Nordsjællands Politi (Ritzau)", "Nordsjællands Politi (døgnrapport)"])
+              for error in data['errors']:
+                  name = error['source'] if error['source'] in names else 'unknown'
+                  code = re.search(r'HTTP Error ([0-9]{3})', error['error'])
+                  kind = code[1] if code else ('no items' if 'No valid' in error['error'] else 'other')
+                  stats += f" / {name} ({kind})"
               with open(os.environ["GITHUB_OUTPUT"], "a") as f:
                   print("stats="+stats, file=f)
           PY
