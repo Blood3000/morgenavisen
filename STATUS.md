@@ -131,3 +131,15 @@ Resultat fra 32 udkast. Uden ekstra regler afviste modellen 10 fejl som modsigel
 Tre fejl gik videre (nulbaserede indeks i filen). Nr. 4 bytter dagen efter med dagen før. Nr. 6 ændrer 30 pund til 22 pund. 22 findes i kilden som antal millioner husstande. Reglen sammenligner tal uden enheder eller roller. Nr. 14 bytter nordlige med sydlige Indien. Alle tre fik modellens støtte. Brug kun som hjælp til prioritering af efterkontrol. Undlad automatisk godkendelse. Næste forsøg bør følge tal med enheder og kontrollere rækkefølge og sted i en særskilt prøve. Bevar denne måling som reference.
 
 Gentag optælling med `python -B scripts/holdout04.py tests/holdout04.txt`. Filen indeholder de 32 resultatlinjer fra job 153655895779. 78 lokale test bestod. Ingen publicering eller ændringer af A/B.
+
+## 16. december 2026 · 04 · Tal, tid og retning
+
+[Isoleret kørsel](https://github.com/Blood3000/morgenavisen/actions/runs/49869260940) på e6e018a. Samme model som før. Den supplerende kontrol i scripts/context04.py sammenholder beløb, udvalgte enheder og størrelsesordener samt ord for før/efter og verdenshjørner på dansk og engelsk. Det er advarsler til redaktionen. Stednavne, modtager, begivenhed og retning knyttes ikke generelt sammen. Tvetydige tusindtalsseparatorer springes over i enhedstjekket.
+
+Genafspilning med de gemte modelresultater fra de 16 tidligere historier gav 16 af 16 fejl tilbageholdt mod før 13. Ingen af de 16 referenceudkast blev stoppet. Disse tre fejl indgik i udviklingen. Det er en regressionstest.
+
+Særskilt prøve med 15 konstruerede par (5 pr. kategori) i tests/context04.json, fastlagt før modelkørsel. Reglerne alene markerer 12 fejl og 2 korrekte omskrivninger. De overser ombytninger, når begge værdier allerede findes i kilden. Ved omvendt perspektiv kan før/efter eller øst/vest skifte uden en faktuel fejl.
+
+Samlet på de nye par med model og øvrige regler. Før 12 af 15 fejl tilbageholdt og 2 af 15 falske alarmer. Efter 14 af 15 fejl tilbageholdt og 3 af 15 falske alarmer. To ekstra fund var 40 pund i stedet for 18 og ombyttede kilometer og minutter. Fejlen der slap igennem var regn i syd i stedet for nord. Begge steder fandtes i teksten. Korrekte udkast om 4 procent, debatten før afstemningen og søen øst for byen blev standset. Kun sidstnævnte er en ny falsk alarm. Genskab med `python -B scripts/context04.py tests/context04.txt` fra projektroden. Første to linjer er den gamle prøve, sidste to er den nye. 84 lokale test bestod.
+
+Beslutningsgrundlag. Afslut denne runde af regeludvikling. Afprøv som læsestøtte i én isoleret prøveavis. Kontrollér stadig alle udkast mod kilden, også dem uden advarsel. Vis belæg og advarsler separat for redaktionen. Registrér rettelser, fravalg og tidsforbrug. Ingen automatisk godkendelse eller ændring af A/B, produktion eller publiceret layout.

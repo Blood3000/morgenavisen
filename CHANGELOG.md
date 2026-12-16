@@ -54,3 +54,7 @@
 ## 2026-12-16 · 04 · Efterprøvning uden tilpasning
 
 - Fastlåst prøve på 16 nye nyhedspar, gemte modelresultater og fire regressionstest. 13 af 16 fejl tilbageholdt, ingen falske alarmer i de 16 referencer. Automatisk godkendelse frarådes.
+
+## 2026-12-16 · 04 · Supplerende kontrol
+
+- Kontrol af enheder, tidsrækkefølge og verdenshjørner. 15 konstruerede par, gemte modelresultater og seks nye regressionstest. 14 fejl fundet, én overset, tre falske alarmer. Kun til redaktionel støtte.
