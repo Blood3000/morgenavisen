@@ -24,3 +24,11 @@ Planen er op til 80 unikke artikler fra de seneste 24 timer fordelt på kilder u
 Mobilprøven bruger nu sammenklappet redaktionel baggrund. Test i simuleret DOM dækkede markering, kommentar, artikelskift, eksport og sletning. Ingen automatisk overførsel.
 
 Mobilprøven har ny navigation. 23 Python-test og jsdom-prøve med de 16 historier bestod, herunder sommertid, datofelt, feedback, dialogens reservevisning og returposition. Visuel test på telefon udestår.
+
+## 16. december 2026 · Første stabilitetsdag
+
+Test A stoppede efter genkontrol kl. 05.05 dansk tid. Ingen daggren eller PR, så B blev ikke udløst. Seneste [RSS-kørsel](https://github.com/Blood3000/morgenavisen/actions/runs/49676054945) leverede 00.41. Årsag til manglende kørsel kl. 04.30 er uafklaret. Dag 1 er blokeret.
+
+På dev/avis-1ab kontrollerer scripts/morning_check.py en lokal fil og kan efter kl. 04.30 dansk tid forsøge én isoleret genindsamling med --retry. Uden flag er det en offlinekontrol. Angiv input og en ledig filsti uden for projektet. Output er private arbejdsdata. Prøvegrænserne er fem unikke URL'er fra tre udgivere inden for 24 timer uden de to lokale politifeeds. Tidsstemplet for indsamlingen beviser ikke alene, at kilderne har nyt indhold. Ingen tilkobling til automatiseringer, ingen publicering.
+
+31 test bestået. Den virkelige fil blev afvist. I en separat simulering med samme indhold og hypotetisk nyt indsamlingstidspunkt kl. 05.05 var 77 URL'er fra seks udgivere inden for tidsvinduet. Ingen frisk indsamling er dokumenteret ved dette forsøg.

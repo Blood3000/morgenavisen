@@ -16,3 +16,7 @@
 - Mobilprøve: Sammenklappet AI-baggrund. Markering og valgfri kommentar gemmes lokalt pr. tekstversion og medtages i feedbackeksport v2.
 
 - Fast bundmenu, avisikoner med tommelfingre, hus med retur til læseposition, kildepopup og dansk publiceringstid i mobilprøven.
+
+## 2026-12-16
+
+- Tilføjet isoleret kontrol af morgenfil og valgfrit genforsøg med otte tests. Eksisterende plan og produktion er uændret.
