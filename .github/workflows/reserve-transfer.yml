@@ -1,0 +1,59 @@
+name: Isolated reserve transfer
+on:
+  push:
+    branches: [dev/avis-1ab]
+    paths: [.github/workflows/reserve-transfer.yml]
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    outputs:
+      digest: ${{ steps.freeze.outputs.digest }}
+      artifact: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B -m unittest discover -s scripts -p 'test_reserve_transfer.py'
+      - id: freeze
+        run: python -B scripts/reserve_transfer.py send reserve.json
+      - id: upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: isolated-reserve-${{ github.run_attempt }}
+          path: reserve.json
+          retention-days: 1
+          if-no-files-found: error
+  receive:
+    needs: send
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    outputs:
+      stats: ${{ steps.check.outputs.stats }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ needs.send.outputs.artifact }}
+          merge-multiple: true
+          path: incoming
+      - id: check
+        env:
+          EXPECTED_DIGEST: ${{ needs.send.outputs.digest }}
+        run: python -B scripts/reserve_transfer.py verify incoming/reserve.json
+  report:
+    needs: receive
+    name: ${{ needs.receive.outputs.stats }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Metadata only. No publishing."
