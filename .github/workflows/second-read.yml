@@ -1,4 +1,4 @@
-name: Isolated second read
+name: Isolated second read with publisher
 on:
   push:
     branches: [dev/avis-1ab]

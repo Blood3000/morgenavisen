@@ -1,6 +1,7 @@
 """Non-publishing NLI experiment. Each inference sees only one source and one draft."""
 import json
 import random
+from urllib.parse import urlsplit
 from pathlib import Path
 
 MODEL = 'MoritzLaurer/mDeBERTa-v3-base-mnli-xnli'
@@ -18,12 +19,16 @@ EXTRA = [
 
 def pairs():
     cases, _ = json.loads((ROOT/'tests/fresh_review.json').read_text())
-    for item in cases.values():
+    publishers = {'www.bbc.co.uk': 'BBC', 'www.theguardian.com': 'The Guardian',
+                  'www.dr.dk': 'DR', 'ing.dk': 'Ingeniøren', 'www.version2.dk': 'Version2',
+                  'www.nasa.gov': 'NASA'}
+    for url, item in cases.items():
         if item.get('change'):
             a, b = item['change']
             if item['summary'].count(a) != 1 or not item['quote']:
                 raise ValueError('bad input')
-            yield item['quote'], item['summary'], item['summary'].replace(a, b)
+            publisher = publishers[urlsplit(url).hostname]
+            yield publisher + ': ' + item['quote'], item['summary'], item['summary'].replace(a, b)
     yield from EXTRA
 
 
@@ -46,7 +51,7 @@ def main():
     import tempfile
     from transformers import AutoTokenizer, AutoModelForSequenceClassification
     torch.set_num_threads(2)
-    info = requests.get('https://huggingface.co/api/models/'+MODEL, timeout=30)
+    info = requests.get('https://huggingface.co/api/models/'+MODEL+'/revision/8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c', timeout=30)
     info.raise_for_status()
     rev = info.json()['sha']
     print('Revision', rev, flush=True)
