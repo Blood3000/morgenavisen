@@ -1,0 +1,50 @@
+name: Isolated RSS reserve check
+on:
+  push:
+    branches: [dev/avis-1ab]
+    paths: [.github/workflows/reserve-probe.yml]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    outputs:
+      stats: ${{ steps.live.outputs.stats }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4
+      - run: python -B -m unittest discover -s scripts -p 'test_*.py'
+      - id: live
+        name: Collect once and check dated URLs without publishing
+        run: |
+          PYTHONPATH=scripts python -B - <<'PY'
+          import os
+          from morning_check import *
+          clock = lambda: datetime.now(timezone.utc)
+          source = Path("data/news.json")
+          original = source.read_bytes()
+          with tempfile.TemporaryDirectory() as tmp:
+              output = Path(tmp)/"candidate.json"
+              status = run(source, output, clock, collect_once)
+              assert status == "reserve", status
+              data = read(output)
+              state, count, outlets = assess(data, clock())
+              assert state == "ready" and source.read_bytes() == original
+              stats = f"{count} recent URLs, {outlets} outlets, {len(data['errors'])} feed errors, {len(data['articles'])} total stories"
+              with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                  print("stats="+stats, file=f)
+          PY
+      - run: git diff --exit-code --quiet
+  report:
+    needs: probe
+    name: ${{ needs.probe.outputs.stats }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: echo "Temporary data discarded"
