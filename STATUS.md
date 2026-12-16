@@ -56,3 +56,15 @@ Genskab lokalt med Python 3.11+ og de to historiske data/news.json fra main gemt
 Modtageren kontrollerede SHA256 fra afsenderjobbets separate output, kørsel, forsøg, workflow, gren, repo, commit, alder og kildekrav. Ændrede bytes og et forkert kørselsnummer blev afvist. Prøvens 30 minutters grænse for overførsel er foreløbig. Den beskytter mod forsinket levering sammen med datokontrollen. Tilliden forudsætter et godkendt afsenderjob.
 
 41 lokale test bestod, herunder ombytning med anden gyldig fil. Historisk kontrol gav stop for 00.41 og 80 fra seks udgivere for 11.51 ved filernes egne tidspunkter. Workflowet starter kun ved ændring af sin egen fil på udviklingsgrenen. Den igangværende stabilitetsprøve bruger stadig main. Før drift kræves særskilt integrationstest af faktisk redaktion, herunder manglende resultater og afvisning af ukendt oprindelse.
+
+## 16. december 2026 · 04 · Kontrol af danske resuméer
+
+Isoleret prøve med scripts/summary_audit.py. Kør `python -B scripts/summary_audit.py data/news.json data/capacity-probe-5.json` fra udviklingsgrenen. Gentag med data/news.json fra 583b87b i en separat fil som eneste argument. Ingen udgivelse eller ændring af A/B.
+
+- 262 af 262 poster i filen fra 00.41 gentog overskriften. Alle blev stoppet efter normalisering. Det er en kontrol af gentagelser, ingen måling af alle faktuelle fejl.
+- Blandt fem tidligere resuméer manglede to originaler i det lokale arkiv, og én manglede RSS-beskrivelse. De tre blev stoppet. Supplerende links blev ikke hentet. To kræver gennemgang. NASA-uddraget støtter nummer 79 og 20 nye underskrivere i 2026, men datoen bør bekræftes i originalen. Uddraget om genterapi dokumenterer hverken 6.000 behandlede eller den konkrete FDA-vurdering. Uafklaret betyder ikke modbevist.
+- To nye prøveformuleringer blev sammenholdt med gemte RSS-uddrag. The Guardian angiver 1963 som sidste sikre observation af eskimospoven. Nordsjællands Politi omtaler fire anholdte og sigtede. Begge fik ekstra markeringer for store begyndelsesbogstaver. Markeringerne er læsehjælp og kan være falske alarmer, især ved oversættelse.
+- 48 lokale test bestod. Ændringer af tal, klokkeslæt, ugedag, sted og organisation gav markeringer. Ombyttede tal, negation og en opfundet årsag gik uden om ordkontrollen. Alle tre blev tilbageholdt, da den tidligere gennemgang ikke gælder ændret tekst. Ingen automatisk semantisk verifikation.
+- I Chromium ved 360 og 390 px med en lokal prøveudgave var resuméet synligt og baggrunden lukket. Ved åbning var AI-mærkning og forklaring synlige. Ingen layoutændring.
+
+Status stop kræver rettelse eller bedre dokumentation. Hold kræver redaktionel gennemgang. Reviewed kræver en separat betroet beslutning om præcis titel, resumé og kildeversion. Et hash dokumenterer kun versionslighed. Ingen status aktiverer udgivelse. Næste trin er at knytte flere konkrete kildeuddrag til påstande fra B og afprøve uafhængig kontrol før integration.

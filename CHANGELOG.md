@@ -30,3 +30,7 @@
 ## 2026-12-16 · Kontrolleret reserveoverførsel
 
 - Tilføjet separat prøve med to GitHub-job, SHA256, kontrol af kørselsidentitet og fem lokale test. 80 poster modtaget, to negative kontroller afvist. Ingen ændring af de planlagte opgaver.
+
+## 2026-12-16 · 04 · Redaktionel kontrol
+
+- Tilføjet separat kontrol af overskriftsgentagelser, kildegrundlag og ændrede oplysninger med syv nye test. Ingen ændring af drift, planlagte opgaver eller læsevisning.
