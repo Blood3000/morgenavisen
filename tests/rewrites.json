@@ -1,0 +1,115 @@
+[
+  {
+    "title": "Meta melder problemer løst",
+    "summary": "Meta oplyser, at problemerne med Facebook, Instagram og WhatsApp er løst. Ifølge The Guardian meldte over 40.000 brugere om problemer med Instagram.",
+    "claims": [
+      [
+        "Meta oplyser, at problemerne med Facebook, Instagram og WhatsApp er løst. ",
+        [
+          [
+            "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+            "it resolved the issues"
+          ],
+          [
+            "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+            "struggling to access Facebook, Instagram and WhatsApp has been fixed"
+          ]
+        ]
+      ],
+      [
+        "Ifølge The Guardian meldte over 40.000 brugere om problemer med Instagram.",
+        [
+          [
+            "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+            "More than 40,000 users reported problems with Instagram"
+          ]
+        ]
+      ]
+    ],
+    "note": "Tallet gælder Instagram. Påstanden om afvist cyberangreb er udeladt."
+  },
+  {
+    "title": "Prognose for Geminiderne",
+    "summary": "BBC forventede, at meteorsværmen Geminiderne ville toppe den 14. december.",
+    "claims": [
+      [
+        "BBC forventede, at meteorsværmen Geminiderne ville toppe den 14. december.",
+        [
+          [
+            "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
+            "Geminid meteor shower will be visible from from Friday and will peak on 14 December"
+          ]
+        ]
+      ]
+    ],
+    "note": "Prognosen er passeret. Brug ikke som aktuel observation. Ingen dokumenteret timerate."
+  },
+  {
+    "title": "Kasakhstan tilslutter sig Artemis-aftalerne",
+    "summary": "Ifølge NASA blev Kasakhstan det 79. land, der underskrev Artemis-aftalerne. Med Kasakhstan nåede antallet af nye underskrivere i 2026 op på 20, det højeste antal på ét år.",
+    "claims": [
+      [
+        "Ifølge NASA blev Kasakhstan det 79. land, der underskrev Artemis-aftalerne. ",
+        [
+          [
+            "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+            "Kazakhstan became the 79th signatory to the Artemis Accords"
+          ]
+        ]
+      ],
+      [
+        "Med Kasakhstan nåede antallet af nye underskrivere i 2026 op på 20, det højeste antal på ét år.",
+        [
+          [
+            "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+            "countries joining the Artemis Accords in 2026 to a record 20, the most in a single year"
+          ]
+        ]
+      ]
+    ],
+    "note": "Den præcise dato og fortolkningen af aftalerne er udeladt."
+  },
+  {
+    "title": "Politiets kontrol af pirattaxaer",
+    "summary": "Østjyllands Politi oplyser, at betjentene holdt øje med pirattaxaer under en indsats uden at finde nogen.",
+    "claims": [
+      [
+        "Østjyllands Politi oplyser, at betjentene holdt øje med pirattaxaer under en indsats uden at finde nogen.",
+        []
+      ]
+    ],
+    "note": "Uddrag i job 153527269364, kilde 2. Udgivelsestid ikke verificeret. Ingen konklusion om hele Aarhus.",
+    "pending_source": {
+      "url": "https://politi.dk/oestjyllands-politi/doegnrapporter/doegnrapport14122026/2026/12/14",
+      "job": "https://github.com/Blood3000/morgenavisen/actions/runs/49827768687/job/153527269364",
+      "quote": "Derudover holdt betjentene også nøje øje med eventuelle pirattaxaer, men der blev ikke truffet nogen under politiets indsats.",
+      "retrieved": "2026-12-16T15:04:52Z",
+      "published": null
+    }
+  },
+  {
+    "title": "Tumorer efter genterapi mod muskelsvind",
+    "summary": "Ingeniøren skriver, at flere børn har udviklet tumorer efter genterapi mod muskelsvind. En dansk genforsker fremhæver ifølge mediet fortsat behandlingens betydning.",
+    "claims": [
+      [
+        "Ingeniøren skriver, at flere børn har udviklet tumorer efter genterapi mod muskelsvind. ",
+        [
+          [
+            "https://ing.dk/artikel/ni-boern-har-faaet-kraeft-efter-genterapi-rammer-hele-behandlingsfeltet-haardt",
+            "risiko’ for tumorer ved genterapi mod muskelsvind er desværre blevet virkelighed for en række børn"
+          ]
+        ]
+      ],
+      [
+        "En dansk genforsker fremhæver ifølge mediet fortsat behandlingens betydning.",
+        [
+          [
+            "https://ing.dk/artikel/ni-boern-har-faaet-kraeft-efter-genterapi-rammer-hele-behandlingsfeltet-haardt",
+            "Dansk genforsker understreger dog vigtigheden af behandlingen"
+          ]
+        ]
+      ]
+    ],
+    "note": "Kun referat af Ingeniøren. Kræver medicinsk primærkilde før brug. Ingen dokumenteret årsag, hyppighed eller FDA-konklusion."
+  }
+]

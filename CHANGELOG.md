@@ -38,3 +38,7 @@
 ## 2026-12-16 · 04 · Kildeuddrag
 
 - Rettet BBC-træffere og tilføjet særskilt prøve med fem resuméer, versionsbundne vurderinger, ni test og isoleret kildeopslag. Ingen ændring af A/B eller produktion.
+
+## 2026-12-16 · 04 · Genkontrol af korte resuméer
+
+- Tilføjet fem historiske omskrivninger, særskilte vurderinger, offlinegennemgang og fem regressionstest. Fire resuméer har komplet tekstbelæg. Ingen udgivelse.

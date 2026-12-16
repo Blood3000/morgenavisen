@@ -84,3 +84,16 @@ Genskab fra roden med `git show 61e03ba615db243e2ffc8dbd7af55a901012cb35:data/ne
 [Supplerende kildeprøve](https://github.com/Blood3000/morgenavisen/actions/runs/49827768687) er adskilt fra RSS-optællingen. Lokalt afviste netværket opslagene. Af syv offentlige referencer gav politiet, NASA om Artemis og BBC korte tekstfund. BBC nævner et teknisk problem. FDA-linket gav 404, Nature omdirigering eller adgangsbegrænsning, Reuters 401 og NASAs meteorside intet match på søgemønstret.
 
 57 test bestod. Koden kontrollerer sammenhængende tekst, eksakte uddrag, kildeversion og særskilt vurdering. Den afgør ikke selv betydning eller kildeuafhængighed. Ingen udgivelse. Næste trin er at gemme tilskrevne uddrag under research i en separat B-prøve og vurdere omskrevne tekster på ny.
+
+## 16. december 2026 · 04 · Fem omskrivninger
+
+Brug samme historiske fil som ovenfor fra 61e03ba og udviklingsgrenens data/news.json fra ddf2278. Kør `python -B scripts/replay_rewrites.py /tmp/earlier-04.json`. Prøvetekster og begrundelser ligger i tests/rewrites.json. tests/rewrite_decisions.json fastholder Sagas nye redaktionelle vurderinger separat. Der er ingen automatisk godkendelse eller uafhængig andenlæser.
+
+Oprindeligt blev alle fem tilbageholdt. Efter forkortelse og fornyet vurdering er syv af otte nye tekststykker knyttet til eksakte uddrag, fordelt på fire komplette resuméer. Teksterne har ændret omfang. Det er ikke en måling af øget faktuel korrekthed. Alle er historiske eksempler.
+
+- Meta og Artemis kan bruges som korte, kildebelagte eksempler. Tallet over 40.000 gælder Instagram.
+- Geminiderne var en prognose, ikke en bekræftet observation. Ingen aktuel nyhed.
+- Politiets korte uddrag er gemt med kilde og hentetid. Uden bekræftet udgivelsestid forbliver resuméet tilbageholdt.
+- Genterapi er et referat af Ingeniøren. Indhent medicinsk primærkilde før brug. Udelad udokumenteret årsag, antal behandlede og FDA-vurdering.
+
+62 test bestod. Gamle vurderinger kunne ikke godkende omskrivninger. En ændret prognose og en ny kausal overskrift mistede godkendelsen. Næste trin er en adskilt prøve på nye historier med selvstændig efterkontrol og dokumentation for tid og relevans. Ingen ændring af produktion eller syvdagesprøve.
