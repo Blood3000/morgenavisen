@@ -48,3 +48,11 @@ Genskab lokalt med Python 3.11+ og de to historiske data/news.json fra main gemt
 87 friske adresser fra seks udgivere. 80 udvalgt. Lokal model af B's metadata sammenholdt navn, titel, URL og dato. 40 matchede TIDLIG, så hele pakken blev afvist. Alle 80 matchede SEN. Artikelnetværk bevidst afbrudt, alle krævede videre research. Ingen AI, PR, artifact eller publicering. Ægte B kræver fortsat fastlåst main og kan ikke bruge en løs reservefil.
 
 36 test bestået. Simuleret 429 med Retry-After giver pause pr. vært i samme sekventielle prøve. Tre andre udgivere leverede seks kandidater. Fire URL'er eller én udgiver gav stop. Ingen vedvarende pause på tværs af kørsler. Næste isolerede prøve skal binde en uændret reservefil til den verificerede kørsel, kontrollere SHA256 og afvise filbytte. Bevar eksisterende A/B.
+
+## 16. december 2026 · 01 · Isoleret overførsel bestået
+
+[GitHub Actions 49820521343](https://github.com/Blood3000/morgenavisen/actions/runs/49820521343) på ef0c5c3 (dev/avis-1ab) fuldførte send, receive og report. En ny RSS-indsamling gav 80 accepterede poster fra seks udgivere. Kun navn, titel, URL og udgivelsestid pr. post blev sendt. Ingen artikeltekst, AI, produktionsændring eller publicering. Midlertidig GitHub-fil 17011445475 med én dags opbevaring.
+
+Modtageren kontrollerede SHA256 fra afsenderjobbets separate output, kørsel, forsøg, workflow, gren, repo, commit, alder og kildekrav. Ændrede bytes og et forkert kørselsnummer blev afvist. Prøvens 30 minutters grænse for overførsel er foreløbig. Den beskytter mod forsinket levering sammen med datokontrollen. Tilliden forudsætter et godkendt afsenderjob.
+
+41 lokale test bestod, herunder ombytning med anden gyldig fil. Historisk kontrol gav stop for 00.41 og 80 fra seks udgivere for 11.51 ved filernes egne tidspunkter. Workflowet starter kun ved ændring af sin egen fil på udviklingsgrenen. Den igangværende stabilitetsprøve bruger stadig main. Før drift kræves særskilt integrationstest af faktisk redaktion, herunder manglende resultater og afvisning af ukendt oprindelse.

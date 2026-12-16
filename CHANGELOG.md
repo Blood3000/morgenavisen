@@ -26,3 +26,7 @@
 ## 2026-12-16 · Kort 01
 
 - Tilføjet separat offlineprøve af reserve, kildepause og modtagerkontrol med fem nye test. Se STATUS.md for reproduktion og begrænsninger. Ingen ændring af driftskode, data eller planlagte opgaver.
+
+## 2026-12-16 · Kontrolleret reserveoverførsel
+
+- Tilføjet separat prøve med to GitHub-job, SHA256, kontrol af kørselsidentitet og fem lokale test. 80 poster modtaget, to negative kontroller afvist. Ingen ændring af de planlagte opgaver.
