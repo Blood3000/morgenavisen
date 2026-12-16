@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-16T10:51:03.734617+00:00",
+  "updated": "2026-12-16T14:44:53.003308+00:00",
   "articles": [
+    {
+      "section": "Teknologi",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 14:30:12 GMT",
+          "description": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
+        }
+      ],
+      "summary": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Meta launches changes for teens in US following $18bn settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 13:31:55 GMT",
+          "description": "Teens will be told to take screen breaks and parents will be able to partly control their feeds."
+        }
+      ],
+      "summary": "Meta launches changes for teens in US following $18bn settlement",
+      "summary_type": "headline_digest"
+    },
     {
       "section": "Teknologi",
       "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
@@ -29,21 +59,6 @@
         }
       ],
       "summary": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 05:55:59 GMT",
-          "description": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
-        }
-      ],
-      "summary": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "summary_type": "headline_digest"
     },
     {
@@ -179,21 +194,6 @@
         }
       ],
       "summary": "Anthropic boss says 'we don't know how' AI models work",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Should India's bank customers be worried about their money?",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Should India's bank customers be worried about their money?",
-          "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 13 Dec 2026 23:34:11 GMT",
-          "description": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards."
-        }
-      ],
-      "summary": "Should India's bank customers be worried about their money?",
       "summary_type": "headline_digest"
     },
     {
@@ -858,6 +858,21 @@
     },
     {
       "section": "Verden",
+      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+          "published": "Wed, 16 Dec 2026 11:01:36 GMT",
+          "description": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found. The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project (EIP). Continue reading..."
+        }
+      ],
+      "summary": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
       "sources": [
         {
@@ -914,21 +929,6 @@
         }
       ],
       "summary": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-          "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-          "published": "Mon, 14 Dec 2026 14:34:54 GMT",
-          "description": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president, Abelardo de la Espriella, to clamp down. De la Espriella, in power since August, has launched raids on guerrillas, cartels and groups with paramilitary origins, intensifying the worst wave of violence in a decade. Continue reading..."
-        }
-      ],
-      "summary": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
       "summary_type": "headline_digest"
     },
     {
@@ -1008,17 +1008,47 @@
     },
     {
       "section": "Verden",
-      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-          "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-          "published": "Wed, 16 Dec 2026 09:00:23 GMT",
-          "description": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, while the Nationals are calling for its chief executive to be hauled in front of an inquiry to explain why regional producers are paying the price for the supermarket chain’s “stuff-ups”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading..."
+          "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+          "published": "Wed, 16 Dec 2026 14:00:41 GMT",
+          "description": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after voluntary blood tests detected elevated metal levels in some people living in its vicinity. Members of the Cadia Community Sustainability Network (CCSN) have been concerned about potential air, land and water pollution emanating from the Cadia goldmine near Orange in the state’s central west. Continue reading..."
         }
       ],
-      "summary": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "summary": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
+          "url": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
+          "published": "Wed, 16 Dec 2026 14:00:40 GMT",
+          "description": "Price of most categories of gifts rising at fraction of broader inflation – but for one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones to books, buy them some new clothes or sports gear … and steer them gently away from expecting that new Nintendo or video game. While the cost of living is proving perpetually punishing for Australians, the price of most categories of gifts has been rising at a fraction of broader inflation. Continue reading..."
+        }
+      ],
+      "summary": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
+          "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+          "published": "Wed, 16 Dec 2026 11:02:10 GMT",
+          "description": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, but the company has been granted an interim injunction in the New South Wales supreme court to try to protect “potentially impacted data”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” the Woolworths chief executive, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading..."
+        }
+      ],
+      "summary": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
       "summary_type": "headline_digest"
     },
     {
@@ -1045,7 +1075,7 @@
           "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
           "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
           "published": "Wed, 16 Dec 2026 03:54:28 GMT",
-          "description": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the Temper Trap have criticised prime minister Anthony Albanese after a cover of their song Sweet Disposition was used on footage of his meeting with OpenAI CEO Sam Altman, saying it was being used “to promote an AI agenda that potentially undermines the rights of the very people who create it”. In a statement shared on their Instagram on Wednesday, the band said they were “deeply disappointed and frustrated” that a cover of Sweet Disposition by US instrumental guitarist Feeling Blew, which was not credited on Albanese’s social media post, had been used to soundtrack footage of his meeting with Altmanduring the G20 meeting in Miami earlier this week. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading..."
+          "description": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the Temper Trap have criticised the prime minister, Anthony Albanese, after a cover of their song Sweet Disposition was used on footage of his meeting with OpenAI’s CEO, Sam Altman, saying it was being used “to promote an AI agenda that potentially undermines the rights of the very people who create it”. In a statement shared on their Instagram on Wednesday, the band said they were “deeply disappointed and frustrated” that a cover of Sweet Disposition by US instrumental guitarist Feeling Blew, which was not credited on Albanese’s social media post, had been used to soundtrack footage of his meeting with Altman during the G20 meeting in Miami earlier this week. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading..."
         }
       ],
       "summary": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
@@ -1053,47 +1083,62 @@
     },
     {
       "section": "Verden",
-      "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+      "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
-          "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
-          "published": "Wed, 16 Dec 2026 01:36:31 GMT",
-          "description": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies Get our weekend culture and lifestyle email Warning: Aboriginal and Torres Strait Islander readers are advised that this article contains images and names of Indigenous Australians who have died. Kunmanara (Betty) Muffler, the Pitjantjatjara and Yankunytjatjara senior artist and ngangkari (traditional healer), has died aged 82. Sign up for our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading..."
-        }
-      ],
-      "summary": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-          "published": "Tue, 15 Dec 2026 22:06:06 GMT",
-          "description": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee in New South Wales has been rejected by the state’s planning commission because of unacceptable risks to human health. Residents of the village of Lue, who have fought the proposal for years, said the Independent Planning Commission had made “the right decision” in rejecting the Bowdens silver project, which sought to extract and process up to 30m tonnes of ore over 23 years. Continue reading..."
-        }
-      ],
-      "summary": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+          "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
           "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-          "published": "Wed, 16 Dec 2026 10:14:40 GMT",
-          "description": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit We are getting first pictures from the prisoners swap in Belarus, which should be well under way by now… But the ⁠Kremlin said that there ⁠are no ⁠plans for Kushner and Witkoff to come to ⁠Moscow after ​a ‌large-scale ‌US-brokered exchange of Russian ‌and Ukrainian prisoners of war – despite their several previous trips to see Russia’s Vladimir Putin. Continue reading..."
+          "published": "Wed, 16 Dec 2026 13:54:51 GMT",
+          "description": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading..."
         }
       ],
-      "summary": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+      "summary": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+          "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
+          "published": "Wed, 16 Dec 2026 13:25:17 GMT",
+          "description": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipality Coastal motel in the Yumurtalık district of Adana. He was carrying a Beretta handgun that he had brought along to record a realistic-sounding shot for his latest arthouse film Endişe (Anxiety), about the exploitation of Anatolian peasants at the hands of feudal landlords in his home town. Sefa Mutlu, a local district judge who was at the same venue for pre-dinner drinks with his wife, got wind of Güney’s plans to use a live firearm in the restaurant. He warned the film-maker of the legal consequences and then left. Walking away from the motel, the judge heard a gunshot and turned around. Continue reading..."
+        }
+      ],
+      "summary": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
+          "url": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
+          "published": "Wed, 16 Dec 2026 12:14:12 GMT",
+          "description": "Family of Ginette Kolinka threaten to boycott state event in her memory if Marine Le Pen’s National Rally takes part A bitter row has erupted in France after Marine Le Pen’s far-right National Rally (RN) insisted it would send representatives to a state tribute for a survivor of the Auschwitz-Birkenau Nazi death camp despite the strong objections of her family. The French president, Emmanuel Macron, is due to preside over a national public ceremony at Les Invalides in central Paris on Thursday in memory of Ginette Kolinka, who was one of France’s last remaining Holocaust survivors and who died last Wednesday aged 101. Continue reading..."
+        }
+      ],
+      "summary": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
+          "url": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
+          "published": "Wed, 16 Dec 2026 11:18:18 GMT",
+          "description": "Jorge Fernández Díaz’s 12-year sentence for role in illegal police operation will embarrass party that has repeatedly accused outgoing PM of corruption A damning, high-level corruption case has resurfaced to embarrass Spain’s conservative People’s party (PP) as it prepares to return to government after winning last month’s snap general election . The PP – which has repeatedly accused the socialist-led administration of the outgoing prime minister, Pedro Sánchez, of being mired in corruption – was forced on to the back foot on Tuesday after one of its former interior ministers was jailed for 12 years for his role in an illegal police operation. Continue reading..."
+        }
+      ],
+      "summary": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
       "summary_type": "headline_digest"
     },
     {
@@ -1113,47 +1158,17 @@
     },
     {
       "section": "Verden",
-      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
-          "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-          "published": "Wed, 16 Dec 2026 05:00:30 GMT",
-          "description": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years. Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area. Continue reading..."
+          "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+          "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+          "published": "Wed, 16 Dec 2026 11:00:37 GMT",
+          "description": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit challenging US military aid to Israel, arguing that the state department cannot evade a law barring assistance to foreign military units implicated in gross human rights violations. In a brief filed on 25 November, senators Chris Van Hollen, Jeff Merkley and Peter Welch asked the court to reject the government’s latest bid to dismiss the case and to allow limited discovery, including judicial review of a classified state department inspector general report. They are not asking the judge to halt military assistance or take control of foreign policy. Continue reading..."
         }
       ],
-      "summary": "Why Europe’s protected areas are increasingly at risk of wildfire",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-          "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-          "published": "Tue, 15 Dec 2026 21:00:08 GMT",
-          "description": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasion of the country – hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister Sergei Lavrov. Donald Trump scrambled to get the summit back on track after rambling speeches and a late night at his Mar-a-Lago club on Monday, where Rubio, the US secretary of state, and the US vice-president had friendly exchanges with Lavrov that attracted widespread criticism. Continue reading..."
-        }
-      ],
-      "summary": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "New Israeli foreign minister promises to crack down on settler violence",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "New Israeli foreign minister promises to crack down on settler violence",
-          "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-          "published": "Tue, 15 Dec 2026 20:31:46 GMT",
-          "description": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing. Continue reading..."
-        }
-      ],
-      "summary": "New Israeli foreign minister promises to crack down on settler violence",
+      "summary": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
       "summary_type": "headline_digest"
     },
     {
@@ -1218,17 +1233,17 @@
     },
     {
       "section": "Verden",
-      "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+      "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
-          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-          "published": "Mon, 14 Dec 2026 14:07:45 GMT",
-          "description": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the bereaved that Benjamin Netanyahu fiercely resisted. Launching an independent inquiry into the deadliest day in Israel’s history was a key campaign promise of the prime minister, Gadi Eisenkot, and many of his allies. Continue reading..."
+          "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
+          "published": "Wed, 16 Dec 2026 12:00:39 GMT",
+          "description": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up By the night of 9 February 2011, the war in Afghanistan had reached its height. Members of an SAS squadron descended on a compound in Musa Qala, Helmand province, under the cover of darkness. They were searching for a mid-level Taliban commander – a name on the elite special forces unit’s list of targets for capture. Minutes after engaging the enemy, eight Afghans lay dead, one of them a 15-year-old boy. Continue reading..."
         }
       ],
-      "summary": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+      "summary": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
       "summary_type": "headline_digest"
     },
     {
@@ -1293,167 +1308,182 @@
     },
     {
       "section": "Verden",
-      "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
+      "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
-          "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
-          "published": "Thu, 10 Dec 2026 07:58:30 GMT",
-          "description": "Chancellor announces £500m of trade and investment during visit to Delhi as delegation seeks more deals in India More than 2,600 jobs will be created in the UK by Indian companies after John Healey’s trade trip to Delhi, the British government has said. The chancellor is in India for an economic and financial dialogue with his counterpart, bringing a business delegation seeking to do more deals in the country. Continue reading..."
-        }
-      ],
-      "summary": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Badenoch calls Burnham’s £150 BBC fee a ‘poll tax on every family’ and accuses Labour of breaking manifesto promise – UK politics live",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Badenoch calls Burnham’s £150 BBC fee a ‘poll tax on every family’ and accuses Labour of breaking manifesto promise – UK politics live",
+          "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
           "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-          "published": "Wed, 16 Dec 2026 10:44:55 GMT",
-          "description": "The PM said there would be some help for vulnerable people who might not be able to afford the payment Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. Richard Partington has the story. Andy Burnham has said that he would like to see salaries come down for some of the highest-paid people at the BBC. I think we do need to see action on inflated salaries. Now, I don’t want the BBC to shrink back and not put on the programmes that we all [watch], those moments where the country comes together, we all watch those great programmes, Traitors, Strictly, whatever it might be. Those things matter. Continue reading..."
+          "published": "Wed, 16 Dec 2026 14:26:34 GMT",
+          "description": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. Richard Partington has the story. Andy Burnham has said that he would like to see salaries come down for some of the highest-paid people at the BBC. I think we do need to see action on inflated salaries. Now, I don’t want the BBC to shrink back and not put on the programmes that we all [watch], those moments where the country comes together, we all watch those great programmes, Traitors, Strictly, whatever it might be. Those things matter. We should be tough on salaries. There are inflated salaries I can’t justify. Continue reading..."
         }
       ],
-      "summary": "Badenoch calls Burnham’s £150 BBC fee a ‘poll tax on every family’ and accuses Labour of breaking manifesto promise – UK politics live",
+      "summary": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Tommy Robinson due to be sentenced for harassing journalists – live updates",
+      "title": "Tommy Robinson given suspended sentence for campaign of harassment against journalists",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Tommy Robinson due to be sentenced for harassing journalists – live updates",
+          "title": "Tommy Robinson given suspended sentence for campaign of harassment against journalists",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-suspended-entence-harassment-journalists",
+          "published": "Wed, 16 Dec 2026 14:26:11 GMT",
+          "description": "Far-right activist told by judge he would probably go to prison if he committed any offence in next two years The far-right activist known as Tommy Robinson has been given a 12-month suspended prison sentence after his conviction over a campaign of harassment against journalists. He was found guilty in October of two counts of harassment causing fear of violence after targeting journalists from the Daily Mail who had reported on his alleged role influencing unrest that broke out after the 2024 Southport murders. Continue reading..."
+        }
+      ],
+      "summary": "Tommy Robinson given suspended sentence for campaign of harassment against journalists",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "The Range, Homebase and Wilko hit by ‘cybersecurity incident’",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "The Range, Homebase and Wilko hit by ‘cybersecurity incident’",
+          "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+          "published": "Wed, 16 Dec 2026 14:24:00 GMT",
+          "description": "Brands’ owner, CDS Superstores, advises shoppers at The Range to change their passwords after some payment card details accessed The owner of Homebase, Wilko and The Range has said customers’ names, email addresses and phone numbers have been accessed by hackers after a “cybersecurity incident”. CDS Superstores told its customers that an unauthorised third party had accessed its systems, and had accessed contact information for shoppers at all three of its main brands. Continue reading..."
+        }
+      ],
+      "summary": "The Range, Homebase and Wilko hit by ‘cybersecurity incident’",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Tommy Robinson says he is ‘very happy’ as he avoids jail for harassing journalists – as it happened",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Tommy Robinson says he is ‘very happy’ as he avoids jail for harassing journalists – as it happened",
           "url": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
-          "published": "Wed, 16 Dec 2026 10:44:54 GMT",
-          "description": "Far-right activist, whose real name is Stephen Yaxley-Lennon, to be sentenced over his response to MailOnline report that caused his victims to flee their homes Holt said Yaxley-Lennon used private investigators to locate the victims. The prosecutor said: “The conduct was intended to cause some fear and distress. By the jury’s verdict this is plainly made out.” Continue reading..."
+          "published": "Wed, 16 Dec 2026 14:20:23 GMT",
+          "description": "This blog is now closed, you can read more on this story here: Full story: Tommy Robinson given suspended sentence for campaign of harassment against journalists Holt said Yaxley-Lennon used private investigators to locate the victims. The prosecutor said: “The conduct was intended to cause some fear and distress. By the jury’s verdict this is plainly made out.” Continue reading..."
         }
       ],
-      "summary": "Tommy Robinson due to be sentenced for harassing journalists – live updates",
+      "summary": "Tommy Robinson says he is ‘very happy’ as he avoids jail for harassing journalists – as it happened",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
+      "title": "Will the upsides of the new £150 universal BBC licence fee outweigh the downsides?",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/16/west-ham-co-owner-david-sullivan-sexual-misconduct-claims",
-          "published": "Wed, 16 Dec 2026 10:28:35 GMT",
-          "description": "Businessman accused by 12 more women of sexual abuse or predatory behaviour during 80s and 90s, which he denies Twelve more women have accused the West Ham United co-owner David Sullivan of sexual abuse or predatory behaviour. The businessman is alleged to have engaged in an unwanted sex act with two women without discussing it first in addition to claims of sexual assault and groping, according to an investigation by BBC News and the Times. Continue reading..."
+          "title": "Will the upsides of the new £150 universal BBC licence fee outweigh the downsides?",
+          "url": "https://www.theguardian.com/media/2026/dec/16/will-upsides-of-new-universal-bbc-tv-licence-fee-outweigh-downsides",
+          "published": "Wed, 16 Dec 2026 14:17:07 GMT",
+          "description": "While 22m households will see a £30 saving, some say it is bad news for the BBC and question how it will work in practice The pensioner was read her rights in her front room and interrogated there and then. Her crime? Watching Murder, She Wrote on a non-BBC Freeview channel. She didn’t have a TV licence. “It’s just I’m a pensioner and can’t afford it,” the 69-year-old told the TV licensing officers. “I only get my pension, nothing else.” Any mitigation? “I have had a nervous breakdown,” she claimed. “I was under the hospital for a period of time.” Continue reading..."
         }
       ],
-      "summary": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
+      "summary": "Will the upsides of the new £150 universal BBC licence fee outweigh the downsides?",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
+      "title": "Four states sue major tech companies in effort to block AI systems that could threaten public safety – live",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
-          "url": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
-          "published": "Wed, 16 Dec 2026 10:06:32 GMT",
-          "description": "Exclusive: Sir Howard Davies urges PM to ‘grip these big infrastructure things’ and bring down welfare spending Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. As the prime minister prepares to set out his 10-year plan on Thursday, Sir Howard Davies urged him to back the construction of a third runway at the UK’s biggest airport. Continue reading..."
+          "title": "Four states sue major tech companies in effort to block AI systems that could threaten public safety – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+          "published": "Wed, 16 Dec 2026 14:25:33 GMT",
+          "description": "The lawsuit filed by Kentucky, New Mexico, New ⁠Hampshire, and Rhode Island targets OpenAI, Anthropic, Alphabet’s Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek Sign up for the Breaking News US email Amid mounting speculation over a possible rivalry for the White House in 2028, secretary of state Marco Rubio may have stolen the spotlight from JD Vance at the G20, Politico reports from Doral. While the vice-president has spent December so far giving interviews and speeches laying out his vision for the United States, Rubio’s approval ratings have risen ( this poll found him “the best-liked Republican”, leading Vance 42% to 17% as “the clear early frontrunner for the 2028 Republican nomination”) – and he hasn’t ruled out launching a bid. Continue reading..."
         }
       ],
-      "summary": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
+      "summary": "Four states sue major tech companies in effort to block AI systems that could threaten public safety – live",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "UK police let US investigate at least 38 alleged offences by military personnel",
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "UK police let US investigate at least 38 alleged offences by military personnel",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/16/uk-police-us-military-38-alleged-offences",
-          "published": "Wed, 16 Dec 2026 09:00:34 GMT",
-          "description": "Allegations of rape, sexual assault and theft among those that were taken outside British justice system, police figures reveal British police forces have allowed American military police to take over the investigation of at least 38 offences allegedly committed by US military personnel stationed in the UK. The figures shed light for the first time on the extent to which US military personnel have been allowed to avoid the British justice system over the past decade. Among the alleged offences are rapes of girls and a boy, sexual assaults against women, violent attacks and theft. Continue reading..."
+          "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+          "published": "Wed, 16 Dec 2026 13:43:32 GMT",
+          "description": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued top American and Chinese AI ⁠companies, seeking a court ​order to block the development and release of AI systems they say pose unacceptable risks to children and public safety, according to a complaint reviewed by Reuters. The lawsuit, filed on Wednesday in Rhode ⁠Island district court by a bipartisan coalition of attorneys general of Kentucky, New Mexico, New Hampshire and Rhode Island, targets OpenAI, Anthropic, Alphabet’s Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek. Continue reading..."
         }
       ],
-      "summary": "UK police let US investigate at least 38 alleged offences by military personnel",
+      "summary": "Four states sue US and Chinese AI giants in demand for safety oversight",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "title": "MacKenzie Scott donates record $1bn to Feeding America amid rising food bank demand",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-          "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-          "published": "Wed, 16 Dec 2026 05:06:20 GMT",
-          "description": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do guardrails, we can’t.” Continue reading..."
+          "title": "MacKenzie Scott donates record $1bn to Feeding America amid rising food bank demand",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/mackenzie-scott-feeding-america-donation",
+          "published": "Wed, 16 Dec 2026 13:11:47 GMT",
+          "description": "Scott’s grant is biggest donation in the non-profit’s history as US faces high food prices and Snap aid cuts from Trump Feeding America, the largest domestic network of hunger-relief groups in the United States, announced on Tuesday a $1bn gift from the billionaire philanthropist MacKenzie Scott. The grant is the biggest donation in the non-profit’s history – and the greatest publicly disclosed gift from Scott, who has become one of modern philanthropy’s most prolific donors . Continue reading..."
         }
       ],
-      "summary": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "summary": "MacKenzie Scott donates record $1bn to Feeding America amid rising food bank demand",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+      "title": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
-          "published": "Wed, 16 Dec 2026 04:16:25 GMT",
-          "description": "Workers left an hour early on the night an Air Canada jet smashed into a fire truck on the runway, killing both pilots Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots . The firings were announced in a memo on Tuesday by the US transportation department’s inspector general’s office, which said the two controllers “departed the facility before the end of their assigned shifts and were not present during the accident” on 22 March. The controllers have not been identified. Continue reading..."
+          "title": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/first-thing-trump-g20-lavrov-photo-op-ukraine-snub",
+          "published": "Wed, 16 Dec 2026 12:52:22 GMT",
+          "description": "Declaration that fails to mention Ukraine and images of Russian minister chatting with US figures prompt sharp rebukes. Plus, the sad demise of the Eskimo curlew Don’t already get First Thing in your inbox? Sign up here Good morning. The White House has published a 3,000-word declaration from the G20 leaders summit that made no mention of Ukraine or Russia’s invasion of the country, hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister, Sergei Lavrov. While the summit delivered few firm trade deals, it led to fierce controversy after the Russian foreign ministry posted photos of Lavrov chatting warmly with US figures a day after European leaders had confronted him over Ukraine. Russian diplomats hailed the images as proof that the Kremlin was breaking out of western isolation. It drew sharp condemnation from senior US Democrats, former diplomats and prominent Ukrainians. What did Trump say about AI after meeting with China’s Xi? Experts and tech bosses in the US have been calling on Washington to implement guardrails to constrain AI’s advancement and ensure it does not slip out of human control. However, the US president said the future of AI safety would depend on Beijing’s actions . “If they’re going to do guardrails, we’re going to do guardrails,” he told reporters. “But if they’re not going to do guardrails, we can’t.” Continue reading..."
         }
       ],
-      "summary": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+      "summary": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
+      "title": "‘The counter-revolution in person’: the secretive rightwing US organization forging ties with Trump allies",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-          "published": "Wed, 16 Dec 2026 02:59:30 GMT",
-          "description": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading..."
+          "title": "‘The counter-revolution in person’: the secretive rightwing US organization forging ties with Trump allies",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/delphica-society-right-wing-club-trump-republican-ties",
+          "published": "Wed, 16 Dec 2026 12:00:38 GMT",
+          "description": "Revealed: Delphica Society, the invitation-only club that stages lavish salons for the American far right, has invited pro-Trump Republicans to events as ‘special guests’ Until recently the Delphica Society described itself on its website as an exclusive club “dedicated to the unapologetic pursuit of excellence, trust, capital, and a beautiful culture”. But in members-only material on the site viewed by the Guardian, Delphica described itself in very different terms; it was “Right-wing only”, and spelled out its mission as a secretive, invitation-only club that stages lavish salons for the American far right. The club, it said, was “the counter-revolution in person”. Continue reading..."
         }
       ],
-      "summary": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
+      "summary": "‘The counter-revolution in person’: the secretive rightwing US organization forging ties with Trump allies",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
+      "section": "Danmark",
+      "title": "Advokater med tørklæde må godt repræsentere staten hos Kammeradvokaten",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
-          "published": "Wed, 16 Dec 2026 00:15:35 GMT",
-          "description": "Highway patrol says festive displays can be mistaken for emergency vehicle lights, after a photo of a decorated van being pulled over sparked backlash online California drivers are getting pulled over for celebrating Christmas too hard this holiday season. The California Highway Patrol (CHP) issued a recent warning to motorists that they could get stopped by officers if they put festive lights on their vehicles, a winter tradition for some holiday-loving motorists in the region. Continue reading..."
+          "name": "DR Politik",
+          "title": "Advokater med tørklæde må godt repræsentere staten hos Kammeradvokaten",
+          "url": "https://www.dr.dk/nyheder/politik/advokater-med-toerklaede-maa-godt-repraesentere-staten-hos-kammeradvokaten",
+          "published": "Wed, 16 Dec 2026 12:20:48 GMT",
+          "description": "Dansk Folkeparti mener, at tørklædet - uagtet sagen - skal ud af de danske retssale."
         }
       ],
-      "summary": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
+      "summary": "Advokater med tørklæde må godt repræsentere staten hos Kammeradvokaten",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+      "section": "Danmark",
+      "title": "For et år siden tordnede minister mod torskekvoter. Nu er hun selv med til at give nye kvoter",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
-          "published": "Tue, 15 Dec 2026 23:23:42 GMT",
-          "description": "Failure could mean that must-pass defense bill legislation might not be approved for first time in 65 years Republican infighting has thrown passage of a colossal $1.14tn defense bill into jeopardy, after a failed vote on Tuesday raised the possibility that Congress might not approve the must-pass legislation for the first time in 65 years. A band of conservatives revolted, joining Democrats in opposing a procedural rule that would have allowed for debate and a final vote on the National Defense Authorization Act (NDAA), a blueprint for how the US military conducts business. Continue reading..."
+          "name": "DR Politik",
+          "title": "For et år siden tordnede minister mod torskekvoter. Nu er hun selv med til at give nye kvoter",
+          "url": "https://www.dr.dk/nyheder/politik/et-aar-siden-tordnede-minister-mod-torskekvoter-nu-er-hun-selv-med-til-give-nye-kvoter",
+          "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+          "description": "Selvom det i forskningen bliver anbefalet at lukke helt ned for torskefiskeriet i Danmark, er regeringen nu med til at tillade en bifangst i Kattegat på 23 ton torsk."
         }
       ],
-      "summary": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+      "summary": "For et år siden tordnede minister mod torskekvoter. Nu er hun selv med til at give nye kvoter",
       "summary_type": "headline_digest"
     },
     {
@@ -1727,36 +1757,6 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Kontroversiel forsker frygter at blive anholdt",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Kontroversiel forsker frygter at blive anholdt",
-          "url": "https://www.dr.dk/nyheder/politik/reels/kontroversiel-forsker-frygter-blive-anholdt",
-          "published": "Wed, 09 Dec 2026 18:48:00 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Kontroversiel forsker frygter at blive anholdt",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Minister varsler kontrol af usynlige parkeringsafgifter",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Minister varsler kontrol af usynlige parkeringsafgifter",
-          "url": "https://www.dr.dk/nyheder/politik/minister-varsler-kontrol-af-usynlige-parkeringsafgifter",
-          "published": "Wed, 09 Dec 2026 17:27:10 GMT",
-          "description": "Motorstyrelsen har afsat medarbejdere til at gennemgå de klager, FDM har fået fra bilister."
-        }
-      ],
-      "summary": "Minister varsler kontrol af usynlige parkeringsafgifter",
-      "summary_type": "headline_digest"
-    },
-    {
       "section": "Verden",
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "sources": [
@@ -1788,32 +1788,107 @@
     },
     {
       "section": "Verden",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "sources": [
         {
           "name": "BBC",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 21:32:38 GMT",
-          "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 14:22:58 GMT",
+          "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
         }
       ],
-      "summary": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "summary": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
       "sources": [
         {
           "name": "BBC",
-          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 17:02:38 GMT",
-          "description": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+          "title": "US immigration agent charged with murder over Alex Pretti shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 00:07:01 GMT",
+          "description": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests."
         }
       ],
-      "summary": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "summary": "US immigration agent charged with murder over Alex Pretti shooting",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 07:38:40 GMT",
+          "description": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda."
+        }
+      ],
+      "summary": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+          "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 13:27:46 GMT",
+          "description": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years."
+        }
+      ],
+      "summary": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+          "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 05:41:11 GMT",
+          "description": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures."
+        }
+      ],
+      "summary": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Florida couple charged after pet raccoon kills baby at nursery",
+          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 14:08:06 GMT",
+          "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery."
+        }
+      ],
+      "summary": "Florida couple charged after pet raccoon kills baby at nursery",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+          "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 14:21:56 GMT",
+          "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
+        }
+      ],
+      "summary": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
       "summary_type": "headline_digest"
     },
     {
@@ -1833,6 +1908,21 @@
     },
     {
       "section": "Verden",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 17:02:38 GMT",
+          "description": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+        }
+      ],
+      "summary": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
       "sources": [
         {
@@ -1848,21 +1938,6 @@
     },
     {
       "section": "Verden",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Israel and EU's top diplomats promise to repair strained relations",
-          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 14:46:47 GMT",
-          "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank."
-        }
-      ],
-      "summary": "Israel and EU's top diplomats promise to repair strained relations",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Oklahoma town reels after police force quits following violent traffic stop",
       "sources": [
         {
@@ -1874,66 +1949,6 @@
         }
       ],
       "summary": "Oklahoma town reels after police force quits following violent traffic stop",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Belgium confirms raids on houses linked to DR Congo president",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 16:49:17 GMT",
-          "description": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied."
-        }
-      ],
-      "summary": "Belgium confirms raids on houses linked to DR Congo president",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 11:32:52 GMT",
-          "description": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice."
-        }
-      ],
-      "summary": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Three people injured after planes clip tails at JFK airport in New York",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 12:51:18 GMT",
-          "description": "Authorities say three people received minor injuries and that the airport is running as normal."
-        }
-      ],
-      "summary": "Three people injured after planes clip tails at JFK airport in New York",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "UN decries Haiti raids that killed nearly 300 people",
-          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 17:32:27 GMT",
-          "description": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them."
-        }
-      ],
-      "summary": "UN decries Haiti raids that killed nearly 300 people",
       "summary_type": "headline_digest"
     },
     {
@@ -2013,6 +2028,21 @@
     },
     {
       "section": "Verden",
+      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+          "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 11:44:47 GMT",
+          "description": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners."
+        }
+      ],
+      "summary": "'Agonising wait' for families of miners trapped in India's West Bengal",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Why Trump's G20 press conference remarks matter for Ukraine",
       "sources": [
         {
@@ -2043,17 +2073,17 @@
     },
     {
       "section": "Verden",
-      "title": "'Some of them I do not like': Trump on G20 leaders",
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
       "sources": [
         {
           "name": "BBC",
-          "title": "'Some of them I do not like': Trump on G20 leaders",
-          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 07:42:28 GMT",
-          "description": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders."
+          "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 06:09:13 GMT",
+          "description": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons."
         }
       ],
-      "summary": "'Some of them I do not like': Trump on G20 leaders",
+      "summary": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
       "summary_type": "headline_digest"
     },
     {
@@ -2132,33 +2162,108 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+      "section": "Danmark",
+      "title": "35-årig idømmes forvaring for seksuelt motiveret drab på 79-årig",
       "sources": [
         {
-          "name": "BBC",
-          "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-          "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 14 Dec 2026 14:56:59 GMT",
-          "description": "Organisers attempted to break the record for the largest gathering of pets in Africa."
+          "name": "DR",
+          "title": "35-årig idømmes forvaring for seksuelt motiveret drab på 79-årig",
+          "url": "https://www.dr.dk/nyheder/seneste/35-aarig-idoemmes-forvaring-seksuelt-motiveret-drab-paa-79-aarig",
+          "published": "Wed, 16 Dec 2026 14:27:25 GMT",
+          "description": null
         }
       ],
-      "summary": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+      "summary": "35-årig idømmes forvaring for seksuelt motiveret drab på 79-årig",
       "summary_type": "headline_digest"
     },
     {
       "section": "Danmark",
-      "title": "Amerikanske medier fremhæver dansk duet fra DR's Store Juleshow",
+      "title": "Influenzatilfælde stiger og er nu på et højt niveau",
       "sources": [
         {
           "name": "DR",
-          "title": "Amerikanske medier fremhæver dansk duet fra DR's Store Juleshow",
-          "url": "https://www.dr.dk/nyheder/seneste/amerikanske-medier-fremhaever-dansk-duet-fra-dr-s-store-juleshow",
-          "published": "Wed, 16 Dec 2026 10:03:36 GMT",
+          "title": "Influenzatilfælde stiger og er nu på et højt niveau",
+          "url": "https://www.dr.dk/nyheder/seneste/influenzatilfaelde-stiger-og-er-nu-paa-et-hoejt-niveau",
+          "published": "Wed, 16 Dec 2026 13:31:37 GMT",
           "description": null
         }
       ],
-      "summary": "Amerikanske medier fremhæver dansk duet fra DR's Store Juleshow",
+      "summary": "Influenzatilfælde stiger og er nu på et højt niveau",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Marilyn Manson spiller alligevel ikke på Copenhell",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Marilyn Manson spiller alligevel ikke på Copenhell",
+          "url": "https://www.dr.dk/nyheder/seneste/marilyn-manson-spiller-alligevel-ikke-paa-copenhell",
+          "published": "Wed, 16 Dec 2026 13:18:28 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Marilyn Manson spiller alligevel ikke på Copenhell",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Danish Crown tilbagekalder en række oksekødsprodukter",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Danish Crown tilbagekalder en række oksekødsprodukter",
+          "url": "https://www.dr.dk/nyheder/seneste/danish-crown-tilbagekalder-en-raekke-oksekoedsprodukter",
+          "published": "Wed, 16 Dec 2026 11:52:22 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Danish Crown tilbagekalder en række oksekødsprodukter",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Laudrup-Dufour frygter for sin sports fremtid",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Laudrup-Dufour frygter for sin sports fremtid",
+          "url": "https://www.dr.dk/sporten/seneste-sport/laudrup-dufour-frygter-sin-sports-fremtid",
+          "published": "Wed, 16 Dec 2026 11:50:18 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Laudrup-Dufour frygter for sin sports fremtid",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Kommuner under konstant cyberangreb: Nu skal fælles it-indsats styrke sikkerheden",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Kommuner under konstant cyberangreb: Nu skal fælles it-indsats styrke sikkerheden",
+          "url": "https://www.dr.dk/nyheder/seneste/kommuner-under-konstant-cyberangreb-nu-skal-faelles-it-indsats-styrke-sikkerheden",
+          "published": "Wed, 16 Dec 2026 11:44:14 GMT",
+          "description": "Kommunerne er hver dag mål for cyberangreb. Nu går kommuner sammen om at styrke sikkerheden og beskytte de digitale systemer, som borgerne er afhængige af."
+        }
+      ],
+      "summary": "Kommuner under konstant cyberangreb: Nu skal fælles it-indsats styrke sikkerheden",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Københavnske fugle skal bekæmpe 'larven fra helvede'",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Københavnske fugle skal bekæmpe 'larven fra helvede'",
+          "url": "https://www.dr.dk/nyheder/seneste/koebenhavnske-fugle-skal-bekaempe-larven-fra-helvede",
+          "published": "Wed, 16 Dec 2026 11:39:16 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Københavnske fugle skal bekæmpe 'larven fra helvede'",
       "summary_type": "headline_digest"
     },
     {
@@ -2357,93 +2462,70 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "To mænd idømt fængsel efter slagsmål på station",
+      "section": "Teknologi",
+      "title": "Ny Energinet-topchef vil presse mere ud af elnettet: »Vi skal bygge meget mere, meget hurtigere«",
       "sources": [
         {
-          "name": "DR",
-          "title": "To mænd idømt fængsel efter slagsmål på station",
-          "url": "https://www.dr.dk/nyheder/seneste/maend-idoemt-faengsel-efter-slagsmaal-paa-station",
-          "published": "Mon, 14 Dec 2026 15:19:37 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Ny Energinet-topchef vil presse mere ud af elnettet: »Vi skal bygge meget mere, meget hurtigere«",
+          "url": "https://ing.dk/artikel/ny-energinet-topchef-vil-presse-mere-ud-af-elnettet-vi-skal-bygge-meget-mere-meget-hurtigere",
+          "published": "Wed, 16 Dec 2026 14:40:00 +0100",
+          "description": "Søren Dupont Kristensen skal stå i spidsen for Energinet på et kritisk tidspunkt, og han påtager sig sin del af ansvaret for de mange flaskehalse i elnettet. Nu lover han en mere fremadrettet planlægning og tekniske greb, der skal skaffe plads til flere sol- og vindprojekter."
         }
       ],
-      "summary": "To mænd idømt fængsel efter slagsmål på station",
+      "summary": "Ny Energinet-topchef vil presse mere ud af elnettet: »Vi skal bygge meget mere, meget hurtigere«",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Forsyningsselskab advarer kunder efter sikkerhedsbrud",
+      "section": "Teknologi",
+      "title": "Vestsjælland får 110 nye søer: Men først skal fosfor-bombe ryddes af vejen",
       "sources": [
         {
-          "name": "DR",
-          "title": "Forsyningsselskab advarer kunder efter sikkerhedsbrud",
-          "url": "https://www.dr.dk/nyheder/seneste/forsyningsselskab-advarer-kunder-efter-sikkerhedsbrud",
-          "published": "Mon, 14 Dec 2026 15:08:31 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Vestsjælland får 110 nye søer: Men først skal fosfor-bombe ryddes af vejen",
+          "url": "https://ing.dk/artikel/vestsjaelland-faar-110-nye-soeer-men-foerst-skal-fosfor-bombe-ryddes-af-vejen",
+          "published": "Wed, 16 Dec 2026 14:00:00 +0100",
+          "description": "Ved Kalundborg skal gammel landbrugsjord forvandles til vildmark, men resterne af årtiers gødskning - der truer udviklingen af biodiversitet - kræver innovative metoder at få fjernet. Naturforvaltere tester en helt ny metode mod den truende algesuppe."
         }
       ],
-      "summary": "Forsyningsselskab advarer kunder efter sikkerhedsbrud",
+      "summary": "Vestsjælland får 110 nye søer: Men først skal fosfor-bombe ryddes af vejen",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "International politiaktion mod russisk hackergruppe",
+      "section": "Teknologi",
+      "title": "Vinden flåede deres solceller af traileren: Nu er iværksættere klar til at tjene på døgnets dyreste timer",
       "sources": [
         {
-          "name": "DR",
-          "title": "International politiaktion mod russisk hackergruppe",
-          "url": "https://www.dr.dk/nyheder/seneste/international-politiaktion-mod-russisk-hackergruppe",
-          "published": "Mon, 14 Dec 2026 14:50:49 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Vinden flåede deres solceller af traileren: Nu er iværksættere klar til at tjene på døgnets dyreste timer",
+          "url": "https://ing.dk/artikel/vinden-flaaede-deres-solceller-af-traileren-nu-er-ivaerksaettere-klar-til-tjene-paa-doegnets-dyreste",
+          "published": "Wed, 16 Dec 2026 14:00:00 +0100",
+          "description": "De kørte med høj hastighed på en flyveplads med solcellepaneler monteret på en påhængsvogn for at simulere kraftige storme. Nu skal den første store solpark bygges med startup-virksomheden Vajas sol-tracker-teknologi."
         }
       ],
-      "summary": "International politiaktion mod russisk hackergruppe",
+      "summary": "Vinden flåede deres solceller af traileren: Nu er iværksættere klar til at tjene på døgnets dyreste timer",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Endnu en politikreds advarer mod pirattaxaer",
+      "section": "Teknologi",
+      "title": "Efter gigantisk CPR-tyveri: Her skal danske myndigheder rydde op",
       "sources": [
         {
-          "name": "DR",
-          "title": "Endnu en politikreds advarer mod pirattaxaer",
-          "url": "https://www.dr.dk/nyheder/seneste/endnu-en-politikreds-advarer-mod-pirattaxaer",
-          "published": "Mon, 14 Dec 2026 14:08:28 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Endnu en politikreds advarer mod pirattaxaer",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Evakuering på Den Danske Filmskole efter brand",
-      "sources": [
+          "name": "Ingeniøren",
+          "title": "Efter gigantisk CPR-tyveri: Her skal danske myndigheder rydde op",
+          "url": "https://ing.dk/artikel/efter-gigantisk-cpr-tyveri-her-skal-danske-myndigheder-rydde-op",
+          "published": "Wed, 16 Dec 2026 12:29:00 +0100",
+          "description": "8,8 millioner cpr-numre blev kompromitteret tilbage i efteråret. Nu viser notat, hvad myndigheder bag kulissen fik besked på at gøre."
+        },
         {
-          "name": "DR",
-          "title": "Evakuering på Den Danske Filmskole efter brand",
-          "url": "https://www.dr.dk/nyheder/seneste/evakuering-paa-den-danske-filmskole-efter-brand",
-          "published": "Mon, 14 Dec 2026 12:16:46 GMT",
-          "description": null
+          "name": "Version2",
+          "title": "Efter gigantisk CPR-tyveri: Her skal danske myndigheder rydde op",
+          "url": "https://www.version2.dk/artikel/efter-gigantisk-cpr-tyveri-her-skal-danske-myndigheder-rydde-op",
+          "published": "Wed, 16 Dec 2026 12:29:00 +0100",
+          "description": "8,8 millioner cpr-numre blev kompromitteret tilbage i efteråret. Nu viser notat, hvad myndigheder bag kulissen fik besked på at gøre."
         }
       ],
-      "summary": "Evakuering på Den Danske Filmskole efter brand",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Seks anholdt ved julemarked i København",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Seks anholdt ved julemarked i København",
-          "url": "https://www.dr.dk/nyheder/seneste/seks-anholdt-ved-julemarked-i-koebenhavn",
-          "published": "Mon, 14 Dec 2026 11:48:03 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Seks anholdt ved julemarked i København",
+      "summary": "Efter gigantisk CPR-tyveri: Her skal danske myndigheder rydde op",
       "summary_type": "headline_digest"
     },
     {
@@ -3222,66 +3304,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Techgigant lægger kortene på bordet: Så meget strøm og vand sluger ChatGPT",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Techgigant lægger kortene på bordet: Så meget strøm og vand sluger ChatGPT",
-          "url": "https://ing.dk/artikel/techgigant-laegger-kortene-paa-bordet-saa-meget-stroem-og-vand-sluger-chatgpt",
-          "published": "Thu, 10 Dec 2026 09:41:44 +0100",
-          "description": "I den første offentliggjorte undersøgelse af sin slags, fortæller OpenAI hvor stort ChatGPT's strøm- og vandforbrug er. Men tallene matcher ikke dem, som uafhængige forskere sidder med."
-        }
-      ],
-      "summary": "Techgigant lægger kortene på bordet: Så meget strøm og vand sluger ChatGPT",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Vestas incident in the North Sea appears to be a mishap: Investors still fear something worse",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Vestas incident in the North Sea appears to be a mishap: Investors still fear something worse",
-          "url": "https://ing.dk/artikel/vestas-incident-north-sea-appears-be-mishap-investors-still-fear-something-worse",
-          "published": "Thu, 10 Dec 2026 09:30:00 +0100",
-          "description": "An unfortunate interaction between weather conditions and the wind turbine may be the cause of the incident in the North Sea, according to a seasoned expert."
-        }
-      ],
-      "summary": "Vestas incident in the North Sea appears to be a mishap: Investors still fear something worse",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Internal email reveals: Novo fired top IT executive and scrapped controversial structure following cyberattack",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Internal email reveals: Novo fired top IT executive and scrapped controversial structure following cyberattack",
-          "url": "https://ing.dk/artikel/internal-email-reveals-novo-fired-top-it-executive-and-scrapped-controversial-structure-following",
-          "published": "Thu, 10 Dec 2026 09:30:00 +0100",
-          "description": "Novo dismissed its VP of IT and security following the cyberattack this spring, and now the company’s VP of IT infrastructure is also leaving. At the same time, the security and IT functions have been separated once again. According to a former security employee, the pharmaceutical giant is left with a “crippled” organisation, following the dismissal of approximately one-third of its security staff."
-        }
-      ],
-      "summary": "Internal email reveals: Novo fired top IT executive and scrapped controversial structure following cyberattack",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Esben worked for Elon Musk for eight years: “If he got annoyed with you, he’d fire you without batting an eye”",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Esben worked for Elon Musk for eight years: “If he got annoyed with you, he’d fire you without batting an eye”",
-          "url": "https://ing.dk/artikel/esben-worked-elon-musk-eight-years-if-he-got-annoyed-you-hed-fire-you-without-batting-eye",
-          "published": "Thu, 10 Dec 2026 09:30:00 +0100",
-          "description": "A former Tesla director offers a rare glimpse into the working environment under Elon Musk and tells Ingeniøren how researchers from DTU solved a critical charging problem during Tesla’s early years."
-        }
-      ],
-      "summary": "Esben worked for Elon Musk for eight years: “If he got annoyed with you, he’d fire you without batting an eye”",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Blogindlæg: Hvorfor kan LA ikke lide Theta ?",
       "sources": [
         {
@@ -3836,18 +3858,33 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Teknologi",
-      "title": "Konstant, massivt elforbrug i et vejrafhængigt elnet: Regeringen står over for en umulig datacenter-ligning",
+      "section": "Videnskab",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
       "sources": [
         {
-          "name": "Version2",
-          "title": "Konstant, massivt elforbrug i et vejrafhængigt elnet: Regeringen står over for en umulig datacenter-ligning",
-          "url": "https://www.version2.dk/artikel/konstant-massivt-elforbrug-i-et-vejrafhaengigt-elnet-regeringen-staar-over-en-umulig-datacenter",
-          "published": "Mon, 30 Nov 2026 05:00:00 +0100",
-          "description": "Kommunerne siger i blinde »ja« til datacentre med hemmelige ejere og ukendte formål. Samtidig placerer IEA Danmark på en global fjerdeplads over de mest pressede elnet. Nu skal regeringen finde en model, der skiller skidt fra kanel – uden at bremse den grønne omstilling."
+          "name": "NASA",
+          "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+          "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+          "published": "Wed, 16 Dec 2026 13:16:11 +0000",
+          "description": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]"
         }
       ],
-      "summary": "Konstant, massivt elforbrug i et vejrafhængigt elnet: Regeringen står over for en umulig datacenter-ligning",
+      "summary": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "NASA’s Hubble Catches an Exploding Star",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+          "published": "Wed, 16 Dec 2026 13:06:22 +0000",
+          "description": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant."
+        }
+      ],
+      "summary": "NASA’s Hubble Catches an Exploding Star",
       "summary_type": "headline_digest"
     },
     {
@@ -3971,39 +4008,16 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Videnskab",
-      "title": "Many Shades of Lake Magadi",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Many Shades of Lake Magadi",
-          "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-          "published": "Tue, 15 Dec 2026 05:01:00 +0000",
-          "description": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds."
-        }
-      ],
-      "summary": "Many Shades of Lake Magadi",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "NASA Invites Media to Boeing’s Starliner Launch",
-          "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-          "published": "Mon, 14 Dec 2026 21:57:22 +0000",
-          "description": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]"
-        }
-      ],
-      "summary": "NASA Invites Media to Boeing’s Starliner Launch",
-      "summary_type": "headline_digest"
-    },
-    {
       "section": "Lokalt",
       "title": "35-årig dømt skyldig i drab",
       "sources": [
+        {
+          "name": "Nordsjællands Politi (Ritzau)",
+          "title": "35-årig dømt skyldig i drab",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15354053/35-arig-domt-skyldig-i-drab?lang=da#sm-15355345",
+          "published": "Wed, 16 Dec 2026 14:37:06 GMT",
+          "description": "16.12.2026 15:37:06 CET | Nordsjællands Politi En 35-årig mand blev i dag i Retten i Helsingør idømt forvaring for drabet på en 79-årig kvinde fra Nivå. Det var et enigt nævningeting, der i dag dømte manden skyldig i drab, forsøg på voldtægt og usømmelighed omgang med lig. Den 35-årige tog betænkningstid i forhold til spørgsmålet om anke af sagen til landsretten. // Nordsjællands Politi"
+        },
         {
           "name": "Nordsjællands Politi (Ritzau)",
           "title": "35-årig dømt skyldig i drab",
@@ -4054,17 +4068,17 @@
     },
     {
       "section": "Lokalt",
-      "title": "Idømt syv års fængsel for drabsforsøg",
+      "title": "Nordsjællands Politi: Uddrag af døgnrapporten 15.- 16. december 2026",
       "sources": [
         {
-          "name": "Nordsjællands Politi (Ritzau)",
-          "title": "Idømt syv års fængsel for drabsforsøg",
-          "url": "https://via.ritzau.dk/pressemeddelelse/15342211/idomt-syv-ars-faengsel-for-drabsforsog?lang=da#sm-15342211",
-          "published": "Thu, 10 Dec 2026 13:57:31 GMT",
-          "description": "10.12.2026 14:57:31 CET | Nordsjællands Politi En 53-årig mand fra Nordsjælland blev torsdag idømt syv års fængsel i et nævningeting i Retten i Helsingør. Han blev blandt andet kendt skyldig i anklageskriftets hovedforhold om forsøg på manddrab ved at have stukket sin tidligere ægtefælle flere gange med en kniv, samt flere tilfælde af trusler mod hende. Den dømte mand har anket sagen til Landsretten."
+          "name": "Nordsjællands Politi (døgnrapport)",
+          "title": "Nordsjællands Politi: Uddrag af døgnrapporten 15.- 16. december 2026",
+          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-15-16-december-2026/2026/12/16",
+          "published": "Wed, 16 Dec 2026 00:00:00 +0100",
+          "description": "Nordsjællands Politi: Uddrag af døgnrapporten 15.- 16. december 2026 Falske 20-kroner, affyring af fyrværkeri og forsogø på tyveri af fyrværkeri. Her et uddrag af døgnrapporten fra Nordsjællands Politi. Forsøg på tyveri fra pakkebil Tirsdag formiddag modtog Nordsjællands Politi en anmeldelse fra en ansat i et transportfirma, som havde bemærket en bil, som han oplevede fulgte efter ham. Bilen var en rød Seat på rumænske plader. Mens den ansatte var ude for at levere pakker, havde en person fra bilen forsøgt at åbne døren ind til varebilen ved at trække i håndtaget til bagdøren. Falske 20-kroner, Kgs. Lyngby Ved optælling i selvbetjeningskasser i en dagligvarebutik i Lyngby Storcenter fandt en medarbejder 105 formodede falske 20-kroner svarende til 2.100 kroner. Alle de falske 20-kroner blev opdaget i samme selvbetjeningskasse, og forholdet blev meldt til politiet. Nordsjællands Politi efterforsker sagen. Kontaktbedrageri, Hørsholm Et ældre ægtepar på henholdsvis 83 og 86 år blev tirsdag middag bedraget af en person, som ringede til parret og udgav sig for at være fra politiet. Ægteparret oplyste pinkoder til deres kreditkort, hvorefter en person var ankommet til deres adresse for at afhente kortene. Efterfølgende blev der hævet et endnu ukendt beløb fra parrets konti. Parret kunne beskrive personen, som afhentede deres kreditkort, som en mand, almindelig af højde og med hornbriller. Flere anmeldelser om affyring af fyrværkeri Nordsjællands Politi modtog tirsdag flere anmeldelser om affyring af fyrværkeri. Anmeldelserne lød på både fyrværkeri i form af raketter og batterier – men også om kanonslag. Ved flere af anmeldelserne var grupper af unge mænd/drenge blevet set i nærheden af fyrværkeri eller kanonslag. Nordsjællands Politi gør opmærksom på, at det først er tilladt at affyre fyrværkeri den 31. december og 1. januar – ellers er det ulovligt og kan medføre bødestraf. Så selvom salget af fyrværkeri blev tilladt fra den 15. december, skal det forblive i indpakningen frem til den 31. december. Forsøg på tyveri af fyrværkeri, Farum Natten til onsdag modtog Nordsjællands Politi anmeldelse om et forsøg på indbrud i øjeblikket ved en forretning, som i anledning af det forestående nytår sælger fyrværkeri. Vidnet forklarede, at der sås to personer ved stedet – én som holdt vagt på en nærliggende sti og én, som tilsyneladende forsøgte at skære sig gennem noget, der lignede et hegn. Politiet kørte til stedet uden at sætte blå blink på og afsøgte stedet, hvor de fandt og anholdt to personer, som svarede til signalementet på de personer, som vidnet havde set. Ved en søgning i området fandt betjentene desuden en rygsæk med en batteridrevet vinkelsliber i. Ved butikken kunne det konstateres, at man havde forsøgt at bryde ind i en container med fyrværkeri. De to personer blev medtaget til politistationen, hvor de blev afhørt, sigtet for forsøg på indbrud og efterfølgende sat i detentionen. Del Del"
         }
       ],
-      "summary": "Idømt syv års fængsel for drabsforsøg",
+      "summary": "Nordsjællands Politi: Uddrag af døgnrapporten 15.- 16. december 2026",
       "summary_type": "headline_digest"
     },
     {
@@ -4095,21 +4109,6 @@
         }
       ],
       "summary": "Nordsjællands Politi: Uddrag af døgnrapporten 13.- 14. december 2026",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Lokalt",
-      "title": "Nordsjællands politi: uddrag af døgnrapporten 10.-11. december 2026",
-      "sources": [
-        {
-          "name": "Nordsjællands Politi (døgnrapport)",
-          "title": "Nordsjællands politi: uddrag af døgnrapporten 10.-11. december 2026",
-          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-10-11-december-2026/2026/12/11",
-          "published": "Fri, 11 Dec 2026 00:00:00 +0100",
-          "description": "Nordsjællands politi: uddrag af døgnrapporten 10.-11. december 2026 Indbrud i campingvogn, kontaktbedragerier og brand i garage. Her er et uddrag af døgnrapporten. Indbrud i campingvogn, Hundested En 52-årig kvinde anmeldte torsdag formiddag et indbrud, som havde fundet sted mellem  den 11. og 7. december. Kvinden oplyste, at de havde haft indbrud i deres campingvogn, og at der var spor efter indstigning via bagklappen, hvor låsen var trukket ud af hængslet og slået af. Gerningspersonen var umiddelbart kun sluppet afsted med en gasflaske på 10 liter fra campingvognen. Kontaktbedrageri, Hørsholm En 80-årig kvinde blev midt på ugen kontaktet af en kvinde, der udgav sig for at hedde Signe og arbejde i en it-afdeling. Hun fortalte den 80-årige, at hun havde været udsat for svindel, og at politiet ville ringe hende op. Efterfølgende ringede en mand ved navn Jens Quist fra politiet til hende og fortalte, at de skulle bruge chippene i hendes betalingskort, idet hun var blevet hacket. Senere på dagen mødte en person op på adressen, som hun udleverede betalingskortene til. Han fik også her adgang til kvindens MitID. Dagen efter indså den 80-årige, at det var svindel, og at der var hævet omkring 24.000 kr. fra hendes konti. Brand, Frederiksværk Torsdag formiddag omkring klokken 10 modtog politiet en anmeldelse om, at der var opstået brand i en garage. I garagen var en gasovn tilsluttet en gasflaske, som stod i flammer, som var opstået på ukendt vis. Flammerne spredte sig til den øvrige del af garagen. Anmelderen, en 36-årig kvinde, forsøgte at slukke ilden uden held. Kontaktbedrageri, Hørsholm En 59-årig kvinde anmeldte torsdag eftermiddag et kontaktbedrageri. Kvinden oplyste, at hun var blevet kontaktet af en mand, som udgav sig for at være fra politiet. En person kom senere på dagen omkring klokken 18 hjem til kvinden, hvor han fik udleveret hendes kreditkort. Der blev efterfølgende hævet 16.000 fra hendes konti ad to omgange. Kontaktbedrageri, Hellerup En 70-årig kvinde blev torsdag sidst på eftermiddagen udsat for et kontaktbedrageri, hvor hun var blevet ringet op af en mand, som udgav sig for at være fra Københavns Politi. Han oplyste, at en “Adam Larsen” fra Københavns Politi ville komme hjem til hende for at lave en opgørelse over hendes ting. “Adam Larsen” dukkede efterfølgende op og fik udleveret smykker og 20.000 euro i kontanter. “Adam Larsen” beskrives af kvinden som mellemøstlig af udseende, 20-30 år, 175-185 cm, almindelig kropsbygning, sort, kort og krøllet hår og skægstubbe. Manden talte dansk og var iført sorte sko, sorte bukser, sort jakke og et armbånd på venstre arm, Del Del"
-        }
-      ],
-      "summary": "Nordsjællands politi: uddrag af døgnrapporten 10.-11. december 2026",
       "summary_type": "headline_digest"
     }
   ],
