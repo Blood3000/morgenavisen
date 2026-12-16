@@ -119,3 +119,15 @@ Afprøvet med MoritzLaurer/mDeBERTa-v3-base-mnli-xnli på CPU i et særskilt Git
 [Anden kørsel](https://github.com/Blood3000/morgenavisen/actions/runs/49859777984) brugte samme modelrevision 8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c med medienavn fra kildens domæne. Alle 8 korrekte nyhedsudkast gik videre og 6 af 8 fejl blev markeret som modsigelser. 8,8 ændret til 8,9 og Micah ændret til Michael slap igennem. De 6 konstruerede par var uændrede og gav samme resultat. Kombination med tal og navne stoppede alle 14 fejl uden at standse de 14 referenceudkast på dette sæt. Det er en efterfølgende tilpasning på samme data. Ingen garanti for automatisk faktatjek. Afprøv fastlåste regler på en ny stikprøve før beslutning.
 
 Gentag optælling uden modeldownload med `python -B scripts/score_second_read.py tests/nli_plain.txt` og tilsvarende for tests/nli_publisher.txt. Filerne er resultatlinjer fra de to job. ID 0–7 er nyheder, 8–13 konstruerede. Andet tal er 1 for reference og 0 for ændret tekst. 74 lokale test bestod.
+
+## 16. december 2026 · 04 · Fastlåst kontrol på nye historier
+
+[GitHub Actions 49863934708](https://github.com/Blood3000/morgenavisen/actions/runs/49863934708) på 1f2206c. Forventede svar, modelrevision og regler lå fast før kørsel. 16 udvalgte URL'er fra seks medier. Alle 16 uddrag kontrolleret ordret mod data/news.json i 642a966810789ea57633b5e2af22eb17311fb6f1. Ingen URL fra den første modelprøve. Samme arkivdag, udvalgt til sprogtest. Ingen konklusion om repræsentativitet eller aktuel udgivelsesværdi.
+
+Hvert par i tests/holdout04.json indeholder URL, medie, uddrag, reference og ændret tekst. Modellen får medie og uddrag samt ét udkast ad gangen. Kun entailment går videre. Identiske regler og kode fra 1cca617 til model, navne og tal. Saga valgte eksempler og skrev facit. Prøven måler overensstemmelse med uddrag, ikke om kilden selv har ret.
+
+Resultat fra 32 udkast. Uden ekstra regler afviste modellen 10 fejl som modsigelser og sendte én til kontrol som neutral. Navnetjekket fangede yderligere to fejl (Jake/James og Patrick/Peter). Talkontrollen gav ingen ekstra træffere. Samlet blev 13 af 16 fejl tilbageholdt og 0 af 16 referencer fejlagtigt standset. Den tidligere prøve med 14 af 14 fejl fanget blev ikke gentaget på nye eksempler.
+
+Tre fejl gik videre (nulbaserede indeks i filen). Nr. 4 bytter dagen efter med dagen før. Nr. 6 ændrer 30 pund til 22 pund. 22 findes i kilden som antal millioner husstande. Reglen sammenligner tal uden enheder eller roller. Nr. 14 bytter nordlige med sydlige Indien. Alle tre fik modellens støtte. Brug kun som hjælp til prioritering af efterkontrol. Undlad automatisk godkendelse. Næste forsøg bør følge tal med enheder og kontrollere rækkefølge og sted i en særskilt prøve. Bevar denne måling som reference.
+
+Gentag optælling med `python -B scripts/holdout04.py tests/holdout04.txt`. Filen indeholder de 32 resultatlinjer fra job 153655895779. 78 lokale test bestod. Ingen publicering eller ændringer af A/B.
