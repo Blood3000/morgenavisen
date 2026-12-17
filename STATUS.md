@@ -1,4 +1,4 @@
-# Status 16. december 2026
+# Status 17. december 2026
 
 Fase 1 er aktiv. Start med [projektkrav](PROJECT.md) og [udviklingsplan](ROADMAP.md). README indeholder også en ældre tjekliste.
 
@@ -149,3 +149,11 @@ Beslutningsgrundlag. Afslut denne runde af regeludvikling. Afprøv som læsestø
 Af 267 RSS-poster fra 16. december kl. 15.44 blev 21 udvalgte resuméer gennemgået mod titel og uddrag. Modellen fandt støtte til alle 21. Regler gav otte navnemarkeringer og én talmarkering. To resuméer blev justeret efter gennemgang (anke og donation). To uden markering blev fravalgt (uklar musikplatform og uafklaret årsag til vingebrud). 19 historier fra seks afsendere, 3.027 ord med baggrund. Ingen uafhængig fuldtekstkontrol. Modellen vurderede kun første resuméer, ikke baggrund eller slutrettelser.
 
 [Kontrolkørsel](https://github.com/Blood3000/morgenavisen/actions/runs/49873274290) ca. 57 sekunder inkl. installation. Ca. otte minutter fra start til privat prøve inkl. redigering. 84 Python-test bestod. Simuleret læser kontrolleret for 19 kildevinduer, navigation, feedback, bogmærke, vejr og seks positive historier. Visuel mobilprøve udestår. Behold kontrollen som støtte. Ingen automatisk godkendelse, ingen ændring af drift eller A/B.
+
+## 17. december 2026 · 02 og 03 · Dag 2
+
+[Daily edition](https://github.com/Blood3000/morgenavisen/actions/runs/49975203932) var planlagt kl. 01 dansk tid. GitHub oprettede og startede kørslen 05.22.48 og afsluttede 05.23.11. Filen blev skrevet 05.23.05, [Pages](https://github.com/Blood3000/morgenavisen/actions/runs/49975250391) afsluttet 05.23.50. Forsinkelse før start, årsag ukendt. Separat RSS validation planlagt 04.30 var endnu ikke registreret for den 17. december ved kontrollen.
+
+A startede 05.04.32 og stoppede 05.06.30 med gårsdagens fil fra 15.44 (13 t 20 min gammel). Ingen daggren, ingen B-kørsel, 0 artikler behandlet i testen og intet resultat. Dag 2 blokeret, 0/2 gennemført. Hverken A eller B publicerer på main. Den gamle AI-fil fra 14. december matcher hverken gårsdagens eller dagens RSS. Ingen af de to RSS-filer har selvstændige resuméer.
+
+Isoleret genafspilning med 642a966 og 5e2d56c. Første tjek 05.04.32, derefter hvert femte minut. Ved 05.24.32 accepterede scripts/late_delivery.py 111 friske adresser fra seks afsendere efter de eksisterende kriterier. Én fil til gennemgang, gentagelse afvist. 88 test bestod. Kræver genindlæsning af ny fil ved hvert forsøg. Ingen automatisk redaktion eller udgivelse aktiveret. Næste forsøg bør teste tidlig reserveindsamling, da genforsøg alene ville være for sent til 05.20.

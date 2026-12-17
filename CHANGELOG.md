@@ -62,3 +62,7 @@
 ## 2026-12-16 · 04 · Privat generalprøve
 
 - Testede 21 resuméer med scripts/draft04.py mod fastlåst RSS fra 642a9668 i en separat udviklingskørsel. 19 valgt efter gennemgang. Se STATUS.md for resultater og afgrænsning.
+
+## 2026-12-17 · Forsinket indsamling
+
+- Tilføjet isoleret modtagelse af opdateret RSS med op til fem genforsøg og én dagsfil uden overskrivning. Fire nye test. Ingen ændring af planlagte opgaver.
