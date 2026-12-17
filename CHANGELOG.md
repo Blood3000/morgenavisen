@@ -70,3 +70,7 @@
 ## 2026-12-17 · 20B · Eksternt startsignal
 
 - Afprøvet isoleret indsamling via .github/workflows/rss20.yml og verificeret filoverførsel. En kørsel måler ikke daglig stabilitet.
+
+## 2026-12-17 · 17 og 18
+
+- Tilføjet isoleret historisk DOI-kontrol og feedprøver. Kun test/coverage-1718. Ingen tidsplan. Automatisk prøvekørsel slået fra efter målingerne.
