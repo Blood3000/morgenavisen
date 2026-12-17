@@ -1,0 +1,25 @@
+name: Coverage 19
+on:
+  push:
+    branches: [test/coverage-1718]
+    paths: [.github/workflows/coverage19.yml, scripts/coverage19.py]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q beautifulsoup4==4.13.4 defusedxml==0.7.1
+      - run: python -B scripts/coverage19.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audit19
+          path: audit.json
+          retention-days: 1
