@@ -55,9 +55,12 @@ u="https://blacklight.science/posts/papers-report-rng-data/"
 raw,_=get(u)
 soup=BeautifulSoup(raw,'html.parser')
 out['original']={'date':[x.get('datetime') for x in soup.select('time')], 'links':[(a.get_text(" ",strip=True)[:55],a.get('href','')[:175]) for a in soup.select('a[href]') if re.search('baker|github|dataset|zenodo|doi.org|correction|statnews',str(a),re.I)][:25],'notes':[x.get_text(' ',strip=True)[:500] for x in soup.select('p,li,h1,h2,time') if re.search(r'Baker|[0-9]{3}|false positive|jitter|fraud|LLM|correction|update|Nobel|intent',x.get_text())][:28]}
-for n,url in test.items():
-    try:
-        raw,_=get(url)
-        out[n]=dict(zip(('native','items'),parse(raw)))
-    except Exception as e:out[n]=dict(error=err(e))
+out['original']['table']=[x.get_text(' ',strip=True)[:240] for x in soup.select('tr,summary,h3,h4') if 'Baker' in x.get_text()][:6]
+out['original']['assets']=[x['src'] for x in soup.select('script[src]')][:12]
+out['original']['links']=[(a.get_text(" ",strip=True)[:50],a.get('href','')[:175]) for a in soup.select('a[href]')][:20]
+out['original']['titles']=[x.get_text(' ',strip=True)[:110] for x in soup.select('h2,h3,summary')][:12]
+out['original']['Baker']=len(re.findall('Baker',soup.get_text()))
+for x in ['https://www.nobelprize.org/prizes/chemistry/2024/baker/facts/','https://blacklight.science/robots.txt']:
+    try:out[x]=page(x)['title'] if 'nobelprize' in x else get(x)[0][:300].decode()
+    except Exception as e:out[x]=err(e)
 json.dump(out,open('audit.json','w'))
