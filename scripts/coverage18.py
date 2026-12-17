@@ -39,10 +39,10 @@ def parse(raw):
         date=field(e,'pubDate','date','published','updated')
         try: d=parsedate_to_datetime(date)
         except Exception:
-            try:d=datetime.fromisoformat(date.replace('Z','+00:00'))
+            try:d=datetime.fromisoformat("".join(date.split()).replace('Z','+00:00'))
             except ValueError:d=None
-        desc=BeautifulSoup(field(e,'description','summary'),'html.parser').get_text(' ',strip=True)
-        rows.append([title[:260],link,d.astimezone(timezone.utc).isoformat() if d and d.tzinfo else None,desc[:360]])
+        desc=BeautifulSoup(field(e,'description','summary','encoded'),'html.parser').get_text(' ',strip=True)
+        rows.append([title[:260],link,d.astimezone(timezone.utc).isoformat() if d and d.tzinfo else date if re.fullmatch(r"\d{4}-\d{2}-\d{2}",date) else None,desc[:360]])
     return native,rows
 
 def page(url):
@@ -51,20 +51,13 @@ def page(url):
     return dict(url=final,title=soup.title.get_text(strip=True)[:175] if soup.title else '',free=list(set(re.findall(r'"isAccessibleForFree"\s*:\s*"?([a-z]+)',raw.decode('utf8','ignore'),re.I))),p=len(soup.select('article p')),links=[(a.get_text(' ',strip=True)[:105],urljoin(final,a.get('href',''))) for a in soup.select('a[href]') if re.search('blacklight|fabricat|nobel|paper mills|500 papers|research integrity',str(a),re.I)][:12])
 def err(e):return str(e)[:160]
 out={}
-from urllib.parse import quote
-for n,url in list(test.items())[:3]:
+u="https://blacklight.science/posts/papers-report-rng-data/"
+raw,_=get(u)
+soup=BeautifulSoup(raw,'html.parser')
+out['original']={'date':[x.get('datetime') for x in soup.select('time')], 'links':[(a.get_text(" ",strip=True)[:55],a.get('href','')[:175]) for a in soup.select('a[href]') if re.search('baker|github|dataset|zenodo|doi.org|correction|statnews',str(a),re.I)][:25],'notes':[x.get_text(' ',strip=True)[:500] for x in soup.select('p,li,h1,h2,time') if re.search(r'Baker|[0-9]{3}|false positive|jitter|fraud|LLM|correction|update|Nobel|intent',x.get_text())][:28]}
+for n,url in test.items():
     try:
         raw,_=get(url)
-        root=fromstring(raw)
-        el=next(e for e in root.iter() if e.tag.split('}')[-1] in ('item','entry'))
-        info={x.tag:(''.join(x.itertext()))[:88] for x in el}
-        row=out[n]=dict(sample=info,dates=[[x.text for x in e if 'date' in x.tag.lower() or 'published' in x.tag.lower() or 'updated' in x.tag.lower()] for e in root.iter() if e.tag.split('}')[-1] in ('item','entry')])
-        if n=='Science':row['ascii']=page(quote(parse(raw)[1][0][1],safe=':/'))
-    except Exception as e:out.setdefault(n,{})['exception']=err(e)
-for u in ['https://blacklight.science/','https://blacklight.science/sitemap.xml','https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/','https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/']:
-    try:
-        raw,final=get(u)
-        soup=BeautifulSoup(raw,'html.parser')
-        out[u]=dict(title=soup.title.get_text() if soup.title else '',meta=[x.get('content','')[:270] for x in soup.select('meta[name=description],meta[property="article:published_time"],meta[property="og:description"]')],links=[(a.get_text(' ',strip=True)[:55],a.get('href','')[:180]) for a in soup.select('a[href]') if 'blacklight.science' in u or re.search('blacklight|baker|million papers|metascience',str(a),re.I)][:40],public=soup.get_text(' ',strip=True)[:1600] if 'blacklight.science' in u else '',dates=[x.get('datetime') for x in soup.select('time[datetime]')][:2])
-    except Exception as e:out[u]=err(e)
+        out[n]=dict(zip(('native','items'),parse(raw)))
+    except Exception as e:out[n]=dict(error=err(e))
 json.dump(out,open('audit.json','w'))
