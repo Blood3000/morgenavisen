@@ -66,3 +66,7 @@
 ## 2026-12-17 · Forsinket indsamling
 
 - Tilføjet isoleret modtagelse af opdateret RSS med op til fem genforsøg og én dagsfil uden overskrivning. Fire nye test. Ingen ændring af planlagte opgaver.
+
+## 2026-12-17 · 20B · Eksternt startsignal
+
+- Afprøvet isoleret indsamling via .github/workflows/rss20.yml og verificeret filoverførsel. En kørsel måler ikke daglig stabilitet.

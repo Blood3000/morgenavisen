@@ -157,3 +157,9 @@ Af 267 RSS-poster fra 16. december kl. 15.44 blev 21 udvalgte resuméer gennemg�
 A startede 05.04.32 og stoppede 05.06.30 med gårsdagens fil fra 15.44 (13 t 20 min gammel). Ingen daggren, ingen B-kørsel, 0 artikler behandlet i testen og intet resultat. Dag 2 blokeret, 0/2 gennemført. Hverken A eller B publicerer på main. Den gamle AI-fil fra 14. december matcher hverken gårsdagens eller dagens RSS. Ingen af de to RSS-filer har selvstændige resuméer.
 
 Isoleret genafspilning med 642a966 og 5e2d56c. Første tjek 05.04.32, derefter hvert femte minut. Ved 05.24.32 accepterede scripts/late_delivery.py 111 friske adresser fra seks afsendere efter de eksisterende kriterier. Én fil til gennemgang, gentagelse afvist. 88 test bestod. Kræver genindlæsning af ny fil ved hvert forsøg. Ingen automatisk redaktion eller udgivelse aktiveret. Næste forsøg bør teste tidlig reserveindsamling, da genforsøg alene ville være for sent til 05.20.
+
+## 17. december 2026 · 20B og 20C
+
+[20B](https://github.com/Blood3000/morgenavisen/actions/runs/50043252290) er et isoleret forsøg på dev/avis-1ab. Et eksternt push blev indledt 11.33.45 UTC, kørslen oprettet 11.33.54 og RSS-filen færdig 11.34.09. 266 opslag og ingen rapporterede kildefejl. ZIP hentet og SHA-256 kontrolleret. 96 unikke kildeadresser havde en beskrivelse og et tidspunkt inden for det seneste døgn. Ingen måling af uovervåget levering endnu. Ved genprøve ændres kun tests/start20.txt. Workflowet har læseadgang, benytter tom arbejdsmappe og afleverer rss20 med én dags opbevaring. Ingen ændring af main eller stabilitetstest.
+
+20C lokalt med samme fil og midlertidig SQLite. Afbrydelse inden commit efterlod køposten åben, næste proces registrerede 266 opslag, gentagelsen oprettede ingen ny række. Forudsætter varigt fælles lager. Ingen afprøvning hos Render. 88 regressionstest bestået.
