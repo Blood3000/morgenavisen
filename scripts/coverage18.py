@@ -51,25 +51,20 @@ def page(url):
     return dict(url=final,title=soup.title.get_text(strip=True)[:175] if soup.title else '',free=list(set(re.findall(r'"isAccessibleForFree"\s*:\s*"?([a-z]+)',raw.decode('utf8','ignore'),re.I))),p=len(soup.select('article p')),links=[(a.get_text(' ',strip=True)[:105],urljoin(final,a.get('href',''))) for a in soup.select('a[href]') if re.search('blacklight|fabricat|nobel|paper mills|500 papers|research integrity',str(a),re.I)][:12])
 def err(e):return str(e)[:160]
 out={}
-for name,url in list(test.items())+[(n,u) for n,u,_ in FEEDS]:
-    row=out[name]=dict(feed=url)
+from urllib.parse import quote
+for n,url in list(test.items())[:3]:
     try:
-        raw,row['final']=get(url)
-        row['native'],row['items']=parse(raw)
-    except Exception as e:row['error']=err(e)
-    print(name,len(row.get('items',[])),flush=True)
-for name in test:
-    row=out[name]
-    hosts={'Retraction Watch':'retractionwatch.com','Nature':'nature.com','Science':'science.org','STAT':'statnews.com','Ars Technica':'arstechnica.com'}
-    for _,url,*_ in row.get('items',[])[:2]:
-        if not ('.'+str(urlparse(url).hostname)).endswith('.'+hosts[name]):continue
-        try:r=page(url)
-        except Exception as e:r=err(e)
-        row.setdefault('pages',[]).append(r)
-        time.sleep(1)
-for url in ['https://blacklight.science/','https://retractionwatch.com/?s=blacklight','https://www.science.org/content/page/rss-feeds','https://www.nature.com/subjects/scientific-community.rss']:
+        raw,_=get(url)
+        root=fromstring(raw)
+        el=next(e for e in root.iter() if e.tag.split('}')[-1] in ('item','entry'))
+        info={x.tag:(''.join(x.itertext()))[:88] for x in el}
+        row=out[n]=dict(sample=info,dates=[[x.text for x in e if 'date' in x.tag.lower() or 'published' in x.tag.lower() or 'updated' in x.tag.lower()] for e in root.iter() if e.tag.split('}')[-1] in ('item','entry')])
+        if n=='Science':row['ascii']=page(quote(parse(raw)[1][0][1],safe=':/'))
+    except Exception as e:out.setdefault(n,{})['exception']=err(e)
+for u in ['https://blacklight.science/','https://blacklight.science/sitemap.xml','https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/','https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/']:
     try:
-        if url.endswith('.rss'):out[url]=dict(zip(('native','items'),parse(get(url)[0])))
-        else:out[url]=page(url)
-    except Exception as e:out[url]=dict(error=err(e))
-json.dump(dict(utc=datetime.now(timezone.utc).isoformat(),data=out),open('audit.json','w'))
+        raw,final=get(u)
+        soup=BeautifulSoup(raw,'html.parser')
+        out[u]=dict(title=soup.title.get_text() if soup.title else '',meta=[x.get('content','')[:270] for x in soup.select('meta[name=description],meta[property="article:published_time"],meta[property="og:description"]')],links=[(a.get_text(' ',strip=True)[:55],a.get('href','')[:180]) for a in soup.select('a[href]') if 'blacklight.science' in u or re.search('blacklight|baker|million papers|metascience',str(a),re.I)][:40],public=soup.get_text(' ',strip=True)[:1600] if 'blacklight.science' in u else '',dates=[x.get('datetime') for x in soup.select('time[datetime]')][:2])
+    except Exception as e:out[u]=err(e)
+json.dump(out,open('audit.json','w'))
