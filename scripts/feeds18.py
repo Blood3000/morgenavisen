@@ -39,10 +39,10 @@ def parse(raw):
         date=field(e,'pubDate','date','published','updated')
         try: d=parsedate_to_datetime(date)
         except Exception:
-            try:d=datetime.fromisoformat(date.replace('Z','+00:00'))
+            try:d=datetime.fromisoformat("".join(date.split()).replace('Z','+00:00'))
             except ValueError:d=None
-        desc=BeautifulSoup(field(e,'description','summary'),'html.parser').get_text(' ',strip=True)
-        rows.append([title[:260],link,d.astimezone(timezone.utc).isoformat() if d and d.tzinfo else None,desc[:360]])
+        desc=BeautifulSoup(field(e,'description','summary','encoded'),'html.parser').get_text(' ',strip=True)
+        rows.append([title[:260],link,d.astimezone(timezone.utc).isoformat() if d and d.tzinfo else date if re.fullmatch(r"\d{4}-\d{2}-\d{2}",date) else None,desc[:360]])
     return native,rows
 
 def page(url):
@@ -51,25 +51,13 @@ def page(url):
     return dict(url=final,title=soup.title.get_text(strip=True)[:175] if soup.title else '',free=list(set(re.findall(r'"isAccessibleForFree"\s*:\s*"?([a-z]+)',raw.decode('utf8','ignore'),re.I))),p=len(soup.select('article p')),links=[(a.get_text(' ',strip=True)[:105],urljoin(final,a.get('href',''))) for a in soup.select('a[href]') if re.search('blacklight|fabricat|nobel|paper mills|500 papers|research integrity',str(a),re.I)][:12])
 def err(e):return str(e)[:160]
 out={}
-for name,url in list(test.items())+[(n,u) for n,u,_ in FEEDS]:
-    row=out[name]=dict(feed=url)
+u="https://blacklight.science/posts/papers-report-rng-data/"
+raw,_=get(u)
+soup=BeautifulSoup(raw,'html.parser')
+out['original']={'date':[x.get('datetime') for x in soup.select('time')], 'links':[(a.get_text(" ",strip=True)[:55],a.get('href','')[:175]) for a in soup.select('a[href]') if re.search('baker|github|dataset|zenodo|doi.org|correction|statnews',str(a),re.I)][:25],'notes':[x.get_text(' ',strip=True)[:500] for x in soup.select('p,li,h1,h2,time') if re.search(r'Baker|[0-9]{3}|false positive|jitter|fraud|LLM|correction|update|Nobel|intent',x.get_text())][:28]}
+for n,url in test.items():
     try:
-        raw,row['final']=get(url)
-        row['native'],row['items']=parse(raw)
-    except Exception as e:row['error']=err(e)
-    print(name,len(row.get('items',[])),flush=True)
-for name in test:
-    row=out[name]
-    hosts={'Retraction Watch':'retractionwatch.com','Nature':'nature.com','Science':'science.org','STAT':'statnews.com','Ars Technica':'arstechnica.com'}
-    for _,url,*_ in row.get('items',[])[:2]:
-        if not ('.'+str(urlparse(url).hostname)).endswith('.'+hosts[name]):continue
-        try:r=page(url)
-        except Exception as e:r=err(e)
-        row.setdefault('pages',[]).append(r)
-        time.sleep(1)
-for url in ['https://blacklight.science/','https://retractionwatch.com/?s=blacklight','https://www.science.org/content/page/rss-feeds','https://www.nature.com/subjects/scientific-community.rss']:
-    try:
-        if url.endswith('.rss'):out[url]=dict(zip(('native','items'),parse(get(url)[0])))
-        else:out[url]=page(url)
-    except Exception as e:out[url]=dict(error=err(e))
-json.dump(dict(utc=datetime.now(timezone.utc).isoformat(),data=out),open('audit.json','w'))
+        raw,_=get(url)
+        out[n]=dict(zip(('native','items'),parse(raw)))
+    except Exception as e:out[n]=dict(error=err(e))
+json.dump(out,open('audit.json','w'))
