@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T03:41:44.377936+00:00",
+  "updated": "2026-12-18T09:57:55.431455+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -9,7 +9,7 @@
           "name": "BBC Technology",
           "title": "Anthropic unveils hundreds of potential biological AI discoveries",
           "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 03:17:44 GMT",
+          "published": "Fri, 18 Dec 2026 07:06:04 GMT",
           "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
         }
       ],
@@ -33,17 +33,17 @@
     },
     {
       "section": "Teknologi",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "sources": [
         {
           "name": "BBC Technology",
-          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
           "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
           "published": "Fri, 18 Dec 2026 00:32:48 GMT",
           "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
         }
       ],
-      "summary": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "summary": "We have never seen this many cyber-attacks. This is why they're happening",
       "summary_type": "headline_digest"
     },
     {
@@ -318,17 +318,17 @@
     },
     {
       "section": "Videnskab",
-      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+          "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
           "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 22:52:38 GMT",
+          "published": "Fri, 18 Dec 2026 06:03:26 GMT",
           "description": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027."
         }
       ],
-      "summary": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "summary": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
       "summary_type": "headline_digest"
     },
     {
@@ -513,6 +513,36 @@
     },
     {
       "section": "Videnskab",
+      "title": "Heath's restoration to 'cut fire and flood risk'",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Heath's restoration to 'cut fire and flood risk'",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 06:15:31 GMT",
+          "description": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity."
+        }
+      ],
+      "summary": "Heath's restoration to 'cut fire and flood risk'",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Volunteers claim secrecy is slowing nurdle clean up",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Volunteers claim secrecy is slowing nurdle clean up",
+          "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 06:10:03 GMT",
+          "description": "Nurdle clean-up volunteers say they are not being told how decisions are made or how they can help."
+        }
+      ],
+      "summary": "Volunteers claim secrecy is slowing nurdle clean up",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "Delight at first peat bog beaver release",
       "sources": [
         {
@@ -524,21 +554,6 @@
         }
       ],
       "summary": "Delight at first peat bog beaver release",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "First area opens in nature reserve expansion project",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "First area opens in nature reserve expansion project",
-          "url": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 06:11:26 GMT",
-          "description": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints."
-        }
-      ],
-      "summary": "First area opens in nature reserve expansion project",
       "summary_type": "headline_digest"
     },
     {
@@ -638,7 +653,7 @@
         {
           "name": "BBC Science",
           "title": "BBC Inside Science",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
           "published": "Thu, 17 Dec 2026 21:00:00 GMT",
           "description": "Backstage at the Ig Nobel Prizes where science first makes you laugh, then makes you think"
         }
@@ -1053,77 +1068,107 @@
     },
     {
       "section": "Verden",
-      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
-          "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
-          "published": "Fri, 18 Dec 2026 03:18:18 GMT",
-          "description": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Coles has urged customers to get their Christmas grocery shopping done this weekend, as supply lines are stretched even further while Woolworths struggles to recover from cyber-attacks . About 30% more milk, bread and fresh produce was being pushed into Coles stores ahead of the pre-Christmas weekend, which the company said was traditionally one of the busiest shopping weekends of the year. Continue reading..."
+          "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
+          "published": "Fri, 18 Dec 2026 08:30:13 GMT",
+          "description": "Broadcaster’s barrister concluded week-long closing statement on Friday, with judge to deliver decision on 31 March Get our breaking news email , free app or daily news podcast Former broadcaster Alan Jones is free to travel around the country during a months-long wait for a verdict in his marathon sexual abuse trial. Sydney’s longtime top-rating breakfast host has maintained his silence for the past 20 weeks after pleading not guilty to 21 charges of indecent assault and sexual touching without consent. Continue reading..."
         }
       ],
-      "summary": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "summary": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
+      "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-          "published": "Fri, 18 Dec 2026 03:04:53 GMT",
-          "description": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia. More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period. Continue reading..."
+          "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+          "published": "Fri, 18 Dec 2026 08:18:30 GMT",
+          "description": "David Kitchen takes leave after Bayswater MP identifies himself as subject of police investigation, rejecting ‘defamatory’ allegations Get our breaking news email , free app or daily news podcast The Victorian premier, Jess Wilson, has ordered one of her party’s newly elected MPs to take leave after police launched an investigation into allegations he groomed a teenager. The allegations against the member for Bayswater, David Kitchen, first reported by the Herald Sun, which did not name him, relate to a complainant who was a teenager at the time and date back almost two decades. Continue reading..."
         }
       ],
-      "summary": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
+      "summary": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
+      "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
-          "published": "Fri, 18 Dec 2026 03:03:05 GMT",
-          "description": "Virginia Bell’s report into antisemitism and social cohesion makes series of recommendations, including that all police forces establish armed rapid-response capacity Get our breaking news email , free app or daily news podcast The royal commission into antisemitism says failures by New South Wales police and firearms licensing contributed to the Bondi beach terror attack, but cleared Asio and the federal police of deficiencies in counter-terrorism. The final report from the inquiry led by former high court justice Virginia Bell said there was “no reasonable basis” for finding intelligence gaps failed to prevent the Bondi attack, or that more resources for counter-terrorism would have stopped the deaths of 15 people and wounding of dozens at a Hanukah celebration. Continue reading..."
+          "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors",
+          "published": "Fri, 18 Dec 2026 08:00:04 GMT",
+          "description": "Southern Arrernte people, many of them women, collected rare animal specimens long credited to European telegraph operator In the 1890s, hundreds of specimens of desert animals that were largely unknown to western science were distributed to museums around the world from a remote telegraph station in the Red Centre of Australia. The extraordinary specimens included rare marsupials that are now extinct, such as the lesser bilby and the pig-footed bandicoot, and had been collected by up to 150 Southern Arrernte people in the outback. Continue reading..."
         }
       ],
-      "summary": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
+      "summary": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Gabrielle Williams elected new Victorian Labor leader after crushing state election loss",
+      "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Gabrielle Williams elected new Victorian Labor leader after crushing state election loss",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
-          "published": "Fri, 18 Dec 2026 03:02:25 GMT",
-          "description": "Natalie Suleyman named deputy leader as party of just nine MPs seeks to rebuild Get our breaking news email , free app or daily news podcast The former Victorian deputy premier, Gabrielle Williams , has been elected to lead the Labor party following its crushing state election loss. The diminished Labor caucus met on Friday morning to elevate Williams to leader and St Albans MP, Natalie Suleyman, to deputy, while upper house MPs Ryan Batchelor and Sheena Watt were elected leader and deputy leaders in their chamber. Continue reading..."
+          "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
+          "published": "Fri, 18 Dec 2026 07:31:00 GMT",
+          "description": "The federal member for Indi thanked emergency services and said she was ‘thankful to be alive’ after losing both her legs Get our breaking news email , free app or daily news podcast The independent MP Helen Haines has described her recovery and rehabilitation after she was hit by a car as the “toughest battle of my life” and thanked first responders in a message to her supporters. The federal member for Indi in regional Victoria lost both of her legs after she was allegedly attacked by a man outside her electorate office in Victoria in October. Haines was in hospital for four weeks, before being discharged on 16 November, and has undergone rehabilitation. Continue reading..."
         }
       ],
-      "summary": "Gabrielle Williams elected new Victorian Labor leader after crushing state election loss",
+      "summary": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+      "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
-          "published": "Thu, 17 Dec 2026 14:00:42 GMT",
-          "description": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily news podcast At a barbecue on Saturday afternoon, I had the sinking feeling of being unprepared. In the broiling summer heat, the usual Canberra mix of public servants, staffers and journalists were discussing the wave of AI-fuelled hacking incidents targeting Australian businesses . Sign up for Guardian Australia’s Politics, really newsletter here Continue reading..."
+          "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
+          "published": "Fri, 18 Dec 2026 06:58:38 GMT",
+          "description": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court Get our breaking news email , free app or daily news podcast Adelaide University is investigating more than 300 files concerning the anti-abortion activist Joanna Howe, with the seven misconduct letters sent to her by the university called a “form of harassment” by her lawyer. Howe launched legal action in the federal court against her employer in October, alleging the university breached the Fair Work Act multiple times and threatened her academic freedom, which the university denies. Continue reading..."
         }
       ],
-      "summary": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+      "summary": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+          "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+          "published": "Fri, 18 Dec 2026 05:00:03 GMT",
+          "description": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead. Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated. Continue reading..."
+        }
+      ],
+      "summary": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+          "published": "Fri, 18 Dec 2026 05:00:03 GMT",
+          "description": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and Russian prisoners . Witkoff, appointed as Donald Trump’s special envoy, had, after all, recently praised Vladimir Putin as a great humanitarian, and the Christmas prisoner exchange helped confirm Witkoff in this Pollyanna-like worldview of the Russian leader. Earlier in the week, at the G20 in Florida , Witkoff found himself in a less comfortable position when he was asked about Putin’s claim by video to world leaders that there was no invasion of Russian troops into Ukraine. Continue reading..."
+        }
+      ],
+      "summary": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
       "summary_type": "headline_digest"
     },
     {
@@ -1169,36 +1214,6 @@
         }
       ],
       "summary": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-          "published": "Thu, 17 Dec 2026 14:54:44 GMT",
-          "description": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining negotiation clusters. Continue reading..."
-        }
-      ],
-      "summary": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "HSBC prevents AI agents from accessing customer accounts",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "HSBC prevents AI agents from accessing customer accounts",
-          "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-          "published": "Thu, 17 Dec 2026 13:33:05 GMT",
-          "description": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which has 41 million global customers, said banking needed a “safe route” for agents before it fully embraced the technology and let customers connect a third party’s AI tools to their accounts. Continue reading..."
-        }
-      ],
-      "summary": "HSBC prevents AI agents from accessing customer accounts",
       "summary_type": "headline_digest"
     },
     {
@@ -1278,6 +1293,21 @@
     },
     {
       "section": "Verden",
+      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+          "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+          "published": "Fri, 18 Dec 2026 05:33:27 GMT",
+          "description": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government said. A ​1.2km (nearly 1 mile) stretch of a passage in the mine is proving difficult for the rescue teams to cross because of ⁠the presence of carbon monoxide and methane and the risk of further explosions, authorities said. Continue reading..."
+        }
+      ],
+      "summary": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
       "sources": [
         {
@@ -1338,92 +1368,92 @@
     },
     {
       "section": "Verden",
-      "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+      "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
-          "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
-          "published": "Fri, 11 Dec 2026 08:36:51 GMT",
-          "description": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search operation that has gripped the nation. It has been almost a week since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna zoological park, in Tamil Nadu state in southern India. Continue reading..."
+          "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+          "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+          "published": "Fri, 18 Dec 2026 09:41:21 GMT",
+          "description": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out Business live – latest updates Retail sales unexpectedly rose again last month as a rush to get hold of Grand Theft Auto VI replaced a spike in food sales from the government’s Be Ready campaign. The Office for National Statistics (ONS) said the volume of goods sold in Great Britain increased 0.3% month on month in November, defying economists’ expectations of a 0.2% fall. Continue reading..."
         }
       ],
-      "summary": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+      "summary": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Higher benefits for people who have paid into system under Burnham’s plan",
+      "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Higher benefits for people who have paid into system under Burnham’s plan",
-          "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
-          "published": "Thu, 17 Dec 2026 22:52:16 GMT",
-          "description": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, Andy Burnham has said as he used his 10-year plan to outline a radically different vision of Britain’s welfare state. Burnham announced a new type of benefit that will be used to top up payments temporarily for those who have been in employment and have paid into the system. Continue reading..."
+          "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+          "published": "Fri, 18 Dec 2026 09:32:48 GMT",
+          "description": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Much of the attention since Burnham unveiled his 10-year plan has been focused on his proposals to abolish the House of Lords, but it is just one part of a much wider blueprint for the country. The prime minister set out a series of policies, from public ownership of water and energy companies to housing and transport. Among the other announcements were plans for a £60bn “council house delivery fund”, free bus travel for 16 and 17-year-olds and a potential ban on smartphones for primary school-age children. Continue reading..."
         }
       ],
-      "summary": "Higher benefits for people who have paid into system under Burnham’s plan",
+      "summary": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
+      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-          "published": "Thu, 17 Dec 2026 20:13:32 GMT",
-          "description": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when the prime minister spoke about his late father experience with dementia because behind every person we care for is a lifetime of experience, relationships and achievements. The people we support have been doctors, nurses, teachers, parents and so much more. A diagnosis should never take away someone’s identity, dignity or value. For far too long, social care has been overlooked and we have been treated as a poor relation to the NHS. This is why we need change. And it’s not all about pay. It’s about terms and conditions, respect for our profession and being recognised across the whole of the social care workforce. Continue reading..."
+          "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+          "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+          "published": "Fri, 18 Dec 2026 09:00:02 GMT",
+          "description": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in its “flawed” system. The Home Office said 2.5m images from its internal immigration IT systems were taken “from across different demographics” for the tests. Continue reading..."
         }
       ],
-      "summary": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
+      "summary": "UK immigration used child refugees’ images without consent to test AI age verification",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+      "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
-          "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
-          "published": "Thu, 17 Dec 2026 20:11:32 GMT",
-          "description": "PM’s sweeping vision for UK also includes national care service, reduced-price public transport and more council housing Andy Burnham has promised to “build a more hopeful” Britain as he set out his sweeping plan for the country, which drew immediate concern from Buckingham Palace over his commitment to abolish the House of Lords. The proposal to replace parliament’s upper chamber with a senate of the nations and regions was among a raft of measures in his long-awaited 10-year plan, which he said would provide “a clear direction” for the UK. A national care service that will be, like the NHS, free at the point of use, with support for hospices and those being cared for at home. A new European-style employment insurance to temporarily top up benefits for workers who lose their job , alongside planned changes to disability benefits and a wider welfare overhaul. A potential ban on smartphones for primary schoolchildren to help “reclaim childhood”, with every community guaranteed the right to a library, a youth club and community green spaces. A 60p-a-mile cap imposed on peak fares for long-distance train journeys and free bus travel for those aged 16 and 17 across England, with buses brought back under public control of local leaders. A £60bn “council house delivery fund”, with new powers to make it easier to take substandard rental properties into public ownership and barriers to turning properties into multi-tenant homes of multiple occupation. Continue reading..."
+          "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
+          "published": "Fri, 18 Dec 2026 08:52:43 GMT",
+          "description": "PM says new upper chamber will retain ‘expertise’ of Lords as Tory leader claims plans are ‘half-baked’ UK politics live – latest updates Parliament’s new upper chamber will have about 400 members, the prime minister has said, as he vowed to work with Buckingham Palace to allay King Charles’s concerns over its formation. A day after announcing his intention to take on one of the greatest constitutional changes in a generation – and the monarch’s extraordinary intervention on a political issue – Andy Burnham said his senate of the nations and regions could retain many of the current House of Lords’ strengths. Continue reading..."
         }
       ],
-      "summary": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+      "summary": "UK senate would have 400 members, says PM as he vows to consult King Charles",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "UK mosques warned to stay vigilant after emailed bomb threats",
-          "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-          "published": "Thu, 17 Dec 2026 20:01:31 GMT",
-          "description": "Counter-terrorism police to step up ‘visible presence’ after threatening messages claimed links to mass shooting attempt in US Mosques around Britain have been warned to be vigilant as counter-terrorism police investigate threats of imminent bomb attacks that cited the recent attempt to carry out a mass shooting at a mosque in the US city of Milwaukee. Counter-terrorism officers have begun investigating a series of email threats sent to Muslim community venues, including mosques and faith schools. Continue reading..."
+          "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+          "published": "Fri, 18 Dec 2026 08:22:11 GMT",
+          "description": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record. After the supermarket Sainsbury’s , the fashion retailer New Look and the investment platform AJ Bell became the latest household names struck by hackers, the Information Commissioner’s Office (ICO) said the number of reported hacks of personal information has reached 3,270 for the first nine months of this year, almost surpassing the total for 2025 with three months still to be counted. Continue reading..."
         }
       ],
-      "summary": "UK mosques warned to stay vigilant after emailed bomb threats",
+      "summary": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
+      "title": "Luigi Mangione to appear in Manhattan federal court for sentencing",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
-          "url": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
-          "published": "Thu, 17 Dec 2026 19:29:19 GMT",
-          "description": "Wandsworth council warns that inability to raise rates means it could be pushed to bankruptcy Six councils seeking to impose extraordinary council tax rises of up to 150% have been blocked from doing so without a referendum after a government U-turn. Some of the councils expressed outrage after being “blindsided” by the decision, meaning they will only be able to raise the tax by 5% plus £150 without a local poll. Continue reading..."
+          "title": "Luigi Mangione to appear in Manhattan federal court for sentencing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+          "published": "Fri, 18 Dec 2026 08:00:03 GMT",
+          "description": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione is scheduled to appear at Manhattan federal court on Friday for his sentencing in the killing of UnitedHealthcare CEO Brian Thompson. Prosecutors had asked judge Margaret Garnett to impose a life sentence, while Mangione’s defense requested a prison term of no more than 25 years. Continue reading..."
         }
       ],
-      "summary": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
+      "summary": "Luigi Mangione to appear in Manhattan federal court for sentencing",
       "summary_type": "headline_digest"
     },
     {
@@ -1484,21 +1514,6 @@
         }
       ],
       "summary": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
-          "published": "Fri, 18 Dec 2026 02:00:36 GMT",
-          "description": "California governor to move ahead with plans even as state supreme court pushes back on hundreds of other commutations Gavin Newsom said Thursday he is moving forward with commutations for 166 people with death sentences while urging the state supreme court to allow him to grant commutations to nearly 400 others condemned to capital punishment. The office of the outgoing California Democratic governor laid out his plans in a court briefing as part of an ongoing legal battle surrounding his push to carry out the largest-ever universal clemency action for people on death row in the US. In November, Newsom announced he would be granting clemency to all 548 people condemned to execution in the state, changing their sentences to life without the possibility of parole. Continue reading..."
-        }
-      ],
-      "summary": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
       "summary_type": "headline_digest"
     },
     {
@@ -1803,17 +1818,92 @@
     },
     {
       "section": "Verden",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "sources": [
         {
           "name": "BBC",
-          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 23:57:19 GMT",
+          "published": "Fri, 18 Dec 2026 09:47:36 GMT",
           "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
         }
       ],
-      "summary": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+          "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 08:22:27 GMT",
+          "description": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
+        }
+      ],
+      "summary": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 09:30:56 GMT",
+          "description": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene."
+        }
+      ],
+      "summary": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+          "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 03:13:59 GMT",
+          "description": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
+        }
+      ],
+      "summary": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 07:48:21 GMT",
+          "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
+        }
+      ],
+      "summary": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 07:05:36 GMT",
+          "description": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner."
+        }
+      ],
+      "summary": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
       "summary_type": "headline_digest"
     },
     {
@@ -1848,167 +1938,32 @@
     },
     {
       "section": "Verden",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
       "sources": [
         {
           "name": "BBC",
-          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 11:20:14 GMT",
-          "description": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+          "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 01:30:09 GMT",
+          "description": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train."
         }
       ],
-      "summary": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "summary": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
       "sources": [
         {
           "name": "BBC",
-          "title": "Sicily to offer €500 a month to stop young people leaving",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 15:54:00 GMT",
-          "description": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions."
+          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 08:12:12 GMT",
+          "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
         }
       ],
-      "summary": "Sicily to offer €500 a month to stop young people leaving",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 14:55:05 GMT",
-          "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
-        }
-      ],
-      "summary": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 12:55:51 GMT",
-          "description": "The teacher was also found to have placed sticky notes on two of the children’s foreheads."
-        }
-      ],
-      "summary": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-          "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 13:52:29 GMT",
-          "description": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash."
-        }
-      ],
-      "summary": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 10:12:48 GMT",
-          "description": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years."
-        }
-      ],
-      "summary": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 14:42:20 GMT",
-          "description": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing."
-        }
-      ],
-      "summary": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 17:46:04 GMT",
-          "description": "Two collapses in as many days expose long-standing challenges in the country's electricity sector."
-        }
-      ],
-      "summary": "Nigeria hit by nationwide blackouts after power grid collapse",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Former fighter pilot extradited from Australia to face charges in US",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Former fighter pilot extradited from Australia to face charges in US",
-          "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 06:05:08 GMT",
-          "description": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots."
-        }
-      ],
-      "summary": "Former fighter pilot extradited from Australia to face charges in US",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 07:58:48 GMT",
-          "description": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China."
-        }
-      ],
-      "summary": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-          "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 02:00:49 GMT",
-          "description": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October."
-        }
-      ],
-      "summary": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "summary": "Japan lifts interest rate again, ending the year with most hikes since 1989",
       "summary_type": "headline_digest"
     },
     {
@@ -2024,6 +1979,21 @@
         }
       ],
       "summary": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Watch: Why is the US population growing at its lowest rate in history?",
+          "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 22:41:04 GMT",
+          "description": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future."
+        }
+      ],
+      "summary": "Watch: Why is the US population growing at its lowest rate in history?",
       "summary_type": "headline_digest"
     },
     {
@@ -2073,17 +2043,17 @@
     },
     {
       "section": "Verden",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
       "sources": [
         {
           "name": "BBC",
-          "title": "G20 exposes rifts between Trump and allies on Russia",
-          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 01:44:27 GMT",
-          "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 02:38:57 GMT",
+          "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher."
         }
       ],
-      "summary": "G20 exposes rifts between Trump and allies on Russia",
+      "summary": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
       "summary_type": "headline_digest"
     },
     {
@@ -2118,21 +2088,6 @@
     },
     {
       "section": "Verden",
-      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 02:38:57 GMT",
-          "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher."
-        }
-      ],
-      "summary": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
       "sources": [
         {
@@ -2144,6 +2099,66 @@
         }
       ],
       "summary": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Udenlandske ænder ompakket og solgt som danske",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Udenlandske ænder ompakket og solgt som danske",
+          "url": "https://www.dr.dk/nyheder/seneste/udenlandske-aender-ompakket-og-solgt-som-danske",
+          "published": "Fri, 18 Dec 2026 08:47:57 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Udenlandske ænder ompakket og solgt som danske",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
+          "url": "https://www.dr.dk/nyheder/seneste/foerste-gang-i-72-aar-flere-mennesker-fraflytter-usa-end-indvandrer",
+          "published": "Fri, 18 Dec 2026 05:53:31 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Varsel om tæt tåge på hele Sjælland",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Varsel om tæt tåge på hele Sjælland",
+          "url": "https://www.dr.dk/nyheder/seneste/varsel-om-taet-taage-paa-hele-sjaelland",
+          "published": "Fri, 18 Dec 2026 05:30:13 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Varsel om tæt tåge på hele Sjælland",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Mudderskred dræber mindst 19 ved bjerge i Peru",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Mudderskred dræber mindst 19 ved bjerge i Peru",
+          "url": "https://www.dr.dk/nyheder/seneste/mudderskred-draeber-mindst-19-ved-bjerge-i-peru",
+          "published": "Fri, 18 Dec 2026 04:28:09 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Mudderskred dræber mindst 19 ved bjerge i Peru",
       "summary_type": "headline_digest"
     },
     {
@@ -2387,63 +2402,55 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Skat skærper identitetstjek efter CPR-læk",
+      "section": "Teknologi",
+      "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
       "sources": [
         {
-          "name": "DR",
-          "title": "Skat skærper identitetstjek efter CPR-læk",
-          "url": "https://www.dr.dk/nyheder/seneste/skat-skaerper-identitetstjek-efter-cpr-laek",
-          "published": "Thu, 17 Dec 2026 04:51:03 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
+          "url": "https://ing.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
+          "published": "Fri, 18 Dec 2026 10:45:00 +0100",
+          "description": "Brillerne gør det nemt at tage billeder og optage videoer af mennesker uden deres viden. Nu vil Datatilsynet i Sverige undersøge muligheden for et forbud i blandt andet skoler, sundhedssektoren og den offentlige transport."
+        },
+        {
+          "name": "Version2",
+          "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
+          "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
+          "published": "Fri, 18 Dec 2026 10:07:32 +0100",
+          "description": "Brillerne gør det nemt at tage billeder og optage videoer af mennesker uden deres viden. Nu vil Datatilsynet i Sverige undersøge muligheden for et forbud i blandt andet skoler, sundhedssektoren og den offentlige transport."
         }
       ],
-      "summary": "Skat skærper identitetstjek efter CPR-læk",
+      "summary": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
+      "section": "Teknologi",
+      "title": "Synspunkt: Pyrolyse er mere end CO2-lagring – det er en ny industriel værdikæde",
       "sources": [
         {
-          "name": "DR",
-          "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
-          "url": "https://www.dr.dk/nyheder/seneste/spanier-bliver-ny-formand-den-europaeiske-centralbank",
-          "published": "Wed, 16 Dec 2026 22:07:56 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Synspunkt: Pyrolyse er mere end CO2-lagring – det er en ny industriel værdikæde",
+          "url": "https://ing.dk/holdning/pyrolyse-er-mere-end-co2-lagring-det-er-en-ny-industriel-vaerdikaede",
+          "published": "Fri, 18 Dec 2026 10:41:19 +0100",
+          "description": "Pyrolyse kan lagre CO2, levere energi og recirkulere næringsstoffer. Pyrolyses integration med biogas, fjernvarme og landbrug giver et stærkt afsæt for eksport af knowhow. Lovgivning og støtteregler skal derfor hurtigt på plads, så det danske forspring ikke tabes.Danmark får brug for betydelige mængder permanente CO2-reduktioner, hvis vi skal nå klimaneutralitet og på sigt negative udledninger, som vi politisk har besluttet os for. Det har med god grund skabt stor interesse for CO2-fangst og -lagring."
         }
       ],
-      "summary": "Spanier bliver ny formand for Den Europæiske Centralbank",
+      "summary": "Synspunkt: Pyrolyse er mere end CO2-lagring – det er en ny industriel værdikæde",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "To olietankskibe ramt af droner ved irakisk havneby",
+      "section": "Teknologi",
+      "title": "Ny østjysk jernbane vil tage op til 195 år at betale tilbage for klimaet: »Det giver ingen mening«",
       "sources": [
         {
-          "name": "DR",
-          "title": "To olietankskibe ramt af droner ved irakisk havneby",
-          "url": "https://www.dr.dk/nyheder/seneste/olietankskibe-ramt-af-droner-ved-irakisk-havneby",
-          "published": "Wed, 16 Dec 2026 20:45:04 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Ny østjysk jernbane vil tage op til 195 år at betale tilbage for klimaet: »Det giver ingen mening«",
+          "url": "https://ing.dk/artikel/ny-oestjysk-jernbane-vil-tage-op-til-195-aar-betale-tilbage-klimaet-det-giver-ingen-mening",
+          "published": "Fri, 18 Dec 2026 05:00:00 +0100",
+          "description": "En ny miljøkonsekvensrapport fra Banedanmark afslører store udfordringer for den planlagte bane mellem Aarhus og Silkeborg: Milliardstort samfundsøkonomisk underskud, permanent inddragelse af Natura 2000-skov og en klimaregning, der tager over et århundrede at betale tilbage."
         }
       ],
-      "summary": "To olietankskibe ramt af droner ved irakisk havneby",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
-          "url": "https://www.dr.dk/nyheder/seneste/dansk-skuespiller-nomineret-til-fornem-filmpris-i-sverige",
-          "published": "Wed, 16 Dec 2026 19:35:02 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
+      "summary": "Ny østjysk jernbane vil tage op til 195 år at betale tilbage for klimaet: »Det giver ingen mening«",
       "summary_type": "headline_digest"
     },
     {
@@ -2601,6 +2608,51 @@
         }
       ],
       "summary": "Rusland vil likvidere ledere i forsvarsindustrien: Stefan står allerede på Putins dødsliste",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Danish software giant rolls out “digitally sovereign AI” to 47,000 customers",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Danish software giant rolls out “digitally sovereign AI” to 47,000 customers",
+          "url": "https://ing.dk/artikel/danish-software-giant-rolls-out-digitally-sovereign-ai-47000-customers",
+          "published": "Thu, 17 Dec 2026 08:39:00 +0100",
+          "description": "Danish IT provider EG has launched a new product that grants thousands of Nordic customers access to AI agents."
+        }
+      ],
+      "summary": "Danish software giant rolls out “digitally sovereign AI” to 47,000 customers",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Theta gets off to a flying start: Expert points to one factor that could determine the platform’s success",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Theta gets off to a flying start: Expert points to one factor that could determine the platform’s success",
+          "url": "https://ing.dk/artikel/theta-gets-flying-start-expert-points-one-factor-could-determine-platforms-success",
+          "published": "Thu, 17 Dec 2026 08:39:00 +0100",
+          "description": "Theta places a strong emphasis on close-knit communities but lacks entertainment—and that could become a problem. However, two experts note that the platform offers several advantages over previous alternatives to big tech’s platforms."
+        }
+      ],
+      "summary": "Theta gets off to a flying start: Expert points to one factor that could determine the platform’s success",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Companies hit by cyberattacks turned away in droves: “We’ve had to reject new clients almost every single day for weeks on end”",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Companies hit by cyberattacks turned away in droves: “We’ve had to reject new clients almost every single day for weeks on end”",
+          "url": "https://ing.dk/artikel/companies-hit-cyberattacks-turned-away-droves-weve-had-reject-new-clients-almost-every-single-day",
+          "published": "Thu, 17 Dec 2026 08:38:00 +0100",
+          "description": "Danish cybersecurity firms are all reporting an extraordinarily heavy workload. SecurityTech spoke with five of them, as well as the NSK, to find out what the situation is like."
+        }
+      ],
+      "summary": "Companies hit by cyberattacks turned away in droves: “We’ve had to reject new clients almost every single day for weeks on end”",
       "summary_type": "headline_digest"
     },
     {
@@ -3164,117 +3216,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Synspunkt: Hele verdens førsteprioritet: Det kræver handling, hvis vi vil forhindre en AI-katastrofe",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Synspunkt: Hele verdens førsteprioritet: Det kræver handling, hvis vi vil forhindre en AI-katastrofe",
-          "url": "https://ing.dk/holdning/hele-verdens-foersteprioritet-det-kraever-handling-hvis-vi-vil-forhindre-en-ai-katastrofe",
-          "published": "Sat, 12 Dec 2026 12:00:00 +0100",
-          "description": "På matematisk institut er folk i vildrede, fordi det nu er tydeligt, at AI er på vej til at blive klogere end os. På mange måder er den det allerede – der er i hvert fald ingen af os, som kan bevise Riemann-hypotesen, verdens måske mest berømte matematiske problem, som AI beviste den 20. november.En underskriftsindsamling med næsten 1400 medarbejdere fra verdens førende AI-virksomheder beder den amerikanske regering om hjælp til at kunne bremse udviklingen af AI."
-        }
-      ],
-      "summary": "Synspunkt: Hele verdens førsteprioritet: Det kræver handling, hvis vi vil forhindre en AI-katastrofe",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Verdens største fabrik til produktion af grønt flybrændstof er nu under opførelse – i Kina",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Verdens største fabrik til produktion af grønt flybrændstof er nu under opførelse – i Kina",
-          "url": "https://ing.dk/artikel/verdens-stoerste-fabrik-til-produktion-af-groent-flybraendstof-er-nu-under-opfoerelse-i-kina",
-          "published": "Sat, 12 Dec 2026 08:00:00 +0100",
-          "description": "Kina stiller ingen krav om tilsætning af grønt flybrændstof. Alligevel er man nu begyndt at opføre en e-SAF-fabrik, der er mere end dobbelt så stor som den, der er planlagt i Sverige."
-        }
-      ],
-      "summary": "Verdens største fabrik til produktion af grønt flybrændstof er nu under opførelse – i Kina",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
-          "url": "https://ing.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
-          "published": "Fri, 11 Dec 2026 15:00:00 +0100",
-          "description": "For bare et år siden var AI-genereret kode for de fleste ikke mere end en hurtig prototype eller et weekendprojekt. Sådan ser virkeligheden ikke ud længere: I dag giver flere og flere udviklingsteams og softwarehuse kodeagenter ansvar for at skrive, teste og gennemgå kode i produktion.Men teknologien udvikler sig hurtigere, end best practices kan følge med. Meget af det, der faktisk virker, er endnu ikke skrevet ned nogen steder."
-        },
-        {
-          "name": "Version2",
-          "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
-          "url": "https://www.version2.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
-          "published": "Fri, 11 Dec 2026 15:00:00 +0100",
-          "description": "For bare et år siden var AI-genereret kode for de fleste ikke mere end en hurtig prototype eller et weekendprojekt. Sådan ser virkeligheden ikke ud længere: I dag giver flere og flere udviklingsteams og softwarehuse kodeagenter ansvar for at skrive, teste og gennemgå kode i produktion.Men teknologien udvikler sig hurtigere, end best practices kan følge med. Meget af det, der faktisk virker, er endnu ikke skrevet ned nogen steder."
-        }
-      ],
-      "summary": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Teknisk set tester: Lille batteri giver halvanden meter stikflamme",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Teknisk set tester: Lille batteri giver halvanden meter stikflamme",
-          "url": "https://ing.dk/artikel/teknisk-set-tester-lille-batteri-giver-halvanden-meter-stikflamme",
-          "published": "Fri, 11 Dec 2026 13:21:00 +0100",
-          "description": "De er overalt i vores elektronik. Lithium-ion-batterierne. Effektive og billige at fremstille. Men også den rene vildskab, hvis de varmes op eller udsættes for tryk."
-        }
-      ],
-      "summary": "Teknisk set tester: Lille batteri giver halvanden meter stikflamme",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
-          "url": "https://ing.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
-          "published": "Fri, 11 Dec 2026 12:49:05 +0100",
-          "description": "Theta er tung på nære fællesskaber, men tynd på underholdning - og det kan blive et problem. Mediet har dog en række andre fordele sammenlignet med tidligere alternativer til big techs platforme, vurderer to eksperter."
-        },
-        {
-          "name": "Version2",
-          "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
-          "url": "https://www.version2.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
-          "published": "Fri, 11 Dec 2026 12:49:05 +0100",
-          "description": "Theta er tung på nære fællesskaber, men tynd på underholdning - og det kan blive et problem. Mediet har dog en række andre fordele sammenlignet med tidligere alternativer til big techs platforme, vurderer to eksperter."
-        }
-      ],
-      "summary": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Massevis af angreb mod Danmark efter alvorlig Microsoft-sårbarhed: »Hvis det her ikke er en ulv, så ved jeg ikke, hvad er«",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Massevis af angreb mod Danmark efter alvorlig Microsoft-sårbarhed: »Hvis det her ikke er en ulv, så ved jeg ikke, hvad er«",
-          "url": "https://ing.dk/artikel/massevis-af-angreb-mod-danmark-efter-alvorlig-microsoft-saarbarhed-hvis-det-her-ikke-er-en-ulv-saa",
-          "published": "Fri, 11 Dec 2026 12:22:17 +0100",
-          "description": "Der er allerede flere organisationer i Danmark, der har fået hackere ind i systemerne på grund af brist i særlig Microsoft-server. Nu advarer myndigheder om, at der er opdaget endnu et hul i samme produkt."
-        },
-        {
-          "name": "Version2",
-          "title": "Massevis af angreb mod Danmark efter alvorlig Microsoft-sårbarhed: »Hvis det her ikke er en ulv, så ved jeg ikke, hvad er«",
-          "url": "https://www.version2.dk/artikel/massevis-af-angreb-mod-danmark-efter-alvorlig-microsoft-saarbarhed-hvis-det-her-ikke-er-en-ulv-saa",
-          "published": "Fri, 11 Dec 2026 12:22:17 +0100",
-          "description": "Der er allerede flere organisationer i Danmark, der har fået hackere ind i systemerne på grund af brist i særlig Microsoft-server. Nu advarer myndigheder om, at der er opdaget endnu et hul i samme produkt."
-        }
-      ],
-      "summary": "Massevis af angreb mod Danmark efter alvorlig Microsoft-sårbarhed: »Hvis det her ikke er en ulv, så ved jeg ikke, hvad er«",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Blogindlæg: Hvorfor kan LA ikke lide Theta ?",
       "sources": [
         {
@@ -3301,6 +3242,51 @@
         }
       ],
       "summary": "Blogindlæg: Mikrofilms genkomst",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
+      "sources": [
+        {
+          "name": "Version2",
+          "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
+          "url": "https://www.version2.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
+          "published": "Fri, 11 Dec 2026 15:00:00 +0100",
+          "description": "For bare et år siden var AI-genereret kode for de fleste ikke mere end en hurtig prototype eller et weekendprojekt. Sådan ser virkeligheden ikke ud længere: I dag giver flere og flere udviklingsteams og softwarehuse kodeagenter ansvar for at skrive, teste og gennemgå kode i produktion.Men teknologien udvikler sig hurtigere, end best practices kan følge med. Meget af det, der faktisk virker, er endnu ikke skrevet ned nogen steder."
+        }
+      ],
+      "summary": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
+      "sources": [
+        {
+          "name": "Version2",
+          "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
+          "url": "https://www.version2.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
+          "published": "Fri, 11 Dec 2026 12:49:05 +0100",
+          "description": "Theta er tung på nære fællesskaber, men tynd på underholdning - og det kan blive et problem. Mediet har dog en række andre fordele sammenlignet med tidligere alternativer til big techs platforme, vurderer to eksperter."
+        }
+      ],
+      "summary": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Massevis af angreb mod Danmark efter alvorlig Microsoft-sårbarhed: »Hvis det her ikke er en ulv, så ved jeg ikke, hvad er«",
+      "sources": [
+        {
+          "name": "Version2",
+          "title": "Massevis af angreb mod Danmark efter alvorlig Microsoft-sårbarhed: »Hvis det her ikke er en ulv, så ved jeg ikke, hvad er«",
+          "url": "https://www.version2.dk/artikel/massevis-af-angreb-mod-danmark-efter-alvorlig-microsoft-saarbarhed-hvis-det-her-ikke-er-en-ulv-saa",
+          "published": "Fri, 11 Dec 2026 12:22:17 +0100",
+          "description": "Der er allerede flere organisationer i Danmark, der har fået hackere ind i systemerne på grund af brist i særlig Microsoft-server. Nu advarer myndigheder om, at der er opdaget endnu et hul i samme produkt."
+        }
+      ],
+      "summary": "Massevis af angreb mod Danmark efter alvorlig Microsoft-sårbarhed: »Hvis det her ikke er en ulv, så ved jeg ikke, hvad er«",
       "summary_type": "headline_digest"
     },
     {
@@ -3844,18 +3830,48 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Teknologi",
-      "title": "Advarede om hackerangreb mod private solceller: Nu trækker bestyrelsesformand i land",
+      "section": "Videnskab",
+      "title": "Perseverance Update: The Martian Graffiti Artist",
       "sources": [
         {
-          "name": "Version2",
-          "title": "Advarede om hackerangreb mod private solceller: Nu trækker bestyrelsesformand i land",
-          "url": "https://www.version2.dk/artikel/advarede-om-hackerangreb-mod-private-solceller-nu-traekker-bestyrelsesformand-i-land",
-          "published": "Tue, 01 Dec 2026 05:00:00 +0100",
-          "description": "Green Power Denmark brugte cyberangreb i Polen som advarsel til danskere med solceller. Over for Ingeniøren erkender teknologidirektøren nu, at det var DR, der valgte at fokusere på solceller, og at han aldrig har set et sådant angreb i Danmark."
+          "name": "NASA",
+          "title": "Perseverance Update: The Martian Graffiti Artist",
+          "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+          "published": "Fri, 18 Dec 2026 06:12:30 +0000",
+          "description": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater interior […]"
         }
       ],
-      "summary": "Advarede om hackerangreb mod private solceller: Nu trækker bestyrelsesformand i land",
+      "summary": "Perseverance Update: The Martian Graffiti Artist",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+          "published": "Fri, 18 Dec 2026 05:05:00 +0000",
+          "description": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]"
+        }
+      ],
+      "summary": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "A Gold View of the Blue Planet",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "A Gold View of the Blue Planet",
+          "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+          "published": "Fri, 18 Dec 2026 05:01:00 +0000",
+          "description": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet."
+        }
+      ],
+      "summary": "A Gold View of the Blue Planet",
       "summary_type": "headline_digest"
     },
     {
@@ -3964,48 +3980,18 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Videnskab",
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "section": "Lokalt",
+      "title": "Hjælp politiet med at opklare forbrydelser",
       "sources": [
         {
-          "name": "NASA",
-          "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-          "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-          "published": "Wed, 16 Dec 2026 21:08:26 +0000",
-          "description": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]"
+          "name": "Nordsjællands Politi (Ritzau)",
+          "title": "Hjælp politiet med at opklare forbrydelser",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15359921/hjaelp-politiet-med-at-opklare-forbrydelser?lang=da#sm-15359921",
+          "published": "Fri, 18 Dec 2026 08:29:44 GMT",
+          "description": "18.12.2026 09:29:44 CET | Nordsjællands Politi I politiets kameraregisteret POLCAM har vi et overblik over, hvor der er overvågningskameraer – og det er en stor hjælp, hvis private kameraer også er registreret. På den måde kan politiet hurtigt se, om der er overvågning på eller tæt ved et gerningssted – og hvem vi skal kontakte for at få video udleveret. Så registrer dine overvågningskameraer og vær med til at hjælpe politiet i arbejdet med at opklare forbrydelser. Klik her for at tilmelde og læse mere: https://politi.dk/kamera"
         }
       ],
-      "summary": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-          "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-          "published": "Wed, 16 Dec 2026 18:53:01 +0000",
-          "description": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]"
-        }
-      ],
-      "summary": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "OSIRIS-APEX Sees Earth from a Distance",
-          "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-          "published": "Wed, 16 Dec 2026 16:45:01 +0000",
-          "description": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]"
-        }
-      ],
-      "summary": "OSIRIS-APEX Sees Earth from a Distance",
+      "summary": "Hjælp politiet med at opklare forbrydelser",
       "summary_type": "headline_digest"
     },
     {
@@ -4055,13 +4041,6 @@
           "url": "https://via.ritzau.dk/pressemeddelelse/15346366/tvaersektoriel-indsats-i-hundested?lang=da#sm-15346432",
           "published": "Sat, 12 Dec 2026 18:48:54 GMT",
           "description": "12.12.2026 19:48:54 CET | Nordsjællands Politi Vi er nu færdige i Hundested og ophæver vores afspærring. En borger havde bemærket en efterladt, kuffertlignende taske, som for en sikkerheds skyld blev undersøgt af EOD som ekspertberedskab. Kuffertens indhold var ufarligt.  //Vagtchefen #politidk"
-        },
-        {
-          "name": "Nordsjællands Politi (Ritzau)",
-          "title": "Tværsektoriel indsats i Hundested",
-          "url": "https://via.ritzau.dk/pressemeddelelse/15346366/tvaersektoriel-indsats-i-hundested?lang=da#sm-15346366",
-          "published": "Sat, 12 Dec 2026 17:45:31 GMT",
-          "description": "12.12.2026 18:45:31 CET | Nordsjællands Politi Nordsjællands Politi arbejder p.t. med øvrige myndigheder, herunder EOD, omkring Kirkebakken i Hundested, hvor vi er i færd med at undersøge en mistænkelig genstand. Et område på stedet er afspærret. For nuværende bedes borgerne i området blot følge myndighedernes anvisninger på stedet. Vi forventer at være færdige inden for den næste time. Ingen er kommet til skade i forbindelse med hændelsen. Vi har ikke yderligere kommentarer på nuværende tidspunkt. //Vagtchefen #politidk"
         }
       ],
       "summary": "Tværsektoriel indsats i Hundested",
