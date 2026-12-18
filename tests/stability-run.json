@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-18",
+  "main_sha": "9a07e764dda5fac20a94f414d3135bddcc91478e",
+  "started_at": "2026-12-18T04:00:20Z",
+  "rss_updated": "2026-12-18T03:41:44.377936+00:00",
+  "method": "Newest first per feed, alphabetical round robin, preceding 24h, exclude police, deduplicate URL without query/fragment/trailing slash and lowercase trimmed title. No previous test branches found. Prefer Version2 for cross-feed duplicates.",
+  "eligible": 105,
+  "count": 80,
+  "counts": {
+    "BBC": 14,
+    "BBC Science": 7,
+    "BBC Technology": 8,
+    "DR": 14,
+    "DR Politik": 6,
+    "Ingeniøren": 10,
+    "NASA": 6,
+    "The Guardian": 14,
+    "Version2": 1
+  }
+}
