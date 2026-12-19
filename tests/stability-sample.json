@@ -1,0 +1,562 @@
+[
+  {
+    "index": 1,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "published": "Sat, 19 Dec 2026 00:33:50 GMT"
+  },
+  {
+    "index": 2,
+    "name": "BBC Science",
+    "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+    "published": "Sat, 19 Dec 2026 01:58:10 GMT"
+  },
+  {
+    "index": 3,
+    "name": "BBC Technology",
+    "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+    "title": "Tech Now",
+    "published": "Sat, 19 Dec 2026 01:00:00 GMT"
+  },
+  {
+    "index": 4,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/trump-truer-med-traekke-soldater-ud-af-sydkorea",
+    "title": "Trump truer med at trække soldater ud af Sydkorea",
+    "published": "Fri, 18 Dec 2026 23:08:15 GMT"
+  },
+  {
+    "index": 5,
+    "name": "DR Politik",
+    "url": "https://www.dr.dk/nyheder/politik/direktionen-oenskede-ikke-vi-skulle-finde-fejl-minister-savner-svar-efter-redegoerelse-om-kornlager",
+    "title": "'Direktionen ønskede ikke, vi fandt flere fejl': Minister savner svar efter redegørelse om kornlager med rotter",
+    "published": "Fri, 18 Dec 2026 17:01:52 GMT"
+  },
+  {
+    "index": 6,
+    "name": "Ingeniøren",
+    "url": "https://ing.dk/artikel/skal-produceres-i-danmark-nyt-luftforsvar-skyder-missiler-ned-175-km-vaek",
+    "title": "Skal produceres i Danmark: Nyt luftforsvar skyder missiler ned 175 km væk",
+    "published": "Fri, 18 Dec 2026 12:46:41 +0100"
+  },
+  {
+    "index": 7,
+    "name": "NASA",
+    "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+    "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+    "published": "Fri, 18 Dec 2026 23:22:21 +0000"
+  },
+  {
+    "index": 8,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+    "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
+    "published": "Sat, 19 Dec 2026 02:55:44 GMT"
+  },
+  {
+    "index": 9,
+    "name": "Version2",
+    "url": "https://www.version2.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
+    "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
+    "published": "Fri, 18 Dec 2026 12:21:32 +0100"
+  },
+  {
+    "index": 10,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+    "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+    "published": "Sat, 19 Dec 2026 00:28:59 GMT"
+  },
+  {
+    "index": 11,
+    "name": "BBC Science",
+    "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+    "title": "Eight people die as floods hit Tanzania's main city",
+    "published": "Fri, 18 Dec 2026 12:34:50 GMT"
+  },
+  {
+    "index": 12,
+    "name": "BBC Technology",
+    "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+    "title": "007 will return - James Bond game sequel revealed to be in the works",
+    "published": "Fri, 18 Dec 2026 18:08:57 GMT"
+  },
+  {
+    "index": 13,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/syv-brandmaend-doemt-doedsbrande-i-chile",
+    "title": "Syv brandmænd dømt for dødsbrande i Chile",
+    "published": "Fri, 18 Dec 2026 21:05:42 GMT"
+  },
+  {
+    "index": 14,
+    "name": "DR Politik",
+    "url": "https://www.dr.dk/nyheder/politik/lov-om-fysisk-indgriben-i-folkeskolen-er-nu-endeligt-vedtaget-hvad-betyder-den",
+    "title": "Lov om fysisk indgriben i folkeskolen er nu endeligt vedtaget – hvad betyder den?",
+    "published": "Fri, 18 Dec 2026 15:28:00 GMT"
+  },
+  {
+    "index": 15,
+    "name": "Ingeniøren",
+    "url": "https://ing.dk/holdning/pyrolyse-er-mere-end-co2-lagring-det-er-en-ny-industriel-vaerdikaede",
+    "title": "Synspunkt: Pyrolyse er mere end CO2-lagring – det er en ny industriel værdikæde",
+    "published": "Fri, 18 Dec 2026 10:41:19 +0100"
+  },
+  {
+    "index": 16,
+    "name": "NASA",
+    "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+    "published": "Fri, 18 Dec 2026 20:21:49 +0000"
+  },
+  {
+    "index": 17,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+    "published": "Sat, 19 Dec 2026 01:17:07 GMT"
+  },
+  {
+    "index": 18,
+    "name": "Version2",
+    "url": "https://www.version2.dk/artikel/mangel-paa-salt-kan-bremse-udviklingen-af-atomdrevne-skibe",
+    "title": "Mangel på salt kan bremse udviklingen af atomdrevne skibe",
+    "published": "Fri, 18 Dec 2026 12:03:29 +0100"
+  },
+  {
+    "index": 19,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+    "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+    "published": "Sat, 19 Dec 2026 00:16:22 GMT"
+  },
+  {
+    "index": 20,
+    "name": "BBC Science",
+    "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
+    "title": "Volunteer 'goat checkers' wanted in city park",
+    "published": "Fri, 18 Dec 2026 11:27:07 GMT"
+  },
+  {
+    "index": 21,
+    "name": "BBC Technology",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+    "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+    "published": "Fri, 18 Dec 2026 15:20:54 GMT"
+  },
+  {
+    "index": 22,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/usa-betegner-nve-netvaerk-som-terrororganisation",
+    "title": "USA betegner NVE-netværk som terrororganisation",
+    "published": "Fri, 18 Dec 2026 19:03:11 GMT"
+  },
+  {
+    "index": 23,
+    "name": "DR Politik",
+    "url": "https://www.dr.dk/nyheder/politik/nyheder-til-unge-og-maud-tilbage-i-tv-et-faa-overblik-over-medieforlig-her",
+    "title": "Nyheder til unge og Maude tilbage i tv'et: Få overblik over medieforlig her",
+    "published": "Fri, 18 Dec 2026 13:32:30 GMT"
+  },
+  {
+    "index": 24,
+    "name": "NASA",
+    "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+    "title": "NASA Takes Quantum Communications to Skies",
+    "published": "Fri, 18 Dec 2026 19:22:10 +0000"
+  },
+  {
+    "index": 25,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+    "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
+    "published": "Sat, 19 Dec 2026 00:42:54 GMT"
+  },
+  {
+    "index": 26,
+    "name": "Version2",
+    "url": "https://www.version2.dk/artikel/volvo-spareplan-moeder-haard-kritik-det-kan-blive-katastrofalt",
+    "title": "Volvo-spareplan møder hård kritik: »Det kan blive katastrofalt«",
+    "published": "Fri, 18 Dec 2026 11:00:23 +0100"
+  },
+  {
+    "index": 27,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "published": "Sat, 19 Dec 2026 00:12:39 GMT"
+  },
+  {
+    "index": 28,
+    "name": "BBC Science",
+    "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+    "title": "Ursid meteor shower to light up the night sky this week",
+    "published": "Fri, 18 Dec 2026 11:23:49 GMT"
+  },
+  {
+    "index": 29,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/fire-varetaegtsfaengslet-millionkup-mod-guldsmed",
+    "title": "Fire varetægtsfængslet for millionkup mod guldsmed",
+    "published": "Fri, 18 Dec 2026 16:53:04 GMT"
+  },
+  {
+    "index": 30,
+    "name": "NASA",
+    "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+    "title": "Space Station Festivities",
+    "published": "Fri, 18 Dec 2026 17:10:13 +0000"
+  },
+  {
+    "index": 31,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+    "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+    "published": "Sat, 19 Dec 2026 00:16:00 GMT"
+  },
+  {
+    "index": 32,
+    "name": "Version2",
+    "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
+    "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
+    "published": "Fri, 18 Dec 2026 10:07:32 +0100"
+  },
+  {
+    "index": 33,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+    "title": "A little boy's thank you letter takes this Indian film to Oscars",
+    "published": "Sat, 19 Dec 2026 00:01:55 GMT"
+  },
+  {
+    "index": 34,
+    "name": "BBC Science",
+    "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
+    "title": "Heath's restoration to 'cut fire and flood risk'",
+    "published": "Fri, 18 Dec 2026 06:15:31 GMT"
+  },
+  {
+    "index": 35,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/teenagere-doemt-voldtaegt-af-mindreaarige",
+    "title": "Teenagere dømt for voldtægt af mindreårige",
+    "published": "Fri, 18 Dec 2026 15:59:08 GMT"
+  },
+  {
+    "index": 36,
+    "name": "NASA",
+    "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+    "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+    "published": "Fri, 18 Dec 2026 16:56:28 +0000"
+  },
+  {
+    "index": 37,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+    "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+    "published": "Sat, 19 Dec 2026 00:05:56 GMT"
+  },
+  {
+    "index": 38,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "published": "Fri, 18 Dec 2026 23:54:54 GMT"
+  },
+  {
+    "index": 39,
+    "name": "BBC Science",
+    "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo?at_medium=RSS&at_campaign=rss",
+    "title": "Volunteers claim secrecy is slowing nurdle clean up",
+    "published": "Fri, 18 Dec 2026 06:10:03 GMT"
+  },
+  {
+    "index": 40,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/tre-varetaegtsfaengslet-knivstikkeri-i-nysted",
+    "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
+    "published": "Fri, 18 Dec 2026 14:57:49 GMT"
+  },
+  {
+    "index": 41,
+    "name": "NASA",
+    "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+    "title": "EIC: Earth Science Technology Office",
+    "published": "Fri, 18 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "index": 42,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
+    "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
+    "published": "Fri, 18 Dec 2026 23:26:27 GMT"
+  },
+  {
+    "index": 43,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+    "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+    "published": "Fri, 18 Dec 2026 23:01:59 GMT"
+  },
+  {
+    "index": 44,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/te-tilbagekaldes",
+    "title": "Te tilbagekaldes",
+    "published": "Fri, 18 Dec 2026 14:55:13 GMT"
+  },
+  {
+    "index": 45,
+    "name": "NASA",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+    "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+    "published": "Fri, 18 Dec 2026 15:42:24 +0000"
+  },
+  {
+    "index": 46,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+    "title": "Scientists discover first new land mammal in the US for 88 years",
+    "published": "Fri, 18 Dec 2026 22:38:28 GMT"
+  },
+  {
+    "index": 47,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "published": "Fri, 18 Dec 2026 21:45:15 GMT"
+  },
+  {
+    "index": 48,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/carlsberg-saelger-sin-canadiske-forretning",
+    "title": "Carlsberg sælger sin canadiske forretning",
+    "published": "Fri, 18 Dec 2026 14:13:16 GMT"
+  },
+  {
+    "index": 49,
+    "name": "NASA",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+    "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+    "published": "Fri, 18 Dec 2026 15:27:54 +0000"
+  },
+  {
+    "index": 50,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+    "title": "Woman very seriously injured on ride at Glasgow indoor carnival",
+    "published": "Fri, 18 Dec 2026 20:55:57 GMT"
+  },
+  {
+    "index": 51,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "published": "Fri, 18 Dec 2026 21:18:24 GMT"
+  },
+  {
+    "index": 52,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/udland/eksperter-vil-se-paa-muligt-forbud-mod-afd",
+    "title": "Eksperter vil se på muligt forbud mod AfD",
+    "published": "Fri, 18 Dec 2026 13:17:00 GMT"
+  },
+  {
+    "index": 53,
+    "name": "NASA",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+    "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+    "published": "Fri, 18 Dec 2026 15:26:35 +0000"
+  },
+  {
+    "index": 54,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+    "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+    "published": "Fri, 18 Dec 2026 20:48:02 GMT"
+  },
+  {
+    "index": 55,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "published": "Fri, 18 Dec 2026 19:57:35 GMT"
+  },
+  {
+    "index": 56,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/tortillabroed-tilbagekaldes-efter-fund-af-dyrelort",
+    "title": "Tortillabrød tilbagekaldes efter fund af dyrelort",
+    "published": "Fri, 18 Dec 2026 12:54:37 GMT"
+  },
+  {
+    "index": 57,
+    "name": "NASA",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+    "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+    "published": "Fri, 18 Dec 2026 15:23:15 +0000"
+  },
+  {
+    "index": 58,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+    "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+    "published": "Fri, 18 Dec 2026 20:06:26 GMT"
+  },
+  {
+    "index": 59,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "published": "Fri, 18 Dec 2026 19:55:02 GMT"
+  },
+  {
+    "index": 60,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
+    "title": "Millionbøde til Realkredit Danmark",
+    "published": "Fri, 18 Dec 2026 11:37:24 GMT"
+  },
+  {
+    "index": 61,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+    "published": "Fri, 18 Dec 2026 19:23:13 GMT"
+  },
+  {
+    "index": 62,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+    "published": "Fri, 18 Dec 2026 19:09:26 GMT"
+  },
+  {
+    "index": 63,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/fra-januar-koster-det-en-20-er-ekstra-komme-til-lufthavnen",
+    "title": "Fra januar koster det en 20'er ekstra at komme til lufthavnen",
+    "published": "Fri, 18 Dec 2026 10:23:19 GMT"
+  },
+  {
+    "index": 64,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
+    "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
+    "published": "Fri, 18 Dec 2026 19:16:22 GMT"
+  },
+  {
+    "index": 65,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+    "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+    "published": "Fri, 18 Dec 2026 16:24:32 GMT"
+  },
+  {
+    "index": 66,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/udenlandske-aender-ompakket-og-solgt-som-danske",
+    "title": "Udenlandske ænder ompakket og solgt som danske",
+    "published": "Fri, 18 Dec 2026 08:47:57 GMT"
+  },
+  {
+    "index": 67,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+    "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+    "published": "Fri, 18 Dec 2026 19:13:43 GMT"
+  },
+  {
+    "index": 68,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+    "title": "German states back commission to assess possible ban on far-right AfD",
+    "published": "Fri, 18 Dec 2026 15:51:58 GMT"
+  },
+  {
+    "index": 69,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/foerste-gang-i-72-aar-flere-mennesker-fraflytter-usa-end-indvandrer",
+    "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
+    "published": "Fri, 18 Dec 2026 05:53:31 GMT"
+  },
+  {
+    "index": 70,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+    "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+    "published": "Fri, 18 Dec 2026 17:58:54 GMT"
+  },
+  {
+    "index": 71,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+    "title": "US man who faced nine execution dates told by judge he can walk free from court",
+    "published": "Fri, 18 Dec 2026 14:43:54 GMT"
+  },
+  {
+    "index": 72,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/varsel-om-taet-taage-paa-hele-sjaelland",
+    "title": "Varsel om tæt tåge på hele Sjælland",
+    "published": "Fri, 18 Dec 2026 05:30:13 GMT"
+  },
+  {
+    "index": 73,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+    "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
+    "published": "Fri, 18 Dec 2026 17:56:38 GMT"
+  },
+  {
+    "index": 74,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+    "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+    "published": "Fri, 18 Dec 2026 14:21:37 GMT"
+  },
+  {
+    "index": 75,
+    "name": "DR",
+    "url": "https://www.dr.dk/nyheder/seneste/mudderskred-draeber-mindst-19-ved-bjerge-i-peru",
+    "title": "Mudderskred dræber mindst 19 ved bjerge i Peru",
+    "published": "Fri, 18 Dec 2026 04:28:09 GMT"
+  },
+  {
+    "index": 76,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+    "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+    "published": "Fri, 18 Dec 2026 17:51:44 GMT"
+  },
+  {
+    "index": 77,
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+    "title": "Justin Timberlake tells documentary he was abused as a toddler",
+    "published": "Fri, 18 Dec 2026 12:49:23 GMT"
+  },
+  {
+    "index": 78,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+    "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+    "published": "Fri, 18 Dec 2026 17:47:02 GMT"
+  },
+  {
+    "index": 79,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+    "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+    "published": "Fri, 18 Dec 2026 17:18:16 GMT"
+  },
+  {
+    "index": 80,
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+    "title": "Miliband warns US against renewing hostilities against Iran",
+    "published": "Fri, 18 Dec 2026 17:17:44 GMT"
+  }
+]
