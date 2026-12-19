@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-19",
+  "main_sha": "e9aa08dc2a1c2d9b6a590a0fb24781281a39f913",
+  "started_at": "2026-12-19T04:00:46Z",
+  "rss_updated": "2026-12-19T03:37:39.879997+00:00",
+  "method": "Seneste 24 timer uden politi. Fjern gentagelser fra 18/12 og internt på URL uden parametre eller normaliseret titel. Ingen prøver 16–17/12. Prioritér Version2 ved overlap. Skift mellem feeds alfabetisk, nyeste først.",
+  "fresh": 102,
+  "duplicates": 8,
+  "eligible": 94,
+  "count": 80,
+  "counts": {
+    "BBC": 17,
+    "BBC Science": 6,
+    "BBC Technology": 3,
+    "DR": 16,
+    "DR Politik": 3,
+    "Ingeniøren": 2,
+    "NASA": 10,
+    "The Guardian": 19,
+    "Version2": 4
+  }
+}
