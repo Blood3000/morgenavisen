@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:37:39.879997+00:00",
+  "updated": "2026-12-19T09:33:18.487430+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -203,7 +203,7 @@
         {
           "name": "BBC Technology",
           "title": "Tech Life",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_americas?at_medium=RSS&at_campaign=rss",
           "published": "Tue, 15 Dec 2026 21:00:00 GMT",
           "description": "A music streaming platform is banning fully AI-generated content."
         }
@@ -513,6 +513,21 @@
     },
     {
       "section": "Videnskab",
+      "title": "The growing appeal of a handmade Christmas",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "The growing appeal of a handmade Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 07:15:33 GMT",
+          "description": "This Christmas, more people are finding value in crafting gifts and decorations from scratch."
+        }
+      ],
+      "summary": "The growing appeal of a handmade Christmas",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "sources": [
         {
@@ -569,21 +584,6 @@
         }
       ],
       "summary": "Volunteers claim secrecy is slowing nurdle clean up",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Delight at first peat bog beaver release",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Delight at first peat bog beaver release",
-          "url": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 12:38:11 GMT",
-          "description": "Craddocks Moss is the first lowland raised bog in England where beavers have been released."
-        }
-      ],
-      "summary": "Delight at first peat bog beaver release",
       "summary_type": "headline_digest"
     },
     {
@@ -948,6 +948,21 @@
     },
     {
       "section": "Verden",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+          "published": "Sat, 19 Dec 2026 06:49:56 GMT",
+          "description": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading..."
+        }
+      ],
+      "summary": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
       "sources": [
         {
@@ -959,21 +974,6 @@
         }
       ],
       "summary": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "published": "Fri, 18 Dec 2026 19:23:13 GMT",
-          "description": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading..."
-        }
-      ],
-      "summary": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
       "summary_type": "headline_digest"
     },
     {
@@ -1173,6 +1173,36 @@
     },
     {
       "section": "Verden",
+      "title": "British man deported from Sweden ended up sleeping rough in UK",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "British man deported from Sweden ended up sleeping rough in UK",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
+          "published": "Sat, 19 Dec 2026 06:00:29 GMT",
+          "description": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children himself, does not have family in the UK and had no home to go to when he was expelled from Sweden, where he had lived for almost 10 years. Continue reading..."
+        }
+      ],
+      "summary": "British man deported from Sweden ended up sleeping rough in UK",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+          "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+          "published": "Sat, 19 Dec 2026 05:00:28 GMT",
+          "description": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict. In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030. Continue reading..."
+        }
+      ],
+      "summary": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
       "sources": [
         {
@@ -1214,36 +1244,6 @@
         }
       ],
       "summary": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
-          "url": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
-          "published": "Fri, 18 Dec 2026 12:57:51 GMT",
-          "description": "Fed up with state of highway in Extremadura, man sends tongue-in-cheek message to Italian PM asking her to fix it What have the Romans ever done for the south-western Spanish region of Extremadura? Apart from bequeathing it a magnificent theatre and aqueduct in Mérida, a rare four-sided arch in Cáparra , and an imposing stone bridge in Alcántara , they also built a road known as the “ calzada romana ”, which is now a ragged, potholed and dangerous shadow of its former imperial glory. Fed up with bureaucratic impasses in Spain, one local man from the nearby town of Valdelacalzada has written a tongue-in-cheek letter to Italy’s prime minister, Giorgia Meloni, asking her to oversee the repair of the thoroughfare her ancestors constructed. Continue reading..."
-        }
-      ],
-      "summary": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
-          "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
-          "published": "Fri, 18 Dec 2026 05:00:03 GMT",
-          "description": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead. Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated. Continue reading..."
-        }
-      ],
-      "summary": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
       "summary_type": "headline_digest"
     },
     {
@@ -1398,6 +1398,21 @@
     },
     {
       "section": "Verden",
+      "title": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
+          "published": "Sat, 19 Dec 2026 08:25:03 GMT",
+          "description": "Showing of Operation Recomply, which follows families of pro-Palestine prisoners, in Derby was cancelled after department intervened The Home Office has been accused of “intimidation tactics” after the screening of a film following families of pro-Palestine prisoners was cancelled following an intervention from the department. Operation Recomply, which focuses on relatives of defendants in jail awaiting trial over a 2024 Palestine Action raid on an Israeli arms factory in Filton, near Bristol, was pulled by the Quad in Derby, two days before it was due to be shown. Continue reading..."
+        }
+      ],
+      "summary": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Woman very seriously injured on ride at Glasgow indoor carnival",
       "sources": [
         {
@@ -1458,17 +1473,17 @@
     },
     {
       "section": "Verden",
-      "title": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
+      "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
-          "published": "Fri, 18 Dec 2026 16:58:07 GMT",
-          "description": "Judge says concerns raised by family and friends over 82-year-old explorer’s wellbeing justify further investigation The wife of Sir Ranulph Fiennes has had her lasting power of attorney over him suspended by a judge, amid concerns that family and friends have been blocked from seeing the explorer. The judge, Stephen Cobb, said on Friday that the concerns raised about the care of Fiennes, 82, were “sufficiently substantial to justify further investigation and interim protection”. Continue reading..."
+          "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
+          "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+          "published": "Sat, 19 Dec 2026 09:00:32 GMT",
+          "description": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday song – though for this festive season it may also be because the closest full moon in eight years is expected. The year’s last full moon is going to be at peak illumination in the US at 8.28pm EST on 23 December, or 1.28am GMT on Christmas Eve in England, according to weather forecasters. It is not only going to be a supermoon – a full moon occurring near the closest part of its orbit around Earth, but it is also going to be the full moon closest to Earth since 2 January 2018, being 221,667 miles (356,740km) away. Continue reading..."
         }
       ],
-      "summary": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
+      "summary": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
       "summary_type": "headline_digest"
     },
     {
@@ -1529,21 +1544,6 @@
         }
       ],
       "summary": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Scientists discover first new land mammal in the US for 88 years",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Scientists discover first new land mammal in the US for 88 years",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
-          "published": "Fri, 18 Dec 2026 22:38:28 GMT",
-          "description": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote San Juan mountains of south-west Colorado. The tiny mammal, measuring just 76mm (3in) long and weighing less than 5g, will be called the Miipʉvʉchi shrew, or Sorex miipuvuchi , after the Ute word for tiny and is pronounced Me-poo-vooch. Continue reading..."
-        }
-      ],
-      "summary": "Scientists discover first new land mammal in the US for 88 years",
       "summary_type": "headline_digest"
     },
     {
@@ -1863,17 +1863,32 @@
     },
     {
       "section": "Verden",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
       "sources": [
         {
           "name": "BBC",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 00:12:39 GMT",
-          "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 08:04:25 GMT",
+          "description": "Cinemas in several Chinese cities have also pulled advance screenings."
         }
       ],
-      "summary": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "Chinese premiere of Dune: Part Three cancelled",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "US says thousands of Somali refugees could be deported",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 07:27:23 GMT",
+          "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+        }
+      ],
+      "summary": "US says thousands of Somali refugees could be deported",
       "summary_type": "headline_digest"
     },
     {
@@ -1884,26 +1899,11 @@
           "name": "BBC",
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 21:45:15 GMT",
+          "published": "Sat, 19 Dec 2026 05:13:33 GMT",
           "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
         }
       ],
       "summary": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 19:55:02 GMT",
-          "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
-        }
-      ],
-      "summary": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
       "summary_type": "headline_digest"
     },
     {
@@ -1923,17 +1923,77 @@
     },
     {
       "section": "Verden",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
       "sources": [
         {
           "name": "BBC",
-          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 21:18:24 GMT",
-          "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024."
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 00:12:39 GMT",
+          "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
         }
       ],
-      "summary": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "summary": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 04:47:47 GMT",
+          "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
+        }
+      ],
+      "summary": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 19:55:02 GMT",
+          "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
+        }
+      ],
+      "summary": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 03:33:24 GMT",
+          "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
+        }
+      ],
+      "summary": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 03:10:23 GMT",
+          "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace."
+        }
+      ],
+      "summary": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
       "summary_type": "headline_digest"
     },
     {
@@ -1953,77 +2013,17 @@
     },
     {
       "section": "Verden",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
       "sources": [
         {
           "name": "BBC",
-          "title": "Justin Timberlake tells documentary he was abused as a toddler",
-          "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 12:49:23 GMT",
-          "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre."
+          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 21:18:24 GMT",
+          "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024."
         }
       ],
-      "summary": "Justin Timberlake tells documentary he was abused as a toddler",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "German states back commission to assess possible ban on far-right AfD",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 15:51:58 GMT",
-          "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
-        }
-      ],
-      "summary": "German states back commission to assess possible ban on far-right AfD",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-          "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 19:09:26 GMT",
-          "description": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling."
-        }
-      ],
-      "summary": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 16:24:32 GMT",
-          "description": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing."
-        }
-      ],
-      "summary": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "US man who faced nine execution dates told by judge he can walk free from court",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "US man who faced nine execution dates told by judge he can walk free from court",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 14:43:54 GMT",
-          "description": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing."
-        }
-      ],
-      "summary": "US man who faced nine execution dates told by judge he can walk free from court",
+      "summary": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
       "summary_type": "headline_digest"
     },
     {
@@ -2159,6 +2159,21 @@
         }
       ],
       "summary": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Cyklist i kritisk tilstand efter påkørsel i Aarhus",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Cyklist i kritisk tilstand efter påkørsel i Aarhus",
+          "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-i-aarhus",
+          "published": "Sat, 19 Dec 2026 04:51:23 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Cyklist i kritisk tilstand efter påkørsel i Aarhus",
       "summary_type": "headline_digest"
     },
     {
@@ -2447,18 +2462,18 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
+      "section": "Teknologi",
+      "title": "Mange kommuner fører ikke tilsyn med sprøjteforbud: »Absolut ikke tilfredsstillende«",
       "sources": [
         {
-          "name": "DR",
-          "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
-          "url": "https://www.dr.dk/nyheder/seneste/formodet-bagmand-i-narkosag-udleveret-fra-dubai-og-varetaegtsfaengslet",
-          "published": "Thu, 17 Dec 2026 15:57:43 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Mange kommuner fører ikke tilsyn med sprøjteforbud: »Absolut ikke tilfredsstillende«",
+          "url": "https://ing.dk/artikel/mange-kommuner-foerer-ikke-tilsyn-med-sproejteforbud-absolut-ikke-tilfredsstillende-0",
+          "published": "Sat, 19 Dec 2026 08:00:00 +0100",
+          "description": "Tilsynene med sprøjtefri områder omkring grundsvandsboringer sejler i mange af de kommuner, der har flest af dem. Det viser en rundspørge, Ingeniøren har foretaget. Faktisk aner flere kommuner endnu ikke, hvordan de skal gå til opgaven, og det møder kritik fra Danmarks Naturfredningsforening."
         }
       ],
-      "summary": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
+      "summary": "Mange kommuner fører ikke tilsyn med sprøjteforbud: »Absolut ikke tilfredsstillende«",
       "summary_type": "headline_digest"
     },
     {
@@ -3275,21 +3290,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Før mudderkrise: Vejdirektoratet blev advaret flere gange om skjulte problemer i Limfjorden",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Før mudderkrise: Vejdirektoratet blev advaret flere gange om skjulte problemer i Limfjorden",
-          "url": "https://ing.dk/artikel/foer-mudderkrise-vejdirektoratet-blev-advaret-flere-gange-om-skjulte-problemer-i-limfjorden",
-          "published": "Mon, 14 Dec 2026 05:00:00 +0100",
-          "description": "3.LIMFJORDSFJORDSFORBINDELSE I KRISE: Det er velkendt og veldokumenteret, at det er risikabelt at bygge i den bløde jord ved Limfjorden. Derfor er det »totalt forfejlet«, at Vejdirektoratet først nu har opdaget, at det nordjyske mudder gemmer på en skjult milliardregning, lyder kritikken."
-        }
-      ],
-      "summary": "Før mudderkrise: Vejdirektoratet blev advaret flere gange om skjulte problemer i Limfjorden",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Blogindlæg: Hvorfor kan LA ikke lide Theta ?",
       "sources": [
         {
@@ -3875,6 +3875,36 @@
     },
     {
       "section": "Videnskab",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+          "published": "Sat, 19 Dec 2026 05:05:00 +0000",
+          "description": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]"
+        }
+      ],
+      "summary": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "published": "Sat, 19 Dec 2026 03:21:02 +0000",
+          "description": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]"
+        }
+      ],
+      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
       "sources": [
         {
@@ -3991,36 +4021,6 @@
         }
       ],
       "summary": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-          "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-          "published": "Fri, 18 Dec 2026 15:26:35 +0000",
-          "description": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]"
-        }
-      ],
-      "summary": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-          "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-          "published": "Fri, 18 Dec 2026 15:23:15 +0000",
-          "description": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]"
-        }
-      ],
-      "summary": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
       "summary_type": "headline_digest"
     },
     {
