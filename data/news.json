@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:21:03.452060+00:00",
+  "updated": "2026-12-20T09:40:21.672056+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -513,6 +513,36 @@
     },
     {
       "section": "Videnskab",
+      "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+          "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 09:23:15 GMT",
+          "description": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley."
+        }
+      ],
+      "summary": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Ancient woodland purchase expands nature reserve",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Ancient woodland purchase expands nature reserve",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 07:05:49 GMT",
+          "description": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\"."
+        }
+      ],
+      "summary": "Ancient woodland purchase expands nature reserve",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "Sydney to host William's environmental Earthshot Prize in 2027",
       "sources": [
         {
@@ -524,36 +554,6 @@
         }
       ],
       "summary": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Designs sought for new public art trail",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Designs sought for new public art trail",
-          "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 11:22:34 GMT",
-          "description": "Artists are being invited to submit designs for Jersey Zoo's new public art trail."
-        }
-      ],
-      "summary": "Designs sought for new public art trail",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "The growing appeal of a handmade Christmas",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "The growing appeal of a handmade Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 07:15:33 GMT",
-          "description": "This Christmas, more people are finding value in crafting gifts and decorations from scratch."
-        }
-      ],
-      "summary": "The growing appeal of a handmade Christmas",
       "summary_type": "headline_digest"
     },
     {
@@ -843,6 +843,21 @@
     },
     {
       "section": "Verden",
+      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+          "published": "Sun, 20 Dec 2026 06:00:59 GMT",
+          "description": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, predominantly with people who identify as Ogiek”. Continue reading..."
+        }
+      ],
+      "summary": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
       "sources": [
         {
@@ -899,21 +914,6 @@
         }
       ],
       "summary": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-          "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-          "published": "Tue, 15 Dec 2026 05:00:12 GMT",
-          "description": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele*. “It’s the hardest thing a woman can experience.” Continue reading..."
-        }
-      ],
-      "summary": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
       "summary_type": "headline_digest"
     },
     {
@@ -1068,6 +1068,51 @@
     },
     {
       "section": "Verden",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+          "published": "Sun, 20 Dec 2026 05:14:36 GMT",
+          "description": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading..."
+        }
+      ],
+      "summary": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+          "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+          "published": "Sun, 20 Dec 2026 03:19:54 GMT",
+          "description": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. Continue reading..."
+        }
+      ],
+      "summary": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+          "published": "Sun, 20 Dec 2026 03:07:36 GMT",
+          "description": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize , an award founded by the prince that gives winners grants to continue their environmental work. Continue reading..."
+        }
+      ],
+      "summary": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
       "sources": [
         {
@@ -1079,21 +1124,6 @@
         }
       ],
       "summary": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-          "published": "Sun, 20 Dec 2026 00:29:45 GMT",
-          "description": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. A notice on the government department’s website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading..."
-        }
-      ],
-      "summary": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
       "summary_type": "headline_digest"
     },
     {
@@ -1113,32 +1143,17 @@
     },
     {
       "section": "Verden",
-      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+      "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-          "published": "Sat, 19 Dec 2026 23:39:51 GMT",
-          "description": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Sydney has been revealed as the 2027 host city for the Earthshot prize , the prestigious environmental award founded by Prince William. The event is being hailed as a special celebration of Australia, New Zealand and the Pacific Islands amid a global call to arms for environmental leadership. Continue reading..."
+          "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
+          "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
+          "published": "Sun, 20 Dec 2026 06:00:59 GMT",
+          "description": "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spike over what a rightwing government could mean for the nearly 1.2 million people who have applied to regularise their status. “Our phones haven’t stopped ringing,” said Victoria Columba, a spokesperson for the Regularisation Now movement in Catalonia. “People are anxious, they’re calling us crying. People put everything they had into applying for this regularisation.” Continue reading..."
         }
       ],
-      "summary": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-          "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-          "published": "Sat, 19 Dec 2026 15:00:40 GMT",
-          "description": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addiction in an NHS trial where they will be remotely monitored at home instead of spending weeks in rehabilitation. The £2m study, which is about to launch, will examine if that approach helps people who drink dangerously large amounts of alcohol to dramatically reduce their consumption or quit altogether. Continue reading..."
-        }
-      ],
-      "summary": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+      "summary": "Spanish activists urge outgoing government to clear backlog of migration applications",
       "summary_type": "headline_digest"
     },
     {
@@ -1203,17 +1218,17 @@
     },
     {
       "section": "Verden",
-      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-          "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-          "published": "Sat, 19 Dec 2026 05:00:28 GMT",
-          "description": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict. In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030. Continue reading..."
+          "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+          "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+          "published": "Sun, 20 Dec 2026 08:58:49 GMT",
+          "description": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading..."
         }
       ],
-      "summary": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "summary": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
       "summary_type": "headline_digest"
     },
     {
@@ -1274,21 +1289,6 @@
         }
       ],
       "summary": "Miliband warns US against renewing hostilities against Iran",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-          "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
-          "published": "Fri, 18 Dec 2026 17:00:44 GMT",
-          "description": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and municipal landscape gardeners. In the week since Eisenkot took power, anti-government protests have escalated repeatedly into mob assaults by crowds chanting “Death to Arabs”, “May their villages burn” and other far-right slogans. Continue reading..."
-        }
-      ],
-      "summary": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
       "summary_type": "headline_digest"
     },
     {
@@ -1368,6 +1368,66 @@
     },
     {
       "section": "Verden",
+      "title": "‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/they-should-be-muzzled-the-celebrity-craze-for-40000-trained-attack-dogs",
+          "published": "Sun, 20 Dec 2026 09:00:01 GMT",
+          "description": "Demand grows among wealthy for protection animals, raising fears for safety of smaller pets Maud, a two-year-old jack russell, was being taken for her daily walk down Kensington High Street when she was “ripped apart” by a giant, jet-black cane corso. “This huge dog dragged his walker off the lead and clamped his jaws around my dog, and his jaws are the size of my dog,” said the writer Tom Parker Bowles of the “traumatic” attack. Continue reading..."
+        }
+      ],
+      "summary": "‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
+          "published": "Sun, 20 Dec 2026 07:00:03 GMT",
+          "description": "How much a traveller is refunded, if at all, varies – even between operators on the same route – but change is afoot Tom Davison* frequently travels by train between Sheffield and London. If his train is delayed by 20 minutes, he sometimes gets compensation, but on other occasions he doesn’t. It depends which operator is running the service. If Davison takes a train operated by East Midlands Railway (EMR) or Northern Rail and it is delayed by more than 15 minutes, he will get 25% of the ticket price back. If he does the same journey on the same line but on a service run by Hull Trains, he will get nothing for any delay that is less than 30 minutes. Continue reading..."
+        }
+      ],
+      "summary": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
+          "published": "Sun, 20 Dec 2026 07:00:02 GMT",
+          "description": "Defend Our Juries criticise ‘draconian’ proscription as majority of 3,034 arrests linked to support for Palestine Action Counter-terror arrests in Great Britain were six times higher than all of the EU member states combined last year owing to the proscription of Palestine Action . There were 3,034 arrests in Great Britain in 2025 and 2,279 of those were linked to support for the direct action group banned in July last year, which targeted UK entities it claims to be complicit in Israeli oppression of Palestinians. Most were of people holding signs that said: “I oppose genocide, I support Palestine Action.” Continue reading..."
+        }
+      ],
+      "summary": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+          "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+          "published": "Sun, 20 Dec 2026 07:00:02 GMT",
+          "description": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years longer to complete than previously expected. The bill for decommissioning the state-owned site in Cumbria is now forecast to cost £190.7bn, according to financial accounts. The expected completion of work has been pushed back from 2120 to 2145. Continue reading..."
+        }
+      ],
+      "summary": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "King Charles to give Christmas message from Highgrove home for first time",
       "sources": [
         {
@@ -1383,77 +1443,17 @@
     },
     {
       "section": "Verden",
-      "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+      "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
-          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-          "published": "Sat, 19 Dec 2026 20:11:49 GMT",
-          "description": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday. The prime minister is facing opposition calls for a “leak inquiry” after anonymous government sources were quoted as being critical of Buckingham Palace’s intervention over the proposals. Continue reading..."
-        }
-      ],
-      "summary": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-          "published": "Sat, 19 Dec 2026 19:06:48 GMT",
-          "description": "Two others also in hospital following ‘horrific’ incident at Irn-Bru Carnival held at Scottish Event Campus An indoor carnival in Glasgow will not reopen this winter after a fairground ride accident left three people hurt, including a 44-year-old woman with life-threatening injuries. A nine-year-old girl and a 21-year-old woman are also in hospital after the incident at the Irn-Bru Carnival on Friday, which a witness described as “horrific”. Continue reading..."
-        }
-      ],
-      "summary": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-          "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-          "published": "Sat, 19 Dec 2026 17:00:41 GMT",
-          "description": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations. Continue reading..."
-        }
-      ],
-      "summary": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-          "published": "Sat, 19 Dec 2026 15:19:00 GMT",
-          "description": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flame-thrower, police said. Both incidents were captured on CCTV footage. Neither security guard suffered serious physical harm. Continue reading..."
-        }
-      ],
-      "summary": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+          "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
           "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
           "published": "Sat, 19 Dec 2026 22:47:05 GMT",
-          "description": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activate the search-and-rescue system for the survivors from Friday’s strike. Continue reading..."
+          "description": "The two attacks are the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says it killed four people in a lethal strike on a small boat in the Caribbean Sea on Saturday, while a separate attack on a vessel in the eastern Pacific Ocean left three survivors. Both strikes were part of the Trump administration’s campaign against alleged drug traffickers in Latin America. Saturday’s attack brings the number of people who have been killed in such boat strikes to at least 257 since the administration began targeting those it calls “narco-terrorists” in September 2025. Continue reading..."
         }
       ],
-      "summary": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "summary": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
       "summary_type": "headline_digest"
     },
     {
@@ -1818,17 +1818,77 @@
     },
     {
       "section": "Verden",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
       "sources": [
         {
           "name": "BBC",
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 17:22:40 GMT",
-          "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 09:24:29 GMT",
+          "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
         }
       ],
-      "summary": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 02:00:53 GMT",
+          "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        }
+      ],
+      "summary": "Serbia seeks international help to investigate factory explosion",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 05:26:43 GMT",
+          "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
+        }
+      ],
+      "summary": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 04:15:07 GMT",
+          "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+        }
+      ],
+      "summary": "Vance calls out hecklers as he's booed at conservative conference",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Iran bans sale of GTA 6 over violence and nudity",
+          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 09:37:08 GMT",
+          "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children."
+        }
+      ],
+      "summary": "Iran bans sale of GTA 6 over violence and nudity",
       "summary_type": "headline_digest"
     },
     {
@@ -1844,6 +1904,36 @@
         }
       ],
       "summary": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 20:38:17 GMT",
+          "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
+        }
+      ],
+      "summary": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+          "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+        }
+      ],
+      "summary": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "summary_type": "headline_digest"
     },
     {
@@ -1908,77 +1998,17 @@
     },
     {
       "section": "Verden",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
       "sources": [
         {
           "name": "BBC",
-          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 12:37:58 GMT",
-          "description": "Cinemas in several Chinese cities have also pulled advance screenings."
+          "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+          "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 00:16:54 GMT",
+          "description": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot."
         }
       ],
-      "summary": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 20:38:17 GMT",
-          "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
-        }
-      ],
-      "summary": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 05:13:33 GMT",
-          "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
-        }
-      ],
-      "summary": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 00:12:39 GMT",
-          "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
-        }
-      ],
-      "summary": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 01:13:58 GMT",
-          "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child."
-        }
-      ],
-      "summary": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "summary": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
       "summary_type": "headline_digest"
     },
     {
@@ -2043,21 +2073,6 @@
     },
     {
       "section": "Verden",
-      "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Two catchy songs, one familiar tune and a $10m dispute",
-          "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 01:51:07 GMT",
-          "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know."
-        }
-      ],
-      "summary": "Two catchy songs, one familiar tune and a $10m dispute",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
       "sources": [
         {
@@ -2103,17 +2118,32 @@
     },
     {
       "section": "Verden",
-      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
       "sources": [
         {
           "name": "BBC",
-          "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-          "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 23:01:59 GMT",
-          "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped."
+          "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 01:13:58 GMT",
+          "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child."
         }
       ],
-      "summary": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
+      "summary": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Jordan henretter flere terrordømte",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Jordan henretter flere terrordømte",
+          "url": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
+          "published": "Sun, 20 Dec 2026 05:49:20 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Jordan henretter flere terrordømte",
       "summary_type": "headline_digest"
     },
     {
@@ -2399,21 +2429,6 @@
         }
       ],
       "summary": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Varsel om tæt tåge på hele Sjælland",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Varsel om tæt tåge på hele Sjælland",
-          "url": "https://www.dr.dk/nyheder/seneste/varsel-om-taet-taage-paa-hele-sjaelland",
-          "published": "Fri, 18 Dec 2026 05:30:13 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Varsel om tæt tåge på hele Sjælland",
       "summary_type": "headline_digest"
     },
     {
@@ -3830,6 +3845,21 @@
     },
     {
       "section": "Videnskab",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+          "published": "Sun, 20 Dec 2026 05:05:00 +0000",
+          "description": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]"
+        }
+      ],
+      "summary": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
       "sources": [
         {
@@ -3961,21 +3991,6 @@
         }
       ],
       "summary": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-          "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-          "published": "Fri, 18 Dec 2026 15:27:54 +0000",
-          "description": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]"
-        }
-      ],
-      "summary": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
       "summary_type": "headline_digest"
     },
     {
