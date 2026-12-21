@@ -1,3 +1,4 @@
+from quality09 import evaluate
 import json, time, re, signal, concurrent.futures as cf
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -35,8 +36,7 @@ try:
    x=f.result()
    if x.get('final_url',row['url'])!=row['url']:row['status']='redirect'
    elif x.get('text'):
-    body=re.sub(r'(?im)^(Get our breaking news email|Log ind for at følge|This video can not be played|Follow BBC |Watch:).*$', '',x['text']).strip()
-    row.update(status='review',words=len(body.split()),lead=' '.join(body.split()[:32]))
+    row.update(evaluate(row['title'],sample[fs[f]]['description'],x['text']))
    else:row['status']=x.get('reason','rss')
   except Exception:row['status']='error'
   save()
