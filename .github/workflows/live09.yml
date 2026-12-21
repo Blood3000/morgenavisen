@@ -1,0 +1,28 @@
+name: Isolated 09
+on:
+  push:
+    branches: [test/09-live-20261221]
+    paths: [tests/live09.py]
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python -m pip install --quiet beautifulsoup4==4.13.4
+          mkdir "$RUNNER_TEMP/trial"
+          cd "$RUNNER_TEMP/trial"
+          timeout 110 python "$GITHUB_WORKSPACE/scripts/collect.py" > collect.log
+          date -u
+          PYTHONPATH="$GITHUB_WORKSPACE/scripts" timeout 50 python "$GITHUB_WORKSPACE/tests/live09.py" || test $? = 124
+          test -s out.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trial09
+          path: ${{ runner.temp }}/trial/out.json
+          retention-days: 1
