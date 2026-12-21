@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:40:21.672056+00:00",
+  "updated": "2026-12-21T03:41:40.608664+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -318,6 +318,36 @@
     },
     {
       "section": "Videnskab",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "US braces for storm that could bring Christmas travel disruption",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 02:09:25 GMT",
+          "description": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+        }
+      ],
+      "summary": "US braces for storm that could bring Christmas travel disruption",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Storm to cause 'problems with Christmas travel' in the US",
+          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 18:20:30 GMT",
+          "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US."
+        }
+      ],
+      "summary": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "Discovering birdsong's secret language during my painful year",
       "sources": [
         {
@@ -483,36 +513,6 @@
     },
     {
       "section": "Videnskab",
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-          "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 06:21:05 GMT",
-          "description": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
-        }
-      ],
-      "summary": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Europe votes to develop independent astronaut programme",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Europe votes to develop independent astronaut programme",
-          "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 16:49:01 GMT",
-          "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX."
-        }
-      ],
-      "summary": "Europe votes to develop independent astronaut programme",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
       "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
       "sources": [
         {
@@ -569,6 +569,21 @@
         }
       ],
       "summary": "Galaxy discovery casts light on how stars form",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Europe votes to develop independent astronaut programme",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Europe votes to develop independent astronaut programme",
+          "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 16:49:01 GMT",
+          "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX."
+        }
+      ],
+      "summary": "Europe votes to develop independent astronaut programme",
       "summary_type": "headline_digest"
     },
     {
@@ -918,6 +933,36 @@
     },
     {
       "section": "Verden",
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+          "published": "Sun, 20 Dec 2026 23:07:02 GMT",
+          "description": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”. In the Oval Office that day, the US president signed the order at his desk, beside a map propped up on an easel that bore the slogan: “Making the Great Lakes Even Greater”. Continue reading..."
+        }
+      ],
+      "summary": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+          "published": "Sun, 20 Dec 2026 14:09:17 GMT",
+          "description": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by Florida’s surgeon general, Joseph Ladapo, now has an active medical license in Florida and is recommending antiparasitics and industrial bleach for illnesses on social media. He made a name for himself online by recommending unproven treatments, like the antiparasitic drug ivermectin, for treating Covid and cancer, and he also blamed Covid vaccines for cancer rates that began rising before the pandemic. Makis recently recommended that the more than 700,000 people who follow him on X turn to chlorine dioxide, a harmful industrial disinfectant, to help with flu and Covid, and he previously suggested it as a potential treatment for cancer. Continue reading..."
+        }
+      ],
+      "summary": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
       "sources": [
         {
@@ -963,32 +1008,17 @@
     },
     {
       "section": "Verden",
-      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-          "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-          "published": "Fri, 18 Dec 2026 20:48:02 GMT",
-          "description": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the Hollywood Reporter . “She loved two things above all, her family and cinema. That devotion never wavered. She taught us to be true to ourselves and to walk our own path, a lesson evident in both her work and the way she lived her life. Continue reading..."
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "published": "Mon, 21 Dec 2026 00:19:42 GMT",
+          "description": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines. Continue reading..."
         }
       ],
-      "summary": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-          "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-          "published": "Fri, 18 Dec 2026 17:18:16 GMT",
-          "description": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provided no criteria to guide their decisions about whom to stop. Continue reading..."
-        }
-      ],
-      "summary": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "summary": "US Senate passes export-control bill amid Nvidia concerns",
       "summary_type": "headline_digest"
     },
     {
@@ -1053,17 +1083,62 @@
     },
     {
       "section": "Verden",
-      "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+      "title": "Mick Gatto charged with fraud and weapons offences",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
-          "published": "Fri, 18 Dec 2026 11:00:06 GMT",
-          "description": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Guardian publishes US government records on RFK Jr’s trip to Samoa Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with scientists who read the documents at the Guardian’s request. What Kennedy – then a leader of an anti-vaccine advocacy group – proposed doing there would not have helped the Samoan people, the scientists said. Instead, some of them told the Guardian, they believe he took advantage of a vaccination crisis to try to manufacture scientific-seeming evidence to support a false narrative: that vaccines are not very safe. Continue reading..."
+          "title": "Mick Gatto charged with fraud and weapons offences",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+          "published": "Mon, 21 Dec 2026 02:38:07 GMT",
+          "description": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email , free app or daily news podcast The underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a Victoria police investigation into criminal behaviour in the construction sector. A home in Mount Martha, in Melbourne’s south-east, and a property in the city centre were raided in June over allegations a 70-year-old man and 72-year-old woman dishonestly reduced debts owed to a government agency, police said on Monday. Continue reading..."
         }
       ],
-      "summary": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+      "summary": "Mick Gatto charged with fraud and weapons offences",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+          "published": "Mon, 21 Dec 2026 01:18:53 GMT",
+          "description": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In the thousands they came. Battling a sharp Melbourne sun, holding signs and draped in flags, they descended on Victoria’s parliament. Inside, the new premier, Jess Wilson was celebrating the first day of the 61st parliament – but packed outside from Collins Street to La Trobe Street like sardines, tens of thousands had come to roar. Continue reading..."
+        }
+      ],
+      "summary": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+          "published": "Mon, 21 Dec 2026 00:09:06 GMT",
+          "description": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New South Wales, Victoria, Tasmania, South Australia and Western Australia. Temperatures in the low 40Cs are expected across Victoria on Tuesday before easing on Wednesday, including in Bendigo, Ballarat, Horsham and Traralgon. Melbourne residents can expect a 41C day before relief comes with the cool change. Continue reading..."
+        }
+      ],
+      "summary": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+          "published": "Sun, 20 Dec 2026 23:31:20 GMT",
+          "description": "Despite inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast More than 12 years after three-year-old William Tyrrell disappeared, his family still do not have any answers as to what may have happened to him. William vanished from the house belonging to the mother of his female foster carer in Kendall on the New South Wales mid-north coast on 12 September 2014. Continue reading..."
+        }
+      ],
+      "summary": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
       "summary_type": "headline_digest"
     },
     {
@@ -1074,8 +1149,8 @@
           "name": "The Guardian",
           "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
           "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-          "published": "Sun, 20 Dec 2026 05:14:36 GMT",
-          "description": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading..."
+          "published": "Sun, 20 Dec 2026 19:07:28 GMT",
+          "description": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading..."
         }
       ],
       "summary": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
@@ -1083,62 +1158,17 @@
     },
     {
       "section": "Verden",
-      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-          "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-          "published": "Sun, 20 Dec 2026 03:19:54 GMT",
-          "description": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. Continue reading..."
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+          "published": "Sun, 20 Dec 2026 15:28:15 GMT",
+          "description": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv. The attack, reportedly involving about 200 drones and rockets, brought train traffic on the bridge to a halt, according to Sergey Aksyonov, the region’s Moscow-installed leader. Continue reading..."
         }
       ],
-      "summary": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-          "published": "Sun, 20 Dec 2026 03:07:36 GMT",
-          "description": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize , an award founded by the prince that gives winners grants to continue their environmental work. Continue reading..."
-        }
-      ],
-      "summary": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-          "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-          "published": "Sun, 20 Dec 2026 02:27:23 GMT",
-          "description": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading..."
-        }
-      ],
-      "summary": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-          "published": "Sat, 19 Dec 2026 23:43:01 GMT",
-          "description": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading..."
-        }
-      ],
-      "summary": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "summary": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
       "summary_type": "headline_digest"
     },
     {
@@ -1203,32 +1233,47 @@
     },
     {
       "section": "Verden",
-      "title": "British man deported from Sweden ended up sleeping rough in UK",
+      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "British man deported from Sweden ended up sleeping rough in UK",
-          "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-          "published": "Sat, 19 Dec 2026 06:00:29 GMT",
-          "description": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children himself, does not have family in the UK and had no home to go to when he was expelled from Sweden, where he had lived for almost 10 years. Continue reading..."
+          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+          "published": "Mon, 21 Dec 2026 02:00:16 GMT",
+          "description": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday. The army later said shots fired at the protesters killed one person. Continue reading..."
         }
       ],
-      "summary": "British man deported from Sweden ended up sleeping rough in UK",
+      "summary": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+      "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+          "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+          "published": "Sun, 20 Dec 2026 15:52:00 GMT",
+          "description": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters. Ibrahim Amash: The resident of Jisr az-Zarqa said his armed attackers beat him, shouted racist slogans and extensively damaged his car, and despite his calls for help, police only arrived after considerable delay. They also refused to register his complaint after he was discharged from hospital. Nouran Farra was with her husband and two children in their car when they were surrounded by attacker who identified her by her hijab. “The attackers surrounded their car, attempted to open its doors and shouted racist slogans. When a bystander urged them to stop because young children were inside, they responded: ‘They’re Arabs’ children, let them die too’, the NGO says. Continue reading..."
+        }
+      ],
+      "summary": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
           "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-          "published": "Sun, 20 Dec 2026 08:58:49 GMT",
+          "published": "Sun, 20 Dec 2026 14:31:02 GMT",
           "description": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading..."
         }
       ],
-      "summary": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+      "summary": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
       "summary_type": "headline_digest"
     },
     {
@@ -1263,36 +1308,6 @@
     },
     {
       "section": "Verden",
-      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-          "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
-          "published": "Fri, 18 Dec 2026 17:51:44 GMT",
-          "description": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying headphones, which Israel bans from entering the territory. Amal Rifi, a mother of 12, was evacuated in early October for urgent care in Egypt, where doctors told her that her cancer was terminal. She decided to return to Gaza to spend the time she had left with her family and continue chemotherapy to slow the progression of the disease. Continue reading..."
-        }
-      ],
-      "summary": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Miliband warns US against renewing hostilities against Iran",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Miliband warns US against renewing hostilities against Iran",
-          "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-          "published": "Fri, 18 Dec 2026 17:17:44 GMT",
-          "description": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin on Friday, Miliband underlined the continuing impact of the war on the cost of living in the UK, but also said Iran must not acquire a nuclear bomb and that freedom of navigation must be restored in the strait of Hormuz. In remarks that contrast with Donald Trump’s claim that the economic impact of the war is in effect over, Miliband said: “People in Britain and across the world are paying higher energy bills as a result of the continuing Iran conflict.” Continue reading..."
-        }
-      ],
-      "summary": "Miliband warns US against renewing hostilities against Iran",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
       "sources": [
         {
@@ -1304,6 +1319,21 @@
         }
       ],
       "summary": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+          "published": "Thu, 17 Dec 2026 10:00:10 GMT",
+          "description": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in strikes against targets in Iraq in 2001 after the bombs had already begun to fall, it has emerged. Tony Blair, then the UK’s prime minister, and the newly inaugurated US president, George W Bush, were caught on the hop by the airstrikes involving their planes that February, newly released Cabinet Office papers show. Blair saw them on CNN, and Bush had to be briefed while he was on a call with his Mexican counterpart. Continue reading..."
+        }
+      ],
+      "summary": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
       "summary_type": "headline_digest"
     },
     {
@@ -1353,167 +1383,167 @@
     },
     {
       "section": "Verden",
-      "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
+      "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
-          "url": "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
-          "published": "Sun, 13 Dec 2026 12:47:24 GMT",
-          "description": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid and may be disturbing Graphic images of Afghans killed by SAS soldiers 15 years ago are to be forensically examined for the first time early next year by a public inquiry, intensifying accusations of cold-blooded killing by the elite British unit. About 10,000 photographs, taken from reviews conducted after night raids in Helmand province, have been obtained by the inquiry, some appearing to suggest that Afghans were shot in the head while in bed or sleeping. Continue reading..."
+          "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
+          "published": "Mon, 21 Dec 2026 00:01:19 GMT",
+          "description": "Traditional heavy pud thought to be in steady decline in Britain but Waitrose is reporting strong sales growth Like sending cards and going carolling, it was thought that tucking into a Christmas pudding was a festive tradition in terminal decline as Britons swapped the stodgy pud for lighter treats. But according to one supermarket, the traditional festive centrepiece is enjoying a “major revival”. Sales of Christmas puddings are up by a third on last year at Waitrose, with the increase partly driven by smaller 100g versions that appeal to those who want just “a single mouthful to honour the tradition”. Continue reading..."
         }
       ],
-      "summary": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
+      "summary": "Christmas pudding rises to the occasion as lighter options get their just deserts",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs",
+      "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/they-should-be-muzzled-the-celebrity-craze-for-40000-trained-attack-dogs",
-          "published": "Sun, 20 Dec 2026 09:00:01 GMT",
-          "description": "Demand grows among wealthy for protection animals, raising fears for safety of smaller pets Maud, a two-year-old jack russell, was being taken for her daily walk down Kensington High Street when she was “ripped apart” by a giant, jet-black cane corso. “This huge dog dragged his walker off the lead and clamped his jaws around my dog, and his jaws are the size of my dog,” said the writer Tom Parker Bowles of the “traumatic” attack. Continue reading..."
+          "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+          "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
+          "published": "Sun, 20 Dec 2026 19:24:32 GMT",
+          "description": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priority A bold “world-first” government plan to force supermarkets to sell healthier food has stalled after a lobbying campaign against it, prompting fears that it is being axed. It has been 18 months since ministers promised to compel supermarkets and high street outlets such as Greggs and Starbucks to meet Whitehall-set targets to increase their sales of more nutritious products and reveal how much of what they sell is unhealthy. Continue reading..."
         }
       ],
-      "summary": "‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs",
+      "summary": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+      "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
-          "published": "Sun, 20 Dec 2026 07:00:03 GMT",
-          "description": "How much a traveller is refunded, if at all, varies – even between operators on the same route – but change is afoot Tom Davison* frequently travels by train between Sheffield and London. If his train is delayed by 20 minutes, he sometimes gets compensation, but on other occasions he doesn’t. It depends which operator is running the service. If Davison takes a train operated by East Midlands Railway (EMR) or Northern Rail and it is delayed by more than 15 minutes, he will get 25% of the ticket price back. If he does the same journey on the same line but on a service run by Hull Trains, he will get nothing for any delay that is less than 30 minutes. Continue reading..."
+          "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+          "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+          "published": "Sun, 20 Dec 2026 19:09:32 GMT",
+          "description": "PM’s ambition to scrap the Lords has provoked a fierce row with the establishment – but perhaps that’s exactly what Burnham wants Keir Starmer started calling the House of Lords “indefensible” back in 2022 – so it can hardly come as too much of a surprise to Labour peers that Andy Burnham would also like to get rid of the institution. It was an era when a departing Liz Truss had been bulking up the chamber with cronies from her short-lived time in No 10. Boris Johnson had recently ennobled his own brother, a historian who had written favourably about him and a defeated MP who had given him a free holiday. And Rishi Sunak was before long to hand a peerage to his former chief of staff, who now combines his role making laws in the chamber with working as head of European policy for AI giant Anthropic. Since then, the Guardian’s reporting on the House of Lords has exposed numerous further hard-to-stomach facts about the second chamber – from the peers double-jobbing for corporate lobbying firms to the proliferation of party donors taking up seats on the red benches. It revealed the former army chief Lord Richard Dannatt and the businessman Lord David Evans had breached the rules on “payment for reward”, resulting in suspensions. Meanwhile, former Labour general secretary Lord Iain McNicol had to apologise for writing to the Treasury to promote a crypto company that was paying him. The list of problems with the House of Lords is almost endless and acknowledged even by some of its defenders. Its make-up is based on patronage and privilege; it is still difficult to eject disgraced peers; it is too large, unwieldy and skewed towards the elderly; some barely turn up; and many have additional jobs with private companies – which is allowed. Despite all this, so many attempts to reform the chamber have collapsed – most recently when Starmer repeatedly watered down his original ambition for an elected second chamber in the first term of a parliament. Continue reading..."
         }
       ],
-      "summary": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+      "summary": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+      "title": "Labour peers push back on Burnham plan to scrap House of Lords",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
-          "published": "Sun, 20 Dec 2026 07:00:02 GMT",
-          "description": "Defend Our Juries criticise ‘draconian’ proscription as majority of 3,034 arrests linked to support for Palestine Action Counter-terror arrests in Great Britain were six times higher than all of the EU member states combined last year owing to the proscription of Palestine Action . There were 3,034 arrests in Great Britain in 2025 and 2,279 of those were linked to support for the direct action group banned in July last year, which targeted UK entities it claims to be complicit in Israeli oppression of Palestinians. Most were of people holding signs that said: “I oppose genocide, I support Palestine Action.” Continue reading..."
+          "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+          "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
+          "published": "Sun, 20 Dec 2026 18:13:58 GMT",
+          "description": "Concerns raised over lack of detail and whether it is right priority but others are very supportive of PM’s goal Andy Burnham is facing resistance from some Labour peers over his plan to scrap the House of Lords, with some worried about the timetable and a lack of detail in the proposals. The prime minister put replacing the Lords with an elected second chamber by 2030 at the heart of his flagship 10-year plan last week, after the Labour manifesto had pledged to consult on changing the system. Continue reading..."
         }
       ],
-      "summary": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+      "summary": "Labour peers push back on Burnham plan to scrap House of Lords",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+      "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-          "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-          "published": "Sun, 20 Dec 2026 07:00:02 GMT",
-          "description": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years longer to complete than previously expected. The bill for decommissioning the state-owned site in Cumbria is now forecast to cost £190.7bn, according to financial accounts. The expected completion of work has been pushed back from 2120 to 2145. Continue reading..."
+          "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
+          "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
+          "published": "Sun, 20 Dec 2026 17:27:50 GMT",
+          "description": "Singer says she is not expecting to top chart after joining forces with young choir for charity version of Xmas Kylie Minogue has said she is not expecting another Christmas No 1 hit after recording a charity choral version of her previous seasonal chart-topping hit Xmas. A year after Minogue made it to the top with Xmas, buoyed up by a wave of fanbase loyalty, she has joined forces with the Capital Children’s Choir to produce the rerecording, with all revenue from the track going to the music therapy charity Nordoff and Robbins. Continue reading..."
         }
       ],
-      "summary": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+      "summary": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "King Charles to give Christmas message from Highgrove home for first time",
+      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "King Charles to give Christmas message from Highgrove home for first time",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
-          "published": "Sat, 19 Dec 2026 23:16:17 GMT",
-          "description": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. KIng Charles, 78, has varied the location for his traditional festive speech to the country and the Commonwealth since becoming king in 2022, and this year he has picked his Gloucestershire residence. Continue reading..."
+          "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+          "published": "Sun, 20 Dec 2026 20:29:16 GMT",
+          "description": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “ a true Maga warrior ”, according to the Donald Trump ally Steve Bannon. But a review of her social media history reveals that she, like Waltz , was very publicly against the US president before she was for him. Her most stinging criticism of Trump came in late 2012, when Wren, who had worked on the failed presidential campaign of Republican Jon Huntsman, twice mocked the New York reality star on Twitter. Continue reading..."
         }
       ],
-      "summary": "King Charles to give Christmas message from Highgrove home for first time",
+      "summary": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+      "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-          "published": "Sat, 19 Dec 2026 22:47:05 GMT",
-          "description": "The two attacks are the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says it killed four people in a lethal strike on a small boat in the Caribbean Sea on Saturday, while a separate attack on a vessel in the eastern Pacific Ocean left three survivors. Both strikes were part of the Trump administration’s campaign against alleged drug traffickers in Latin America. Saturday’s attack brings the number of people who have been killed in such boat strikes to at least 257 since the administration began targeting those it calls “narco-terrorists” in September 2025. Continue reading..."
+          "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+          "published": "Sun, 20 Dec 2026 19:52:11 GMT",
+          "description": "Outgoing Republican speaker says ‘equities of House needed to be respected’ after 415-5 vote to reverse veto After Congress defied Trump, what happens now with the Epstein files? In one of his last moves before stepping down as the US House speaker, Mike Johnson , a staunch Donald Trump ally, defended his decision to override the president’s veto of the latest Epstein Files Transparency Act. “On balance, I thought the equities of the House needed to be respected,” Johnson said on Sunday on CNN’s State of the Union in explaining why he voted in favor of the override. Continue reading..."
         }
       ],
-      "summary": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+      "summary": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
-          "published": "Sat, 19 Dec 2026 22:38:37 GMT",
-          "description": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday, fueling further speculation about the viability of his likely presidential bid as he focused on promoting his vision for the Republican party. Following devastating Republican defeats in November’s midterm elections , the US vice-president has urged the party to refocus on voters’ economic struggles while also being careful to maintain his allegiance to Donald Trump. Continue reading..."
+          "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
+          "published": "Sun, 20 Dec 2026 17:23:26 GMT",
+          "description": "Charges include providing false information but none have been charged directly with causing death of Carey Vinson Florida authorities have arrested four young men after the fatal shooting of a college student who was struck by gunfire while camping – a move they made when faced with public criticism over their initial move to not charge anyone in the killing. Carey Washington “Wash” Vinson, 19, was struck by a round fired across the Blackwater River in Santa Rosa county while camping with friends on the night of 22 November, authorities said. His father, a local county commissioner, had reportedly called it “shocking” when investigators initially said they had identified four people in connection with the shooting and its aftermath – but would not charge anyone. Continue reading..."
         }
       ],
-      "summary": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "summary": "Four arrested in connection with fatal shooting of teen camping in Florida",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+      "title": "Trump claims US report on election fraud and foreign interference submitted",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
-          "published": "Sat, 19 Dec 2026 18:33:53 GMT",
-          "description": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killing A Memphis judge has gone viral for delivering an emotional speech while vacating the conviction of a man who spent nearly 20 years in prison for a crime he did not commit, telling him: “The world you knew when you entered the criminal justice system is not the world you are returning to today.” Andrew Hayes, who was convicted in the 2007 killing of 55-year-old Danny Harris, had his conviction overturned and was freed on Friday after spending more than two decades in prison. Continue reading..."
+          "title": "Trump claims US report on election fraud and foreign interference submitted",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+          "published": "Sun, 20 Dec 2026 16:10:12 GMT",
+          "description": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted ​in ‌a ‌timely manner. “It is ‌both comprehensive and highly accurate and, it is also, at ‌this moment, temporarily classified, ​but will be declassified at the appropriate ⁠time,” the president ​added in ​a ​Truth Social post, ​without ‌giving further ​details. Continue reading..."
         }
       ],
-      "summary": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+      "summary": "Trump claims US report on election fraud and foreign interference submitted",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
+      "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
-          "published": "Sat, 19 Dec 2026 16:50:19 GMT",
-          "description": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case on Friday, alleging that he spent congregant and donor money on personal expenses, including a $15,000 monthly rent, Tesla vehicles, concert tickets, Las Vegas hotel rooms and expensive restaurants. Matthew Louis Wirgler, 55, is accused of pressuring congregants to donate and live in poverty while he lived large. Wirgler currently leads a church in Huntington Beach, California, variously called “San Francisco International Church”, “Elevate Church”, “AWSOM Church”, “Join the Mission” and “Journey OC”, according to the US attorney’s office . Continue reading..."
+          "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+          "published": "Sun, 20 Dec 2026 15:33:41 GMT",
+          "description": "Stevens infuriated fellow Democrats by endorsing Republican Michigan Senate nominee over Abdul El-Sayed Haley Stevens would consider working for Donald Trump’s administration despite insisting that she is a Democrat and the president’s being a Republican, the outgoing Michigan congresswoman said in a new interview. “If I can make a difference, if I’m called and asked – I’m going to weigh it out,” Stevens told the cable network NewsNation in a conversation aired on Saturday night, weeks after infuriating her fellow Democrats by endorsing Republican Michigan Senate nominee Mike Rogers over her party’s victorious progressive candidate, Abdul El-Sayed . Continue reading..."
         }
       ],
-      "summary": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
+      "summary": "Haley Stevens says she would consider working for Trump despite being a Democrat",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+      "section": "Danmark",
+      "title": "Professor: Politikere bør omgående fjerne alle billeder af deres børn fra sociale medier",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-          "published": "Sat, 19 Dec 2026 16:16:45 GMT",
-          "description": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings The US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported. The state department said Rubio made the decision on Friday and it would allow the Department of Homeland Security to begin removal proceedings for all Somali refugees who have not become lawful permanent residents. Continue reading..."
+          "name": "DR Politik",
+          "title": "Professor: Politikere bør omgående fjerne alle billeder af deres børn fra sociale medier",
+          "url": "https://www.dr.dk/nyheder/politik/professor-politikere-boer-omgaaende-fjerne-alle-billeder-af-deres-boern-fra-sociale-medier",
+          "published": "Sun, 20 Dec 2026 21:00:00 GMT",
+          "description": "To influencere har fået pålagt at fjerne alle billeder af deres børn. Politikere bør følge trop, siger professor."
         }
       ],
-      "summary": "Rubio says Somali refugees in US without permanent residence status can be deported",
+      "summary": "Professor: Politikere bør omgående fjerne alle billeder af deres børn fra sociale medier",
       "summary_type": "headline_digest"
     },
     {
@@ -1802,108 +1832,138 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Gratis offentlig transport for børn og unge kan være fortid efter næste valg",
+      "section": "Verden",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "sources": [
         {
-          "name": "DR Politik",
-          "title": "Gratis offentlig transport for børn og unge kan være fortid efter næste valg",
-          "url": "https://www.dr.dk/nyheder/politik/gratis-offentlig-transport-boern-og-unge-kan-vaere-fortid-efter-naeste-valg",
-          "published": "Sat, 12 Dec 2026 08:00:00 GMT",
-          "description": "Det er bedre at bruge pengene på at gøre den offentlige transport bedre, mener flere blå partier, der vil rulle den gratis transport for børn og unge tilbage."
+          "name": "BBC",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 22:19:15 GMT",
+          "description": "Services across the bridge have been suspended as officials inspect the structure for damage."
         }
       ],
-      "summary": "Gratis offentlig transport for børn og unge kan være fortid efter næste valg",
+      "summary": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "sources": [
         {
           "name": "BBC",
-          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 20 Dec 2026 09:24:29 GMT",
-          "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 03:20:39 GMT",
+          "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
         }
       ],
-      "summary": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "summary": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Serbia seeks international help to investigate factory explosion",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
       "sources": [
         {
           "name": "BBC",
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 20 Dec 2026 02:00:53 GMT",
-          "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+          "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 02:48:47 GMT",
+          "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
         }
       ],
-      "summary": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Stanford student charged with rape is back in class - many on campus want to know why",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
       "sources": [
         {
           "name": "BBC",
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 20 Dec 2026 05:26:43 GMT",
-          "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
+          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 21:06:14 GMT",
+          "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
         }
       ],
-      "summary": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "summary": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
       "sources": [
         {
           "name": "BBC",
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 20 Dec 2026 04:15:07 GMT",
-          "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+          "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
+          "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 03:07:43 GMT",
+          "description": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead."
         }
       ],
-      "summary": "Vance calls out hecklers as he's booed at conservative conference",
+      "summary": "Over 120 migrants found on Thai island sparks trafficking investigation",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
       "sources": [
         {
           "name": "BBC",
-          "title": "Iran bans sale of GTA 6 over violence and nudity",
-          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 20 Dec 2026 09:37:08 GMT",
-          "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children."
+          "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+          "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 02:10:32 GMT",
+          "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014."
         }
       ],
-      "summary": "Iran bans sale of GTA 6 over violence and nudity",
+      "summary": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
       "sources": [
         {
           "name": "BBC",
-          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 19:12:38 GMT",
-          "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
+          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 00:12:22 GMT",
+          "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
         }
       ],
-      "summary": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'Dunesday' helps smash US box office record with $465m weekend",
+          "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 20:05:13 GMT",
+          "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews."
+        }
+      ],
+      "summary": "'Dunesday' helps smash US box office record with $465m weekend",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Jordan executes three men over deadly church shooting",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Jordan executes three men over deadly church shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 11:32:25 GMT",
+          "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade."
+        }
+      ],
+      "summary": "Jordan executes three men over deadly church shooting",
       "summary_type": "headline_digest"
     },
     {
@@ -1914,8 +1974,8 @@
           "name": "BBC",
           "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
           "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 20:38:17 GMT",
-          "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
+          "published": "Sun, 20 Dec 2026 17:12:28 GMT",
+          "description": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\"."
         }
       ],
       "summary": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
@@ -1923,77 +1983,17 @@
     },
     {
       "section": "Verden",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
       "sources": [
         {
           "name": "BBC",
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 17:22:40 GMT",
-          "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 16:23:27 GMT",
+          "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source."
         }
       ],
-      "summary": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 15:59:59 GMT",
-          "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
-        }
-      ],
-      "summary": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 19:07:20 GMT",
-          "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days."
-        }
-      ],
-      "summary": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "US says thousands of Somali refugees could be deported",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "US says thousands of Somali refugees could be deported",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 07:27:23 GMT",
-          "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
-        }
-      ],
-      "summary": "US says thousands of Somali refugees could be deported",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 04:47:47 GMT",
-          "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
-        }
-      ],
-      "summary": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "summary": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
       "summary_type": "headline_digest"
     },
     {
@@ -2058,32 +2058,32 @@
     },
     {
       "section": "Verden",
-      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "title": "We're optimistic about the new Spanish government",
       "sources": [
         {
           "name": "BBC",
-          "title": "Watch: Why is the US population growing at its lowest rate in history?",
-          "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 22:41:04 GMT",
-          "description": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future."
+          "title": "We're optimistic about the new Spanish government",
+          "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 00:27:51 GMT",
+          "description": "Some think the new administration will be good for the economy, but others say it is too right wing."
         }
       ],
-      "summary": "Watch: Why is the US population growing at its lowest rate in history?",
+      "summary": "We're optimistic about the new Spanish government",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
       "sources": [
         {
           "name": "BBC",
-          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 20 Dec 2026 01:15:27 GMT",
-          "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising."
+          "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 00:28:22 GMT",
+          "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner."
         }
       ],
-      "summary": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "summary": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
       "summary_type": "headline_digest"
     },
     {
@@ -2103,21 +2103,6 @@
     },
     {
       "section": "Verden",
-      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-          "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 01:58:10 GMT",
-          "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots."
-        }
-      ],
-      "summary": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
       "sources": [
         {
@@ -2129,6 +2114,66 @@
         }
       ],
       "summary": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "USA's militær dræber fire i bådangreb",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "USA's militær dræber fire i bådangreb",
+          "url": "https://www.dr.dk/nyheder/seneste/usa-s-militaer-draeber-fire-i-baadangreb",
+          "published": "Sun, 20 Dec 2026 14:27:09 GMT",
+          "description": null
+        }
+      ],
+      "summary": "USA's militær dræber fire i bådangreb",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Påkørt cyklist uden for livsfare",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Påkørt cyklist uden for livsfare",
+          "url": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
+          "published": "Sun, 20 Dec 2026 12:34:35 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Påkørt cyklist uden for livsfare",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Dansk rekord slået med 0,01 sekund",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Dansk rekord slået med 0,01 sekund",
+          "url": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
+          "published": "Sun, 20 Dec 2026 11:59:44 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Dansk rekord slået med 0,01 sekund",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Iran forbyder GTA 6",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Iran forbyder GTA 6",
+          "url": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
+          "published": "Sun, 20 Dec 2026 11:26:46 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Iran forbyder GTA 6",
       "summary_type": "headline_digest"
     },
     {
@@ -2372,63 +2417,18 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Millionbøde til Realkredit Danmark",
+      "section": "Teknologi",
+      "title": "1937: Jernbanebro fra Frederikssund genbruges i Aalborg",
       "sources": [
         {
-          "name": "DR",
-          "title": "Millionbøde til Realkredit Danmark",
-          "url": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
-          "published": "Fri, 18 Dec 2026 11:37:24 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "1937: Jernbanebro fra Frederikssund genbruges i Aalborg",
+          "url": "https://ing.dk/artikel/1937-jernbanebro-fra-frederikssund-genbruges-i-aalborg",
+          "published": "Sun, 20 Dec 2026 12:00:00 +0100",
+          "description": "Flere fag i overbygningen til den nye jernbanebro over Limfjorden sejles fra Roskilde Fjord, hvor jernbanen over Hornsherred er nedlagt. Den nye klapbro får 30 meters fri åbning til gennemsejling mod 19 meter ved den gamle svingbro, skrev Ingeniøren i 1937."
         }
       ],
-      "summary": "Millionbøde til Realkredit Danmark",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Fra januar koster det en 20'er ekstra at komme til lufthavnen",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Fra januar koster det en 20'er ekstra at komme til lufthavnen",
-          "url": "https://www.dr.dk/nyheder/seneste/fra-januar-koster-det-en-20-er-ekstra-komme-til-lufthavnen",
-          "published": "Fri, 18 Dec 2026 10:23:19 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Fra januar koster det en 20'er ekstra at komme til lufthavnen",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Udenlandske ænder ompakket og solgt som danske",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Udenlandske ænder ompakket og solgt som danske",
-          "url": "https://www.dr.dk/nyheder/seneste/udenlandske-aender-ompakket-og-solgt-som-danske",
-          "published": "Fri, 18 Dec 2026 08:47:57 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Udenlandske ænder ompakket og solgt som danske",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
-          "url": "https://www.dr.dk/nyheder/seneste/foerste-gang-i-72-aar-flere-mennesker-fraflytter-usa-end-indvandrer",
-          "published": "Fri, 18 Dec 2026 05:53:31 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
+      "summary": "1937: Jernbanebro fra Frederikssund genbruges i Aalborg",
       "summary_type": "headline_digest"
     },
     {
@@ -3238,24 +3238,17 @@
     },
     {
       "section": "Teknologi",
-      "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
+      "title": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
       "sources": [
         {
-          "name": "Ingeniøren",
-          "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
-          "url": "https://ing.dk/artikel/cpr-systemet-ramt-af-nyt-massivt-angreb-nyt-system-kan-tage-aarevis-udvikle",
-          "published": "Mon, 14 Dec 2026 10:20:00 +0100",
-          "description": "Flere datalæk har fået ministeriet til at varsle en »markant modernisering« af CPR-systemet. Eksperter peger på en todelt løsning: Stop blødningen nu – og en omfattende, årelang gentænkning af selve CPR-nummeret bagefter."
-        },
-        {
           "name": "Version2",
-          "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
-          "url": "https://www.version2.dk/artikel/cpr-systemet-ramt-af-nyt-massivt-angreb-nyt-system-kan-tage-aarevis-udvikle",
-          "published": "Mon, 14 Dec 2026 10:20:00 +0100",
-          "description": "Flere datalæk har fået ministeriet til at varsle en »markant modernisering« af CPR-systemet. Eksperter peger på en todelt løsning: Stop blødningen nu – og en omfattende, årelang gentænkning af selve CPR-nummeret bagefter."
+          "title": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
+          "url": "https://www.version2.dk/holdning/pladsproblemerne-i-datamuseumdk",
+          "published": "Sun, 20 Dec 2026 12:11:49 +0100",
+          "description": "Julefrokosten er overstået og det er tid til en personlig årsrapport om Datamuseum.dk og vores pladsproblemer.At mangle plads er et fundamentalt vilkår for museer, jeg har endnu aldrig hørt nogen i museumsverdenen klage over at have for meget plads. (Spatium non nobis satis est; quam ob rem museum sumus. ?)Da vi startede for over tyve år siden, stillede Ballerup Kommune en dejlig stor kælder til rådighed for os."
         }
       ],
-      "summary": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
+      "summary": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
       "summary_type": "headline_digest"
     },
     {
@@ -3271,6 +3264,21 @@
         }
       ],
       "summary": "Blogindlæg: Hvorfor kan LA ikke lide Theta ?",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
+      "sources": [
+        {
+          "name": "Version2",
+          "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
+          "url": "https://www.version2.dk/artikel/cpr-systemet-ramt-af-nyt-massivt-angreb-nyt-system-kan-tage-aarevis-udvikle",
+          "published": "Mon, 14 Dec 2026 10:20:00 +0100",
+          "description": "Flere datalæk har fået ministeriet til at varsle en »markant modernisering« af CPR-systemet. Eksperter peger på en todelt løsning: Stop blødningen nu – og en omfattende, årelang gentænkning af selve CPR-nummeret bagefter."
+        }
+      ],
+      "summary": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
       "summary_type": "headline_digest"
     },
     {
@@ -3826,21 +3834,6 @@
         }
       ],
       "summary": "Panik over data-aftale: ‘Kan blokere amerikanske selskaber fra store udbud’",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Efter kuldsejlet AI-forsøg på danske hospitaler: Eksperter vil have ny leverandør til Sundhedsplatformen",
-      "sources": [
-        {
-          "name": "Version2",
-          "title": "Efter kuldsejlet AI-forsøg på danske hospitaler: Eksperter vil have ny leverandør til Sundhedsplatformen",
-          "url": "https://www.version2.dk/artikel/efter-kuldsejlet-ai-forsoeg-paa-danske-hospitaler-eksperter-vil-have-ny-leverandoer-til",
-          "published": "Wed, 02 Dec 2026 05:00:00 +0100",
-          "description": "Problemet strækker sig langt ud over Danmarks grænser, viser intern korrespondance. Derfor bør den nye region Østdanmark se på danske eller europæiske alternativer, mener flere eksperter."
-        }
-      ],
-      "summary": "Efter kuldsejlet AI-forsøg på danske hospitaler: Eksperter vil have ny leverandør til Sundhedsplatformen",
       "summary_type": "headline_digest"
     },
     {
