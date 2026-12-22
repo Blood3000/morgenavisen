@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-21T11:02:58.526867+00:00",
+  "updated": "2026-12-22T05:15:23.514762+00:00",
   "articles": [
+    {
+      "section": "Teknologi",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 02:55:57 GMT",
+          "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
+        }
+      ],
+      "summary": "US passes bill to ban prediction market bets on death and war",
+      "summary_type": "headline_digest"
+    },
     {
       "section": "Teknologi",
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -9,11 +24,41 @@
           "name": "BBC Technology",
           "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
           "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 10:22:56 GMT",
+          "published": "Mon, 21 Dec 2026 22:46:57 GMT",
           "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
         }
       ],
       "summary": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 20:46:23 GMT",
+          "description": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
+        }
+      ],
+      "summary": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 15:54:41 GMT",
+          "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+        }
+      ],
+      "summary": "China vows measures against US laws to restrict AI chip exports",
       "summary_type": "headline_digest"
     },
     {
@@ -153,51 +198,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 14:03:48 GMT",
-          "description": "The social media platform said it strongly disagreed with the decision and would be appealing."
-        }
-      ],
-      "summary": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "England's esports team crowned champions of Europe",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "England's esports team crowned champions of Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 13:05:17 GMT",
-          "description": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming."
-        }
-      ],
-      "summary": "England's esports team crowned champions of Europe",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "A company has been hacked and my data has been stolen - what should I do?",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "A company has been hacked and my data has been stolen - what should I do?",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 10:07:16 GMT",
-          "description": "As more firms fall victim to data breaches, here's what you can do to protect yourself."
-        }
-      ],
-      "summary": "A company has been hacked and my data has been stolen - what should I do?",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Tech Life",
       "sources": [
         {
@@ -318,17 +318,107 @@
     },
     {
       "section": "Videnskab",
-      "title": "US braces for storm that could bring Christmas travel disruption",
+      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "US braces for storm that could bring Christmas travel disruption",
+          "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
           "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 02:09:25 GMT",
-          "description": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+          "published": "Tue, 22 Dec 2026 03:36:05 GMT",
+          "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
         }
       ],
-      "summary": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+          "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 01:03:42 GMT",
+          "description": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate."
+        }
+      ],
+      "summary": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 23:06:49 GMT",
+          "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
+        }
+      ],
+      "summary": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 22:13:31 GMT",
+          "description": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
+        }
+      ],
+      "summary": "SpaceX successfully catches booster after Starship rocket launch",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Winter storm threatens holiday travel in US",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Winter storm threatens holiday travel in US",
+          "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 18:03:26 GMT",
+          "description": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States."
+        }
+      ],
+      "summary": "Winter storm threatens holiday travel in US",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "How to spot the peak of the Ursid meteor shower this week",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "How to spot the peak of the Ursid meteor shower this week",
+          "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 15:00:51 GMT",
+          "description": "The peak of the last meteor shower of the year is set to light up the night sky this week."
+        }
+      ],
+      "summary": "How to spot the peak of the Ursid meteor shower this week",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+          "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 12:47:35 GMT",
+          "description": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow."
+        }
+      ],
+      "summary": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
       "summary_type": "headline_digest"
     },
     {
@@ -423,96 +513,6 @@
     },
     {
       "section": "Videnskab",
-      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 06:03:26 GMT",
-          "description": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027."
-        }
-      ],
-      "summary": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 16:38:34 GMT",
-          "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
-        }
-      ],
-      "summary": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Why it matters that 2026 will become UK's warmest year on record",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Why it matters that 2026 will become UK's warmest year on record",
-          "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 11:41:37 GMT",
-          "description": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead"
-        }
-      ],
-      "summary": "Why it matters that 2026 will become UK's warmest year on record",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "2026 will be UK's hottest year on record",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "2026 will be UK's hottest year on record",
-          "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 07:12:25 GMT",
-          "description": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years."
-        }
-      ],
-      "summary": "2026 will be UK's hottest year on record",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "2026 expected to be UK's warmest year on record, Met Office says",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "2026 expected to be UK's warmest year on record, Met Office says",
-          "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 00:51:09 GMT",
-          "description": "This year is expected to beat the record average annual temperature for the second year in a row."
-        }
-      ],
-      "summary": "2026 expected to be UK's warmest year on record, Met Office says",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Charting a comeback for one of Scotland's rarest birds",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Charting a comeback for one of Scotland's rarest birds",
-          "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 16:45:38 GMT",
-          "description": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie."
-        }
-      ],
-      "summary": "Charting a comeback for one of Scotland's rarest birds",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
       "title": "Sunrise vigil remembers trees felled by developers",
       "sources": [
         {
@@ -558,17 +558,17 @@
     },
     {
       "section": "Videnskab",
-      "title": "Ancient woodland purchase expands nature reserve",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "Ancient woodland purchase expands nature reserve",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 20 Dec 2026 07:05:49 GMT",
-          "description": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\"."
+          "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+          "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 03:30:59 GMT",
+          "description": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18."
         }
       ],
-      "summary": "Ancient woodland purchase expands nature reserve",
+      "summary": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
       "summary_type": "headline_digest"
     },
     {
@@ -618,32 +618,32 @@
     },
     {
       "section": "Videnskab",
-      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "Nasa publishes first images of the Universe from new space telescope",
-          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 07 Dec 2026 21:42:06 GMT",
-          "description": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe."
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 16:38:34 GMT",
+          "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
         }
       ],
-      "summary": "Nasa publishes first images of the Universe from new space telescope",
+      "summary": "Five countries first to receive cash from UN loss and damage climate fund",
       "summary_type": "headline_digest"
     },
     {
       "section": "Videnskab",
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "title": "2026 expected to be UK's warmest year on record, Met Office says",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 07 Dec 2026 14:50:45 GMT",
-          "description": "A combination of the two companies would have marked one of the largest mergers in history."
+          "title": "2026 expected to be UK's warmest year on record, Met Office says",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 00:51:09 GMT",
+          "description": "This year is expected to beat the record average annual temperature for the second year in a row."
         }
       ],
-      "summary": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "summary": "2026 expected to be UK's warmest year on record, Met Office says",
       "summary_type": "headline_digest"
     },
     {
@@ -873,6 +873,21 @@
     },
     {
       "section": "Verden",
+      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+          "published": "Mon, 21 Dec 2026 16:37:32 GMT",
+          "description": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading..."
+        }
+      ],
+      "summary": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Storm Diane batters Spain with 20-metre waves",
       "sources": [
         {
@@ -933,17 +948,17 @@
     },
     {
       "section": "Verden",
-      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-          "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-          "published": "Thu, 17 Dec 2026 09:45:09 GMT",
-          "description": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official X account this week, describing the Anti-Homosexuality Act (AHA) as impractical. Continue reading..."
+          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+          "published": "Mon, 21 Dec 2026 16:32:03 GMT",
+          "description": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River, which flows through the country’s capital, Santiago. Continue reading..."
         }
       ],
-      "summary": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+      "summary": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
       "summary_type": "headline_digest"
     },
     {
@@ -959,21 +974,6 @@
         }
       ],
       "summary": "Escalating US threats against Cuba raise fears of surprise attack",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-          "published": "Mon, 21 Dec 2026 04:51:16 GMT",
-          "description": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response Service, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River. Continue reading..."
-        }
-      ],
-      "summary": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
       "summary_type": "headline_digest"
     },
     {
@@ -1090,7 +1090,7 @@
           "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
           "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
           "published": "Fri, 18 Dec 2026 17:58:54 GMT",
-          "description": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine. Years later, after Donald Trump picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators presented concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of an anti-vaccination crisis. January Foia production February Foia production April Foia production May Foia production June Foia production July Foia production August Foia production September Foia production October Foia production November Foia production Complaint filed by Reporters Committee on behalf of the AP and Smith Foia request and communications with the US state department Kennedy’s letter to the Samoan PM (from the August Foia production) Samoan PM’s reply to Kennedy (from the August Foia production) Continue reading..."
+          "description": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine. Years later, after Donald Trump picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators presented concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of a vaccination crisis. January Foia production February Foia production April Foia production May Foia production June Foia production July Foia production August Foia production September Foia production October Foia production November Foia production Complaint filed by Reporters Committee on behalf of the AP and Smith Foia request and communications with the US state department Kennedy’s letter to the Samoan PM (from the August Foia production) Samoan PM’s reply to Kennedy (from the August Foia production) Continue reading..."
         }
       ],
       "summary": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
@@ -1098,92 +1098,137 @@
     },
     {
       "section": "Verden",
-      "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
+      "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-          "published": "Mon, 21 Dec 2026 08:42:47 GMT",
-          "description": "Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry Get our breaking news email , free app or daily news podcast Well-known Melbourne identity Mick Gatto has denied any wrongdoing after he and his wife were charged with fraud offences, and claimed the allegations relate to demerit points. Gatto, 70, and his wife, Cheryl, 72, were charged as part of a broader police investigation into alleged criminal activity in Victoria’s construction industry. Continue reading..."
+          "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+          "published": "Tue, 22 Dec 2026 04:20:53 GMT",
+          "description": "The Minns government’s tough approach isn’t working and age of criminal responsibility should be raised, inquiry finds Get our breaking news email , free app or daily news podcast There is no evidence the Minns government’s tough on youth crime approach has had any effect, an inquiry has found, while politicians “routinely exaggerate” the prevalence of youth crime for “political purposes”. The select committee on youth justice, which included Labor and Liberal MPs, handed down the report on Tuesday, countering New South Wales’ tough on crime approach and recommending the state raises the age of criminal responsibility. Continue reading..."
         }
       ],
-      "summary": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
+      "summary": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+      "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-          "published": "Mon, 21 Dec 2026 06:12:59 GMT",
-          "description": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast A third major heatwave of the summer has created catastrophic bushfire conditions in parts of the country’s south with fire authorities in South Australia preparing for potentially the worst conditions seen since Black Summer. Some 40 fire fighting aircraft were placed on standby in South Australia ahead of expected catastrophic conditions on Tuesday, stoked by extreme temperatures and forecast gusty winds. Continue reading..."
+          "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
+          "published": "Tue, 22 Dec 2026 04:02:50 GMT",
+          "description": "The weapons, which police describe as less harmful than firearms, were used on Mark Jason Smith after he barricaded himself inside his home Get our breaking news email , free app or daily news podcast A man who was Tasered more than a dozen times and shot five times with “less-lethal” rounds before he died was subject to excessive force by police, a Victorian coroner has found. Mark Jason Smith’s death was one of at least three that occurred after people were shot by police with controversial weapons – said to be “less lethal” than traditional firearms – like projectiles and stun guns at their homes, Guardian Australia reported in March , sparking a series of inquests and civil cases. Continue reading..."
         }
       ],
-      "summary": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+      "summary": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+      "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
-          "published": "Mon, 21 Dec 2026 06:02:24 GMT",
-          "description": "Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in droves Get our breaking news email , free app or daily news podcast Should Australia crack down on so-called “headphone dodgers”? We asked, and readers answered. The UK recently announced a new campaign to address the scourge of public transport passengers who fail to use headphones when listening to music or watching obnoxious videos on their phones. The trains and trams are where I’ve encountered a few passengers treating the carriage like a personal DJ booth. To me, the most annoying is when someone is watching short-form videos … without headphones on PT. They’ll replay a video several times just so they can read the full caption whilst everyone is listening to the same 10 second soundbite on repeat. After a few minutes of hoping he would get bored and move to another app, I asked him if he had headphones he could use. He argued with me that the sound wasn’t that loud and that no one else was disturbed! I was pretty shocked by that attitude, that if no one is saying anything out loud, it’s OK. I reported it to Yarra Trams via social media on an app they monitor, and had a conversation with them about it, letting them know where we were, but nothing was done about it, other than an apology to me. That felt pretty rubbish. Continue reading..."
+          "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+          "published": "Tue, 22 Dec 2026 03:29:38 GMT",
+          "description": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters battle catastrophic bushfire conditions. Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer created extreme bushfire conditions. Continue reading..."
         }
       ],
-      "summary": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+      "summary": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+      "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-          "published": "Mon, 21 Dec 2026 05:45:55 GMT",
-          "description": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia. More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period. Continue reading..."
+          "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+          "published": "Tue, 22 Dec 2026 02:35:45 GMT",
+          "description": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal. The AFL club confirmed on Monday that Heeney and Warner had issued concern notices after an alleged sexual assault of adult entertainers at the East Melbourne hotel on 17 August. Continue reading..."
         }
       ],
-      "summary": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+      "summary": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-          "published": "Mon, 21 Dec 2026 04:07:50 GMT",
-          "description": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring Street – stretching from Collins Street to La Trobe Street – their voices rising in protest. Inside, the new premier, Jess Wilson, was taking part in the formalities to mark the opening of the 61st parliament. Standing in the entrance hall – where Victoria’s treaty is displayed – she could hardly have missed the roar from outside. Continue reading..."
+          "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+          "published": "Tue, 22 Dec 2026 01:52:46 GMT",
+          "description": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. “Victorians are trusting us get straight to work. They voted for safer communities and to tackle crime and reduce costs this side of Christmas,” she told her party room on Monday. Continue reading..."
         }
       ],
-      "summary": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "summary": "The six bills Jess Wilson wants passed in Victoria before Christmas",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Sicily approves €500 per month grants for young people who stay on the island",
+      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Sicily approves €500 per month grants for young people who stay on the island",
+          "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+          "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+          "published": "Mon, 21 Dec 2026 15:07:24 GMT",
+          "description": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets. A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020. Continue reading..."
+        }
+      ],
+      "summary": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+          "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+          "published": "Mon, 21 Dec 2026 13:49:18 GMT",
+          "description": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge. Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section. The full scale of the damage was not immediately clear. Continue reading..."
+        }
+      ],
+      "summary": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+          "published": "Mon, 21 Dec 2026 12:49:50 GMT",
+          "description": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the investigation into last week’s deadly explosions at a TNT plant , as Brussels says it is “deeply concerned” at reports that US intelligence believed Russian military spies were behind the blasts. Three prosecutors and two experts from Eurojust, the bloc’s criminal justice cooperation agency, would join Serbian organised crime prosecutors leading the investigation on Monday, the country’s chief prosecutor said over the weekend, with the UK and the US also offering assistance. Continue reading..."
+        }
+      ],
+      "summary": "EU sends experts to Serbia to help investigate explosives factory blasts",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Sicily approves €500-a-month grants for young people who stay on the island",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Sicily approves €500-a-month grants for young people who stay on the island",
           "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
           "published": "Mon, 21 Dec 2026 10:39:38 GMT",
-          "description": "Regional government’s bid to stem ongoing exodus means Sicilians aged 18 to 25 can claim up to €6,000 per year to help cover rent or education Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grapples with a dramatic decline in its population after tens of thousands of young people left in recent years to work or study on the Italian mainland. Under the scheme, dubbed the “income to stay” , eligible young Sicilians whose household income is €35,000 or less a year will be able to claim up to €6,000 over 12 months to help cover rent, university fees or vocational training. Continue reading..."
+          "description": "Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grapples with a dramatic decline in its population after tens of thousands of young people left in recent years to work or study on the Italian mainland. Under the scheme, called the “income to stay” , eligible young Sicilians whose household income is €35,000 or less a year will be able to claim up to €6,000 over 12 months to help cover rent, university fees or vocational training. Continue reading..."
         }
       ],
-      "summary": "Sicily approves €500 per month grants for young people who stay on the island",
+      "summary": "Sicily approves €500-a-month grants for young people who stay on the island",
       "summary_type": "headline_digest"
     },
     {
@@ -1195,7 +1240,7 @@
           "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
           "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
           "published": "Mon, 21 Dec 2026 08:31:35 GMT",
-          "description": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Business live – latest updates Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack of a big European rail operator in recent weeks. The rail company, which runs services connecting the UK, France, Belgium, the Netherlands and Germany, said its systems had detected unauthorised activity. Continue reading..."
+          "description": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack of a big European rail operator in recent weeks. The rail company, which runs services connecting the UK, France, Belgium, the Netherlands and Germany, said its systems had detected unauthorised activity. Continue reading..."
         }
       ],
       "summary": "Eurostar hit by cyber-attack that may have stolen customer travel details",
@@ -1203,62 +1248,47 @@
     },
     {
       "section": "Verden",
-      "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+      "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
-          "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
-          "published": "Mon, 21 Dec 2026 06:00:26 GMT",
-          "description": "Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives Somehow, despite nearly five years of horrific attacks on Kyiv, no one imagined the Russians would bomb the city’s elegant early 20th-century opera house. “[We thought] this holy place would never be attacked, never be destroyed,” says ballerina Elina Kutuzova, the star of a new ballet based on Shchedryk, Ukraine’s most celebrated Christmas carol. Continue reading..."
-        }
-      ],
-      "summary": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-          "published": "Sun, 20 Dec 2026 15:28:15 GMT",
-          "description": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv. The attack, reportedly involving about 200 drones and rockets, brought train traffic on the bridge to a halt, according to Sergey Aksyonov, the region’s Moscow-installed leader. Continue reading..."
-        }
-      ],
-      "summary": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
-          "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
-          "published": "Sun, 20 Dec 2026 06:00:59 GMT",
-          "description": "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spike over what a rightwing government could mean for the nearly 1.2 million people who have applied to regularise their status. “Our phones haven’t stopped ringing,” said Victoria Columba, a spokesperson for the Regularisation Now movement in Catalonia. “People are anxious, they’re calling us crying. People put everything they had into applying for this regularisation.” Continue reading..."
-        }
-      ],
-      "summary": "Spanish activists urge outgoing government to clear backlog of migration applications",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+          "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
           "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-          "published": "Mon, 21 Dec 2026 10:34:37 GMT",
-          "description": "Catherine Pollard expected to take up role as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain UK politics live – latest updates The UN security council will be forced to appoint a caretaker secretary general for an initial two months on Monday as the British decision to block Lana Nusseibeh, the candidate from the United Arab Emirates, starts to create serious tensions between Abu Dhabi and London. It is expected Catherine Pollard, the undersecretary general for budget, compliance and management, will be appointed on an interim basis after the UN security council (UNSC) reached an impasse between Nusseibeh and Rebeca Grynspan, a Costa Rican candidate with long UN experience. Pollard, 66, is from Guyana and has worked at the UN for 37 years. A condition of her appointment will be that she is not handed the job on a permanent basis and that she does not make any major appointments. Continue reading..."
+          "published": "Mon, 21 Dec 2026 21:56:46 GMT",
+          "description": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to block Lana Nusseibeh, the candidate from the United Arab Emirates, starts to create serious tensions between Abu Dhabi and London. Catherine Pollard, the undersecretary general for budget, compliance and management, was appointed on an interim basis after the UN security council (UNSC) reached an impasse between Nusseibeh and Rebeca Grynspan, a Costa Rican candidate with long UN experience. Continue reading..."
         }
       ],
-      "summary": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+      "summary": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+          "published": "Mon, 21 Dec 2026 16:50:44 GMT",
+          "description": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in an attempt to return to power. Crowds thousands strong have blocked roads, hunted down Palestinian drivers while shouting “death to Arabs” and destroyed their cars, attacked journalists and police, injuring dozens, and threatened the new government of Gadi Eisenkot. Continue reading..."
+        }
+      ],
+      "summary": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+          "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+          "published": "Mon, 21 Dec 2026 14:31:15 GMT",
+          "description": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of diplomatic and media access. The baby girl, named Eilaf Shallouf, died as a result of severe cold after being admitted to al-Rantisi children’s hospital in Gaza City’s Nassr neighbourhood, the Palestinian health ministry spokesperson Zaher al-Wahidi said. Continue reading..."
+        }
+      ],
+      "summary": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
       "summary_type": "headline_digest"
     },
     {
@@ -1289,36 +1319,6 @@
         }
       ],
       "summary": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
-          "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-          "published": "Sun, 20 Dec 2026 14:31:02 GMT",
-          "description": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading..."
-        }
-      ],
-      "summary": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-          "published": "Sat, 19 Dec 2026 22:46:48 GMT",
-          "description": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected replacement Gadi Eisenkot turned violent. Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”. Continue reading..."
-        }
-      ],
-      "summary": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
       "summary_type": "headline_digest"
     },
     {
@@ -1398,197 +1398,527 @@
     },
     {
       "section": "Verden",
-      "title": "Men who sexually abused Joanne Young due to be sentenced alongside former husband – latest updates",
+      "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Men who sexually abused Joanne Young due to be sentenced alongside former husband – latest updates",
-          "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-          "published": "Mon, 21 Dec 2026 11:00:02 GMT",
-          "description": "Philip Young, a former Conservative councillor, will face sentencing as well as five other men who abused her at the couple’s Wiltshire home Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his children, to her family and their friends, Philip Young presented himself as the perfect husband, father, businessman and host. No one in their circle had any notion as to the double life he was leading or the abuse, sexual violence and danger to which he was exposing his wife, least of all Joanne Young herself. Continue reading..."
+          "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+          "published": "Mon, 21 Dec 2026 22:27:16 GMT",
+          "description": "Health and Safety Executive attended Irn-Bru Carnival day before ride cart reportedly overturned on to people Safety inspectors shut down two rides at a funfair in Glasgow the day before a serious accident on a third ride left a woman with life-threatening injuries. Three people, including a nine-year-old girl, were injured in the accident on a spinning ride called the Jumpin’ Frog on Friday – the opening day of the Irn-Bru Carnival – which witnesses compared to a car crash. Continue reading..."
         }
       ],
-      "summary": "Men who sexually abused Joanne Young due to be sentenced alongside former husband – latest updates",
+      "summary": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "King ‘fantastic’, says Rayner, as No 10 plays down rift with Palace over Lords reform – UK politics live",
+      "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "King ‘fantastic’, says Rayner, as No 10 plays down rift with Palace over Lords reform – UK politics live",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-          "published": "Mon, 21 Dec 2026 10:51:39 GMT",
-          "description": "Housing secretary says Andy Burnham is ‘very upset’ about briefing against Charles said to come from a ‘senior government source’ Angela Rayner , the housing secretary, has described the king as “fantastic” and said she hoped the Labour government had not fallen out with him. She made the comment as the row triggered by the king’s decision to issue a highly unusual public statement implicitly criticising Andy Burnham’s announcement about Lords reform entered its fifth day. No 10 and Buckingham Palace now both seem anxious to lower the temperature, while the Conservatives remain keen to use it to embarrass the PM. I don’t think we’ve fallen out with the king, I hope not. I’ve always found His Majesty fantastic, actually, very on the button when it comes to things like homeless issues and things like housing as well. It’s not the way [Burnham] operates, and he’s very upset about that. There is an investigation underway, and the prime minister has made it absolutely clear that it was completely unacceptable to do those types of anonymous briefings. I don’t think they serve the government well. The prime minister has made it absolutely clear that the anonymous briefings were completely unacceptable. Temporary accommodation is homelessness and demands the same prime ministerial leadership as rough sleeping. We call on you to convene a spring temporary accommodation summit at No 10. Continue reading..."
+          "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+          "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+          "published": "Mon, 21 Dec 2026 20:00:57 GMT",
+          "description": "Escalation follows investigation into alleged sexual misconduct of kissing a student in 2018 The University of Cambridge has escalated its action against its chancellor, Chris Smith, asking him to “step back from all official duties”. The Labour peer and former cabinet minister had already withdrawn from some student-facing duties after an investigation into alleged sexual misconduct, specifically that he kissed a student in 2018 while master of Pembroke College. Continue reading..."
         }
       ],
-      "summary": "King ‘fantastic’, says Rayner, as No 10 plays down rift with Palace over Lords reform – UK politics live",
+      "summary": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Lack of economic hope in UK puts democracy at risk, study finds",
+      "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Lack of economic hope in UK puts democracy at risk, study finds",
-          "url": "https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study",
-          "published": "Mon, 21 Dec 2026 10:30:26 GMT",
-          "description": "Researchers warn ‘bleak mood’ could fuel support for an authoritarian leader if PM’s 10-year plan fails to improve finances A surge in pessimism about Britain’s economic prospects risks fuelling support for an authoritarian leader, political experts have warned, emphasising the high stakes of Andy Burnham ’s 10-year plan. University of Oxford researchers found “the mood is bleak” in Britain about the country’s economic prospects, with four in five British adults believing the economy has worsened over the previous decade, according to a survey by the Nuffield Politics Research Centre . Continue reading..."
+          "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+          "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+          "published": "Mon, 21 Dec 2026 19:13:25 GMT",
+          "description": "Philip Young given 24-year minimum term, with four others he invited to family home also jailed and a fifth to be sentenced A woman who was raped and sexually abused by her then husband and strangers he had recruited online has been hailed as a “hero of our times”, as her former partner was sentenced to life in prison. The former Conservative councillor Philip Young, 50, advertised his then wife, Joanne Young, on dating and swinging websites so he could invite men to the home to abuse her in a case of “horror and utter depravity” that has been likened to Gisèle Pelicot’s ordeal in France. Continue reading..."
         }
       ],
-      "summary": "Lack of economic hope in UK puts democracy at risk, study finds",
+      "summary": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Markets shrug off US export control legislation on chip sales to China – business live",
+      "title": "Catching chemical rapists requires paradigm shift in policing, official says",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Markets shrug off US export control legislation on chip sales to China – business live",
-          "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-          "published": "Mon, 21 Dec 2026 10:13:10 GMT",
-          "description": "Rolling coverage of the latest economic and financial news UK retail destinations welcomed slightly fewer visitors over the ‘panic weekend’ as high streets were hit by concerns about tube strikes in London and households spreading out their Christmas shopping trips. The number of visitors to all types of destination was down 0.7% against the same weekend last year, according to tracking company MRI Software , led by a slump on traditional high streets where footfall was down 3.5%. Shopping centres saw a healthy 2.5% rise in visitors while retail park footfall was up 1.8%. “While ongoing financial pressures and differences in weather conditions may be influencing shopping behaviour, the figures could also reflect a broader shift in how consumers approach Christmas shopping. MRI Software’s Insights from the Inside research found that 77% of store managers believe customers are spreading their Christmas spending over a longer period, rather than concentrating purchases in December.” Continue reading..."
+          "title": "Catching chemical rapists requires paradigm shift in policing, official says",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca",
+          "published": "Mon, 21 Dec 2026 18:05:05 GMT",
+          "description": "NCA deputy director says officers turning to tactics used against organised crime to identify sex offender networks Catching so-called chemical rapists like Philip Young who use online networks to arrange their crimes requires a “paradigm shift” in police work, a senior official has said. Young, 50, was jailed for life with a minimum term of 24 years on Monday for drugging and raping his then wife, Joanne Young. Men he had recruited online to abuse her were also sentenced to lengthy prison terms. Information and support for anyone affected by rape or sexual abuse issues is available from the following organisations. In the UK, Rape Crisis offers support on 0808 500 2222 in England and Wales, 0808 801 0302 in Scotland , or 0800 0246 991 in Northern Ireland . In the US, Rainn offers support on 800-656-4673. In Australia, support is available at 1800Respect (1800 737 732). Other international helplines can be found at ibiblio.org/rcip/internl.html Continue reading..."
         }
       ],
-      "summary": "Markets shrug off US export control legislation on chip sales to China – business live",
+      "summary": "Catching chemical rapists requires paradigm shift in policing, official says",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
+      "title": "Manchester City owners received £120m in taxpayer-funded property loans",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
-          "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-          "published": "Mon, 21 Dec 2026 09:16:13 GMT",
-          "description": "FTSE 100 company that owns Davidoff cigarettes has rejected three offers from Altria and Japan Tobacco Business live – latest updates Imperial Brands has received a fourth takeover offer from its rivals Altria and Japan Tobacco, in a bid that values the cigarette maker at about £29bn. The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, has already rebuffed three earlier offers as part of an escalating hostile takeover campaign from the two companies. Continue reading..."
+          "title": "Manchester City owners received £120m in taxpayer-funded property loans",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
+          "published": "Mon, 21 Dec 2026 18:00:41 GMT",
+          "description": "Exclusive: Sum criticised as ‘sweetheart’ deal that failed to deliver single affordable home The billionaire owners of Manchester City received £120m in taxpayer-funded loans as part of a “sweetheart” property deal that failed to deliver a single affordable home, the Guardian can reveal. Sheikh Mansour, the UAE vice-president and a scion of one of the world’s richest families, was lent the sums as part of a property project that has faced scrutiny since the financial cheating scandal engulfing his Premier League club. Continue reading..."
         }
       ],
-      "summary": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
+      "summary": "Manchester City owners received £120m in taxpayer-funded property loans",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
-          "published": "Mon, 21 Dec 2026 09:52:36 GMT",
-          "description": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killing A Memphis judge has gone viral for delivering an emotional speech while vacating the conviction of a man who spent nearly 20 years in prison for a crime he did not commit, telling him: “The world you knew when you entered the criminal justice system is not the world you are returning to today.” Andrew Hayes, who was convicted in the 2007 killing of 55-year-old Danny Harris, had his conviction overturned and was freed on Friday after spending almost two decades in prison. Continue reading..."
+          "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+          "published": "Tue, 22 Dec 2026 00:59:17 GMT",
+          "description": "This live blog is now closed. House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading..."
         }
       ],
-      "summary": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+      "summary": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+      "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
-          "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
-          "published": "Mon, 21 Dec 2026 09:03:43 GMT",
-          "description": "Leader of band whose chart-topping story became a smash musical and a Clint Eastwood-directed film was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a Man Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop Frankie Valli: a life in pictures Frankie Valli, frontman with vocal pop group the Four Seasons who epitomised Italian-American charisma and cool, has died aged 92. The news was announced by the Valli family and the Four Seasons Organization on Sunday 20 December, the same day the singer died. Continue reading..."
+          "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+          "published": "Mon, 21 Dec 2026 23:33:40 GMT",
+          "description": "The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not done fighting, and I have absolutely no intention of becoming quiet as it is written in the scripture in Isaiah.” Boebert’s resignation, 13 days ahead of the new Congress being sworn in January, may give her a head start on lucrative private speaking fees and engagements, though she has framed her decision to leave early as principled cost savings for voters. Continue reading..."
         }
       ],
-      "summary": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+      "summary": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+      "title": "California sues DraftKings for allegedly running illegal sports betting platform",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
-          "published": "Sun, 20 Dec 2026 20:29:16 GMT",
-          "description": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “ a true Maga warrior ”, according to the Donald Trump ally Steve Bannon. But a review of her social media history reveals that she, like Waltz , was very publicly against the US president before she was for him. Her most stinging criticism of Trump came in late 2012, when Wren, who had worked on the failed presidential campaign of Republican Jon Huntsman, twice mocked the New York reality star on Twitter. Continue reading..."
+          "title": "California sues DraftKings for allegedly running illegal sports betting platform",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
+          "published": "Mon, 21 Dec 2026 22:34:24 GMT",
+          "description": "Rob Bonta, the state attorney general, had penned an opinion stating that fantasy sports games constitute betting California’s attorney general sued DraftKings on Monday, arguing that ⁠the popular online platform’s daily fantasy sports contests are illegal under state law and must be shut down in the most populous US ⁠state. Rob ⁠Bonta, the California attorney general, in ​a lawsuit filed in state court in Sacramento took aim at one of the nation’s largest fantasy sports companies in what he portrayed ⁠as an effort to put the industry on notice that platforms such as DraftKings run afoul of state law. Continue reading..."
         }
       ],
-      "summary": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+      "summary": "California sues DraftKings for allegedly running illegal sports betting platform",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
-          "published": "Sun, 20 Dec 2026 19:52:11 GMT",
-          "description": "Outgoing Republican speaker says ‘equities of House needed to be respected’ after 415-5 vote to reverse veto After Congress defied Trump, what happens now with the Epstein files? In one of his last moves before stepping down as the US House speaker, Mike Johnson , a staunch Donald Trump ally, defended his decision to override the president’s veto of the latest Epstein Files Transparency Act. “On balance, I thought the equities of the House needed to be respected,” Johnson said on Sunday on CNN’s State of the Union in explaining why he voted in favor of the override. Continue reading..."
+          "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+          "published": "Mon, 21 Dec 2026 21:56:24 GMT",
+          "description": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions between Washington and Beijing. Continue reading..."
         }
       ],
-      "summary": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+      "summary": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+      "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
-          "published": "Sun, 20 Dec 2026 17:23:26 GMT",
-          "description": "Charges include providing false information but none have been charged directly with causing death of Carey Vinson Florida authorities have arrested four young men after the fatal shooting of a college student who was struck by gunfire while camping – a move they made when faced with public criticism over their initial move to not charge anyone in the killing. Carey Washington “Wash” Vinson, 19, was struck by a round fired across the Blackwater River in Santa Rosa county while camping with friends on the night of 22 November, authorities said. His father, a local county commissioner, had reportedly called it “shocking” when investigators initially said they had identified four people in connection with the shooting and its aftermath – but would not charge anyone. Continue reading..."
+          "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+          "published": "Mon, 21 Dec 2026 21:34:35 GMT",
+          "description": "Trump praises Musk, who pledged to match shares for child investment accounts, as ‘very spectacular’ Elon Musk and SpaceX have donated billions of dollars’ worth of shares in the rocket and satellite giant to “ Trump accounts ” for US children, Donald Trump announced. Each account holder received two shares in SpaceX on Monday, after the CEO pledged to personally match each share provided by his company. Continue reading..."
         }
       ],
-      "summary": "Four arrested in connection with fatal shooting of teen camping in Florida",
+      "summary": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Efter minglen i Mar-a-Lago: Danske toppolitikere fortæller, hvad vodka og whiskey betyder for Putins højre hånd",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Efter minglen i Mar-a-Lago: Danske toppolitikere fortæller, hvad vodka og whiskey betyder for Putins højre hånd",
+          "url": "https://www.dr.dk/nyheder/udland/efter-minglen-i-mar-lago-danske-toppolitikere-fortaeller-hvad-vodka-og-whiskey-betyder-putins",
+          "published": "Mon, 21 Dec 2026 20:02:00 GMT",
+          "description": "Både Anders Fogh Rasmussen, Per Stig Møller og Pia Kjærsgaard har på nært hold oplevet russiske politikeres forhold til de våde varer."
+        }
+      ],
+      "summary": "Efter minglen i Mar-a-Lago: Danske toppolitikere fortæller, hvad vodka og whiskey betyder for Putins højre hånd",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Professor: Politikere bør omgående fjerne alle billeder af deres børn fra sociale medier",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Professor: Politikere bør omgående fjerne alle billeder af deres børn fra sociale medier",
+          "url": "https://www.dr.dk/nyheder/politik/professor-politikere-boer-omgaaende-fjerne-alle-billeder-af-deres-boern-fra-sociale-medier",
+          "published": "Sun, 20 Dec 2026 21:00:00 GMT",
+          "description": "To influencere har fået pålagt at fjerne alle billeder af deres børn. Politikere bør følge trop, siger professor."
+        }
+      ],
+      "summary": "Professor: Politikere bør omgående fjerne alle billeder af deres børn fra sociale medier",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Efter svinevalget: Se om danskerne køber økologisk gris",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Efter svinevalget: Se om danskerne køber økologisk gris",
+          "url": "https://www.dr.dk/nyheder/indland/reels/efter-svinevalget-se-om-danskerne-koeber-oekologisk-gris",
+          "published": "Sat, 19 Dec 2026 17:00:00 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Efter svinevalget: Se om danskerne køber økologisk gris",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "'Direktionen ønskede ikke, vi fandt flere fejl': Minister savner svar efter redegørelse om kornlager med rotter",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "'Direktionen ønskede ikke, vi fandt flere fejl': Minister savner svar efter redegørelse om kornlager med rotter",
+          "url": "https://www.dr.dk/nyheder/politik/direktionen-oenskede-ikke-vi-skulle-finde-fejl-minister-savner-svar-efter-redegoerelse-om-kornlager",
+          "published": "Fri, 18 Dec 2026 17:01:52 GMT",
+          "description": "Styrelsens håndtering af korn fra et lager med rottelort møder fortsat massiv kritik."
+        }
+      ],
+      "summary": "'Direktionen ønskede ikke, vi fandt flere fejl': Minister savner svar efter redegørelse om kornlager med rotter",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Lov om fysisk indgriben i folkeskolen er nu endeligt vedtaget – hvad betyder den?",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Lov om fysisk indgriben i folkeskolen er nu endeligt vedtaget – hvad betyder den?",
+          "url": "https://www.dr.dk/nyheder/politik/lov-om-fysisk-indgriben-i-folkeskolen-er-nu-endeligt-vedtaget-hvad-betyder-den",
+          "published": "Fri, 18 Dec 2026 15:28:00 GMT",
+          "description": "Danmarks Lærerforening glæder sig over klarere regler, mens loven vakte skepsis blandt flere partier i salen."
+        }
+      ],
+      "summary": "Lov om fysisk indgriben i folkeskolen er nu endeligt vedtaget – hvad betyder den?",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Nyheder til unge og Maude tilbage i tv'et: Få overblik over medieforlig her",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Nyheder til unge og Maude tilbage i tv'et: Få overblik over medieforlig her",
+          "url": "https://www.dr.dk/nyheder/politik/nyheder-til-unge-og-maud-tilbage-i-tv-et-faa-overblik-over-medieforlig-her",
+          "published": "Fri, 18 Dec 2026 13:32:30 GMT",
+          "description": "Regeringen har sammen med en række partier i dag præsenteret et nyt medieforlig. Få overblikket over de politiske tiltag her."
+        }
+      ],
+      "summary": "Nyheder til unge og Maude tilbage i tv'et: Få overblik over medieforlig her",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Jacob Mchangama: Ny lov bryder med demokratiske principper",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Jacob Mchangama: Ny lov bryder med demokratiske principper",
+          "url": "https://www.dr.dk/nyheder/indland/reels/jacob-mchangama-ny-lov-bryder-med-demokratiske-principper",
+          "published": "Thu, 17 Dec 2026 18:03:56 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Jacob Mchangama: Ny lov bryder med demokratiske principper",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Regeringen vil løfte Beredskabsstyrelsen med millionbeløb",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Regeringen vil løfte Beredskabsstyrelsen med millionbeløb",
+          "url": "https://www.dr.dk/nyheder/politik/regeringen-vil-loefte-beredskabsstyrelsen-med-millionbeloeb",
+          "published": "Thu, 17 Dec 2026 15:29:18 GMT",
+          "description": "Regeringen vil bruge 60 millioner kroner på blandt andet materiel mod sabotage af kritisk infrastruktur."
+        }
+      ],
+      "summary": "Regeringen vil løfte Beredskabsstyrelsen med millionbeløb",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Wammen: Slut med at imamer og kriminelle familier hæver sig over loven",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Wammen: Slut med at imamer og kriminelle familier hæver sig over loven",
+          "url": "https://www.dr.dk/nyheder/politik/wammen-slut-med-imamer-og-kriminelle-familier-haever-sig-over-loven",
+          "published": "Thu, 17 Dec 2026 12:21:12 GMT",
+          "description": "Et lovforslag, som gør det ulovligt at deltage i mæglingsråd uden for retssystemet, er vedtaget i Folketinget."
+        }
+      ],
+      "summary": "Wammen: Slut med at imamer og kriminelle familier hæver sig over loven",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Kontroversiel lov om ny medieombudsmand endeligt vedtaget",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Kontroversiel lov om ny medieombudsmand endeligt vedtaget",
+          "url": "https://www.dr.dk/nyheder/politik/kontroversiel-lov-om-ny-medieombudsmand-endeligt-vedtaget",
+          "published": "Thu, 17 Dec 2026 12:04:33 GMT",
+          "description": "En medieombudsmand skal holde øje med indhold på sociale medier."
+        }
+      ],
+      "summary": "Kontroversiel lov om ny medieombudsmand endeligt vedtaget",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Hvad er der sat penge af til i 2027? Spørg Jens Ringberg",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Hvad er der sat penge af til i 2027? Spørg Jens Ringberg",
+          "url": "https://www.dr.dk/nyheder/politik/hvad-betyder-finansloven-dig",
+          "published": "Thu, 17 Dec 2026 10:25:13 GMT",
+          "description": "Nu er finansloven for 2027 endeligt vedtaget af Folketinget. Du kan stille spørgsmål om den til DR's politiske analytiker lige her."
+        }
+      ],
+      "summary": "Hvad er der sat penge af til i 2027? Spørg Jens Ringberg",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Svinebønder sprøjter medicin i raske dyr",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Svinebønder sprøjter medicin i raske dyr",
+          "url": "https://www.dr.dk/nyheder/politik/svineboender-sproejter-medicin-i-raske-dyr",
+          "published": "Thu, 17 Dec 2026 04:50:00 GMT",
+          "description": "I seneste kontrolbesøg i svinestalde brød 7 af 10 svinebønder reglerne. Trods risikoen for resistens bryder mange loven og bruger antibiotika til rutinemæssig behandling af deres smågrise."
+        }
+      ],
+      "summary": "Svinebønder sprøjter medicin i raske dyr",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Magtens Morgenbrief: Løkke tog en fez på sammen med kongen og sparkede Mette Frederiksen over skinnebenet",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Magtens Morgenbrief: Løkke tog en fez på sammen med kongen og sparkede Mette Frederiksen over skinnebenet",
+          "url": "https://www.dr.dk/nyheder/politik/magtens-morgenbrief-loekke-tog-en-fez-paa-sammen-med-kongen-og-sparkede-mette-frederiksen-over",
+          "published": "Thu, 17 Dec 2026 04:00:00 GMT",
+          "description": "Lars Løkke Rasmussen og Mette Frederiksen ser ikke ens på det muslimske tørklæde, kan vi vist roligt sige."
+        }
+      ],
+      "summary": "Magtens Morgenbrief: Løkke tog en fez på sammen med kongen og sparkede Mette Frederiksen over skinnebenet",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Mette Frederiksen: 'Ukraine er en del af den europæiske familie'",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Mette Frederiksen: 'Ukraine er en del af den europæiske familie'",
+          "url": "https://www.dr.dk/nyheder/politik/mette-frederiksen-ukraine-er-en-del-af-den-europaeiske-familie",
+          "published": "Wed, 16 Dec 2026 19:40:00 GMT",
+          "description": "Det ville være godt snart at få Ukraine med i både EU og Nato, siger statsministeren."
+        }
+      ],
+      "summary": "Mette Frederiksen: 'Ukraine er en del af den europæiske familie'",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Blå partier vil afskaffe loft over boligejernes rentefradrag",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Blå partier vil afskaffe loft over boligejernes rentefradrag",
+          "url": "https://www.dr.dk/nyheder/politik/blaa-partier-vil-afskaffe-loft-over-boligejernes-rentefradrag",
+          "published": "Wed, 16 Dec 2026 19:00:00 GMT",
+          "description": "Kommer der en blå regering efter næste valg, skal det nye loft over rentefradraget afskaffes igen, mener flere blå partier."
+        }
+      ],
+      "summary": "Blå partier vil afskaffe loft over boligejernes rentefradrag",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Loft over rentefradraget vil ramme de rigeste, sagde statsministeren: Men det rammer også de fattigste, viser tallene",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Loft over rentefradraget vil ramme de rigeste, sagde statsministeren: Men det rammer også de fattigste, viser tallene",
+          "url": "https://www.dr.dk/nyheder/politik/loft-over-rentefradraget-vil-ramme-de-rigeste-sagde-statsministeren-men-det-rammer-ogsaa-de",
+          "published": "Wed, 16 Dec 2026 15:00:00 GMT",
+          "description": "Regeringens planer om et loft over rentefradraget vil også ramme danskere i den laveste indkomstgruppe, viser tal fra Skatte- og Vækstministeriet."
+        }
+      ],
+      "summary": "Loft over rentefradraget vil ramme de rigeste, sagde statsministeren: Men det rammer også de fattigste, viser tallene",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Advokater med tørklæde må godt repræsentere staten hos Kammeradvokaten",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Advokater med tørklæde må godt repræsentere staten hos Kammeradvokaten",
+          "url": "https://www.dr.dk/nyheder/politik/advokater-med-toerklaede-maa-godt-repraesentere-staten-hos-kammeradvokaten",
+          "published": "Wed, 16 Dec 2026 12:20:48 GMT",
+          "description": "Dansk Folkeparti mener, at tørklædet - uagtet sagen - skal ud af de danske retssale."
+        }
+      ],
+      "summary": "Advokater med tørklæde må godt repræsentere staten hos Kammeradvokaten",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "For et år siden tordnede minister mod torskekvoter. Nu er hun selv med til at give nye kvoter",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "For et år siden tordnede minister mod torskekvoter. Nu er hun selv med til at give nye kvoter",
+          "url": "https://www.dr.dk/nyheder/politik/et-aar-siden-tordnede-minister-mod-torskekvoter-nu-er-hun-selv-med-til-give-nye-kvoter",
+          "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+          "description": "Selvom det i forskningen bliver anbefalet at lukke helt ned for torskefiskeriet i Danmark, er regeringen nu med til at tillade en bifangst i Kattegat på 23 ton torsk."
+        }
+      ],
+      "summary": "For et år siden tordnede minister mod torskekvoter. Nu er hun selv med til at give nye kvoter",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Løkke er uenig med Mette Frederiksen i tørklædedebat",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Løkke er uenig med Mette Frederiksen i tørklædedebat",
+          "url": "https://www.dr.dk/nyheder/politik/loekke-er-uenig-med-mette-frederiksen-i-toerklaededebat",
+          "published": "Wed, 16 Dec 2026 07:14:03 GMT",
+          "description": "Mens statsminister Mette Frederiksen er imod alle muslimske tørklæder, ser Løkke anderledes på emnet."
+        }
+      ],
+      "summary": "Løkke er uenig med Mette Frederiksen i tørklædedebat",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "6 ud af 10 vil af med privat krudt – hvad mener partierne?",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "6 ud af 10 vil af med privat krudt – hvad mener partierne?",
+          "url": "https://www.dr.dk/nyheder/politik/reels/6-ud-af-10-vil-af-med-privat-krudt-hvad-mener-partierne",
+          "published": "Tue, 15 Dec 2026 17:43:00 GMT",
+          "description": null
+        }
+      ],
+      "summary": "6 ud af 10 vil af med privat krudt – hvad mener partierne?",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "sources": [
         {
           "name": "BBC",
-          "title": "Four Seasons singer Frankie Valli dies aged 92",
-          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 05:35:00 GMT",
-          "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 01:35:15 GMT",
+          "description": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
         }
       ],
-      "summary": "Four Seasons singer Frankie Valli dies aged 92",
+      "summary": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
       "sources": [
         {
           "name": "BBC",
-          "title": "European investigators to help Serbia establish cause of deadly explosion",
-          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 10:36:32 GMT",
-          "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
+          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 18:35:49 GMT",
+          "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
         }
       ],
-      "summary": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "Ukrainians in 'tormented city' see life upended by Russian strikes",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
       "sources": [
         {
           "name": "BBC",
-          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 09:41:29 GMT",
-          "description": "Services across the bridge have been suspended as officials inspect the structure for damage."
+          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 17:59:27 GMT",
+          "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
         }
       ],
-      "summary": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "summary": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 22:44:35 GMT",
+          "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
+        }
+      ],
+      "summary": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Two polar bears killed in Iceland after rare sighting in country",
+          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 18:58:37 GMT",
+          "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
+        }
+      ],
+      "summary": "Two polar bears killed in Iceland after rare sighting in country",
       "summary_type": "headline_digest"
     },
     {
@@ -1608,17 +1938,137 @@
     },
     {
       "section": "Verden",
-      "title": "Many at Stanford want to know why a  student charged with rape returned to class",
+      "title": "Greenland's PM says plan made in case he was seized by US",
       "sources": [
         {
           "name": "BBC",
-          "title": "Many at Stanford want to know why a  student charged with rape returned to class",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 02:48:47 GMT",
-          "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
+          "title": "Greenland's PM says plan made in case he was seized by US",
+          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 16:47:35 GMT",
+          "description": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation."
         }
       ],
-      "summary": "Many at Stanford want to know why a  student charged with rape returned to class",
+      "summary": "Greenland's PM says plan made in case he was seized by US",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Why Canada is asking citizens to keep cash on hand",
+          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 23:02:47 GMT",
+          "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks."
+        }
+      ],
+      "summary": "Why Canada is asking citizens to keep cash on hand",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 13:08:30 GMT",
+          "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
+        }
+      ],
+      "summary": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 13:26:08 GMT",
+          "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+        }
+      ],
+      "summary": "Four Seasons singer Frankie Valli dies aged 92",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 09:41:29 GMT",
+          "description": "Services across the bridge have been suspended as officials inspect the structure for damage."
+        }
+      ],
+      "summary": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+          "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 13:01:36 GMT",
+          "description": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977."
+        }
+      ],
+      "summary": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 15:23:05 GMT",
+          "description": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism."
+        }
+      ],
+      "summary": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 12:15:31 GMT",
+          "description": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention."
+        }
+      ],
+      "summary": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+          "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 10:43:28 GMT",
+          "description": "It is the third road accident resulting in multiple casualties in the UAE in six weeks."
+        }
+      ],
+      "summary": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
       "summary_type": "headline_digest"
     },
     {
@@ -1634,21 +2084,6 @@
         }
       ],
       "summary": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 09:28:34 GMT",
-          "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
-        }
-      ],
-      "summary": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
       "summary_type": "headline_digest"
     },
     {
@@ -1679,6 +2114,21 @@
         }
       ],
       "summary": "China detains 60 people in diseased pork scandal",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 09:28:34 GMT",
+          "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
+        }
+      ],
+      "summary": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
       "summary_type": "headline_digest"
     },
     {
@@ -1743,6 +2193,21 @@
     },
     {
       "section": "Verden",
+      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+          "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 12:31:25 GMT",
+          "description": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons."
+        }
+      ],
+      "summary": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
       "sources": [
         {
@@ -1803,17 +2268,17 @@
     },
     {
       "section": "Verden",
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
       "sources": [
         {
           "name": "BBC",
-          "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 07:52:54 GMT",
-          "description": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president."
+          "title": "Many at Stanford want to know why a student charged with rape returned to class",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 02:48:47 GMT",
+          "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
         }
       ],
-      "summary": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "summary": "Many at Stanford want to know why a student charged with rape returned to class",
       "summary_type": "headline_digest"
     },
     {
@@ -1840,40 +2305,370 @@
           "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
           "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
           "published": "Mon, 21 Dec 2026 00:28:22 GMT",
-          "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner."
+          "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner."
         }
       ],
       "summary": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "section": "Danmark",
+      "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
       "sources": [
         {
-          "name": "BBC",
-          "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 20 Dec 2026 00:49:44 GMT",
-          "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?"
+          "name": "DR",
+          "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+          "url": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+          "published": "Tue, 22 Dec 2026 00:43:54 GMT",
+          "description": null
         }
       ],
-      "summary": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "summary": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "section": "Danmark",
+      "title": "FN peger på ny midlertidig generalsekretær",
       "sources": [
         {
-          "name": "BBC",
-          "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 01:13:58 GMT",
-          "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child."
+          "name": "DR",
+          "title": "FN peger på ny midlertidig generalsekretær",
+          "url": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
+          "published": "Mon, 21 Dec 2026 21:29:26 GMT",
+          "description": null
         }
       ],
-      "summary": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "summary": "FN peger på ny midlertidig generalsekretær",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Preben Elkjær stopper på Viaplay efter 29 år",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Preben Elkjær stopper på Viaplay efter 29 år",
+          "url": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
+          "published": "Mon, 21 Dec 2026 13:23:40 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Preben Elkjær stopper på Viaplay efter 29 år",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
+          "url": "https://www.dr.dk/nyheder/seneste/ombudsmand-generelle-udfordringer-i-anbringelsessager",
+          "published": "Mon, 21 Dec 2026 12:58:22 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Ombudsmand: Generelle udfordringer i anbringelsessager",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
+          "url": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-vil-kaere-niels-holck-afgoerelse",
+          "published": "Mon, 21 Dec 2026 12:57:45 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Tusinder var uden strøm i Værløse og Ballerup",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Tusinder var uden strøm i Værløse og Ballerup",
+          "url": "https://www.dr.dk/nyheder/seneste/tusinder-var-uden-stroem-i-vaerloese-og-ballerup",
+          "published": "Mon, 21 Dec 2026 12:30:42 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Tusinder var uden strøm i Værløse og Ballerup",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Seks mænd kendt skyldige i drabsforsøg",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Seks mænd kendt skyldige i drabsforsøg",
+          "url": "https://www.dr.dk/nyheder/seneste/seks-maend-kendt-skyldige-i-drabsforsoeg",
+          "published": "Mon, 21 Dec 2026 11:47:01 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Seks mænd kendt skyldige i drabsforsøg",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Serbisk eks-premierminister er anholdt i sag om korruption",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Serbisk eks-premierminister er anholdt i sag om korruption",
+          "url": "https://www.dr.dk/nyheder/seneste/serbisk-eks-premierminister-er-anholdt-i-sag-om-korruption",
+          "published": "Mon, 21 Dec 2026 11:17:03 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Serbisk eks-premierminister er anholdt i sag om korruption",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
+          "url": "https://www.dr.dk/nyheder/seneste/efter-skandaler-pave-leo-kommer-med-opfordring-til-kardinaler",
+          "published": "Mon, 21 Dec 2026 09:34:13 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Forbrugertilliden er i fremgang, men stadig i minus",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Forbrugertilliden er i fremgang, men stadig i minus",
+          "url": "https://www.dr.dk/nyheder/seneste/forbrugertilliden-er-i-fremgang-men-stadig-i-minus",
+          "published": "Mon, 21 Dec 2026 07:51:47 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Forbrugertilliden er i fremgang, men stadig i minus",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Teenageres varetægtsfængsling i Hadsten-sag forlænges",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Teenageres varetægtsfængsling i Hadsten-sag forlænges",
+          "url": "https://www.dr.dk/nyheder/seneste/teenageres-varetaegtsfaengsling-i-hadsten-sag-forlaenges",
+          "published": "Mon, 21 Dec 2026 07:45:01 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Teenageres varetægtsfængsling i Hadsten-sag forlænges",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Holdkammerat hylder NHL-dansker efter debut",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Holdkammerat hylder NHL-dansker efter debut",
+          "url": "https://www.dr.dk/nyheder/seneste/holdkammerat-hylder-nhl-dansker-efter-debut",
+          "published": "Mon, 21 Dec 2026 07:17:47 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Holdkammerat hylder NHL-dansker efter debut",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Beskæftigelsen faldt en smule i oktober",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Beskæftigelsen faldt en smule i oktober",
+          "url": "https://www.dr.dk/nyheder/seneste/beskaeftigelsen-faldt-en-smule-i-oktober",
+          "published": "Mon, 21 Dec 2026 07:10:55 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Beskæftigelsen faldt en smule i oktober",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Skuespiller Lance Henriksen er død",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Skuespiller Lance Henriksen er død",
+          "url": "https://www.dr.dk/nyheder/seneste/skuespiller-lance-henriksen-er-doed",
+          "published": "Mon, 21 Dec 2026 06:49:42 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Skuespiller Lance Henriksen er død",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
+          "url": "https://www.dr.dk/nyheder/seneste/politi-personpaakoersel-paa-banegaard-skyldtes-ulykke",
+          "published": "Mon, 21 Dec 2026 05:56:41 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Politi: Personpåkørsel på banegård skyldtes ulykke",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Region Østdanmark får to akutnumre",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Region Østdanmark får to akutnumre",
+          "url": "https://www.dr.dk/nyheder/seneste/region-oestdanmark-faar-akutnumre",
+          "published": "Mon, 21 Dec 2026 05:17:58 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Region Østdanmark får to akutnumre",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "USA's militær dræber fire i bådangreb",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "USA's militær dræber fire i bådangreb",
+          "url": "https://www.dr.dk/nyheder/seneste/usa-s-militaer-draeber-fire-i-baadangreb",
+          "published": "Sun, 20 Dec 2026 14:27:09 GMT",
+          "description": null
+        }
+      ],
+      "summary": "USA's militær dræber fire i bådangreb",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Påkørt cyklist uden for livsfare",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Påkørt cyklist uden for livsfare",
+          "url": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
+          "published": "Sun, 20 Dec 2026 12:34:35 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Påkørt cyklist uden for livsfare",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Dansk rekord slået med 0,01 sekund",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Dansk rekord slået med 0,01 sekund",
+          "url": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
+          "published": "Sun, 20 Dec 2026 11:59:44 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Dansk rekord slået med 0,01 sekund",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Iran forbyder GTA 6",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Iran forbyder GTA 6",
+          "url": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
+          "published": "Sun, 20 Dec 2026 11:26:46 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Iran forbyder GTA 6",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Hullede og ødelagte F-16 kan ikke kæmpe i Ukraine: Nu vil Danmark hjælpe med at få dem på vingerne",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Hullede og ødelagte F-16 kan ikke kæmpe i Ukraine: Nu vil Danmark hjælpe med at få dem på vingerne",
+          "url": "https://ing.dk/artikel/hullede-og-oedelagte-f-16-kan-ikke-kaempe-i-ukraine-nu-vil-danmark-hjaelpe-med-faa-dem-paa-vingerne",
+          "published": "Tue, 22 Dec 2026 05:00:00 +0100",
+          "description": "Mindre end 10 kampfly af typen F-16 er aktive i Ukraine, fordi de donerede fly fra Danmark og Holland står i kø i ugevis for at blive repareret. Nu vil landene hjælpe med vedligeholdelsen af de gamle fly."
+        }
+      ],
+      "summary": "Hullede og ødelagte F-16 kan ikke kæmpe i Ukraine: Nu vil Danmark hjælpe med at få dem på vingerne",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Nyt forsøg med pumpekraftværk – som batterier til »300.000 elbiler«",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Nyt forsøg med pumpekraftværk – som batterier til »300.000 elbiler«",
+          "url": "https://ing.dk/artikel/nyt-forsoeg-med-pumpekraftvaerk-som-batterier-til-300000-elbiler",
+          "published": "Mon, 21 Dec 2026 15:00:00 +0100",
+          "description": "Vattenfall ønsker at ombygge et svensk vandkraftværk til et pumpekraftværk. Det er tidligere blevet afvist af myndighederne, men nu gør selskabet et nyt forsøg."
+        }
+      ],
+      "summary": "Nyt forsøg med pumpekraftværk – som batterier til »300.000 elbiler«",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Videnskabens top 5: Hør, hvorfor ét dansk forskningsresultat skiller sig ud",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Videnskabens top 5: Hør, hvorfor ét dansk forskningsresultat skiller sig ud",
+          "url": "https://ing.dk/artikel/videnskabens-top-5-hoer-hvorfor-et-dansk-forskningsresultat-skiller-sig-ud",
+          "published": "Mon, 21 Dec 2026 14:05:00 +0100",
+          "description": "Danske videnskabsfolk har igen gjort det godt i 2026. Vi peger på de fem mest imponerende og kårer en vinder."
+        }
+      ],
+      "summary": "Videnskabens top 5: Hør, hvorfor ét dansk forskningsresultat skiller sig ud",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Fra kronede dage til dyb krise: Kan Europas bilindustri overleve 2027?",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Fra kronede dage til dyb krise: Kan Europas bilindustri overleve 2027?",
+          "url": "https://ing.dk/artikel/fra-kronede-dage-til-dyb-krise-kan-europas-bilindustri-overleve-2027",
+          "published": "Mon, 21 Dec 2026 14:00:00 +0100",
+          "description": "Året 2026 bød på nedskrivninger, fyringer og lukkede fabrikker hos de europæiske bilgiganter. Enkelte producenter finder små lyspunkter, men fremtiden afhænger i høj grad af benzinprisen og presset fra Kina."
+        }
+      ],
+      "summary": "Fra kronede dage til dyb krise: Kan Europas bilindustri overleve 2027?",
       "summary_type": "headline_digest"
     },
     {
@@ -2638,66 +3433,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Topsoe genopliver en af grundlæggerens største drømme",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Topsoe genopliver en af grundlæggerens største drømme",
-          "url": "https://ing.dk/artikel/topsoe-genopliver-en-af-grundlaeggerens-stoerste-droemme",
-          "published": "Tue, 15 Dec 2026 05:00:00 +0100",
-          "description": "Topsoes brændselsceller er en trist historie. Men den er endnu ikke slut."
-        }
-      ],
-      "summary": "Topsoe genopliver en af grundlæggerens største drømme",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Femern-tunnel er ‘betydeligt forsinket’: Nu bliver kasseret idé vakt til live",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Femern-tunnel er ‘betydeligt forsinket’: Nu bliver kasseret idé vakt til live",
-          "url": "https://ing.dk/artikel/femern-tunnel-er-betydeligt-forsinket-nu-bliver-kasseret-ide-vakt-til-live",
-          "published": "Tue, 15 Dec 2026 05:00:00 +0100",
-          "description": "For ti år siden blev en teknisk løsning fravalgt på Femern-byggeriet, fordi den var for dyr. Nu er den en del af en mulig redningsplan, der skal få tempoet op på Danmarkshistoriens største anlægsprojekt."
-        }
-      ],
-      "summary": "Femern-tunnel er ‘betydeligt forsinket’: Nu bliver kasseret idé vakt til live",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Synspunkt: Politikerne vil have mere ud af dansk produktion – men det koster at få forskning ud på fabriksgulvet",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Synspunkt: Politikerne vil have mere ud af dansk produktion – men det koster at få forskning ud på fabriksgulvet",
-          "url": "https://ing.dk/holdning/politikerne-vil-have-mere-ud-af-dansk-produktion-men-det-koster-faa-forskning-ud-paa-fabriksgulvet",
-          "published": "Mon, 14 Dec 2026 14:30:00 +0100",
-          "description": "Politikerne har store ambitioner på produktionsindustriens vegne. Industrien skal bidrage til den grønne omstilling, styrke Danmarks konkurrenceevne og mobilisere i en tid, hvor vores sikkerhed og forsyningssikkerhed er under pres.Men politikerne kan ikke blive ved med at skrue op for forventningerne til dansk produktionsindustri uden også at skrue op for ambitionerne for de faglige miljøer, der skal hjælpe industrien med at indfri dem.Under én procent af forskningsårsværkene på de offentlige forskningsinstitutioner ligger inden for maskinkonstruktion og produktionsteknik."
-        }
-      ],
-      "summary": "Synspunkt: Politikerne vil have mere ud af dansk produktion – men det koster at få forskning ud på fabriksgulvet",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Ingeniørens læsere revsede atomkraft-rapport: Nu svarer forfatter igen",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Ingeniørens læsere revsede atomkraft-rapport: Nu svarer forfatter igen",
-          "url": "https://ing.dk/artikel/ingenioerens-laesere-revsede-atomkraft-rapport-nu-svarer-forfatter-igen",
-          "published": "Mon, 14 Dec 2026 14:18:29 +0100",
-          "description": "Ingeniørens læsere har revset et finsk konsulenthus, som spår store besparelser ved atomkraft i Danmark."
-        }
-      ],
-      "summary": "Ingeniørens læsere revsede atomkraft-rapport: Nu svarer forfatter igen",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
       "sources": [
         {
@@ -3298,6 +4033,141 @@
     },
     {
       "section": "Videnskab",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+          "published": "Mon, 21 Dec 2026 23:43:48 +0000",
+          "description": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]"
+        }
+      ],
+      "summary": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "NASA Awards Contracts to Expand Moon Base Development",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "published": "Mon, 21 Dec 2026 22:06:50 +0000",
+          "description": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]"
+        }
+      ],
+      "summary": "NASA Awards Contracts to Expand Moon Base Development",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+          "published": "Mon, 21 Dec 2026 21:27:20 +0000",
+          "description": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]"
+        }
+      ],
+      "summary": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "NASA Looks Ahead to Moon Base Mission Control",
+          "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+          "published": "Mon, 21 Dec 2026 21:05:16 +0000",
+          "description": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control."
+        }
+      ],
+      "summary": "NASA Looks Ahead to Moon Base Mission Control",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+          "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+          "published": "Mon, 21 Dec 2026 20:28:21 +0000",
+          "description": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use."
+        }
+      ],
+      "summary": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+          "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+          "published": "Mon, 21 Dec 2026 20:25:40 +0000",
+          "description": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all."
+        }
+      ],
+      "summary": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+          "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+          "published": "Mon, 21 Dec 2026 19:56:24 +0000",
+          "description": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]"
+        }
+      ],
+      "summary": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+          "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+          "published": "Mon, 21 Dec 2026 16:36:57 +0000",
+          "description": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]"
+        }
+      ],
+      "summary": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+          "published": "Mon, 21 Dec 2026 15:00:28 +0000",
+          "description": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature."
+        }
+      ],
+      "summary": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
       "sources": [
         {
@@ -3309,141 +4179,6 @@
         }
       ],
       "summary": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-          "published": "Sun, 20 Dec 2026 05:05:00 +0000",
-          "description": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]"
-        }
-      ],
-      "summary": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-          "published": "Sat, 19 Dec 2026 05:05:00 +0000",
-          "description": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]"
-        }
-      ],
-      "summary": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-          "published": "Sat, 19 Dec 2026 03:21:02 +0000",
-          "description": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]"
-        }
-      ],
-      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-          "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-          "published": "Fri, 18 Dec 2026 23:22:21 +0000",
-          "description": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”"
-        }
-      ],
-      "summary": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-          "published": "Fri, 18 Dec 2026 20:21:49 +0000",
-          "description": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]"
-        }
-      ],
-      "summary": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "NASA Takes Quantum Communications to Skies",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "NASA Takes Quantum Communications to Skies",
-          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-          "published": "Fri, 18 Dec 2026 19:22:10 +0000",
-          "description": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]"
-        }
-      ],
-      "summary": "NASA Takes Quantum Communications to Skies",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Space Station Festivities",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Space Station Festivities",
-          "url": "https://www.nasa.gov/image-article/space-station-festivities/",
-          "published": "Fri, 18 Dec 2026 17:10:13 +0000",
-          "description": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA"
-        }
-      ],
-      "summary": "Space Station Festivities",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-          "published": "Fri, 18 Dec 2026 16:56:28 +0000",
-          "description": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]"
-        }
-      ],
-      "summary": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "EIC: Earth Science Technology Office",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "EIC: Earth Science Technology Office",
-          "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-          "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-          "description": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]"
-        }
-      ],
-      "summary": "EIC: Earth Science Technology Office",
       "summary_type": "headline_digest"
     },
     {
@@ -3559,14 +4294,5 @@
       "summary_type": "headline_digest"
     }
   ],
-  "errors": [
-    {
-      "source": "DR Politik",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "DR",
-      "error": "HTTP Error 403: Forbidden"
-    }
-  ]
+  "errors": []
 }
