@@ -70,3 +70,7 @@
 ## 2026-12-17 · 20B · Eksternt startsignal
 
 - Afprøvet isoleret indsamling via .github/workflows/rss20.yml og verificeret filoverførsel. En kørsel måler ikke daglig stabilitet.
+
+## 22. december 2026 · 09 på dev/avis-09
+
+20B afprøver op til 42 åbne artikler i samme indsamling. Korte uddrag i sources[].excerpt09 er ubetroet kildetekst til manuel redaktionel kontrol. RSS bevares ved fejl. Ingen fulde artikeltekster gemmes. Kørsel på denne gren tæller kun som levering ved faktisk privat udgivelse.

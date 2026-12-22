@@ -163,3 +163,7 @@ Isoleret genafspilning med 642a966 og 5e2d56c. Første tjek 05.04.32, derefter h
 [20B](https://github.com/Blood3000/morgenavisen/actions/runs/50043252290) er et isoleret forsøg på dev/avis-1ab. Et eksternt push blev indledt 11.33.45 UTC, kørslen oprettet 11.33.54 og RSS-filen færdig 11.34.09. 266 opslag og ingen rapporterede kildefejl. ZIP hentet og SHA-256 kontrolleret. 96 unikke kildeadresser havde en beskrivelse og et tidspunkt inden for det seneste døgn. Ingen måling af uovervåget levering endnu. Ved genprøve ændres kun tests/start20.txt. Workflowet har læseadgang, benytter tom arbejdsmappe og afleverer rss20 med én dags opbevaring. Ingen ændring af main eller stabilitetstest.
 
 20C lokalt med samme fil og midlertidig SQLite. Afbrydelse inden commit efterlod køposten åben, næste proces registrerede 266 opslag, gentagelsen oprettede ingen ny række. Forudsætter varigt fælles lager. Ingen afprøvning hos Render. 88 regressionstest bestået.
+
+## 22. december 2026 · 09 på dev/avis-09
+
+20B afprøver op til 42 åbne artikler i samme indsamling. Korte uddrag i sources[].excerpt09 er ubetroet kildetekst til manuel redaktionel kontrol. RSS bevares ved fejl. Ingen fulde artikeltekster gemmes. Kørsel på denne gren tæller kun som levering ved faktisk privat udgivelse.

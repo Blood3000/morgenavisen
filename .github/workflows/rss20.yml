@@ -1,7 +1,7 @@
 name: Isolated RSS 20B
 on:
   push:
-    branches: [dev/avis-1ab]
+    branches: [dev/avis-09]
     paths: [.github/workflows/rss20.yml, tests/start20.txt]
 permissions:
   contents: read
@@ -23,6 +23,7 @@ jobs:
           cd "$RUNNER_TEMP/isolated"
           date -u
           python -B "$GITHUB_WORKSPACE/scripts/collect.py" > collect.log
+          timeout 55 python -B "$GITHUB_WORKSPACE/scripts/edition09.py" data/news.json || echo "09 incomplete, keep RSS"
           python - <<'PY'
           import json,hashlib,os,datetime
           from pathlib import Path
