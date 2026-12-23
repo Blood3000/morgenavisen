@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-23T04:32:02.932867+00:00",
+  "updated": "2026-12-23T10:41:07.277872+00:00",
   "articles": [
+    {
+      "section": "Teknologi",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Why new US chip controls will be all but impossible to enforce",
+          "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 09:57:01 GMT",
+          "description": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
+        }
+      ],
+      "summary": "Why new US chip controls will be all but impossible to enforce",
+      "summary_type": "headline_digest"
+    },
     {
       "section": "Teknologi",
       "title": "Why TV prices are beating inflation",
@@ -183,21 +198,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 18 Dec 2026 07:06:04 GMT",
-          "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
-        }
-      ],
-      "summary": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Tech Life",
       "sources": [
         {
@@ -318,6 +318,51 @@
     },
     {
       "section": "Videnskab",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Dozens killed in second deadly mudslide in Peru in a week",
+          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 10:18:51 GMT",
+          "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
+        }
+      ],
+      "summary": "Dozens killed in second deadly mudslide in Peru in a week",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Final supermoon of 2026 to brighten UK skies tonight",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Final supermoon of 2026 to brighten UK skies tonight",
+          "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 09:18:38 GMT",
+          "description": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness."
+        }
+      ],
+      "summary": "Final supermoon of 2026 to brighten UK skies tonight",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Mistletoe claims world record for its super-sized genome",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Mistletoe claims world record for its super-sized genome",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 06:00:05 GMT",
+          "description": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order."
+        }
+      ],
+      "summary": "Mistletoe claims world record for its super-sized genome",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "Severe weather threatens busy US holiday travel",
       "sources": [
         {
@@ -393,21 +438,6 @@
     },
     {
       "section": "Videnskab",
-      "title": "At least 23 killed in second deadly mudslide in Peru",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "At least 23 killed in second deadly mudslide in Peru",
-          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 18:26:43 GMT",
-          "description": "It comes just five days after at least 25 people were killed in another landslide in the country."
-        }
-      ],
-      "summary": "At least 23 killed in second deadly mudslide in Peru",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "sources": [
         {
@@ -419,21 +449,6 @@
         }
       ],
       "summary": "Festive 1p supermarket veg sale causes farmer fury",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Christmas Eve supermoon to light up UK night sky",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Christmas Eve supermoon to light up UK night sky",
-          "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 13:08:24 GMT",
-          "description": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness."
-        }
-      ],
-      "summary": "Christmas Eve supermoon to light up UK night sky",
       "summary_type": "headline_digest"
     },
     {
@@ -491,31 +506,9 @@
           "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
           "published": "Mon, 21 Dec 2026 22:13:31 GMT",
           "description": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
-        },
-        {
-          "name": "BBC Science",
-          "title": "SpaceX successfully catches booster after Starship rocket launch",
-          "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 08:53:39 GMT",
-          "description": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth."
         }
       ],
       "summary": "SpaceX successfully catches booster after Starship rocket launch",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Winter storm threatens holiday travel in US",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Winter storm threatens holiday travel in US",
-          "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 18:03:26 GMT",
-          "description": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States."
-        }
-      ],
-      "summary": "Winter storm threatens holiday travel in US",
       "summary_type": "headline_digest"
     },
     {
@@ -546,6 +539,21 @@
         }
       ],
       "summary": "Sunrise vigil remembers trees felled by developers",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Christmas Eve supermoon set to light up sky",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Christmas Eve supermoon set to light up sky",
+          "url": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 06:06:07 GMT",
+          "description": "December’s full Moon, known as the Cold Moon, will reach peak fullness at 01:28 in the morning in the UK on Christmas Eve."
+        }
+      ],
+      "summary": "Christmas Eve supermoon set to light up sky",
       "summary_type": "headline_digest"
     },
     {
@@ -685,21 +693,6 @@
     },
     {
       "section": "Videnskab",
-      "title": "SpaceX successfully catches top of huge Starship rocket for first time",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "SpaceX successfully catches top of huge Starship rocket for first time",
-          "url": "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 14 Nov 2026 22:15:52 GMT",
-          "description": "The rocket stage was caught mid air using huge mechanical arms nicknamed \"chopsticks\"."
-        }
-      ],
-      "summary": "SpaceX successfully catches top of huge Starship rocket for first time",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
       "title": "BBC Inside Science",
       "sources": [
         {
@@ -835,6 +828,21 @@
     },
     {
       "section": "Verden",
+      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+          "published": "Wed, 23 Dec 2026 06:00:25 GMT",
+          "description": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year-old Kalahari craton in eastern Botswana. Geologists have long considered these ancient continental cores too cold, too thick and too rigid to tear apart, so what is happening? Continue reading..."
+        }
+      ],
+      "summary": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "US homeland security orders Somali refugees to leave country or be deported",
       "sources": [
         {
@@ -891,21 +899,6 @@
         }
       ],
       "summary": "Storm Diane batters Spain with 20-metre waves",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-          "published": "Sun, 20 Dec 2026 06:00:59 GMT",
-          "description": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, predominantly with people who identify as Ogiek”. Continue reading..."
-        }
-      ],
-      "summary": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
       "summary_type": "headline_digest"
     },
     {
@@ -985,6 +978,51 @@
     },
     {
       "section": "Verden",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "published": "Wed, 23 Dec 2026 10:23:24 GMT",
+          "description": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. . China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Rare earths are used in technology for a range of industries including carmaking, electronics, renewable energy and defence. Continue reading..."
+        }
+      ],
+      "summary": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
+          "url": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
+          "published": "Wed, 23 Dec 2026 08:28:44 GMT",
+          "description": "Auckland’s Wayne Brown apologises to Anna Fifield and says he will attend anger management counselling The mercurial mayor of New Zealand’s largest city has promised to stop drinking at public functions and attend anger management counselling after threatening to kill a journalist who asked about his ties to China. Auckland’s mayor, Wayne Brown, sparked condemnation after unleashing a string of expletives against Anna Fifield at a Christmas event last week. Continue reading..."
+        }
+      ],
+      "summary": "New Zealand mayor vows to stop drinking at events after threatening journalist",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+          "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+          "published": "Wed, 23 Dec 2026 05:12:59 GMT",
+          "description": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry spokesperson said that Japan’s revisions “have provided a guarantee for turning Japan into a war state” and were “diversifying its capability for making a preemptive strike at neighboring countries”. Continue reading..."
+        }
+      ],
+      "summary": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
       "sources": [
         {
@@ -1015,47 +1053,17 @@
     },
     {
       "section": "Verden",
-      "title": "China confirms first Mers virus cases since 2015, including one death",
+      "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "China confirms first Mers virus cases since 2015, including one death",
-          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-          "published": "Mon, 21 Dec 2026 05:58:56 GMT",
-          "description": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said. Continue reading..."
+          "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+          "published": "Wed, 23 Dec 2026 06:42:29 GMT",
+          "description": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C Get our breaking news email , free app or daily news podcast Sydney has been lashed with severe thunderstorms and damaging winds less than a day after heatwave temperatures were recorded across south-eastern Australia. The New South Wales State Emergency Service responded to 437 requests for help between midday and 5.30pm on Wednesday, with about 300 requests coming from Sydney. Almost all jobs related to storm damage, including fallen trees. Continue reading..."
         }
       ],
-      "summary": "China confirms first Mers virus cases since 2015, including one death",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "US Senate passes export-control bill amid Nvidia concerns",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "US Senate passes export-control bill amid Nvidia concerns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-          "published": "Mon, 21 Dec 2026 00:19:42 GMT",
-          "description": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines. Continue reading..."
-        }
-      ],
-      "summary": "US Senate passes export-control bill amid Nvidia concerns",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-          "published": "Sat, 19 Dec 2026 01:17:07 GMT",
-          "description": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit. Continue reading..."
-        }
-      ],
-      "summary": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "summary": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
       "summary_type": "headline_digest"
     },
     {
@@ -1066,7 +1074,7 @@
           "name": "The Guardian",
           "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
           "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-          "published": "Wed, 23 Dec 2026 04:05:09 GMT",
+          "published": "Wed, 23 Dec 2026 04:42:33 GMT",
           "description": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December. It follows the first known incident this year in which people’s bank details were accessed in a government agency hack, at State Trustees Victoria . Continue reading..."
         }
       ],
@@ -1105,21 +1113,6 @@
     },
     {
       "section": "Verden",
-      "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-          "published": "Tue, 22 Dec 2026 22:52:59 GMT",
-          "description": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on Get our breaking news email , free app or daily news podcast Substantial rain and a cool change overnight has helped firefighters battling grassfires in regional Victoria after heatwave temperatures and dangerous conditions sparked blazes across the south-east of Australia on Tuesday. Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for South Australia, Victoria and Tasmania, with capitals hitting close to 40C. Continue reading..."
-        }
-      ],
-      "summary": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
       "sources": [
         {
@@ -1135,17 +1128,32 @@
     },
     {
       "section": "Verden",
-      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-          "published": "Tue, 22 Dec 2026 21:33:45 GMT",
-          "description": "Attacks came the night before Moscow and Kyiv were due to begin the first of three holiday ceasefires Russian strikes on two Ukrainian cities have killed at least seven people, authorities said Tuesday, the night before ​the first of a series of ‌holiday ceasefires was due ‌to go into effect. A three-hour Russian bombardment on the south-eastern city of Zaporizhzhia – under increasingly ferocious attack in recent weeks – killed at least six people and injured nine, including a child, Kyiv said. Continue reading..."
+          "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+          "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+          "published": "Wed, 23 Dec 2026 09:41:01 GMT",
+          "description": "Ex-central bank governor Dejan Šoškić wins nomination after election that followed nearly two years of protests The Serbian student movement that won a historic election in October has nominated the former central bank governor Dejan Šoškić for prime ⁠minister. Candidates ​backed by student protesters secured a landslide victory in the election, capping nearly two years of anti-corruption rallies and overhauling a political system dominated for more than a decade by the former president Aleksandar Vučić. Continue reading..."
         }
       ],
-      "summary": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "summary": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+          "published": "Wed, 23 Dec 2026 07:49:01 GMT",
+          "description": "Ballistic missile attacks launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect. In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram. Continue reading..."
+        }
+      ],
+      "summary": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
       "summary_type": "headline_digest"
     },
     {
@@ -1195,21 +1203,6 @@
     },
     {
       "section": "Verden",
-      "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-          "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-          "published": "Tue, 22 Dec 2026 09:00:02 GMT",
-          "description": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found. NO 2 pollution can come from a wide range of sources, from wood-burning stoves to the industrial burning of fossil fuels. But the leading source is pollution from petrol and diesel vehicles. Continue reading..."
-        }
-      ],
-      "summary": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
       "sources": [
         {
@@ -1218,9 +1211,16 @@
           "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
           "published": "Wed, 23 Dec 2026 00:57:38 GMT",
           "description": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank. In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, indicating they had not seriously discussed an escalation of combat operations against Tehran. Continue reading..."
+        },
+        {
+          "name": "BBC",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 06:15:28 GMT",
+          "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
         }
       ],
-      "summary": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "summary": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot / No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "summary_type": "headline_digest"
     },
     {
@@ -1232,7 +1232,7 @@
           "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
           "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
           "published": "Tue, 22 Dec 2026 18:01:51 GMT",
-          "description": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading..."
+          "description": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied Cold weather inflicts more misery on Gaza - in pictures The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading..."
         }
       ],
       "summary": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
@@ -1360,77 +1360,77 @@
     },
     {
       "section": "Verden",
-      "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
+      "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
-          "published": "Wed, 23 Dec 2026 00:14:09 GMT",
-          "description": "Rescue plan would have slashed 43 constabularies to nine, but Burnham now expected to compromise on 20 or more Senior police chiefs are increasingly fearful Andy Burnham will compromise on a radical plan to slash the number of forces across England and Wales to nine, and instead reduce the total by half. The prime minister plans to condense the existing 43 police constabularies in England and Wales to a “minimum of 20”, the Times reported on Tuesday. Continue reading..."
+          "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+          "published": "Wed, 23 Dec 2026 10:24:44 GMT",
+          "description": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leaders This afternoon I will be answering questions from readers. Please post your questions below the line (comments are open today), and I will be answering from about 2pm until 5pm. This is the latest in a regular Conversations series where Guardian journalists answer questions from readers. I last did a Q&A about a month ago but, given that we are not exactly overflowing with news today, I should have a bit more time today to devote to replies. If there was another byelection that came up immediately, I probably wouldn’t run in it for two reasons. One, I think I deserve a little bit of a break from campaigns. But second, more importantly, I think the Green party has to be more than just one figurehead, and actually, I think it’s a moment to platform other people and spotlight other people. That being said, if it was in east London, somewhere where I live or very close to where I live, I might be tempted. Continue reading..."
         }
       ],
-      "summary": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
+      "summary": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
+      "title": "Comedian Lucy Beaumont to deliver Channel 4’s alternative Christmas message",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
-          "published": "Tue, 22 Dec 2026 22:32:56 GMT",
-          "description": "Deceased understood to have been driving car involved in late-night single-vehicle crash in south-east London A 17-year-old boy has died after being found with stab wounds following a car crash at a roundabout in Greenwich, south-east London. The Metropolitan police have launched a murder investigation, with detectives carrying out inquiries and appealing for information. No arrests have been made yet. Continue reading..."
+          "title": "Comedian Lucy Beaumont to deliver Channel 4’s alternative Christmas message",
+          "url": "https://www.theguardian.com/media/2026/dec/23/lucy-beaumont-channel-4-alternative-christmas-message-david-walliams",
+          "published": "Wed, 23 Dec 2026 09:42:15 GMT",
+          "description": "Star who spoke out on David Walliams will urge people to confront workplace abuse in Christmas Day broadcast The comedian Lucy Beaumont, who helped blow the whistle on David Walliams, will urge people to confront workplace abuse in Channel 4’s alternative Christmas message. Beaumont revealed after publication of a Guardian and ITV News investigation that she had intervened to support a junior TV worker who has raised concerns about the former Britain’s Got Talent judge. Continue reading..."
         }
       ],
-      "summary": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
+      "summary": "Comedian Lucy Beaumont to deliver Channel 4’s alternative Christmas message",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Rape support hotlines ‘inundated’ with calls after Joanne Young case",
+      "title": "Plan to close a women’s prison in England shelved as recalls surge",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Rape support hotlines ‘inundated’ with calls after Joanne Young case",
-          "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
-          "published": "Tue, 22 Dec 2026 19:52:54 GMT",
-          "description": "Comments by Rape Crisis England & Wales chief come as police renew appeal for information about seventh suspect in case Rape support lines have been inundated with calls following the Joanne Young drug rape trial and other high-profile abuse cases, the chief executive of Rape Crisis England & Wales (RCEW) has said. Speaking as police renewed an appeal for information about a seventh, unknown suspect accused of abusing Young while she was drugged and unconscious, Ciara Bergman said it was “inevitable” that there would be many more cases of drug rape than were known about. Continue reading..."
+          "title": "Plan to close a women’s prison in England shelved as recalls surge",
+          "url": "https://www.theguardian.com/society/2026/dec/23/plan-to-close-a-womens-prison-in-england-shelved-as-recalls-surge",
+          "published": "Wed, 23 Dec 2026 09:00:30 GMT",
+          "description": "Projections show number of female prisoners exceeding capacity next year, sources say A Labour ambition to close one of the 12 female prisons in England has stalled amid a large increase in the number of women offending, and the “astonishing” number being recalled to jail. Catherine McKinnell, the prisons minister, told the Guardian she was not aware of any proposal to close a women’s jail. Continue reading..."
         }
       ],
-      "summary": "Rape support hotlines ‘inundated’ with calls after Joanne Young case",
+      "summary": "Plan to close a women’s prison in England shelved as recalls surge",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "UK grid operator says it may need more cash as balancing costs rise",
+      "title": "‘Nonsense’: Polanski rejects criticism over handling of Zionism motion",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "UK grid operator says it may need more cash as balancing costs rise",
-          "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
-          "published": "Tue, 22 Dec 2026 19:32:42 GMT",
-          "description": "Neso facing price spikes from green-power bottlenecks amid claims of cover-ups and poor governance Great Britain’s power grid operator has said it may need more cash amid soaring costs of keeping the lights on. The National Energy System Operator (Neso) said it was “likely to require further sources of liquidity” from the government or higher fees for energy companies before April in its annual report. Continue reading..."
+          "title": "‘Nonsense’: Polanski rejects criticism over handling of Zionism motion",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party",
+          "published": "Wed, 23 Dec 2026 09:00:29 GMT",
+          "description": "The leader of the Green party in England and Wales also says he is likely to sit out any upcoming byelections in order to ‘platform other people’ Zack Polanski has said he is likely to sit out any upcoming parliamentary byelections as a way to “platform other people” in the Greens, saying he also needs a break after a particularly hectic campaigning period as party leader. Speaking to the Guardian at the end of a year that has brought major successes but also turmoil for the Greens, Polanski pushed back strongly against the idea he could have shown more leadership over the contentious “Zionism is racism” motion, calling this “nonsense”. Continue reading..."
         }
       ],
-      "summary": "UK grid operator says it may need more cash as balancing costs rise",
+      "summary": "‘Nonsense’: Polanski rejects criticism over handling of Zionism motion",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "title": "‘Greens will rise again’: why Zack Polanski believes his party is still relevant – podcast",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
-          "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
-          "published": "Tue, 22 Dec 2026 18:00:09 GMT",
-          "description": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the Guardian has been told. Treasury officials have warned No 10 and the Department for Environment, Food and Rural Affairs that strict new rules governing bonuses and penalties for pollution at water companies are likely to result in the £80-90bn in liabilities for England and Wales’s entire water sector being added to the government’s balance sheet. Continue reading..."
+          "title": "‘Greens will rise again’: why Zack Polanski believes his party is still relevant – podcast",
+          "url": "https://www.theguardian.com/politics/audio/2026/dec/23/zack-polanski-green-party-still-relevant-podcast",
+          "published": "Wed, 23 Dec 2026 09:00:29 GMT",
+          "description": "The leader of the Green party of England and Wales sits down with the Guardian’s Peter Walker to look back at the highs and lows of 2026, from winning the Gorton and Denton byelection to the controversial ‘Zionism is racism’ vote that has caused so much division. How will Zack Polanski shift the narrative in 2027? Watch episodes of Politics Weekly on our YouTube channel here . Continue reading..."
         }
       ],
-      "summary": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "summary": "‘Greens will rise again’: why Zack Polanski believes his party is still relevant – podcast",
       "summary_type": "headline_digest"
     },
     {
@@ -1442,7 +1442,7 @@
           "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
           "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
           "published": "Wed, 23 Dec 2026 02:07:09 GMT",
-          "description": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director, has died aged 96. His Hollywood career spanned more than eight decades. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor died on his ranch in Carmel, California, the seaside town where he once served as mayor. Continue reading..."
+          "description": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Share your tributes and memories of Clint Eastwood Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director, has died aged 96. His Hollywood career spanned more than eight decades. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. Arons said the actor died “among the rolling hills and old growth oaks, madrones and pines” on his ranch in Carmel, California, the seaside town where he once served as mayor. She described Eastwood as “a towering, singular figure in the entertainment industry”. Continue reading..."
         }
       ],
       "summary": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
@@ -1825,62 +1825,107 @@
     },
     {
       "section": "Verden",
-      "title": "What we know about Ukraine's new ballistic missile",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
       "sources": [
         {
           "name": "BBC",
-          "title": "What we know about Ukraine's new ballistic missile",
-          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 20:04:03 GMT",
-          "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 10:15:38 GMT",
+          "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
         }
       ],
-      "summary": "What we know about Ukraine's new ballistic missile",
+      "summary": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "sources": [
         {
           "name": "BBC",
-          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 21:32:03 GMT",
-          "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+          "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 08:03:46 GMT",
+          "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
         }
       ],
-      "summary": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "summary": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
       "sources": [
         {
           "name": "BBC",
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 17:58:06 GMT",
-          "description": "Maradona died while recovering at home from brain surgery to remove a blood clot."
+          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 00:36:26 GMT",
+          "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy"
         }
       ],
-      "summary": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "China and EU criticise US move to restrict AI chip exports",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
       "sources": [
         {
           "name": "BBC",
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 14:38:28 GMT",
-          "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
+          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 09:34:19 GMT",
+          "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
         }
       ],
-      "summary": "China and EU criticise US move to restrict AI chip exports",
+      "summary": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 01:18:57 GMT",
+          "description": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
+        }
+      ],
+      "summary": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 08:04:26 GMT",
+          "description": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+        }
+      ],
+      "summary": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+          "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 00:23:56 GMT",
+          "description": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say."
+        }
+      ],
+      "summary": "Somalia's national airline is back, but for how long can it stay airborne?",
       "summary_type": "headline_digest"
     },
     {
@@ -1896,6 +1941,21 @@
         }
       ],
       "summary": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+          "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 03:03:02 GMT",
+          "description": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
+        }
+      ],
+      "summary": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
       "summary_type": "headline_digest"
     },
     {
@@ -1926,6 +1986,21 @@
         }
       ],
       "summary": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+          "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+        }
+      ],
+      "summary": "What we know about Ukraine's new ballistic missile",
       "summary_type": "headline_digest"
     },
     {
@@ -2035,6 +2110,21 @@
     },
     {
       "section": "Verden",
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Inside Trump's $25m deal to buy American Red Cross building",
+          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 23:17:10 GMT",
+          "description": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving."
+        }
+      ],
+      "summary": "Inside Trump's $25m deal to buy American Red Cross building",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Inside the fight to stop Ebola spreading in DR Congo",
       "sources": [
         {
@@ -2125,6 +2215,21 @@
     },
     {
       "section": "Verden",
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+          "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 00:24:28 GMT",
+          "description": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison."
+        }
+      ],
+      "summary": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
       "sources": [
         {
@@ -2169,18 +2274,48 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "Why Canada is asking citizens to keep cash on hand",
+      "section": "Danmark",
+      "title": "Kunder med bestillinger hos Føtex og Bilka har fået lækket oplysninger",
       "sources": [
         {
-          "name": "BBC",
-          "title": "Why Canada is asking citizens to keep cash on hand",
-          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 21 Dec 2026 23:02:47 GMT",
-          "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks."
+          "name": "DR",
+          "title": "Kunder med bestillinger hos Føtex og Bilka har fået lækket oplysninger",
+          "url": "https://www.dr.dk/nyheder/seneste/kunder-med-bestillinger-hos-foetex-og-bilka-har-faaet-laekket-oplysninger",
+          "published": "Wed, 23 Dec 2026 10:06:59 GMT",
+          "description": null
         }
       ],
-      "summary": "Why Canada is asking citizens to keep cash on hand",
+      "summary": "Kunder med bestillinger hos Føtex og Bilka har fået lækket oplysninger",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Uefa-præsident stiller spørgsmål til Rusland-boykot",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Uefa-præsident stiller spørgsmål til Rusland-boykot",
+          "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13093276#liveblog-embed",
+          "published": "Wed, 23 Dec 2026 09:47:49 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Uefa-præsident stiller spørgsmål til Rusland-boykot",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Kenya er erklæret fri for ebola",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Kenya er erklæret fri for ebola",
+          "url": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
+          "published": "Wed, 23 Dec 2026 07:25:04 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Kenya er erklæret fri for ebola",
       "summary_type": "headline_digest"
     },
     {
@@ -2439,48 +2574,63 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
+      "section": "Teknologi",
+      "title": "Se eksperternes bud: Sådan ser julefrokosten ud om 25 år",
       "sources": [
         {
-          "name": "DR",
-          "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
-          "url": "https://www.dr.dk/nyheder/seneste/ombudsmand-generelle-udfordringer-i-anbringelsessager",
-          "published": "Mon, 21 Dec 2026 12:58:22 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Se eksperternes bud: Sådan ser julefrokosten ud om 25 år",
+          "url": "https://ing.dk/artikel/se-eksperternes-bud-saadan-ser-julefrokosten-ud-om-25-aar-0",
+          "published": "Wed, 23 Dec 2026 11:00:00 +0100",
+          "description": "Med tre spændende gæster omkring bordet holdt vi 'fremtidens julefrokost' på Ingeniøren. Se med her, hvordan det foregik, da der bl.a. blev serveret mock duck, leverpostej af kokosolie og laks af ærteprotein."
         }
       ],
-      "summary": "Ombudsmand: Generelle udfordringer i anbringelsessager",
+      "summary": "Se eksperternes bud: Sådan ser julefrokosten ud om 25 år",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
+      "section": "Teknologi",
+      "title": "Ny måde at bremse cyberangreb på? AI-agenter blev distraheret af Tetris og Pong",
       "sources": [
         {
-          "name": "DR",
-          "title": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
-          "url": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-vil-kaere-niels-holck-afgoerelse",
-          "published": "Mon, 21 Dec 2026 12:57:45 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Ny måde at bremse cyberangreb på? AI-agenter blev distraheret af Tetris og Pong",
+          "url": "https://ing.dk/artikel/ny-maade-bremse-cyberangreb-paa-ai-agenter-blev-distraheret-af-tetris-og-pong",
+          "published": "Wed, 23 Dec 2026 10:33:37 +0100",
+          "description": "I en undersøgelse blev AI-agenter, som fik besked på at hacke, opslugt af Tetris, Pong og Frogger."
         }
       ],
-      "summary": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
+      "summary": "Ny måde at bremse cyberangreb på? AI-agenter blev distraheret af Tetris og Pong",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Tusinder var uden strøm i Værløse og Ballerup",
+      "section": "Teknologi",
+      "title": "Klimaminister slår til mod datacentres gas-løsning: Uklart om biogas er et smuthul",
       "sources": [
         {
-          "name": "DR",
-          "title": "Tusinder var uden strøm i Værløse og Ballerup",
-          "url": "https://www.dr.dk/nyheder/seneste/tusinder-var-uden-stroem-i-vaerloese-og-ballerup",
-          "published": "Mon, 21 Dec 2026 12:30:42 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Klimaminister slår til mod datacentres gas-løsning: Uklart om biogas er et smuthul",
+          "url": "https://ing.dk/artikel/klimaminister-slaar-til-mod-datacentres-gas-loesning-uklart-om-biogas-er-et-smuthul",
+          "published": "Wed, 23 Dec 2026 08:34:53 +0100",
+          "description": "Datacentre er blevet sendt bagerst i køen til elnettet. Derfor har flere projekter vist interesse for selv at producere strøm på gasdrevne turbiner. Nu lukker klimaministeren for den mulighed."
         }
       ],
-      "summary": "Tusinder var uden strøm i Værløse og Ballerup",
+      "summary": "Klimaminister slår til mod datacentres gas-løsning: Uklart om biogas er et smuthul",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Virker tech-halsbånd mod ulve?: Forsøg på gedeflokke tyder på det",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Virker tech-halsbånd mod ulve?: Forsøg på gedeflokke tyder på det",
+          "url": "https://ing.dk/artikel/virker-tech-halsbaand-mod-ulve-forsoeg-paa-gedeflokke-tyder-paa-det",
+          "published": "Wed, 23 Dec 2026 08:24:59 +0100",
+          "description": "På baggrund af et nyt studie, hvor lydhalsbånd holder ulvene på afstand af italienske geder, vil ministeren for natur og dyrevelfærd nu undersøge, om teknologien kan bruges til at beskytte husdyr mod ulveangreb i Danmark."
+        }
+      ],
+      "summary": "Virker tech-halsbånd mod ulve?: Forsøg på gedeflokke tyder på det",
       "summary_type": "headline_digest"
     },
     {
@@ -3238,66 +3388,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Synspunkt: Forsvarsindustrien behøver en testpartner fra fabriksgulv til frontlinjen",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Synspunkt: Forsvarsindustrien behøver en testpartner fra fabriksgulv til frontlinjen",
-          "url": "https://ing.dk/holdning/forsvarsindustrien-behoever-en-testpartner-fra-fabriksgulv-til-frontlinjen",
-          "published": "Wed, 16 Dec 2026 10:45:00 +0100",
-          "description": "Forsvarsminister Jeppe Bruus har flere gange peget på, at innovation og teknologi er afgørende kampkraft på den moderne kampplads – og til det er der brug for samarbejde mellem erhvervslivet, forskningsinstitutioner og forsvaret. Der er nu kommet handling bag ordene, da Forsvarets tunge brigade bliver styrket med flere droner og antidrone-våben, og Søværnet får nye teknologiske løsninger til at overvåge danske stræder og farvande.Når både ny teknologi og tempo fylder i regeringens forsvarsambitioner er det med god grund."
-        }
-      ],
-      "summary": "Synspunkt: Forsvarsindustrien behøver en testpartner fra fabriksgulv til frontlinjen",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Vestas ånder lettet op: Derfor knækkede kæmpevinge",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Vestas ånder lettet op: Derfor knækkede kæmpevinge",
-          "url": "https://ing.dk/artikel/vestas-aander-lettet-op-derfor-knaekkede-kaempevinge",
-          "published": "Wed, 16 Dec 2026 10:00:00 +0100",
-          "description": "Ulykken med en vindmøllevinge, som knækkede tidligere på måneden, skyldes ifølge Vestas ikke en designfejl."
-        }
-      ],
-      "summary": "Vestas ånder lettet op: Derfor knækkede kæmpevinge",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Elprisen dykker: Men det betaler sig stadig at overveje forbruget",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Elprisen dykker: Men det betaler sig stadig at overveje forbruget",
-          "url": "https://ing.dk/artikel/elprisen-dykker-men-det-betaler-sig-stadig-overveje-forbruget",
-          "published": "Wed, 16 Dec 2026 09:27:46 +0100",
-          "description": "Hvis man vil spare kroner og ører på at oplade sin elbil, bør man væbne sig med tålmodighed."
-        }
-      ],
-      "summary": "Elprisen dykker: Men det betaler sig stadig at overveje forbruget",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Blød magt preller af på Rusland: Vi skal finde en hårdere kurs, mener ekspert",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Blød magt preller af på Rusland: Vi skal finde en hårdere kurs, mener ekspert",
-          "url": "https://ing.dk/artikel/bloed-magt-preller-af-paa-rusland-vi-skal-finde-en-haardere-kurs-mener-ekspert",
-          "published": "Wed, 16 Dec 2026 05:00:00 +0100",
-          "description": "Det nytter ikke at blot lukke et russisk konsulat, når landet har udretter sabotage. Det får kun Rusland til at fremstå stærkere, end det er. Ekspert efterlyser konkret gengældelse."
-        }
-      ],
-      "summary": "Blød magt preller af på Rusland: Vi skal finde en hårdere kurs, mener ekspert",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
       "sources": [
         {
@@ -3913,6 +4003,21 @@
     },
     {
       "section": "Videnskab",
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+          "published": "Wed, 23 Dec 2026 05:05:00 +0000",
+          "description": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]"
+        }
+      ],
+      "summary": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
       "sources": [
         {
@@ -4044,21 +4149,6 @@
         }
       ],
       "summary": "NASA Looks Ahead to Moon Base Mission Control",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-          "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-          "published": "Mon, 21 Dec 2026 20:28:21 +0000",
-          "description": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use."
-        }
-      ],
-      "summary": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
       "summary_type": "headline_digest"
     },
     {
