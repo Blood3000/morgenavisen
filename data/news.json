@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T04:19:26.989080+00:00",
+  "updated": "2026-12-25T10:58:05.213108+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -318,6 +318,28 @@
     },
     {
       "section": "Videnskab",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+          "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 09:14:22 GMT",
+          "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
+        },
+        {
+          "name": "BBC Science",
+          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+          "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 22:02:12 GMT",
+          "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island."
+        }
+      ],
+      "summary": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "sources": [
         {
@@ -344,21 +366,6 @@
         }
       ],
       "summary": "DR Congo floods kill at least 115 in Kinshasa",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-          "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 22:02:12 GMT",
-          "description": "A Scots-based scientist is spending her Christmas Day working on Christmas Island."
-        }
-      ],
-      "summary": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
       "summary_type": "headline_digest"
     },
     {
@@ -498,17 +505,17 @@
     },
     {
       "section": "Videnskab",
-      "title": "Final supermoon of 2026 to brighten UK skies tonight",
+      "title": "How the West's new animal arrivals are settling in",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "Final supermoon of 2026 to brighten UK skies tonight",
-          "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 23 Dec 2026 09:18:38 GMT",
-          "description": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness."
+          "title": "How the West's new animal arrivals are settling in",
+          "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 08:32:25 GMT",
+          "description": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals."
         }
       ],
-      "summary": "Final supermoon of 2026 to brighten UK skies tonight",
+      "summary": "How the West's new animal arrivals are settling in",
       "summary_type": "headline_digest"
     },
     {
@@ -573,21 +580,6 @@
     },
     {
       "section": "Videnskab",
-      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-          "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 01:03:42 GMT",
-          "description": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate."
-        }
-      ],
-      "summary": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
       "title": "Christmas supermoon shines in festive skies",
       "sources": [
         {
@@ -629,21 +621,6 @@
         }
       ],
       "summary": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "2026 expected to be UK's warmest year on record, Met Office says",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "2026 expected to be UK's warmest year on record, Met Office says",
-          "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 00:51:09 GMT",
-          "description": "This year is expected to beat the record average annual temperature for the second year in a row."
-        }
-      ],
-      "summary": "2026 expected to be UK's warmest year on record, Met Office says",
       "summary_type": "headline_digest"
     },
     {
@@ -1008,6 +985,21 @@
     },
     {
       "section": "Verden",
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+          "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+          "published": "Fri, 25 Dec 2026 05:00:46 GMT",
+          "description": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur. It was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work. Continue reading..."
+        }
+      ],
+      "summary": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
       "sources": [
         {
@@ -1068,17 +1060,32 @@
     },
     {
       "section": "Verden",
-      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-          "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-          "published": "Wed, 23 Dec 2026 05:12:59 GMT",
-          "description": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry spokesperson said that Japan’s revisions “have provided a guarantee for turning Japan into a war state” and were “diversifying its capability for making a preemptive strike at neighboring countries”. Continue reading..."
+          "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+          "published": "Fri, 25 Dec 2026 08:50:57 GMT",
+          "description": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent earlier this week, sweeping away heatwave conditions. Over two days, maximum temperatures across much of low-lying south-eastern Australia fell from the high 30sC -low 40sC on Tuesday to about 20-25C on Christmas Eve, 5-15C below average. Sydney is forecast to reach just 21C on Friday, which would be its coolest Christmas Day for 14 years. Over the higher ground of New South Wales, temperatures fell below zero on the morning of Christmas Eve, turning rain to snow above about 1,700m, which settled on peaks and villages. While further rain and cool conditions are expected on Christmas Day, strengthening and increasingly easterly winds are likely to bring less cold maritime air to the highest ground, reducing the chances of snow. Mainland Australia last had significant Christmas Day snow in 2006. Continue reading..."
         }
       ],
-      "summary": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+      "summary": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
+          "published": "Fri, 25 Dec 2026 05:24:13 GMT",
+          "description": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are stuck in police station cells, waiting on judges in cyberspace to decide their fates. The New South Wales bail division courts are some of the only institutions in Australia that continue operating on Christmas Day. Continue reading..."
+        }
+      ],
+      "summary": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
       "summary_type": "headline_digest"
     },
     {
@@ -1089,8 +1096,8 @@
           "name": "The Guardian",
           "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
           "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-          "published": "Fri, 25 Dec 2026 03:28:29 GMT",
-          "description": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast have shivered through a wet – if not white – Christmas morning, in Western Australia the day is likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state. Continue reading..."
+          "published": "Fri, 25 Dec 2026 04:15:30 GMT",
+          "description": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast shivered through a wet – if not white – Christmas morning, in Western Australia the day was likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state. Continue reading..."
         }
       ],
       "summary": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
@@ -1128,32 +1135,17 @@
     },
     {
       "section": "Verden",
-      "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
-          "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
-          "published": "Thu, 24 Dec 2026 14:00:26 GMT",
-          "description": "As property prices in Australia’s capital cities and elsewhere continue dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email , free app or daily news podcast Australia’s biggest property price drop in decades is set to deepen in 2027, according to forecasts, giving first home buyers hope of entering the market but providing little relief for owners and renters. Prices are expected to keep falling in most capital cities, before an anticipated mid-year interest rate cut from the Reserve Bank halts the downturn. Continue reading..."
+          "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+          "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+          "published": "Fri, 25 Dec 2026 08:00:47 GMT",
+          "description": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services. Even Italy, which for years has courted the wealthy with a generous flat tax regime on overseas income, has debated an “exit tax” on high-net-worth individuals leaving the country this year. Continue reading..."
         }
       ],
-      "summary": "When will house prices stop falling in Australia? Your burning property questions, answered",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
-          "published": "Thu, 24 Dec 2026 08:50:31 GMT",
-          "description": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcast The bodies of three children have been found during a major search operation for a group of five people after a boat failed to return from checking cray pots off Tasmania’s east coast. Two men, along with three children aged 11, 12 and 14, were on board when the boat left Bicheno at about 6.45am on Wednesday, Tasmania police commander Jason Elmer said. Continue reading..."
-        }
-      ],
-      "summary": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
+      "summary": "Could an exit tax end Italy’s position as a haven for the super-rich?",
       "summary_type": "headline_digest"
     },
     {
@@ -1218,17 +1210,17 @@
     },
     {
       "section": "Verden",
-      "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
-          "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-          "published": "Thu, 24 Dec 2026 07:55:50 GMT",
-          "description": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco, in a deal that values the cigarette maker at £30.2bn. The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, had already rebuffed four earlier offers as part of an escalating takeover campaign from the two companies. Continue reading..."
+          "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+          "published": "Fri, 25 Dec 2026 06:00:44 GMT",
+          "description": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration of the US’s endorsement of that policy than Washington now building its embassy in East Jerusalem on land that was taken from some of the city’s most prominent Palestinian families. Continue reading..."
         }
       ],
-      "summary": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+      "summary": "Alarm at US building new Jerusalem embassy on Palestinian land",
       "summary_type": "headline_digest"
     },
     {
@@ -1293,17 +1285,17 @@
     },
     {
       "section": "Verden",
-      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-          "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-          "published": "Tue, 22 Dec 2026 18:01:51 GMT",
-          "description": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied Cold weather inflicts more misery on Gaza - in pictures The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading..."
+          "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+          "published": "Fri, 25 Dec 2026 05:00:43 GMT",
+          "description": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at the government mounts over the slow pace of reconstruction. The floods that struck Nepal in late August were one of the deadliest natural disasters ever to hit the small Himalayan country, and it has struggled to deal with the unprecedented scale and cost of the destruction. Continue reading..."
         }
       ],
-      "summary": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "summary": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
       "summary_type": "headline_digest"
     },
     {
@@ -1368,62 +1360,17 @@
     },
     {
       "section": "Verden",
-      "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
+      "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
-          "published": "Wed, 16 Dec 2026 12:00:39 GMT",
-          "description": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up By the night of 9 February 2011, the war in Afghanistan had reached its height. Members of an SAS squadron descended on a compound in Musa Qala, Helmand province, under the cover of darkness. They were searching for a mid-level Taliban commander – a name on the elite special forces unit’s list of targets for capture. Minutes after engaging the enemy, eight Afghans lay dead, one of them a 15-year-old boy. Continue reading..."
+          "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
+          "published": "Fri, 25 Dec 2026 10:30:52 GMT",
+          "description": "King Charles expected to lead other members ​of the royal family at traditional service in Sandringham Queen Camilla will miss the royal ⁠family’s traditional Christmas Day church service as she recovers ⁠from flu, ⁠Buckingham ​Palace said. “Her Majesty is recovering from a seasonal flu virus ⁠and has been advised by doctors to prioritise rest,” a palace spokesperson said. Continue reading..."
         }
       ],
-      "summary": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Kate says need for connection ‘never greater’ in Christmas message",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Kate says need for connection ‘never greater’ in Christmas message",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
-          "published": "Thu, 24 Dec 2026 23:31:04 GMT",
-          "description": "Princess of Wales hails ‘greatest gift’ of supporting others during television broadcast of her annual carol service The Princess of Wales has said the “need for genuine human connection has never been greater” in a Christmas message. Catherine said there were “times when grief, illness, loneliness and anxiety touch all our lives” during a televised broadcast of her annual carol service. Continue reading..."
-        }
-      ],
-      "summary": "Kate says need for connection ‘never greater’ in Christmas message",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
-          "published": "Thu, 24 Dec 2026 20:47:19 GMT",
-          "description": "Man declared dead at scene of collision in Hayes Lane, Bromley An 18-year-old man has died after being hit by a police car in south London, with the police watchdog launching an investigation into the collision. The Metropolitan police said that at around 6pm on 23 December, two marked police vehicles were responding to an emergency call when one of the vehicles was involved in a collision with a pedestrian on Hayes Lane in Bromley. Continue reading..."
-        }
-      ],
-      "summary": "Pedestrian, 18, dies after being hit by marked police car in south London",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
-          "published": "Thu, 24 Dec 2026 18:55:36 GMT",
-          "description": "Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash A 19-year-old man has been arrested on suspicion of murder after a 17-year-old boy was found with stab wounds following a car crash in south-east London. The Metropolitan police said the man was arrested on Thursday and remained in custody. Continue reading..."
-        }
-      ],
-      "summary": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+      "summary": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
       "summary_type": "headline_digest"
     },
     {
@@ -1434,7 +1381,7 @@
           "name": "The Guardian",
           "title": "Several UK festive swims cancelled over new water safety guidelines",
           "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-          "published": "Thu, 24 Dec 2026 18:29:53 GMT",
+          "published": "Fri, 25 Dec 2026 09:45:58 GMT",
           "description": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire, Cornwall and Cumbria have all referenced “recent changes” to RNLI guidance on organised events as a reason for their cancellation. Continue reading..."
         }
       ],
@@ -1443,17 +1390,47 @@
     },
     {
       "section": "Verden",
-      "title": "Planned strike by tube workers on New Year’s Eve called off",
+      "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Planned strike by tube workers on New Year’s Eve called off",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
-          "published": "Thu, 24 Dec 2026 18:16:54 GMT",
-          "description": "Union says it has secured ‘sufficient concessions’ from TfL amid dispute over a former worker’s dismissal A planned strike by London Underground workers on New Year’s Eve has been suspended. Members of the Transport Salaried Staffs’ Association (TSSA) union were due to strike on the Piccadilly line control room from midday on 31 December, in a dispute over the dismissal of a former colleague. Owing to shared infrastructure, the Piccadilly line and parts of the District line would have been affected. Continue reading..."
+          "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+          "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+          "published": "Fri, 25 Dec 2026 08:00:47 GMT",
+          "description": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill. The figure includes overdue corporation tax, VAT and pay as you earn, the system used by HM Revenue and Customs to collect income tax and national insurance from employees’ salaries. Continue reading..."
         }
       ],
-      "summary": "Planned strike by tube workers on New Year’s Eve called off",
+      "summary": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+          "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+          "published": "Fri, 25 Dec 2026 06:00:45 GMT",
+          "description": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. Continue reading..."
+        }
+      ],
+      "summary": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+          "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+          "published": "Fri, 25 Dec 2026 05:00:45 GMT",
+          "description": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said. Gus O’Donnell, now a crossbench peer, told the Guardian that there must be a “sustained focus” on using AI to deal with outdated IT systems “in the light of growing cyber threats”. Continue reading..."
+        }
+      ],
+      "summary": "Former head of civil service says he is ‘big into’ power of AI to transform state",
       "summary_type": "headline_digest"
     },
     {
@@ -1529,6 +1506,21 @@
         }
       ],
       "summary": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "ANALYSE Samme statsminister, ny regering, en liter benzin, en tandlæge – og et maleri af en 63-årig mand",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "ANALYSE Samme statsminister, ny regering, en liter benzin, en tandlæge – og et maleri af en 63-årig mand",
+          "url": "https://www.dr.dk/nyheder/politik/analyse-samme-statsminister-ny-regering-en-liter-benzin-en-tandlaege-og-et-maleri-af-en-63-aarig",
+          "published": "Fri, 25 Dec 2026 09:26:00 GMT",
+          "description": "2026 blev et turbulent år i dansk politik – også selv om der stadig står Frederiksen og Løkke på magten. Jens Ringberg genopfrisker året der gik."
+        }
+      ],
+      "summary": "ANALYSE Samme statsminister, ny regering, en liter benzin, en tandlæge – og et maleri af en 63-årig mand",
       "summary_type": "headline_digest"
     },
     {
@@ -1817,21 +1809,6 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Blå partier vil afskaffe loft over boligejernes rentefradrag",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Blå partier vil afskaffe loft over boligejernes rentefradrag",
-          "url": "https://www.dr.dk/nyheder/politik/blaa-partier-vil-afskaffe-loft-over-boligejernes-rentefradrag",
-          "published": "Wed, 16 Dec 2026 19:00:00 GMT",
-          "description": "Kommer der en blå regering efter næste valg, skal det nye loft over rentefradraget afskaffes igen, mener flere blå partier."
-        }
-      ],
-      "summary": "Blå partier vil afskaffe loft over boligejernes rentefradrag",
-      "summary_type": "headline_digest"
-    },
-    {
       "section": "Verden",
       "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
       "sources": [
@@ -1839,7 +1816,7 @@
           "name": "BBC",
           "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
           "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 25 Dec 2026 03:16:22 GMT",
+          "published": "Fri, 25 Dec 2026 09:57:25 GMT",
           "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
         }
       ],
@@ -2148,6 +2125,66 @@
     },
     {
       "section": "Danmark",
+      "title": "Færre skyderier i Sverige",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Færre skyderier i Sverige",
+          "url": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
+          "published": "Fri, 25 Dec 2026 10:17:57 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Færre skyderier i Sverige",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Ild i juletræ: Beboere i Hobro evakueres",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Ild i juletræ: Beboere i Hobro evakueres",
+          "url": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
+          "published": "Fri, 25 Dec 2026 09:03:01 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Ild i juletræ: Beboere i Hobro evakueres",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
+          "url": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
+          "published": "Fri, 25 Dec 2026 08:58:42 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Mand kørt ihjel ved Ranum - bilist er anholdt",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Sydkorea undersøger muligt datalæk",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Sydkorea undersøger muligt datalæk",
+          "url": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
+          "published": "Fri, 25 Dec 2026 07:13:02 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Sydkorea undersøger muligt datalæk",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
       "title": "Politiet efterlyser 83-årig kvinde i Sorø",
       "sources": [
         {
@@ -2387,63 +2424,25 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Offentligt toilet sprængt i småstykker",
+      "section": "Teknologi",
+      "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
       "sources": [
         {
-          "name": "DR",
-          "title": "Offentligt toilet sprængt i småstykker",
-          "url": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
-          "published": "Wed, 23 Dec 2026 15:21:09 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Offentligt toilet sprængt i småstykker",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Region Sjælland får ventetiden ned på flere områder",
-      "sources": [
+          "name": "Ingeniøren",
+          "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
+          "url": "https://ing.dk/artikel/minister-tog-foerste-skridt-mod-microsoft-uafhaengighed-nu-er-projektet-i-al-stilhed-skrottet-0",
+          "published": "Fri, 25 Dec 2026 08:00:00 +0100",
+          "description": "Redaktionens favoritter: Regeringens første skridt mod et »opgør med vores digitale uafhængighed« er endt med en afbrydelse uden ordentlig evaluering. Professor i digitalisering ærgrer sig."
+        },
         {
-          "name": "DR",
-          "title": "Region Sjælland får ventetiden ned på flere områder",
-          "url": "https://www.dr.dk/nyheder/seneste/region-sjaelland-faar-ventetiden-ned-paa-flere-omraader",
-          "published": "Wed, 23 Dec 2026 14:15:17 GMT",
-          "description": null
+          "name": "Version2",
+          "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
+          "url": "https://www.version2.dk/artikel/minister-tog-foerste-skridt-mod-microsoft-uafhaengighed-nu-er-projektet-i-al-stilhed-skrottet-0",
+          "published": "Fri, 25 Dec 2026 08:00:00 +0100",
+          "description": "Redaktionens favoritter: Regeringens første skridt mod et »opgør med vores digitale uafhængighed« er endt med en afbrydelse uden ordentlig evaluering. Professor i digitalisering ærgrer sig."
         }
       ],
-      "summary": "Region Sjælland får ventetiden ned på flere områder",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Nordmand idømt fire års fængsel i Rusland",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Nordmand idømt fire års fængsel i Rusland",
-          "url": "https://www.dr.dk/nyheder/seneste/nordmand-idoemt-fire-aars-faengsel-i-rusland",
-          "published": "Wed, 23 Dec 2026 14:07:05 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Nordmand idømt fire års fængsel i Rusland",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Spanien melder også fra til næste års Eurovision",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Spanien melder også fra til næste års Eurovision",
-          "url": "https://www.dr.dk/nyheder/seneste/spanien-melder-ogsaa-fra-til-naeste-aars-eurovision",
-          "published": "Wed, 23 Dec 2026 13:01:18 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Spanien melder også fra til næste års Eurovision",
+      "summary": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
       "summary_type": "headline_digest"
     },
     {
@@ -3239,21 +3238,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Companies hit by cyberattacks turned away in droves: “We’ve had to reject new clients almost every single day for weeks on end”",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Companies hit by cyberattacks turned away in droves: “We’ve had to reject new clients almost every single day for weeks on end”",
-          "url": "https://ing.dk/artikel/companies-hit-cyberattacks-turned-away-droves-weve-had-reject-new-clients-almost-every-single-day",
-          "published": "Thu, 17 Dec 2026 08:38:00 +0100",
-          "description": "Danish cybersecurity firms are all reporting an extraordinarily heavy workload. SecurityTech spoke with five of them, as well as the NSK, to find out what the situation is like."
-        }
-      ],
-      "summary": "Companies hit by cyberattacks turned away in droves: “We’ve had to reject new clients almost every single day for weeks on end”",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
       "sources": [
         {
@@ -3868,18 +3852,18 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Teknologi",
-      "title": "Blogindlæg: MeshCore #3: På meteor-langtur",
+      "section": "Videnskab",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
       "sources": [
         {
-          "name": "Version2",
-          "title": "Blogindlæg: MeshCore #3: På meteor-langtur",
-          "url": "https://www.version2.dk/holdning/meshcore-3-paa-meteor-langtur",
-          "published": "Wed, 02 Dec 2026 21:09:14 +0100",
-          "description": "Jeg skrev i forrige blogindlæg at UHF frekvenser som udgangspunkt følger rette linier og at sende og modtage antenner derfor, som udgangspunkt, skal kunne se hinanden.\"Som udgangspunkt\" laver en del arbejde i den tommelfingerregel.Et af de mere interessante undtagelser er \"Meteor Scatter\" eller \"Meteor Burst Communication\".Skrammel fra himmelrummet rammer jordens atmosfære med høj hastighed.Hvis det er stort skrammel, overlever det hele vejen til jordens overflade og bliver til en meteor. Hvis det rigtig stort skrammel bliver det til den Mexicanske Golf."
+          "name": "NASA",
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "published": "Fri, 25 Dec 2026 05:05:00 +0000",
+          "description": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]"
         }
       ],
-      "summary": "Blogindlæg: MeshCore #3: På meteor-langtur",
+      "summary": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
       "summary_type": "headline_digest"
     },
     {
@@ -4015,21 +3999,6 @@
         }
       ],
       "summary": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-          "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-          "published": "Tue, 22 Dec 2026 20:29:55 +0000",
-          "description": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]"
-        }
-      ],
-      "summary": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
       "summary_type": "headline_digest"
     },
     {
