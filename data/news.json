@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-25T10:58:05.213108+00:00",
+  "updated": "2026-12-26T04:17:53.062471+00:00",
   "articles": [
+    {
+      "section": "Teknologi",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "German voice actors who fear being dubbed out of existence by AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 00:15:05 GMT",
+          "description": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
+        }
+      ],
+      "summary": "German voice actors who fear being dubbed out of existence by AI",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "China warns of global economic chaos over US chip law",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 14:01:20 GMT",
+          "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+        }
+      ],
+      "summary": "China warns of global economic chaos over US chip law",
+      "summary_type": "headline_digest"
+    },
     {
       "section": "Teknologi",
       "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -168,36 +198,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "I asked an AI bot to make my phone calls. Here's what happened",
-          "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 20 Dec 2026 00:40:33 GMT",
-          "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
-        }
-      ],
-      "summary": "I asked an AI bot to make my phone calls. Here's what happened",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 19 Dec 2026 23:05:29 GMT",
-          "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
-        }
-      ],
-      "summary": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Tech Life",
       "sources": [
         {
@@ -314,6 +314,21 @@
         }
       ],
       "summary": "Tech Now",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 21:15:05 GMT",
+          "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+        }
+      ],
+      "summary": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "summary_type": "headline_digest"
     },
     {
@@ -490,21 +505,6 @@
     },
     {
       "section": "Videnskab",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Dozens killed in second deadly mudslide in Peru in a week",
-          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 23 Dec 2026 10:18:51 GMT",
-          "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
-        }
-      ],
-      "summary": "Dozens killed in second deadly mudslide in Peru in a week",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
       "title": "How the West's new animal arrivals are settling in",
       "sources": [
         {
@@ -591,6 +591,21 @@
         }
       ],
       "summary": "Christmas supermoon shines in festive skies",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Dozens killed in second deadly mudslide in Peru in a week",
+          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 10:18:51 GMT",
+          "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
+        }
+      ],
+      "summary": "Dozens killed in second deadly mudslide in Peru in a week",
       "summary_type": "headline_digest"
     },
     {
@@ -1060,6 +1075,36 @@
     },
     {
       "section": "Verden",
+      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+          "published": "Sat, 26 Dec 2026 02:14:08 GMT",
+          "description": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”. Continue reading..."
+        }
+      ],
+      "summary": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+          "published": "Fri, 25 Dec 2026 14:00:54 GMT",
+          "description": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social media ban, but the end of the year being dominated by cyber-attacks fuelled by AI suggests there will be much more to be done in 2027. After much fanfare and celebration from the Australian government, campaigners and sections of the media in bringing in the ban in December 2025, it quickly became apparent in early 2026 that many teens were evading the ban . Continue reading..."
+        }
+      ],
+      "summary": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
       "sources": [
         {
@@ -1105,32 +1150,62 @@
     },
     {
       "section": "Verden",
-      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-          "published": "Fri, 25 Dec 2026 02:23:50 GMT",
-          "description": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email , free app or daily news podcast Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s east coast, following an extensive search. Five people in total, including three children whose bodies were found by emergency services workers on Christmas Eve, are now confirmed dead after their boat failed to return to the town of Bicheno, about two-and-a-half hours north of Hobart. Continue reading..."
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+          "published": "Fri, 25 Dec 2026 22:54:57 GMT",
+          "description": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday. Continue reading..."
         }
       ],
-      "summary": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+      "summary": "Nato to bolster defences after suspected Russian missile shot down over Finland",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-          "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-          "published": "Thu, 24 Dec 2026 14:00:27 GMT",
-          "description": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a glimpse of what Rockstar could do, should the company ever decide to set a game in Australia. The latest edition of the long-running Grand Theft Auto series sets the open-world game in the fictional state of Leonida, which is modelled on Florida, and its capital city, Vice City as the fictional Miami. Continue reading..."
+          "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "published": "Fri, 25 Dec 2026 21:54:32 GMT",
+          "description": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading..."
         }
       ],
-      "summary": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+      "summary": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "published": "Fri, 25 Dec 2026 14:57:53 GMT",
+          "description": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine , where he said the civilian victims of Russia’s war on the country were becoming “ever more numerous”. Continue reading..."
+        }
+      ],
+      "summary": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+          "published": "Fri, 25 Dec 2026 14:00:56 GMT",
+          "description": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading around the world. Sant’Angelo Limosano is a small commune in southern Italy, with just a few hundred people. But its radical ordinance will make it the first place on the continent to recognise bees as sentient beings. Protection and restoration of natural habitats and nesting sites. Creation of flowering ecological corridors connecting urban, agricultural and natural areas. Ecological management of municipal green spaces, favouring native plants and extended flowering periods. Promotion of biological and environmentally sustainable agricultural practices. Installation of bee hotels specifically designed for wild bees. Continue reading..."
+        }
+      ],
+      "summary": "Italian town votes on granting rights to bees as sentient beings in European first",
       "summary_type": "headline_digest"
     },
     {
@@ -1146,66 +1221,6 @@
         }
       ],
       "summary": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-          "published": "Fri, 25 Dec 2026 02:59:32 GMT",
-          "description": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading..."
-        }
-      ],
-      "summary": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-          "published": "Thu, 24 Dec 2026 14:06:53 GMT",
-          "description": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war . Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue reading..."
-        }
-      ],
-      "summary": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-          "published": "Thu, 24 Dec 2026 14:01:14 GMT",
-          "description": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year. Meta also makes smart glasses in partnership with Oakley. Continue reading..."
-        }
-      ],
-      "summary": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
-          "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
-          "published": "Thu, 24 Dec 2026 11:45:47 GMT",
-          "description": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling behaviour: large numbers of lemmings suddenly emerging from their sheltered tunnels in the Arctic snow, exposing themselves to freezing temperatures, hungry predators and possible starvation. Prof Rolf Anker Ims at the Arctic University of Norway in Tromsø said: “Nobody has been able to estimate the actual number of lemmings, or the proportion of the population that are involved in this behaviour.” But its association with population crashes suggests that a substantial proportion may be involved. Continue reading..."
-        }
-      ],
-      "summary": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
       "summary_type": "headline_digest"
     },
     {
@@ -1360,14 +1375,74 @@
     },
     {
       "section": "Verden",
+      "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+          "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+          "published": "Fri, 25 Dec 2026 18:06:22 GMT",
+          "description": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were denied timely treatment in the last year, the Guardian can reveal. The NHS target is for at least 85% of patients to wait no more than 62 days from referral to starting treatment. Beginning care rapidly is crucial, as every four-week delay reduces patient survival by an average of 10%. Continue reading..."
+        }
+      ],
+      "summary": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+          "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+          "published": "Fri, 25 Dec 2026 15:30:56 GMT",
+          "description": "Group’s hit song tops festive singles chart on 10th anniversary of George Michael’s death Wham! have secured this year’s UK Christmas No 1 with their festive classic Last Christmas, coinciding with the 10th anniversary of George Michael’s death. Michael and his fellow Wham! star, Andrew Ridgeley, have become the first act to secure the Christmas top spot title three times with the same recording, according to the Official Charts Company. Continue reading..."
+        }
+      ],
+      "summary": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+          "published": "Fri, 25 Dec 2026 15:10:36 GMT",
+          "description": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional Christmas Day service at Sandringham as she recovered from the flu . Charles warned against allowing the “white heat of technology” to eclipse the “light of humanity”. He also said that in his travels he had encountered those reaching out to help others in need – the very essence of being human – and something that cannot be “written in computer code or embedded in a microchip”. Continue reading..."
+        }
+      ],
+      "summary": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
+          "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
+          "published": "Fri, 25 Dec 2026 13:00:54 GMT",
+          "description": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week Neil Kinnock has joined senior politicians in urging Andy Burnham to overhaul paternity leave, admitting that he regrets not having spent more time with his children. Ahead of the publication of a parental leave review, the former leader of the Labour party said the UK should look to countries where fathers had significant paid leave. Continue reading..."
+        }
+      ],
+      "summary": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
       "sources": [
         {
           "name": "The Guardian",
           "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
           "url": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
-          "published": "Fri, 25 Dec 2026 10:30:52 GMT",
-          "description": "King Charles expected to lead other members ​of the royal family at traditional service in Sandringham Queen Camilla will miss the royal ⁠family’s traditional Christmas Day church service as she recovers ⁠from flu, ⁠Buckingham ​Palace said. “Her Majesty is recovering from a seasonal flu virus ⁠and has been advised by doctors to prioritise rest,” a palace spokesperson said. Continue reading..."
+          "published": "Fri, 25 Dec 2026 10:51:45 GMT",
+          "description": "King Charles expected to lead other members ​of the royal family at traditional service in Sandringham The queen will miss this year’s Christmas Day church service with the royal family at Sandringham as she recovers from the flu, Buckingham Palace has said. Camilla was “greatly disappointed” to be missing out on the service “but hopes to join the family for some elements of the private celebrations later in the day”, the palace added. Continue reading..."
         }
       ],
       "summary": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
@@ -1375,137 +1450,92 @@
     },
     {
       "section": "Verden",
-      "title": "Several UK festive swims cancelled over new water safety guidelines",
+      "title": "New York governor extends moratorium on datacenters until end of 2027",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Several UK festive swims cancelled over new water safety guidelines",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-          "published": "Fri, 25 Dec 2026 09:45:58 GMT",
-          "description": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire, Cornwall and Cumbria have all referenced “recent changes” to RNLI guidance on organised events as a reason for their cancellation. Continue reading..."
+          "title": "New York governor extends moratorium on datacenters until end of 2027",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+          "published": "Fri, 25 Dec 2026 20:12:36 GMT",
+          "description": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requires mandatory benefits for host communities of any developments after the ban is lifted. Continue reading..."
         }
       ],
-      "summary": "Several UK festive swims cancelled over new water safety guidelines",
+      "summary": "New York governor extends moratorium on datacenters until end of 2027",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-          "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-          "published": "Fri, 25 Dec 2026 08:00:47 GMT",
-          "description": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill. The figure includes overdue corporation tax, VAT and pay as you earn, the system used by HM Revenue and Customs to collect income tax and national insurance from employees’ salaries. Continue reading..."
+          "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+          "published": "Fri, 25 Dec 2026 19:15:56 GMT",
+          "description": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided few details in the week since the shooting took place. Katherine Timmerman, who went by Katie, was killed by a police officer on 15 December following a “confrontation” in the parking lot of Reid’s Country Store in Burns, Oregon, according to a police statement released shortly after the shooting. Continue reading..."
         }
       ],
-      "summary": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "summary": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
-          "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-          "published": "Fri, 25 Dec 2026 06:00:45 GMT",
-          "description": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. Continue reading..."
+          "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+          "published": "Fri, 25 Dec 2026 16:49:53 GMT",
+          "description": "Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office Pete Hegseth, the secretary of defense, has named an evangelical Christian activist with a reported history of making homophobic and racist comments to head the Pentagon’s newly created office overseeing religious policy and “spiritual readiness” for US service members. In statement, the Pentagon named Ryan Higgins, a senior adviser to Hegseth, to oversee the office of religious affairs. According to the release, Higgins has advised the military’s “faith, spiritual resiliency, and initiatives designed to forge an unbreakable warrior ethos since the start of the administration” and “fortify warfighter readiness”. Continue reading..."
         }
       ],
-      "summary": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "summary": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "title": "Potent US Christmas storm knocks out power and disrupts travel",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-          "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-          "published": "Fri, 25 Dec 2026 05:00:45 GMT",
-          "description": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said. Gus O’Donnell, now a crossbench peer, told the Guardian that there must be a “sustained focus” on using AI to deal with outdated IT systems “in the light of growing cyber threats”. Continue reading..."
+          "title": "Potent US Christmas storm knocks out power and disrupts travel",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+          "published": "Fri, 25 Dec 2026 15:00:48 GMT",
+          "description": "Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US More than 230,000 homes and businesses were without power in the American north-east on Christmas morning, and more than 1,200 flights are delayed and 320 cancelled across the country, after a potent winter storm swept across the central and eastern US. In the aftermath of the storm, weather forecasters warned of below-average temperatures for 170m Americans, as intense rain clears out of the north-east, leaving residual flooding and cresting rivers, and a freeze-up to follow. Continue reading..."
         }
       ],
-      "summary": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "summary": "Potent US Christmas storm knocks out power and disrupts travel",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-          "published": "Fri, 25 Dec 2026 00:33:24 GMT",
-          "description": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading..."
+          "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+          "published": "Fri, 25 Dec 2026 12:00:54 GMT",
+          "description": "Political and legal experts say voters will want concrete results after passage of Epstein Files Transparency Act II The Jeffrey Epstein controversy is set to continue in 2027 with Democrats going on the offensive and Republicans potentially rejecting an intransigent Donald Trump as he appears committed to stymying more file releases, experts and advocates say. Trump on 16 December vetoed the bill that mandated the release of more Epstein investigative files and Congress overrode his veto with reportedly the greatest override margin in modern US history. The House of Representatives voted 415-5 to reverse Trump’s veto, and senators passed it 98-1 – indicating that Epstein will continue to be an issue on the Hill. Continue reading..."
         }
       ],
-      "summary": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "summary": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+      "section": "Danmark",
+      "title": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-          "published": "Thu, 24 Dec 2026 22:56:45 GMT",
-          "description": "Internal memo said military brass had approved 800 flight mission hours for support for next year Pete Hegseth , the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcement ( ICE ) deportation flights from the US next year, according to reports on Thursday. An internal Pentagon memo issued on Monday, obtained by the Hill and the Associated Press, said military brass had approved 800 flight mission hours for aviation transportation support in a controversial departmental crossover. Continue reading..."
+          "name": "DR Politik",
+          "title": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
+          "url": "https://www.dr.dk/nyheder/politik/kulturminister-om-ny-medieombudsmand-det-var-ikke-min-ide",
+          "published": "Sat, 26 Dec 2026 04:00:00 GMT",
+          "description": "Kulturminister Zenia Stampe forholder sig nu til kritikken af medieombudsmanden i et Facebook-opslag. Hun kritiserer blandt andet sine folketingskollegaer for ikke at bringe deres kritik op under behandlingen af lovforslaget."
         }
       ],
-      "summary": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-          "published": "Thu, 24 Dec 2026 22:30:27 GMT",
-          "description": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled by a stormy Christmas Eve that delayed thousands of flights nationwide and caused hazardous road conditions. In the north-east, heavy rain starting overnight on Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year. Continue reading..."
-        }
-      ],
-      "summary": "Christmas storm brings snow and rain and threatens US holiday travelers",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-          "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-          "published": "Thu, 24 Dec 2026 18:55:21 GMT",
-          "description": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals. Continue reading..."
-        }
-      ],
-      "summary": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
-          "published": "Thu, 24 Dec 2026 15:06:36 GMT",
-          "description": "Win for president as Trump appointee tells plaintiffs ‘just because you dislike something doesn’t mean you can sue’ A lawsuit challenging Florida’s gift of land in downtown Miami for Donald Trump’s planned presidential library has been dismissed, with a federal judge writing that “just because you dislike something doesn’t mean you can sue”. The ruling hand’s Trump’s presidential library foundation a legal victory, coming days after a controversy began to brew over a proposed deal to purchase the American Red Cross’s beaux-arts headquarters in Washington at a knockdown price. Continue reading..."
-        }
-      ],
-      "summary": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+      "summary": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
       "summary_type": "headline_digest"
     },
     {
@@ -1794,63 +1824,48 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Mette Frederiksen: 'Ukraine er en del af den europæiske familie'",
+      "section": "Verden",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
       "sources": [
         {
-          "name": "DR Politik",
-          "title": "Mette Frederiksen: 'Ukraine er en del af den europæiske familie'",
-          "url": "https://www.dr.dk/nyheder/politik/mette-frederiksen-ukraine-er-en-del-af-den-europaeiske-familie",
-          "published": "Wed, 16 Dec 2026 19:40:00 GMT",
-          "description": "Det ville være godt snart at få Ukraine med i både EU og Nato, siger statsministeren."
+          "name": "BBC",
+          "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 04:14:53 GMT",
+          "description": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital."
         }
       ],
-      "summary": "Mette Frederiksen: 'Ukraine er en del af den europæiske familie'",
+      "summary": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
       "sources": [
         {
           "name": "BBC",
-          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 25 Dec 2026 09:57:25 GMT",
-          "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 16:09:00 GMT",
+          "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
         }
       ],
-      "summary": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "sources": [
         {
           "name": "BBC",
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 20:56:02 GMT",
-          "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 19:26:38 GMT",
+          "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
         }
       ],
-      "summary": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 15:31:12 GMT",
-          "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
-        }
-      ],
-      "summary": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "summary": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "summary_type": "headline_digest"
     },
     {
@@ -1870,21 +1885,6 @@
     },
     {
       "section": "Verden",
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Belgium's king uses Christmas message to call for end to political crisis",
-          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 16:58:08 GMT",
-          "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
-        }
-      ],
-      "summary": "Belgium's king uses Christmas message to call for end to political crisis",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
       "sources": [
         {
@@ -1896,6 +1896,21 @@
         }
       ],
       "summary": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Belgium's king uses Christmas message to call for end to political crisis",
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 16:58:08 GMT",
+          "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
+        }
+      ],
+      "summary": "Belgium's king uses Christmas message to call for end to political crisis",
       "summary_type": "headline_digest"
     },
     {
@@ -1915,77 +1930,32 @@
     },
     {
       "section": "Verden",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "sources": [
         {
           "name": "BBC",
-          "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 12:35:23 GMT",
-          "description": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late."
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 15:31:12 GMT",
+          "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
         }
       ],
-      "summary": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "summary": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
       "sources": [
         {
           "name": "BBC",
-          "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 04:06:39 GMT",
-          "description": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
+          "title": "Rescuers search for survivors after deadly Ecuador landslides",
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 03:50:18 GMT",
+          "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
         }
       ],
-      "summary": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "US and China agree to extend trade truce by six months",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "US and China agree to extend trade truce by six months",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 14:25:11 GMT",
-          "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-        }
-      ],
-      "summary": "US and China agree to extend trade truce by six months",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 03:20:17 GMT",
-          "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
-        }
-      ],
-      "summary": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Peru landslide death toll jumps as rescue efforts continue",
-          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 13:07:54 GMT",
-          "description": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock."
-        }
-      ],
-      "summary": "Peru landslide death toll jumps as rescue efforts continue",
+      "summary": "Rescuers search for survivors after deadly Ecuador landslides",
       "summary_type": "headline_digest"
     },
     {
@@ -2035,62 +2005,62 @@
     },
     {
       "section": "Verden",
-      "title": "Why talk of US military action against Cuba is growing",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
       "sources": [
         {
           "name": "BBC",
-          "title": "Why talk of US military action against Cuba is growing",
-          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 19:30:36 GMT",
-          "description": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
+          "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 02:46:24 GMT",
+          "description": "Here are some of the memes, personalities and moments that defined the Indian internet this year."
         }
       ],
-      "summary": "Why talk of US military action against Cuba is growing",
+      "summary": "Cockroaches, memes and cricket: What got India talking in 2026",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "title": "Why are tensions high between the US and Cuba right now?",
       "sources": [
         {
           "name": "BBC",
-          "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 23 Dec 2026 19:55:03 GMT",
-          "description": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years."
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 14:55:53 GMT",
+          "description": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
         }
       ],
-      "summary": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "summary": "Why are tensions high between the US and Cuba right now?",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "title": "The Nairobi roundabout home to 50 churches",
       "sources": [
         {
           "name": "BBC",
-          "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 12:46:02 GMT",
-          "description": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
+          "title": "The Nairobi roundabout home to 50 churches",
+          "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 00:09:13 GMT",
+          "description": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future."
         }
       ],
-      "summary": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "summary": "The Nairobi roundabout home to 50 churches",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
       "sources": [
         {
           "name": "BBC",
-          "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-          "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 23 Dec 2026 23:00:52 GMT",
-          "description": "Japan has its version of Christmas - with lights, cake and, often, a date"
+          "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 00:02:53 GMT",
+          "description": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor."
         }
       ],
-      "summary": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "summary": "Why the world's seemingly unshakeable powers may be more fragile than they look",
       "summary_type": "headline_digest"
     },
     {
@@ -2109,18 +2079,168 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "section": "Danmark",
+      "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
       "sources": [
         {
-          "name": "BBC",
-          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 23 Dec 2026 00:36:26 GMT",
-          "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy"
+          "name": "DR",
+          "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
+          "url": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
+          "published": "Fri, 25 Dec 2026 20:31:53 GMT",
+          "description": null
         }
       ],
-      "summary": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "summary": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Ny regering på Cypern går ind for genforening",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Ny regering på Cypern går ind for genforening",
+          "url": "https://www.dr.dk/nyheder/seneste/ny-regering-paa-cypern-gaar-ind-genforening",
+          "published": "Fri, 25 Dec 2026 19:52:59 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Ny regering på Cypern går ind for genforening",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
+          "url": "https://www.dr.dk/nyheder/seneste/soloulykke-paa-sydfyn-bil-vaeltet-om-paa-taget",
+          "published": "Fri, 25 Dec 2026 18:42:58 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Soloulykke på Sydfyn: Bil væltet om på taget",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "19 mast ihjel under uddeling af mad til jul i Nigeria",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "19 mast ihjel under uddeling af mad til jul i Nigeria",
+          "url": "https://www.dr.dk/nyheder/seneste/19-mast-ihjel-under-uddeling-af-mad-til-jul",
+          "published": "Fri, 25 Dec 2026 17:47:08 GMT",
+          "description": null
+        }
+      ],
+      "summary": "19 mast ihjel under uddeling af mad til jul i Nigeria",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
+          "url": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
+          "published": "Fri, 25 Dec 2026 17:33:37 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
+          "url": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
+          "published": "Fri, 25 Dec 2026 16:17:17 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
+          "url": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
+          "published": "Fri, 25 Dec 2026 15:26:57 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Bakkens tidligere Pjerrot gennem 20 år er død",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Anklagemyndigheden anker dom mod to chauffører",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Anklagemyndigheden anker dom mod to chauffører",
+          "url": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-anker-dom-mod-chauffoerer",
+          "published": "Fri, 25 Dec 2026 14:13:47 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Anklagemyndigheden anker dom mod to chauffører",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Sveriges konge opfordrer svenskerne til 'mere spontanitet'",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Sveriges konge opfordrer svenskerne til 'mere spontanitet'",
+          "url": "https://www.dr.dk/nyheder/seneste/sveriges-konge-opfordrer-svenskerne-til-mere-spontanitet",
+          "published": "Fri, 25 Dec 2026 12:40:26 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Sveriges konge opfordrer svenskerne til 'mere spontanitet'",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
+          "url": "https://www.dr.dk/nyheder/seneste/dronning-camilla-misser-julegudstjeneste-paa-grund-af-sygdom",
+          "published": "Fri, 25 Dec 2026 12:04:39 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
+          "url": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
+          "published": "Fri, 25 Dec 2026 11:11:00 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
       "summary_type": "headline_digest"
     },
     {
@@ -2259,168 +2379,18 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Domstol forbyder salg af Metas 'smarte' briller",
+      "section": "Teknologi",
+      "title": "Spørg Fagfolket: Hvor længe kan en faldstamme holde?",
       "sources": [
         {
-          "name": "DR",
-          "title": "Domstol forbyder salg af Metas 'smarte' briller",
-          "url": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
-          "published": "Thu, 24 Dec 2026 11:59:59 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Spørg Fagfolket: Hvor længe kan en faldstamme holde?",
+          "url": "https://ing.dk/artikel/spoerg-fagfolket-hvor-laenge-kan-en-faldstamme-holde",
+          "published": "Fri, 25 Dec 2026 12:00:00 +0100",
+          "description": "Hvornår bør man få udskiftet sin faldstamme og skal alle have nye, hvis enkelte i en ejendom er blevet utætte. Vi har talt med Leon Buhl fra Teknologisk Insitut."
         }
       ],
-      "summary": "Domstol forbyder salg af Metas 'smarte' briller",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
-          "url": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
-          "published": "Thu, 24 Dec 2026 11:51:54 GMT",
-          "description": null
-        }
-      ],
-      "summary": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
-          "url": "https://www.dr.dk/nyheder/seneste/saunaer-ved-havnebad-i-aarhus-i-brand-torsdag-morgen",
-          "published": "Thu, 24 Dec 2026 11:49:47 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Strømafbrydelser flere steder i hovedstadsområdet",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Strømafbrydelser flere steder i hovedstadsområdet",
-          "url": "https://www.dr.dk/nyheder/seneste/stroemafbrydelser-flere-steder-i-hovedstadsomraadet",
-          "published": "Thu, 24 Dec 2026 09:09:31 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Strømafbrydelser flere steder i hovedstadsområdet",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
-          "url": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
-          "published": "Wed, 23 Dec 2026 20:50:16 GMT",
-          "description": null
-        }
-      ],
-      "summary": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-          "url": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
-          "published": "Wed, 23 Dec 2026 19:24:28 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
-          "url": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
-          "published": "Wed, 23 Dec 2026 19:15:37 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Flere end 50 døde efter mudderskred i Peru",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Flere end 50 døde efter mudderskred i Peru",
-          "url": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
-          "published": "Wed, 23 Dec 2026 18:43:20 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Flere end 50 døde efter mudderskred i Peru",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Røde Kors uddeler julehjælp til rekordmange",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Røde Kors uddeler julehjælp til rekordmange",
-          "url": "https://www.dr.dk/nyheder/seneste/roede-kors-uddeler-julehjaelp-til-rekordmange",
-          "published": "Wed, 23 Dec 2026 18:19:26 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Røde Kors uddeler julehjælp til rekordmange",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Frankrig rykker præsidentvalg for at undgå 1. maj-uro",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Frankrig rykker præsidentvalg for at undgå 1. maj-uro",
-          "url": "https://www.dr.dk/nyheder/seneste/frankrig-rykker-praesidentvalg-undgaa-1-maj-uro",
-          "published": "Wed, 23 Dec 2026 16:53:30 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Frankrig rykker præsidentvalg for at undgå 1. maj-uro",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
-          "url": "https://www.dr.dk/nyheder/seneste/unge-maend-stoppet-med-73-kilo-nytaarskrudt-i-bilen",
-          "published": "Wed, 23 Dec 2026 15:28:27 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
+      "summary": "Spørg Fagfolket: Hvor længe kan en faldstamme holde?",
       "summary_type": "headline_digest"
     },
     {
@@ -3219,21 +3189,6 @@
         }
       ],
       "summary": "Danish software giant rolls out “digitally sovereign AI” to 47,000 customers",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Theta gets off to a flying start: Expert points to one factor that could determine the platform’s success",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Theta gets off to a flying start: Expert points to one factor that could determine the platform’s success",
-          "url": "https://ing.dk/artikel/theta-gets-flying-start-expert-points-one-factor-could-determine-platforms-success",
-          "published": "Thu, 17 Dec 2026 08:39:00 +0100",
-          "description": "Theta places a strong emphasis on close-knit communities but lacks entertainment—and that could become a problem. However, two experts note that the platform offers several advantages over previous alternatives to big tech’s platforms."
-        }
-      ],
-      "summary": "Theta gets off to a flying start: Expert points to one factor that could determine the platform’s success",
       "summary_type": "headline_digest"
     },
     {
