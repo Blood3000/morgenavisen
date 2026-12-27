@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:56:56.163891+00:00",
+  "updated": "2026-12-27T10:39:17.455796+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -318,6 +318,21 @@
     },
     {
       "section": "Videnskab",
+      "title": "Can putting away digital screens make for a happier life?",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Can putting away digital screens make for a happier life?",
+          "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 06:38:24 GMT",
+          "description": "Many UK adults spend more than four hours online a day - should we do something else with that time?"
+        }
+      ],
+      "summary": "Can putting away digital screens make for a happier life?",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "US storm continues to disrupt holiday travel",
       "sources": [
         {
@@ -490,17 +505,47 @@
     },
     {
       "section": "Videnskab",
-      "title": "Severe weather threatens busy US holiday travel",
+      "title": "New Manx scheme could pay landowners to help nature",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "Severe weather threatens busy US holiday travel",
-          "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 23 Dec 2026 12:54:11 GMT",
-          "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+          "title": "New Manx scheme could pay landowners to help nature",
+          "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 07:17:44 GMT",
+          "description": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses."
         }
       ],
-      "summary": "Severe weather threatens busy US holiday travel",
+      "summary": "New Manx scheme could pay landowners to help nature",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Beavers and their baby create new wetland habitat",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Beavers and their baby create new wetland habitat",
+          "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 07:14:48 GMT",
+          "description": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought."
+        }
+      ],
+      "summary": "Beavers and their baby create new wetland habitat",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Rise in rare bird sightings part of climate change",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Rise in rare bird sightings part of climate change",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 07:08:19 GMT",
+          "description": "Egrets, waxwings and spoonbills have been seen in the North East this year."
+        }
+      ],
+      "summary": "Rise in rare bird sightings part of climate change",
       "summary_type": "headline_digest"
     },
     {
@@ -535,62 +580,17 @@
     },
     {
       "section": "Videnskab",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "title": "The sky's the limit - what can you do with a school that cost £1?",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 12:25:25 GMT",
-          "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
+          "title": "The sky's the limit - what can you do with a school that cost £1?",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 09:22:35 GMT",
+          "description": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery."
         }
       ],
-      "summary": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-          "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 11:04:36 GMT",
-          "description": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales."
-        }
-      ],
-      "summary": "'Extraordinary response' as charity raises £13m to save historic estate",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
-          "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 22 Dec 2026 06:04:16 GMT",
-          "description": "The community-owned Knoydart Estate hopes to expand areas of its native woodland."
-        }
-      ],
-      "summary": "Plans to expand Atlantic rainforest on remote Highland peninsula",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Christmas supermoon shines in festive skies",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Christmas supermoon shines in festive skies",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 11:39:33 GMT",
-          "description": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018."
-        }
-      ],
-      "summary": "Christmas supermoon shines in festive skies",
+      "summary": "The sky's the limit - what can you do with a school that cost £1?",
       "summary_type": "headline_digest"
     },
     {
@@ -1075,32 +1075,47 @@
     },
     {
       "section": "Verden",
-      "title": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-          "published": "Sun, 27 Dec 2026 01:57:17 GMT",
-          "description": "Appliance giant says ‘malicious script’ discovered on Christmas Day had been embedded on its websites since 1 September Get our breaking news email , free app or daily news podcast Credit card details of approximately 18,000 customers of appliance giant Electrolux may have been compromised by malicious code the company says was infecting its retail websites for months. Five Australian retail websites of appliance giant Electrolux were back online and “operating normally” on Sunday after the company discovered a “potential breach” and shut down its e-commerce operations on Christmas Day. Continue reading..."
-        }
-      ],
-      "summary": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
       "sources": [
         {
           "name": "The Guardian",
           "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
           "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-          "published": "Sun, 27 Dec 2026 01:28:23 GMT",
-          "description": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for next week. Christie Johnson from the Bureau of Meteorology said a tropical low developing off the Cape York peninsula was expected to form a tropical cyclone later on Sunday. Continue reading..."
+          "published": "Sun, 27 Dec 2026 06:21:25 GMT",
+          "description": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for next week. Meteorologist Jonathan How said a tropical low developing off the Cape York peninsula was expected to form a tropical cyclone later on Sunday. Continue reading..."
         }
       ],
       "summary": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+          "published": "Sun, 27 Dec 2026 05:12:28 GMT",
+          "description": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the threat of permanent closure, just as Royal Life Saving Australia launched a national plan to save the nation’s swimming infrastructure. The regional council of Loddon Shire, north of Bendigo, voted this month to accept the recommendations of an external review giving a bleak outlook on the viability of public pools in the small goldfield communities of Boort, Inglewood, Mitiamo, Pyramid Hill and Wedderburn. Continue reading..."
+        }
+      ],
+      "summary": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+          "published": "Sun, 27 Dec 2026 04:26:39 GMT",
+          "description": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about 18,000 customers could have been compromised. Electrolux discovered a “potential breach” and shut down its e-commerce operations on Christmas Day, telling customers malicious code had been on its retail websites for months. Continue reading..."
+        }
+      ],
+      "summary": "Bunnings warns all online customers they may have been affected in cyber-attack",
       "summary_type": "headline_digest"
     },
     {
@@ -1135,17 +1150,32 @@
     },
     {
       "section": "Verden",
-      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-          "published": "Fri, 25 Dec 2026 14:00:54 GMT",
-          "description": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social media ban, but the end of the year being dominated by cyber-attacks fuelled by AI suggests there will be much more to be done in 2027. After much fanfare and celebration from the Australian government, campaigners and sections of the media in bringing in the ban in December 2025, it quickly became apparent in early 2026 that many teens were evading the ban . Continue reading..."
+          "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+          "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+          "published": "Sun, 27 Dec 2026 07:00:46 GMT",
+          "description": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out under a forthcoming EU law, in response to a public outcry over animals in cages. The European commissioner responsible for animal welfare, Olivér Várhelyi, confirmed in early December he would table long-awaited draft legislation on pig welfare in the second quarter of 2027. This law would bring “a transition from crate to pen systems”, a European Commission spokesperson said. Continue reading..."
         }
       ],
-      "summary": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "summary": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+          "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+          "published": "Sun, 27 Dec 2026 07:00:44 GMT",
+          "description": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on ministers’ desks next month. Martin Rolfe, the chief executive of National Air Traffic Services (Nats) and self-described “most disliked man” in Britain, said there was no guarantee against repeats of the events that had disrupted the flights of hundreds of thousands of passengers in September, saying: “Something else will happen at some point.”. Continue reading..."
+        }
+      ],
+      "summary": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
       "summary_type": "headline_digest"
     },
     {
@@ -1195,62 +1225,47 @@
     },
     {
       "section": "Verden",
-      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Western public opinion towards AI defined by distrust, survey finds",
-          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-          "published": "Sat, 26 Dec 2026 08:08:11 GMT",
-          "description": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consensus, with public views of AI largely defined by pessimism and alarm rather than enthusiasm, despite the sharply differing regulatory approaches of Washington and European capitals. Continue reading..."
-        }
-      ],
-      "summary": "Western public opinion towards AI defined by distrust, survey finds",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-          "published": "Fri, 25 Dec 2026 22:54:57 GMT",
-          "description": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday. Continue reading..."
-        }
-      ],
-      "summary": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Large protest against new government in Israel erupts into ‘severe violence’",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Large protest against new government in Israel erupts into ‘severe violence’",
+          "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
           "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-          "published": "Sun, 27 Dec 2026 01:52:53 GMT",
-          "description": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled on to Tel Aviv’s main highway. Police said 31 officers were wounded and about 100 people arrested before order was restored. Continue reading..."
+          "published": "Sun, 27 Dec 2026 09:45:53 GMT",
+          "description": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent protests in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new government. Continue reading..."
         }
       ],
-      "summary": "Large protest against new government in Israel erupts into ‘severe violence’",
+      "summary": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+      "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-          "published": "Sat, 26 Dec 2026 21:51:28 GMT",
-          "description": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months. People heard warplanes coming from south Lebanon moments before an explosion and a plume of smoke in the town of Dohat al-Hoss, six miles [10km] south of Beirut airport, on Saturday evening. Continue reading..."
+          "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+          "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+          "published": "Sun, 27 Dec 2026 06:00:43 GMT",
+          "description": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint. It was the year when the US secretary of state, Marco Rubio, could declare the law was irrelevant when confronted by the powerful by saying : “Stop quoting laws to men with swords.” Majid al-Ansari, an adviser to the unofficial global mediator in chief , Qatar’s prime minister, has enjoyed a unique vantage point observing a world on the hinge of history. For him, 2026 has been the year that many have reaped the whirlwind of others’ seeming impunity. Al-Ansari – who took part in Qatar’s mediation between Israel and Hamas – said the main lesson the world had learned collectively this year “is that the effect of allowing breaches of international law and allowing the international rules-based order to decay will not be limited to any geography in the world”. Continue reading..."
         }
       ],
-      "summary": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+      "summary": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+          "published": "Sun, 27 Dec 2026 05:40:00 GMT",
+          "description": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since Israel and Lebanon agreed to a US-brokered ceasefire in June. Continue reading..."
+        }
+      ],
+      "summary": "Hezbollah says top commander killed in Israeli strike near Beirut",
       "summary_type": "headline_digest"
     },
     {
@@ -1285,17 +1300,32 @@
     },
     {
       "section": "Verden",
-      "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
-          "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
-          "published": "Wed, 23 Dec 2026 16:12:28 GMT",
-          "description": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping import restrictions that he says are making a desperate life there even harder. Andrés spoke to the Guardian after a visit last week, his third to Gaza since Israel’s war began. It also came as a new Israeli government under Gadi Eisenkot takes office, one that aid officials said had yet to ease the restrictions. Continue reading..."
+          "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+          "published": "Sun, 27 Dec 2026 07:15:17 GMT",
+          "description": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, her Awami League party said. Continue reading..."
         }
       ],
-      "summary": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+      "summary": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
+          "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+          "published": "Sun, 27 Dec 2026 04:00:40 GMT",
+          "description": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham dresses for sale. For Sister Ranit and her fellow nuns, this small clothing enterprise is not simply a hobby; it signifies survival and resistance. Continue reading..."
+        }
+      ],
+      "summary": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
       "summary_type": "headline_digest"
     },
     {
@@ -1345,32 +1375,62 @@
     },
     {
       "section": "Verden",
-      "title": "Former military officer loses challenge against Afghanistan killings inquiry",
+      "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Former military officer loses challenge against Afghanistan killings inquiry",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
-          "published": "Tue, 22 Dec 2026 18:17:04 GMT",
-          "description": "Soldier fails in high court legal case against decision to refuse him access to restricted evidence A former senior military officer who served in Afghanistan has lost a legal challenge against the inquiry looking into allegations of unlawful killings there by British special forces. The soldier, known only as witness IIA126, had challenged the Afghanistan inquiry at the high court over its decision to refuse him and his lawyers access to restricted evidence. Continue reading..."
+          "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
+          "published": "Sun, 27 Dec 2026 10:34:07 GMT",
+          "description": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’ Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downing Street has prompted concern inside government over how the new arrival might affect its most popular resident: Larry the cat. No 10 staff fear the prime minister’s bichon-poo could spook the 19-year-old tabby, who, during his years at Britain’s most famous political address, has caught a mischief of mice and outlasted six prime ministers. Continue reading..."
         }
       ],
-      "summary": "Former military officer loses challenge against Afghanistan killings inquiry",
+      "summary": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "title": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-          "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
-          "published": "Fri, 18 Dec 2026 05:33:27 GMT",
-          "description": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government said. A ​1.2km (nearly 1 mile) stretch of a passage in the mine is proving difficult for the rescue teams to cross because of ⁠the presence of carbon monoxide and methane and the risk of further explosions, authorities said. Continue reading..."
+          "title": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
+          "url": "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
+          "published": "Sun, 27 Dec 2026 10:00:47 GMT",
+          "description": "Display of one of author’s greatest novels examines how it was written against a backdrop of personal tragedy When Charles Dickens published the first monthly instalment of his hefty tome Bleak House, the 25,000 print run sold out on day one and was reprinted twice. With future print runs upped to 40,000, an eager public paid a shilling a copy. Reviews of the book, published later, were mixed. “Dull and wearisome,” said the Spectator. “Fails in the illustration of a plot,” opined the Illustrated London News. Unfazed, Dickens reported to family and friends, it was “merrily blazing away” and “doing really well”. Continue reading..."
         }
       ],
-      "summary": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "summary": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+          "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+          "published": "Sun, 27 Dec 2026 08:00:45 GMT",
+          "description": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen since official charts were introduced in the mid-1950s and putting it on track to overtake the number of CDs sold for the first time since the 1980s. When the final numbers are officially released in the new year the volume of vinyl sales is likely to have hit about 8.3m, as much as 10% up on 2025, worth an estimated £250m-plus in revenue for the music business, according to forecasts based on figures from the industry bodies the BPI and ERA. Continue reading..."
+        }
+      ],
+      "summary": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "The ‘problem-solving court’ that looks for ways to keep women out of prison",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "The ‘problem-solving court’ that looks for ways to keep women out of prison",
+          "url": "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
+          "published": "Sun, 27 Dec 2026 07:00:44 GMT",
+          "description": "Bristol court’s aim is to find kinder, more effective sentences and help stop people from reoffending A heavily pregnant woman was being told off by a judge. She was in court for stealing hundreds of pounds’ worth of wine from a shop in Bristol, the sort of offence she had committed on a string of previous occasions – and been jailed for. But the district judge Joanna Dickens said the mother-to-be would not go to prison immediately. Dickens told her this particular court “bent over backwards” not to give jail terms to women. Besides, she believed the woman was stealing at the behest of organised criminals who might have a hold over her. Continue reading..."
+        }
+      ],
+      "summary": "The ‘problem-solving court’ that looks for ways to keep women out of prison",
       "summary_type": "headline_digest"
     },
     {
@@ -1386,66 +1446,6 @@
         }
       ],
       "summary": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-          "published": "Sat, 26 Dec 2026 16:44:55 GMT",
-          "description": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting , as thousands gathered for traditional Boxing Day hunts. More than 100 hunts took place across the UK on Boxing Day, one of the most important days in the industry’s calendar, with Reform UK MPs Nigel Farage and Robert Jenrick among the attenders. Continue reading..."
-        }
-      ],
-      "summary": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "King Charles wins Christmas Day TV ratings battle",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "King Charles wins Christmas Day TV ratings battle",
-          "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
-          "published": "Sat, 26 Dec 2026 15:41:59 GMT",
-          "description": "Address to the nation was most watched programme, beating Michael McIntyre and Emma Willis to top spot King Charles has narrowly won the Christmas Day TV ratings battle, though Michael McIntyre and Emma Willis came close to taking the festive viewing crown. The king’s annual Christmas address was the most watched TV programme in the UK on Christmas Day, according to overnight data, with 3.6 million viewers tuning into his speech on the BBC alone. Narrowly behind the monarch was Michael McIntyre’s Christmas Wheel, which drew in 3.5 million viewers. Continue reading..."
-        }
-      ],
-      "summary": "King Charles wins Christmas Day TV ratings battle",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-          "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-          "published": "Sat, 26 Dec 2026 15:15:50 GMT",
-          "description": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members had experienced problems with water connections over the past three years. Continue reading..."
-        }
-      ],
-      "summary": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
-          "published": "Sat, 26 Dec 2026 14:03:37 GMT",
-          "description": "Allegations of sexual assaults and indecent exposure said to have taken place on London’s rail and bus networks Police are investigating nine new claims against the sexual predator and murderer Simon Levy which are alleged to have taken place on London’s public transport. Levy, 41, was given a rare whole-life tariff in August after being convicted of killing grandmother Carmenza Valencia-Trujillo , 53, in March 2025 and Sheryl Wilkins, 39, who had four children, in August 2025. He joined a group of less than 100 people serving whole-life tariffs in England and Wales. Continue reading..."
-        }
-      ],
-      "summary": "Police investigate nine new allegations against rapist and murderer Simon Levy",
       "summary_type": "headline_digest"
     },
     {
@@ -1825,32 +1825,47 @@
     },
     {
       "section": "Verden",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "sources": [
         {
           "name": "BBC",
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 27 Dec 2026 00:38:41 GMT",
+          "published": "Sun, 27 Dec 2026 06:48:17 GMT",
           "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
         }
       ],
-      "summary": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "Hezbollah's top military commander killed in Israeli air strike",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "sources": [
         {
           "name": "BBC",
-          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
           "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 27 Dec 2026 00:40:13 GMT",
+          "published": "Sun, 27 Dec 2026 09:13:58 GMT",
           "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
         }
       ],
-      "summary": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 08:33:11 GMT",
+          "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+        }
+      ],
+      "summary": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "summary_type": "headline_digest"
     },
     {
@@ -1885,32 +1900,32 @@
     },
     {
       "section": "Verden",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "sources": [
         {
           "name": "BBC",
-          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 19:03:59 GMT",
-          "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+          "title": "Beirut flights to resume after street protests stopped air travel",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 09:18:03 GMT",
+          "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
         }
       ],
-      "summary": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "Beirut flights to resume after street protests stopped air travel",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
       "sources": [
         {
           "name": "BBC",
-          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 23:03:13 GMT",
-          "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
+          "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 07:26:19 GMT",
+          "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on."
         }
       ],
-      "summary": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "summary": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
       "summary_type": "headline_digest"
     },
     {
@@ -1926,6 +1941,21 @@
         }
       ],
       "summary": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 19:03:59 GMT",
+          "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+        }
+      ],
+      "summary": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "summary_type": "headline_digest"
     },
     {
@@ -1960,21 +1990,6 @@
     },
     {
       "section": "Verden",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 12:10:29 GMT",
-          "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
-        }
-      ],
-      "summary": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Japan's defence minister admits failures over soldier's death",
       "sources": [
         {
@@ -1986,6 +2001,21 @@
         }
       ],
       "summary": "Japan's defence minister admits failures over soldier's death",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 12:10:29 GMT",
+          "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+        }
+      ],
+      "summary": "At least 14 elderly people killed in retirement home fire in Brazil",
       "summary_type": "headline_digest"
     },
     {
@@ -2245,6 +2275,81 @@
     },
     {
       "section": "Danmark",
+      "title": "14.000 er blevet smittet med ebola i DR Congo - halvdelen er døde",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "14.000 er blevet smittet med ebola i DR Congo - halvdelen er døde",
+          "url": "https://www.dr.dk/nyheder/seneste/14-000-er-blevet-smittet-med-ebola-i-dr-congo-halvdelen-er-doede",
+          "published": "Sun, 27 Dec 2026 10:20:58 GMT",
+          "description": null
+        }
+      ],
+      "summary": "14.000 er blevet smittet med ebola i DR Congo - halvdelen er døde",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Mindst ni dræbt i kaos ved koncert i Cameroun",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Mindst ni dræbt i kaos ved koncert i Cameroun",
+          "url": "https://www.dr.dk/nyheder/seneste/mindst-ni-draebt-i-kaos-ved-koncert-i-cameroun",
+          "published": "Sun, 27 Dec 2026 08:08:22 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Mindst ni dræbt i kaos ved koncert i Cameroun",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Dansker åbner NHL-mestrenes målfest",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Dansker åbner NHL-mestrenes målfest",
+          "url": "https://www.dr.dk/nyheder/seneste/dansker-aabner-nhl-mestrenes-maalfest",
+          "published": "Sun, 27 Dec 2026 07:32:46 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Dansker åbner NHL-mestrenes målfest",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "To dræbt i skyderi i Stockholm",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "To dræbt i skyderi i Stockholm",
+          "url": "https://www.dr.dk/nyheder/seneste/draebt-i-skyderi-i-stockholm",
+          "published": "Sun, 27 Dec 2026 07:26:31 GMT",
+          "description": null
+        }
+      ],
+      "summary": "To dræbt i skyderi i Stockholm",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Israelsk militær varsler evakueringer i Libanon",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Israelsk militær varsler evakueringer i Libanon",
+          "url": "https://www.dr.dk/nyheder/seneste/israelsk-militaer-varsler-evakueringer-i-libanon",
+          "published": "Sun, 27 Dec 2026 07:06:07 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Israelsk militær varsler evakueringer i Libanon",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
       "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
       "sources": [
         {
@@ -2469,78 +2574,25 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
+      "section": "Teknologi",
+      "title": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
       "sources": [
         {
-          "name": "DR",
-          "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
-          "url": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
-          "published": "Fri, 25 Dec 2026 15:26:57 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Bakkens tidligere Pjerrot gennem 20 år er død",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Anklagemyndigheden anker dom mod to chauffører",
-      "sources": [
+          "name": "Ingeniøren",
+          "title": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
+          "url": "https://ing.dk/artikel/google-og-apple-har-mitid-i-et-jerngreb-styrelse-slaar-nu-alarm-i-europa-0",
+          "published": "Sun, 27 Dec 2026 10:00:00 +0100",
+          "description": "Redaktionens favoritter: I jagten på høj sikkerhed har Danmark gjort sig afhængig af amerikanske tech-giganter. Men denne sommer tog embedsmænd i staten fat i deres europæiske kollegaer for at vejre stemningen på et afgørende spørgsmål: Kan vi tage kontrollen over vores apps tilbage?"
+        },
         {
-          "name": "DR",
-          "title": "Anklagemyndigheden anker dom mod to chauffører",
-          "url": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-anker-dom-mod-chauffoerer",
-          "published": "Fri, 25 Dec 2026 14:13:47 GMT",
-          "description": null
+          "name": "Version2",
+          "title": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
+          "url": "https://www.version2.dk/artikel/google-og-apple-har-mitid-i-et-jerngreb-styrelse-slaar-nu-alarm-i-europa-0",
+          "published": "Sun, 27 Dec 2026 10:00:00 +0100",
+          "description": "Redaktionens favoritter: I jagten på høj sikkerhed har Danmark gjort sig afhængig af amerikanske tech-giganter. Men denne sommer tog embedsmænd i staten fat i deres europæiske kollegaer for at vejre stemningen på et afgørende spørgsmål: Kan vi tage kontrollen over vores apps tilbage?"
         }
       ],
-      "summary": "Anklagemyndigheden anker dom mod to chauffører",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Sveriges konge opfordrer svenskerne til 'mere spontanitet'",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Sveriges konge opfordrer svenskerne til 'mere spontanitet'",
-          "url": "https://www.dr.dk/nyheder/seneste/sveriges-konge-opfordrer-svenskerne-til-mere-spontanitet",
-          "published": "Fri, 25 Dec 2026 12:40:26 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Sveriges konge opfordrer svenskerne til 'mere spontanitet'",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
-          "url": "https://www.dr.dk/nyheder/seneste/dronning-camilla-misser-julegudstjeneste-paa-grund-af-sygdom",
-          "published": "Fri, 25 Dec 2026 12:04:39 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
-          "url": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
-          "published": "Fri, 25 Dec 2026 11:11:00 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
+      "summary": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
       "summary_type": "headline_digest"
     },
     {
@@ -3343,17 +3395,17 @@
     },
     {
       "section": "Teknologi",
-      "title": "Kandidat til Årets Bil dumper sikkerhedstjek: FDM anbefaler ikke at købe Renaults lille elbil",
+      "title": "Blogindlæg: PHloggens 2027 Quiz",
       "sources": [
         {
-          "name": "Ingeniøren",
-          "title": "Kandidat til Årets Bil dumper sikkerhedstjek: FDM anbefaler ikke at købe Renaults lille elbil",
-          "url": "https://ing.dk/artikel/kandidat-til-aarets-bil-dumper-sikkerhedstjek-fdm-anbefaler-ikke-koebe-renaults-lille-elbil",
-          "published": "Thu, 17 Dec 2026 11:36:29 +0100",
-          "description": "Med blot to ud af fem stjerner i stor europæisk test bliver den lille Renault Twingo beskyldt for at gå på kompromis med sikkerhedenn. Renault afviser og mener, at det vil være klædeligt med et mere nuanceret billede."
+          "name": "Version2",
+          "title": "Blogindlæg: PHloggens 2027 Quiz",
+          "url": "https://www.version2.dk/holdning/phloggens-2027-quiz",
+          "published": "Sun, 27 Dec 2026 10:10:00 +0100",
+          "description": "Vi skal jo til det:Alle spørgsmål skal læses: \"... ved udgangen af 2027\"Nr 0: Er Linus stadig enevældig ?Nr 1: Har Danmark stadig tre EU forbehold ?Nr 2: Er Donald Trump stadig USA's præsident ?Nr 3: Har Danmark fået en officiel IT Havarikommission ?Nr 4: Har Danmark udsted en bøde under EU's CRA ?Nr 5: Er salg af sikkerhedshuller blevet gjort ulovligt i EU ?Nr 6: Har Statens IT rullet mere end 2500 Open Source baserede arbejdspladser ud ?Nr 7: Har Datamuseum.dk fundet sit permanente domicil ?Kun svar afgivet inden 2027 i debatte herunder er gyldige.(Der var ingen 2026 quiz)/phk"
         }
       ],
-      "summary": "Kandidat til Årets Bil dumper sikkerhedstjek: FDM anbefaler ikke at købe Renaults lille elbil",
+      "summary": "Blogindlæg: PHloggens 2027 Quiz",
       "summary_type": "headline_digest"
     },
     {
@@ -3942,33 +3994,18 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Teknologi",
-      "title": "Intern mail afslører: Novo fyrede it-topchef og skrottede omstridt struktur efter hackerangreb",
+      "section": "Videnskab",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
       "sources": [
         {
-          "name": "Version2",
-          "title": "Intern mail afslører: Novo fyrede it-topchef og skrottede omstridt struktur efter hackerangreb",
-          "url": "https://www.version2.dk/artikel/intern-mail-afsloerer-novo-fyrede-it-topchef-og-skrottede-omstridt-struktur-efter-hackerangreb",
-          "published": "Thu, 03 Dec 2026 11:50:05 +0100",
-          "description": "Novo opsagde sin it- og sikkerhedschef efter forårets hackerangreb, og nu stopper også selskabets VP for it-infrastruktur. Samtidig blev sikkerhed og it adskilt igen. Ifølge en tidligere sikkerhedsansat står medicinalgiganten tilbage med en »vingeskudt« organisation, efter at omkring hver tredje sikkerhedsmedarbejder blev fyret."
+          "name": "NASA",
+          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "published": "Sun, 27 Dec 2026 05:05:00 +0000",
+          "description": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]"
         }
       ],
-      "summary": "Intern mail afslører: Novo fyrede it-topchef og skrottede omstridt struktur efter hackerangreb",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "AI-toppens drejebog er fundet frem igen - så husk at holde øje på bolden",
-      "sources": [
-        {
-          "name": "Version2",
-          "title": "AI-toppens drejebog er fundet frem igen - så husk at holde øje på bolden",
-          "url": "https://www.version2.dk/artikel/ai-toppens-drejebog-er-fundet-frem-igen-saa-husk-holde-oeje-paa-bolden",
-          "published": "Thu, 03 Dec 2026 09:41:58 +0100",
-          "description": "Når direktører slår på tromme for regulering af deres egne virksomheder, er det vigtigt at kigge efter motiver, der skjuler sig i skyggerne."
-        }
-      ],
-      "summary": "AI-toppens drejebog er fundet frem igen - så husk at holde øje på bolden",
+      "summary": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
       "summary_type": "headline_digest"
     },
     {
@@ -4104,21 +4141,6 @@
         }
       ],
       "summary": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-          "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-          "published": "Tue, 22 Dec 2026 22:28:49 +0000",
-          "description": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]"
-        }
-      ],
-      "summary": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
       "summary_type": "headline_digest"
     },
     {
