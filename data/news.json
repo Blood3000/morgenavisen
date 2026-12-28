@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T04:24:55.910462+00:00",
+  "updated": "2026-12-28T12:10:27.009673+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -872,6 +872,21 @@
     },
     {
       "section": "Verden",
+      "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+          "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+          "published": "Mon, 28 Dec 2026 05:00:10 GMT",
+          "description": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors. Spinning is a uniquely South African form of drifting that has evolved from a gangland pursuit into a wildly popular, family-friendly official motorsport. As it starts to attract top sponsors and international attention, its stars want to take the sport to even bigger heights. Continue reading..."
+        }
+      ],
+      "summary": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
       "sources": [
         {
@@ -932,17 +947,62 @@
     },
     {
       "section": "Verden",
-      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "title": "Why has the US attacked Cuba, and what might happen next?",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-          "published": "Wed, 23 Dec 2026 06:00:25 GMT",
-          "description": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year-old Kalahari craton in eastern Botswana. Geologists have long considered these ancient continental cores too cold, too thick and too rigid to tear apart, so what is happening? Continue reading..."
+          "title": "Why has the US attacked Cuba, and what might happen next?",
+          "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+          "published": "Mon, 28 Dec 2026 11:42:22 GMT",
+          "description": "News of a US military strike on a military facility in Havana follows year-long pressure campaign by Trump administration • US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what might come next. Continue reading..."
         }
       ],
-      "summary": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "summary": "Why has the US attacked Cuba, and what might happen next?",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+          "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+          "published": "Mon, 28 Dec 2026 11:09:04 GMT",
+          "description": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961. And despite voters’ anger over the US war in Iran and ensuing economic fallout, the Trump administration’s attack signalled that the US president will double down on his aggressive foreign policy as he enters the lame duck era of his final term in the Oval Office. Continue reading..."
+        }
+      ],
+      "summary": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "US launches ‘precision strike’ against Cuba, Trump says",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "US launches ‘precision strike’ against Cuba, Trump says",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+          "published": "Mon, 28 Dec 2026 10:49:45 GMT",
+          "description": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest updates Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. The president declared the attack a success and warned the Cuban government that any retaliation would be met with a far greater show of force. Continue reading..."
+        }
+      ],
+      "summary": "US launches ‘precision strike’ against Cuba, Trump says",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+          "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+          "published": "Mon, 28 Dec 2026 09:56:40 GMT",
+          "description": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. That is a conservative estimate and is certain to rise much higher. As scientists predict 2027 will be even hotter, the Guardian looks back at a year of droughts, fires and floods as a reminder that, unless the world takes urgent action to cut emissions, this disastrous year will be one of the best of the rest of our lives. Continue reading..."
+        }
+      ],
+      "summary": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
       "summary_type": "headline_digest"
     },
     {
@@ -962,62 +1022,17 @@
     },
     {
       "section": "Verden",
-      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "title": "Extreme snowfall kills at least nine in Kashmir region",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-          "published": "Sat, 26 Dec 2026 11:00:21 GMT",
-          "description": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals. Continue reading..."
+          "title": "Extreme snowfall kills at least nine in Kashmir region",
+          "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+          "published": "Mon, 28 Dec 2026 09:36:50 GMT",
+          "description": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of deaths. Kashmir’s exceptional snowfall was caused by a western disturbance – a storm that begins in the Mediterranean before sweeping rain into the Indian subcontinent. Continue reading..."
         }
       ],
-      "summary": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-          "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-          "published": "Sat, 26 Dec 2026 08:00:17 GMT",
-          "description": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swamp, leaving him “messed up” and alone in pitch darkness at the mercy of the howling storm. Shane, a 37-year-old fisher, was left badly injured. His hip bone was knocked out of place and he now struggles to walk. He is one of many victims of Melissa , which demolished parts of Jamaica in October 2025. Continue reading..."
-        }
-      ],
-      "summary": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-          "published": "Sat, 26 Dec 2026 07:27:33 GMT",
-          "description": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the eastern Pacific warms every few years – occurs naturally, but this year El Niño is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading..."
-        }
-      ],
-      "summary": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "At least 14 die in retirement home fire in Brazil",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "At least 14 die in retirement home fire in Brazil",
-          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-          "published": "Sat, 26 Dec 2026 05:27:33 GMT",
-          "description": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading..."
-        }
-      ],
-      "summary": "At least 14 die in retirement home fire in Brazil",
+      "summary": "Extreme snowfall kills at least nine in Kashmir region",
       "summary_type": "headline_digest"
     },
     {
@@ -1082,17 +1097,62 @@
     },
     {
       "section": "Verden",
-      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-          "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-          "published": "Wed, 23 Dec 2026 10:30:22 GMT",
-          "description": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading..."
+          "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+          "published": "Mon, 28 Dec 2026 11:06:54 GMT",
+          "description": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance with Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading..."
         }
       ],
-      "summary": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "summary": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Arrest made as man and girl die after being hit by jetski at Melbourne beach, police say",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Arrest made as man and girl die after being hit by jetski at Melbourne beach, police say",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+          "published": "Mon, 28 Dec 2026 09:32:08 GMT",
+          "description": "A man has been arrested after two swimmers died at Altona after an incident involving a jetski, police say Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb. A group of people were swimming in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading..."
+        }
+      ],
+      "summary": "Arrest made as man and girl die after being hit by jetski at Melbourne beach, police say",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+          "published": "Mon, 28 Dec 2026 09:07:05 GMT",
+          "description": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email , free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. Concern over the extreme conditions forced the Beyond the Valley music festival in Victoria to cancel the first two days of the event just hours before it was scheduled to start. Continue reading..."
+        }
+      ],
+      "summary": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+          "published": "Mon, 28 Dec 2026 05:03:56 GMT",
+          "description": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email , free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hines said the tropical low crossed on to land from the east at about midday Monday, Queensland time, 50km north of Cape Flattery. Continue reading..."
+        }
+      ],
+      "summary": "Cyclone threat passes as heavy rain lashes far north Queensland",
       "summary_type": "headline_digest"
     },
     {
@@ -1112,66 +1172,6 @@
     },
     {
       "section": "Verden",
-      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-          "published": "Mon, 28 Dec 2026 02:00:06 GMT",
-          "description": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. It comes as Beyond the Valley, a major music festival in Victoria, made the “difficult decision” not to proceed with the first two days of the festival just hours before it was scheduled to start due to concern over the extreme conditions. Continue reading..."
-        }
-      ],
-      "summary": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
-          "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
-          "published": "Mon, 28 Dec 2026 01:18:43 GMT",
-          "description": "New airline’s first plane arrives as it makes pitch of putting fun back in air travel – but it needs regulatory approval The next challenger to Australia’s domestic airline duopoly has entered the field, with VietJet Australia’s first plane landing in the country on Christmas Eve and a second due to arrive in January. The new airline, backed by Vietnamese carrier VietJet Air, is hoping to pass regulatory hurdles in time to offer capital city flights in Australia in the new year. Continue reading..."
-        }
-      ],
-      "summary": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-          "published": "Sun, 27 Dec 2026 23:39:54 GMT",
-          "description": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday A tropical low is now “unlikely” to form into Australia’s first cyclone of the season before crossing the Queensland coast on Monday, the Bureau of Meteorology says, but could still bring flash flooding alongside heavy rain and damaging wind. Sarah Scully from the BoM said it was “unlikely” for the storm to reach tropical cyclone strength before reaching the coast “but it is still going to be very wet and windy”. Continue reading..."
-        }
-      ],
-      "summary": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-          "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-          "published": "Sun, 27 Dec 2026 14:00:56 GMT",
-          "description": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email , free app or daily news podcast One year of angst about the economy ends, and another begins. It’s been tough in 2026, and the outlook is for an uncertain and potentially equally tough 2027. Continue reading..."
-        }
-      ],
-      "summary": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
       "sources": [
         {
@@ -1179,7 +1179,7 @@
           "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
           "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
           "published": "Sun, 27 Dec 2026 22:33:48 GMT",
-          "description": "Early results give student-backed chemistry professor almost 83% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The student movement said preliminary results on Sunday showed Saičić won 86.6% of the vote, avoiding the need for a run-off. Continue reading..."
+          "description": "Chemistry professor wins almost 85% of vote with nearly all polling stations counted in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The state election commission ⁠said Saičić won 84.75% of the vote after nearly 98% of polling stations were counted. Continue reading..."
         }
       ],
       "summary": "Political newcomer Saičić declares victory in Serbia’s presidential election",
@@ -1247,6 +1247,21 @@
     },
     {
       "section": "Verden",
+      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+          "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+          "published": "Mon, 28 Dec 2026 06:40:12 GMT",
+          "description": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing has been damaged or destroyed. Its environment has been so polluted by heavy metals and asbestos released during bombardment, and by rivers of sewage caused by the destruction of its wastewater system, that a joint report by Oxfam and the Conflict and Environment Observatory recently described the Gaza Strip as a “toxic wasteland” . The quantity of rubble that covers much of the territory is estimated by the UN Development Programme to be 20 times that produced by all wars globally over the last 18 years. Images on Google Maps show rows and rows of tents, in which much of Gaza’s displaced population now live. Seham Tantesh , a 26-year-old journalist, is one such person. She’s worked on a number of pieces for the Guardian this year, including the series Gaza: a week in the life , which followed the daily routines of five people. For this morning’s newsletter, I’m stepping aside, and Seham is going to tell us what her life looks like right now, and what the winter holds. That’s after the headlines. Continue reading..."
+        }
+      ],
+      "summary": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
       "sources": [
         {
@@ -1307,17 +1322,32 @@
     },
     {
       "section": "Verden",
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-          "published": "Sat, 26 Dec 2026 16:23:08 GMT",
-          "description": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said the Houthis were carrying out “crimes against civilians in Taiz,” and that they had shelled residential areas on Saturday. Continue reading..."
+          "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "published": "Mon, 28 Dec 2026 08:24:07 GMT",
+          "description": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s deposed prime minister Sheikh Hasina has been denied entry into the country as she attempted to return from exile in India . Hasina made her first public appearance since 2024, at the border with India ⁠on Monday as violence flared across Bangladesh, leaving at least one person dead and 20 injured. Continue reading..."
         }
       ],
-      "summary": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "summary": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+          "published": "Mon, 28 Dec 2026 06:27:01 GMT",
+          "description": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via the Benapole Land Port despite facing a death sentence. Continue reading..."
+        }
+      ],
+      "summary": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
       "summary_type": "headline_digest"
     },
     {
@@ -1367,107 +1397,122 @@
     },
     {
       "section": "Verden",
-      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "title": "MPs urge Andy Burnham to condemn US strike on Cuba",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-          "published": "Sat, 26 Dec 2026 13:45:26 GMT",
-          "description": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist attack. The government announced the ban on Friday, and Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown. Continue reading..."
+          "title": "MPs urge Andy Burnham to condemn US strike on Cuba",
+          "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+          "published": "Mon, 28 Dec 2026 11:45:15 GMT",
+          "description": "Labour figures including Emily Thornberry and Lib Dem leader Ed Davey call on PM to speak out against Donald Trump’s attack US attacks Cuba – latest updates MPs have urged Andy Burnham to condemn the US strike on Cuba , calling it a breach of international law. The Labour chair of the foreign affairs select committee, Emily Thornberry, and the Liberal Democrat leader, Ed Davey, said the UK must not shirk from calling out the actions of Donald Trump. Continue reading..."
         }
       ],
-      "summary": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "summary": "MPs urge Andy Burnham to condemn US strike on Cuba",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "title": "Labour MP urges quick rollout of employment schemes for young disabled people",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-          "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
-          "published": "Fri, 25 Dec 2026 05:00:43 GMT",
-          "description": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at the government mounts over the slow pace of reconstruction. The floods that struck Nepal in late August were one of the deadliest natural disasters ever to hit the small Himalayan country, and it has struggled to deal with the unprecedented scale and cost of the destruction. Continue reading..."
+          "title": "Labour MP urges quick rollout of employment schemes for young disabled people",
+          "url": "https://www.theguardian.com/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report",
+          "published": "Mon, 28 Dec 2026 10:00:17 GMT",
+          "description": "Exclusive: ‘We need to crack on,’ says Marie Tidball after Milburn report’s recommendation of tailored support into work for under-25s One of Westminster’s most prominent disabled MPs is urging the government to roll out employment support schemes for young disabled people as quickly as possible, despite pushback from the chancellor over the potential cost of the proposals. Marie Tidball, one of the only visibly physically disabled MP in the Commons, said she wanted the government to prioritise introducing new work programmes for under-25s in response to last month’s landmark report by Alan Milburn . Continue reading..."
         }
       ],
-      "summary": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "summary": "Labour MP urges quick rollout of employment schemes for young disabled people",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+      "title": "Popularity of Japanese anime and manga surges among British teenagers",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
-          "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
-          "published": "Mon, 28 Dec 2026 00:01:05 GMT",
-          "description": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned. TUC research shows that the annual pay of the average worker is just £844 higher in real terms than it was before the global financial crisis of 2008. The study showed that, had wages continued rising at the same pace as before the crash, the worker would now be taking home £18,400 more each year. Continue reading..."
+          "title": "Popularity of Japanese anime and manga surges among British teenagers",
+          "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+          "published": "Mon, 28 Dec 2026 07:00:14 GMT",
+          "description": "The genres have gone from niche subculture to mainstream entertainment in recent years, experts say Whether it is the action-packed panels of a super-powered ninja comic or the heated rivalry of cartoon Tokyo baseball players, young people are driving record interest in anime and manga across the UK – with more than a third of young Britons being fans of the Japanese entertainment forms. Video platforms are reporting growing numbers of anime fans among young people. Crunchyroll, a specialist anime streaming service, says 41% of UK teenagers are anime fans, compared with 32% of millennials and 13% of gen Xers. Continue reading..."
         }
       ],
-      "summary": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+      "summary": "Popularity of Japanese anime and manga surges among British teenagers",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+      "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
-          "published": "Mon, 28 Dec 2026 00:01:04 GMT",
-          "description": "Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raid Tony Blair said Sinn Féin’s Gerry Adams and Martin McGuinness knew about the 2004 Northern Bank robbery during a meeting weeks after the heist, files released to the National Archives of Ireland have revealed. About £26.5m was stolen after armed gangs took over the homes of two Northern Bank officials in Belfast and County Down, holding family members hostage to force the staff to load cash from the vaults into vans . Continue reading..."
+          "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
+          "url": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
+          "published": "Mon, 28 Dec 2026 06:00:13 GMT",
+          "description": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news It was a year of thrilling sightings in the parks and gardens of the UK, from hummingbird hawk-moths to black-crowned night herons . But the heat and storms of 2026 also caused huge damage to flora and fauna, as wildfires harmed the rare reptiles that inhabit heath and moorland and prolonged droughts stressed precious woods and parkland. Continue reading..."
         }
       ],
-      "summary": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+      "summary": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
+      "title": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
-          "url": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
-          "published": "Mon, 28 Dec 2026 00:01:04 GMT",
-          "description": "Prof Steve Turner likens industry to tobacco companies and criticises successive governments’ failure to regulate junk food The food industry is fuelling the obesity epidemic by making “addictive” products that harm health, as tobacco firms did with cigarettes, the UK’s top children’s doctor has said. The damage being wreaked by unhealthy food will eventually be seen in the same light as smoking’s role in causing cancer and heart disease, Prof Steve Turner said. Continue reading..."
+          "title": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
+          "url": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
+          "published": "Mon, 28 Dec 2026 05:00:13 GMT",
+          "description": "Exclusive: Matilda Davis’s family campaign for change after she told professionals she was struggling before killing herself England’s 100,000 social workers will have mandatory suicide prevention training under plans being considered by ministers after the death of an “inspirational” parent-carer. Matilda Davis, 36, killed herself minutes after a “crisis” meeting with social workers when she felt “completely exhausted” and failed by the social care system. She was caring for two young children, one of whom has disabilities. Continue reading..."
         }
       ],
-      "summary": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
+      "summary": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
+      "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
-          "published": "Sun, 27 Dec 2026 18:34:35 GMT",
-          "description": "Vasile Batiu, 40, was arrested on 24 December in connection with two incidents at Hasanah Centre, Stratford A man has been charged with two counts of racially aggravated criminal damage in connection with two separate incidents at an east London mosque. Worshippers had been praying inside the Hasanah Centre in Stratford on 16 December when a metal projectile measuring about 60cm (2ft) long entered through a window, travelling through the building and embedding itself in a wall. Continue reading..."
+          "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+          "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+          "published": "Mon, 28 Dec 2026 11:15:24 GMT",
+          "description": "Crosby’s compilation Ultimate Christmas, packaging up 28 of his festive classics, takes him to the top Bing Crosby has topped the US album chart for the first time since January 1958, thanks to the evergreen popularity of festive hits such as White Christmas. Crosby, who died aged 74 in 1977, was last at the top with Merry Christmas, an oft-reissued compilation which was first released in 1945. He’s now back at No 1 with another festive compilation, Ultimate Christmas, which was released in 2024 and features 28 of Crosby’s Christmas numbers. Continue reading..."
         }
       ],
-      "summary": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
+      "summary": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
+      "title": "Weight-loss drugs could slow ageing process, say scientists",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london",
-          "published": "Sun, 27 Dec 2026 16:20:26 GMT",
-          "description": "Adam Salah, 19, to appear in court on Monday after teenager was found with stab wounds at scene of traffic collision A 19-year-old man has been charged with the murder of a 17-year-old boy in south-east London. Adam Salah, 19, who is being held in custody, is to appear on Monday at Bromley magistrates court, charged with the murder of 17-year-old Archie Cruxton. Continue reading..."
+          "title": "Weight-loss drugs could slow ageing process, say scientists",
+          "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+          "published": "Mon, 28 Dec 2026 11:00:18 GMT",
+          "description": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influence a fundamental life process: ageing. Medications that mimic GLP-1 and other gut hormones in the body, including Mounjaro, Wegovy and Ozempic, are used in nearly one in 10 homes in the UK, according to a recent survey. The approval of new tablet-based forms this year and a rise in male users is expected to further boost uptake. Continue reading..."
         }
       ],
-      "summary": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
+      "summary": "Weight-loss drugs could slow ageing process, say scientists",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Sikh temple shooting in northern California injures at least six",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Sikh temple shooting in northern California injures at least six",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+          "published": "Mon, 28 Dec 2026 08:24:49 GMT",
+          "description": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in northern California has left six people in hospital, authorities said. The shooting was reported at the temple in French Camp shortly after 5pm on Sunday, the San Joaquin county sheriff’s office said. Guardian staff contributed reporting Continue reading..."
+        }
+      ],
+      "summary": "Sikh temple shooting in northern California injures at least six",
       "summary_type": "headline_digest"
     },
     {
@@ -1501,48 +1546,48 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+      "section": "Danmark",
+      "title": "81-årige Evald: Havde jeg været yngre, havde jeg skudt den",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
-          "published": "Sun, 27 Dec 2026 20:34:30 GMT",
-          "description": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms Donald Trump’ s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he fears sacrificing his own credibility while suggesting the power of the president’s political endorsement no longer carries the weight it once did. Speaking with perhaps unexpected candor about his father on the Charlie Kirk Show podcast, named after the Trump ally who was assassinated in September 2025, Donald Trump Jr offered a candid assessment of the Republicans’ electoral rout in November’s midterms. Continue reading..."
+          "name": "DR Politik",
+          "title": "81-årige Evald: Havde jeg været yngre, havde jeg skudt den",
+          "url": "https://www.dr.dk/nyheder/politik/reels/81-aarige-evald-havde-jeg-vaeret-yngre-havde-jeg-skudt-den",
+          "published": "Mon, 28 Dec 2026 10:37:00 GMT",
+          "description": null
         }
       ],
-      "summary": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+      "summary": "81-årige Evald: Havde jeg været yngre, havde jeg skudt den",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+      "section": "Danmark",
+      "title": "'Vi kommer til at æde ham!': Øjeblikke 2026 vil huskes for",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
-          "published": "Sun, 27 Dec 2026 19:29:13 GMT",
-          "description": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused of fatally shooting a 19-year-old man during a road rage confrontation days before Christmas – along with the suspect’s mother, who is accused of illicitly helping him avoid authorities for a time. Richard Earl Leary faces a count of second-degree murder in the killing of Oliver Veiths, which – as authorities say – is another case in the US highlighting a trend in which someone is wounded or killed in a road-rage shooting once about every 18 hours nationwide, according to research from Everytown for Gun Safety. Continue reading..."
+          "name": "DR Politik",
+          "title": "'Vi kommer til at æde ham!': Øjeblikke 2026 vil huskes for",
+          "url": "https://www.dr.dk/nyheder/politik/reels/vi-kommer-til-aede-ham-oejeblikke-2026-vil-huskes",
+          "published": "Mon, 28 Dec 2026 09:00:00 GMT",
+          "description": null
         }
       ],
-      "summary": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+      "summary": "'Vi kommer til at æde ham!': Øjeblikke 2026 vil huskes for",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+      "section": "Danmark",
+      "title": "Hver ulv kan ende med at koste skatteyderne en million kroner i hegn",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
-          "published": "Sun, 27 Dec 2026 18:46:12 GMT",
-          "description": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a 75-year-old man as the suspect in the case two days before Christmas, according to authorities. William Lewis was arrested in the slaying of Marilee Burt, 15, after his DNA purportedly matched evidence recovered from her body – a technique that for years has been gaining prominence among law enforcement officials seeking to identify suspects in decades-old cases which could not immediately be solved. Continue reading..."
+          "name": "DR Politik",
+          "title": "Hver ulv kan ende med at koste skatteyderne en million kroner i hegn",
+          "url": "https://www.dr.dk/nyheder/politik/hver-ulv-kan-ende-med-koste-skatteyderne-en-million-kroner-i-hegn",
+          "published": "Mon, 28 Dec 2026 08:00:00 GMT",
+          "description": "Ulvesikring af hegn er med længder den største udgift, når det kommer til ulve i Danmark. Ministeren forsvarer den høje støtte, mens Danmarksdemokraterne kalder hegn en nødløsning."
         }
       ],
-      "summary": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+      "summary": "Hver ulv kan ende med at koste skatteyderne en million kroner i hegn",
       "summary_type": "headline_digest"
     },
     {
@@ -1801,48 +1846,18 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Jacob Mchangama: Ny lov bryder med demokratiske principper",
+      "section": "Verden",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
       "sources": [
         {
-          "name": "DR Politik",
-          "title": "Jacob Mchangama: Ny lov bryder med demokratiske principper",
-          "url": "https://www.dr.dk/nyheder/indland/reels/jacob-mchangama-ny-lov-bryder-med-demokratiske-principper",
-          "published": "Thu, 17 Dec 2026 18:03:56 GMT",
-          "description": null
+          "name": "BBC",
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 10:58:53 GMT",
+          "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
         }
       ],
-      "summary": "Jacob Mchangama: Ny lov bryder med demokratiske principper",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Regeringen vil løfte Beredskabsstyrelsen med millionbeløb",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Regeringen vil løfte Beredskabsstyrelsen med millionbeløb",
-          "url": "https://www.dr.dk/nyheder/politik/regeringen-vil-loefte-beredskabsstyrelsen-med-millionbeloeb",
-          "published": "Thu, 17 Dec 2026 15:29:18 GMT",
-          "description": "Regeringen vil bruge 60 millioner kroner på blandt andet materiel mod sabotage af kritisk infrastruktur."
-        }
-      ],
-      "summary": "Regeringen vil løfte Beredskabsstyrelsen med millionbeløb",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Wammen: Slut med at imamer og kriminelle familier hæver sig over loven",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Wammen: Slut med at imamer og kriminelle familier hæver sig over loven",
-          "url": "https://www.dr.dk/nyheder/politik/wammen-slut-med-imamer-og-kriminelle-familier-haever-sig-over-loven",
-          "published": "Thu, 17 Dec 2026 12:21:12 GMT",
-          "description": "Et lovforslag, som gør det ulovligt at deltage i mæglingsråd uden for retssystemet, er vedtaget i Folketinget."
-        }
-      ],
-      "summary": "Wammen: Slut med at imamer og kriminelle familier hæver sig over loven",
+      "summary": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
       "summary_type": "headline_digest"
     },
     {
@@ -1853,8 +1868,8 @@
           "name": "BBC",
           "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
           "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 27 Dec 2026 22:57:46 GMT",
-          "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
+          "published": "Mon, 28 Dec 2026 08:29:23 GMT",
+          "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
         }
       ],
       "summary": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -1918,6 +1933,21 @@
         }
       ],
       "summary": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Japan executes man who stabbed 19 people in a care home",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 07:15:27 GMT",
+          "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings."
+        }
+      ],
+      "summary": "Japan executes man who stabbed 19 people in a care home",
       "summary_type": "headline_digest"
     },
     {
@@ -1997,47 +2027,32 @@
     },
     {
       "section": "Verden",
-      "title": "Beirut flights to resume after street protests stopped air travel",
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
       "sources": [
         {
           "name": "BBC",
-          "title": "Beirut flights to resume after street protests stopped air travel",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 27 Dec 2026 09:18:03 GMT",
-          "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
+          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 12:07:00 GMT",
+          "description": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country."
         }
       ],
-      "summary": "Beirut flights to resume after street protests stopped air travel",
+      "summary": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
       "sources": [
         {
           "name": "BBC",
-          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 19:03:59 GMT",
-          "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 09:35:35 GMT",
+          "description": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat."
         }
       ],
-      "summary": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 16:14:23 GMT",
-          "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
-        }
-      ],
-      "summary": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
       "summary_type": "headline_digest"
     },
     {
@@ -2057,32 +2072,17 @@
     },
     {
       "section": "Verden",
-      "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+      "title": "Why has the US struck Cuba and what do we know so far?",
       "sources": [
         {
           "name": "BBC",
-          "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-          "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 27 Dec 2026 07:58:57 GMT",
-          "description": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 11:41:32 GMT",
+          "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
         }
       ],
-      "summary": "Police use stun grenades and water cannon on Tel Aviv protesters",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-          "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 23:06:43 GMT",
-          "description": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country."
-        }
-      ],
-      "summary": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "summary": "Why has the US struck Cuba and what do we know so far?",
       "summary_type": "headline_digest"
     },
     {
@@ -2132,21 +2132,6 @@
     },
     {
       "section": "Verden",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Why are tensions high between the US and Cuba right now?",
-          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 17:10:46 GMT",
-          "description": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
-        }
-      ],
-      "summary": "Why are tensions high between the US and Cuba right now?",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "The Nairobi roundabout home to 50 churches",
       "sources": [
         {
@@ -2158,6 +2143,111 @@
         }
       ],
       "summary": "The Nairobi roundabout home to 50 churches",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Russisk skibsfører påsejler Dronning Margrethe II’s Bro",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Russisk skibsfører påsejler Dronning Margrethe II’s Bro",
+          "url": "https://www.dr.dk/nyheder/seneste/russisk-skibsfoerer-paasejler-dronning-margrethes-bro",
+          "published": "Mon, 28 Dec 2026 10:12:21 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Russisk skibsfører påsejler Dronning Margrethe II’s Bro",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Flere højskoler melder udsolgte forårshold",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Flere højskoler melder udsolgte forårshold",
+          "url": "https://www.dr.dk/nyheder/seneste/flere-hoejskoler-melder-udsolgte-foraarshold",
+          "published": "Mon, 28 Dec 2026 09:25:53 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Flere højskoler melder udsolgte forårshold",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "25-årig i grundlovsforhør efter trusler mod tog",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "25-årig i grundlovsforhør efter trusler mod tog",
+          "url": "https://www.dr.dk/nyheder/seneste/25-aarig-i-grundlovsforhoer-efter-trusler-mod-tog",
+          "published": "Mon, 28 Dec 2026 08:52:41 GMT",
+          "description": null
+        }
+      ],
+      "summary": "25-årig i grundlovsforhør efter trusler mod tog",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "En død og flere savnet efter bygningskollaps i Tyskland",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "En død og flere savnet efter bygningskollaps i Tyskland",
+          "url": "https://www.dr.dk/nyheder/seneste/en-doed-og-flere-savnet-efter-bygningskollaps-i-tyskland",
+          "published": "Mon, 28 Dec 2026 08:43:39 GMT",
+          "description": null
+        }
+      ],
+      "summary": "En død og flere savnet efter bygningskollaps i Tyskland",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Kvinde faldet over bord fra færge fundet død",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Kvinde faldet over bord fra færge fundet død",
+          "url": "https://www.dr.dk/nyheder/seneste/kvinde-faldet-over-bord-fra-faerge-fundet-doed",
+          "published": "Mon, 28 Dec 2026 07:31:33 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Kvinde faldet over bord fra færge fundet død",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Mand stoppet med 500 ulovlige kanonslag i bilen",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Mand stoppet med 500 ulovlige kanonslag i bilen",
+          "url": "https://www.dr.dk/nyheder/seneste/mand-stoppet-med-500-ulovlige-kanonslag-i-bilen",
+          "published": "Mon, 28 Dec 2026 06:47:27 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Mand stoppet med 500 ulovlige kanonslag i bilen",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Japan henretter mand bag massedrab på bosted",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Japan henretter mand bag massedrab på bosted",
+          "url": "https://www.dr.dk/nyheder/seneste/japan-henretter-mand-bag-massedrab-paa-bosted",
+          "published": "Mon, 28 Dec 2026 05:28:18 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Japan henretter mand bag massedrab på bosted",
       "summary_type": "headline_digest"
     },
     {
@@ -2356,123 +2446,78 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Dansker åbner NHL-mestrenes målfest",
+      "section": "Teknologi",
+      "title": "Her er Trumps beviser: Cubas trussel ligner russiske kopier, der klargøres med håndsving",
       "sources": [
         {
-          "name": "DR",
-          "title": "Dansker åbner NHL-mestrenes målfest",
-          "url": "https://www.dr.dk/nyheder/seneste/dansker-aabner-nhl-mestrenes-maalfest",
-          "published": "Sun, 27 Dec 2026 07:32:46 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Her er Trumps beviser: Cubas trussel ligner russiske kopier, der klargøres med håndsving",
+          "url": "https://ing.dk/artikel/her-er-trumps-beviser-cubas-trussel-ligner-russiske-kopier-der-klargoeres-med-haandsving",
+          "published": "Mon, 28 Dec 2026 10:26:00 +0100",
+          "description": "Trumps beviser for den cubanske trussel ligner små primitive droner i stil med russiske katapult-droner, samt mulige kamikaze-både. Se billederne her."
         }
       ],
-      "summary": "Dansker åbner NHL-mestrenes målfest",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "To dræbt i skyderi i Stockholm",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "To dræbt i skyderi i Stockholm",
-          "url": "https://www.dr.dk/nyheder/seneste/draebt-i-skyderi-i-stockholm",
-          "published": "Sun, 27 Dec 2026 07:26:31 GMT",
-          "description": null
-        }
-      ],
-      "summary": "To dræbt i skyderi i Stockholm",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Israelsk militær varsler evakueringer i Libanon",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Israelsk militær varsler evakueringer i Libanon",
-          "url": "https://www.dr.dk/nyheder/seneste/israelsk-militaer-varsler-evakueringer-i-libanon",
-          "published": "Sun, 27 Dec 2026 07:06:07 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Israelsk militær varsler evakueringer i Libanon",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
-          "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
-          "published": "Sat, 26 Dec 2026 22:33:14 GMT",
-          "description": null
-        }
-      ],
-      "summary": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
-          "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105360#liveblog-embed",
-          "published": "Sat, 26 Dec 2026 22:02:45 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
-          "url": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
-          "published": "Sat, 26 Dec 2026 18:59:56 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Mand er kommet alvorligt til skade på skib i Esbjerg Havn",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Mand er kommet alvorligt til skade på skib i Esbjerg Havn",
-          "url": "https://www.dr.dk/nyheder/seneste/mand-er-kommet-alvorligt-til-skade-paa-skib-i-esbjerg-havn",
-          "published": "Sat, 26 Dec 2026 17:59:53 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Mand er kommet alvorligt til skade på skib i Esbjerg Havn",
+      "summary": "Her er Trumps beviser: Cubas trussel ligner russiske kopier, der klargøres med håndsving",
       "summary_type": "headline_digest"
     },
     {
       "section": "Teknologi",
-      "title": "Blogindlæg: Vi bliver ikke misundelige på AI - og det kan blive farligt",
+      "title": "USA angriber Cuba: Ødelægger militære anlæg",
       "sources": [
         {
           "name": "Ingeniøren",
-          "title": "Blogindlæg: Vi bliver ikke misundelige på AI - og det kan blive farligt",
-          "url": "https://ing.dk/holdning/vi-bliver-ikke-misundelige-paa-ai-og-det-kan-blive-farligt",
+          "title": "USA angriber Cuba: Ødelægger militære anlæg",
+          "url": "https://ing.dk/artikel/usa-angriber-cuba-oedelaegger-militaere-anlaeg",
+          "published": "Mon, 28 Dec 2026 08:31:00 +0100",
+          "description": "Et militæranlæg og et flådevæft i Cubas hovedstad Havana er ramt af missiler fra F-35 jagerfly, efter den amerikanske præsident Trump har beordret et angreb på landet."
+        }
+      ],
+      "summary": "USA angriber Cuba: Ødelægger militære anlæg",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Thomas fra kommunen brugte månedsvis på at stoppe forurening af vandløb: Nu overvejer han om det er indsatsen værd",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Thomas fra kommunen brugte månedsvis på at stoppe forurening af vandløb: Nu overvejer han om det er indsatsen værd",
+          "url": "https://ing.dk/artikel/thomas-fra-kommunen-brugte-maanedsvis-paa-stoppe-forurening-af-vandloeb-nu-overvejer-han-om-det-er-0",
+          "published": "Mon, 28 Dec 2026 08:00:00 +0100",
+          "description": "Redaktionens favoritter: Flere medarbejdere i danske kommuner fortæller til Ingeniøren, at de oplever, at sager om ulovlige vandløb strander i et kafkask system. Thomas er en af dem. Og han orker snart ikke mere."
+        }
+      ],
+      "summary": "Thomas fra kommunen brugte månedsvis på at stoppe forurening af vandløb: Nu overvejer han om det er indsatsen værd",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Her er årets største læserhits på ing.dk",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Her er årets største læserhits på ing.dk",
+          "url": "https://ing.dk/artikel/her-er-aarets-stoerste-laeserhits-paa-ingdk-2",
+          "published": "Mon, 28 Dec 2026 08:00:00 +0100",
+          "description": "Alvorlig fejl i 14 elbiler, amerikansk oliejagt i Grønland og en pinlig brøler på Bispebjerg Hospital. Se hvilke artikler, der fik allerfest klik i 2026."
+        }
+      ],
+      "summary": "Her er årets største læserhits på ing.dk",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Blogindlæg: Vi bliver ikke misundelige på AI. Det kan blive farligt.",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Blogindlæg: Vi bliver ikke misundelige på AI. Det kan blive farligt.",
+          "url": "https://ing.dk/holdning/vi-bliver-ikke-misundelige-paa-ai-det-kan-blive-farligt",
           "published": "Sun, 27 Dec 2026 12:19:58 +0100",
           "description": "Hvad får os til at gøre os umage, når den dygtigste i rummet er en maskine?"
         }
       ],
-      "summary": "Blogindlæg: Vi bliver ikke misundelige på AI - og det kan blive farligt",
+      "summary": "Blogindlæg: Vi bliver ikke misundelige på AI. Det kan blive farligt.",
       "summary_type": "headline_digest"
     },
     {
@@ -3215,73 +3260,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Læs magasinet Året Rundt",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Læs magasinet Året Rundt",
-          "url": "https://ing.dk/artikel/laes-magasinet-aaret-rundt-0",
-          "published": "Thu, 17 Dec 2026 22:00:00 +0100",
-          "description": "x"
-        }
-      ],
-      "summary": "Læs magasinet Året Rundt",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Kan du tippe 13 rigtige om 2027? Så kan du vinde rødvin",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Kan du tippe 13 rigtige om 2027? Så kan du vinde rødvin",
-          "url": "https://ing.dk/artikel/kan-du-tippe-13-rigtige-om-2027-saa-kan-du-vinde-roedvin",
-          "published": "Thu, 17 Dec 2026 22:00:00 +0100",
-          "description": "Indføres der roadpricing i Danmark? Flytter der beboere ind i Njals Tårn? Er Jensen Huang stadig topchef hos Nvidia? Kom med dine gæt på det kommende års begivenheder i Ingeniørens quiz senest 9. januar. Der er tre gange tre flasker god rødvin på højkant til de bedste tippere."
-        }
-      ],
-      "summary": "Kan du tippe 13 rigtige om 2027? Så kan du vinde rødvin",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
-          "url": "https://ing.dk/artikel/kaempe-plan-til-94-mia-kroner-skal-udbygge-elnettet-her-er-projekterne-i-fokus",
-          "published": "Thu, 17 Dec 2026 14:01:07 +0100",
-          "description": "Energinet vil fremtidssikre elnettet med 14 store transmissionsprojekter, som vil tage årevis at opføre. Det vil i så fald kræve en investering tæt på 100 milliarder kroner."
-        },
-        {
-          "name": "Version2",
-          "title": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
-          "url": "https://www.version2.dk/artikel/kaempe-plan-til-94-mia-kroner-skal-udbygge-elnettet-her-er-projekterne-i-fokus",
-          "published": "Thu, 17 Dec 2026 14:01:07 +0100",
-          "description": "Energinet vil fremtidssikre elnettet med 14 store transmissionsprojekter, som vil tage årevis at opføre. Det vil i så fald kræve en investering tæt på 100 milliarder kroner."
-        }
-      ],
-      "summary": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Vil stoppe spionage: Biler skal sættes i flytilstand i følsomme områder",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Vil stoppe spionage: Biler skal sættes i flytilstand i følsomme områder",
-          "url": "https://ing.dk/artikel/vil-stoppe-spionage-biler-skal-saettes-i-flytilstand-i-foelsomme-omraader",
-          "published": "Thu, 17 Dec 2026 14:00:00 +0100",
-          "description": "EU vil stramme reglerne for typegodkendelse af nye biler, så kritiske funktioner ikke kan fjernstyres. Samtidig skal sensorer slukkes, når de befinder sig på militære anlæg og andre følsomme områder."
-        }
-      ],
-      "summary": "Vil stoppe spionage: Biler skal sættes i flytilstand i følsomme områder",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Blogindlæg: PHloggens 2027 Quiz",
       "sources": [
         {
@@ -3308,6 +3286,21 @@
         }
       ],
       "summary": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
+      "sources": [
+        {
+          "name": "Version2",
+          "title": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
+          "url": "https://www.version2.dk/artikel/kaempe-plan-til-94-mia-kroner-skal-udbygge-elnettet-her-er-projekterne-i-fokus",
+          "published": "Thu, 17 Dec 2026 14:01:07 +0100",
+          "description": "Energinet vil fremtidssikre elnettet med 14 store transmissionsprojekter, som vil tage årevis at opføre. Det vil i så fald kræve en investering tæt på 100 milliarder kroner."
+        }
+      ],
+      "summary": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
       "summary_type": "headline_digest"
     },
     {
@@ -3882,6 +3875,36 @@
     },
     {
       "section": "Videnskab",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+          "published": "Mon, 28 Dec 2026 05:05:00 +0000",
+          "description": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]"
+        }
+      ],
+      "summary": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Counting Down to 2027: Four",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Counting Down to 2027: Four",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+          "published": "Mon, 28 Dec 2026 05:01:00 +0000",
+          "description": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border."
+        }
+      ],
+      "summary": "Counting Down to 2027: Four",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
       "sources": [
         {
@@ -4001,36 +4024,6 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Videnskab",
-      "title": "Christmas in Low Earth Orbit",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Christmas in Low Earth Orbit",
-          "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-          "published": "Wed, 23 Dec 2026 15:53:02 +0000",
-          "description": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]"
-        }
-      ],
-      "summary": "Christmas in Low Earth Orbit",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-          "published": "Wed, 23 Dec 2026 05:05:00 +0000",
-          "description": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova […]"
-        }
-      ],
-      "summary": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "summary_type": "headline_digest"
-    },
-    {
       "section": "Lokalt",
       "title": "Hjælp politiet med at opklare forbrydelser",
       "sources": [
@@ -4096,52 +4089,12 @@
       ],
       "summary": "Tværsektoriel indsats i Hundested",
       "summary_type": "headline_digest"
-    },
-    {
-      "section": "Lokalt",
-      "title": "Nordsjællands Politi: Uddrag af døgnrapporten 22.-23. december 2026",
-      "sources": [
-        {
-          "name": "Nordsjællands Politi (døgnrapport)",
-          "title": "Nordsjællands Politi: Uddrag af døgnrapporten 22.-23. december 2026",
-          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-22-23-december-2026/2026/12/23",
-          "published": "Wed, 23 Dec 2026 00:00:00 +0100",
-          "description": "Nordsjællands Politi: Uddrag af døgnrapporten 22.-23. december 2026 Bil i sø, vold mod borgere og offentligt ansatte og flere kontaktbedragerier. Hermed et uddrag af døgnrapporten fra Nordsjællands Politi. Bilist kørte i sø, Helsingør En 43-årig mand endte tirsdag med at køre sin bil i søen ved Kronborg Ladegårdsvej i Helsingør. Uheldet skete, da manden forsøgte at vende bilen på vejen. Manden fik ikke sat bilen korrekt i bakgear og endte derfor med at påkøre et hegn og køre bilen i søen nord for vejen. Manden måtte redde sig ud af den forulykkede bil ved at kravle gennem soltaget. Herefter ventede han på bilens tag, indtil beredskabet kom frem og fik ham sikkert i land. Politiet fik anmeldelsen klokken 09.28. Mand udsatte borgere og offentligt ansatte for vold, Furesø En påvirket 24-årig mand udsatte tirsdag formiddag flere for vold på forskellige destinationer i Farum og Lyngby. Manden uddelte tre lussinger til en 16-årig dreng på Farum Station, hvorefter han havde nikket en anden 16-årig dreng en skalle, så den 16-åriges øjenbryn flækkede. Efterfølgende havde manden truet flere passagerer på Lyngby Station, hvor han smadrede glas og opførte sig aggressivt. En togkontrollør blev også udsat for vold med knytnæveslag mod panden idet han bad den 24-årige om at forlade toget, da han var opfarende. På stationen havde den 24-årige herefter slået en anden 24-årig med flad hånd på øret to gange, hvorefter han slog med knyttet hånd på venstre øje. Manden blev siden anholdt af politiet, som han spyttede efter under anholdelsen. I detentionen spyttede han desuden på lægen, som skulle undersøge ham. Manden er sigtet for i to tilfælde at overtræde straffelovens §119 stk. 1, ligesom han er sigtet for vold. Kontaktbedrageri, Virum En ældre kvinde på 92 år blev tirsdag eftermiddag udsat for et kontaktbedrager i eget hjem. Her blev kvinden kontaktet af to mænd, som udgav sig for at være fra politiet. Mændene havde derefter taget kvindens kort og smykker. Forsøg på kontaktbedrageri, Klampenborg En 64-årig kvinde blev tirsdag ringet op af en mand, som udgav sig fra at være fra Nordsjællands Politi. Manden oplyste, at der var mange indbrud i området, hvortil han spurgte kvinden om hun havde bemærket noget. Anmelderen fattede undervejs i samtalen mistanke til om manden forsøgte at finde ud af, hvornår beboerne på vejen var hjemme med henblik på at begå indbrud. Kvinden spurgte herefter ind til journalnummer på sagen, hvorefter manden lagde på. Kontaktbedrageri, Virum En 93-årig kvinde blev tirsdag ringet op af en ukendt organisation, som skulle bruge nogle ”journaler” og tjekke hendes bankkort. Under opkaldet blev kvinden forsikret om, at det var aftalt med hendes datter. Kort efter havde den 93-årige lukket op for en kvinde, som havde taget hendes dankort og hendes halskæde, før hun igen forlod stedet. Det var siden hævet 16.800 kroner fra kreditkortet, som nu var spærret. Kontaktbedrageri, Rudersdal En kvinde på 78 år blev kontaktbedraget idet hun modtog et opkald fra ”Københavns Politi”, som ønskede at afhente hendes betalingskort – angiveligt fordi der foregik mistænkelige overførsler og svindel. Kvinden udleverede kort og kode til to ukendte mænd, som kom til hendes adresse. Her blev kvinden i øvrigt ”pålagt tavshedspligt på grund af en igangværende efterforskning.” Efter kontaktbedrageriet blev kvinden igen ringet op og spurgt, hvorfor hun havde brudt tavshedspligten og spærret sine betalingskort. Bedragerne nåede at hæve 5.000 kroner med kvindens kort. Del Del"
-        }
-      ],
-      "summary": "Nordsjællands Politi: Uddrag af døgnrapporten 22.-23. december 2026",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Lokalt",
-      "title": "Nordsjællands politi: uddrag af døgnrapporten 21.-22. december 2026",
-      "sources": [
-        {
-          "name": "Nordsjællands Politi (døgnrapport)",
-          "title": "Nordsjællands politi: uddrag af døgnrapporten 21.-22. december 2026",
-          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-21-22-december-2026/2026/12/22",
-          "published": "Tue, 22 Dec 2026 00:00:00 +0100",
-          "description": "Nordsjællands politi: uddrag af døgnrapporten 21.-22. december 2026 Indbrud, kufferttyveri, brand i lejlighed og euforiserende stoffer. Her er et uddrag af døgnrapporten. Indbrud i lager, Hillerød En medarbejder i en entreprenørvirksomhed i Hillerød ringede mandag morgen til politiet, fordi der i løbet af weekenden havde været indbrud i deres lager. Gerningspersonen var kommet ind i bygningen ved at smadre en rude. Ved første øjekast var der stjålet dæk og fælge for ca. 80.000 kr., men der var endnu ikke et fuldt overblik over kosterne. Medarbejderen oplyste, at der var mange andre ting af værdi, men det virkede som om, at man havde gået specifikt efter dæk og fælge. Tyveri af kuffert med gaver og tøj, Værløse En 46-årig mand anmeldte mandag formiddag et tyveri af sin røde kuffert, som var blevet stjålet, da han var i gang med at pakke sin bil. Kufferten stod ved siden af bilen og indeholdt tøj, sko, toiletsager og julegaver. Brand i lejlighed, Virum Politiet modtog mandag eftermiddag en anmeldelse om en brand i en lejlighed hos en 90-årig kvinde. Branden var opstået, mens kvinden sad og strikkede, hvor der pludselig faldt et billede fra væggen ned og ramte et stearinlys på et bord, som faldt ned i en kurv med stikketøj, som blev antændt. Ilden antændte desuden sofabordet og spredte sig herefter til lejligheden. Den 90-årige kvinde blev reddet ud fra lejlighedens balkon af brandvæsenet og kørt på hospitalet for at blive undersøgt for mulig røgforgiftning. Euforiserende stoffer, Kgs. Lyngby To unge fyre blev mandag aften standset af politiet og sigtet for at være i besiddelse af 28 salgsposer indeholdende skunk og hash. Den ene sigtede var desuden i besiddelse af 8.150 kr. og tre telefoner, som blev beslaglagt. På telefonerne fremgik det tydeligt, at der var tale om salg af stoffer. Del Del"
-        }
-      ],
-      "summary": "Nordsjællands politi: uddrag af døgnrapporten 21.-22. december 2026",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Lokalt",
-      "title": "Nordsjællands politi: uddrag af døgnrapporten 20- 21. dec. 2026",
-      "sources": [
-        {
-          "name": "Nordsjællands Politi (døgnrapport)",
-          "title": "Nordsjællands politi: uddrag af døgnrapporten 20- 21. dec. 2026",
-          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-20-21-dec-2026/2026/12/21",
-          "published": "Mon, 21 Dec 2026 00:00:00 +0100",
-          "description": "Nordsjællands politi: uddrag af døgnrapporten 20- 21. dec. 2026 Bedrageri og lampetyveri. Her er et uddrag af døgnrapporten fra Nordsjællands Politi Bedrageri, Hørsholm Fredag middag blev en 83-årig kvinde fra Hørsholm udsat for bedrageri. Hun var blevet ringet op af en kvinde, som sagde, hun hed Helena Norddal, og a t hun var fra Vestsjællands Politi. Hun fortalte, at de havde konstateret, at mindst 14 personer fra Hørsholm havde været udsat for noget svindel med deres kort, hvorfor de gerne ville hjælpe med, at den 83-årige ikke også blev udsat for svindel. Herefter fortalte hun den 83-årige, at hun ville blive ringet op af en anden person fra politi. Og kort tid efter ringede en mand op til kvinden, og bad hende om at lægge sine kort i en kuvert, og de ville så blive hentet af en mand, der skulle hedde Kasper Holm fra politiet. Mens hun havde manden i røret ringede det på hendes dør og manden, der blev kaldt Kasper Holm kom ind i hendes lejlighed og fik udleveret den 83-åriges bankkort. Efterfølgende kunne det konstateres, at der har hævet flere store beløb på kvindens konto. Bedrageri, Rudersdal Søndag fik politiet en anmeldelse fra et ægtepar på 77 og 78 år i Rudersdal, der var blevet udsat for bedrageri tidligere på ugen. De var blevet ringet op af en mand, der præsenterede sig som ”Erling” fra politiet. Politiet havde ifølge manden gang i en større ”efterforskning”, og til brug for denne efterforskning, skulle de bruge ægteparrets hævekort samt data på deres mit-id. Manden forklarede, at han ville sende et bud efter hævekortene, som ægteparret blev instrueret i at lægge i en kuvert. Manden havde givet ægteparret strenge instrukser om ikke at sige noget til nogen som helst om den igangværende ”efterforskning”. Mens manden stadig var i røret, kom en anden mand til ægteparrets bopæl. Denne mand kom ind i ægteparrets stue, og fik udleveret kuverten med hævekortene, hvorefter han forlod stedet. Lampetyv anholdt, Hillerød Søndag ved 17.30 tiden opdagede en 33-årig mand fra Hillerød, at relæet i hans bolig pludselig slog fra. Da han gik uden for, så han, at en mand havde revet hans udendørslampe ud af væggen. Beboeren løb efter tyven, som smed lampen ved et busstoppested og hoppede på bussen. Kort efter blev den 53-årige tyv anholdt af politiet, og beboeren fik sin lampe tilbage. Del Del"
-        }
-      ],
-      "summary": "Nordsjællands politi: uddrag af døgnrapporten 20- 21. dec. 2026",
-      "summary_type": "headline_digest"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Nordsjællands Politi (døgnrapport)",
+      "error": "<urlopen error timed out>"
+    }
+  ]
 }
