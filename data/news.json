@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:41:05.163883+00:00",
+  "updated": "2026-12-29T11:29:50.462744+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -318,6 +318,21 @@
     },
     {
       "section": "Videnskab",
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Cushendun teenager joins project to save hometown coastline",
+          "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 06:58:34 GMT",
+          "description": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun."
+        }
+      ],
+      "summary": "Cushendun teenager joins project to save hometown coastline",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "'Fireball' meteor shower to end the year and start 2027",
       "sources": [
         {
@@ -326,6 +341,13 @@
           "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
           "published": "Mon, 28 Dec 2026 14:16:14 GMT",
           "description": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January."
+        },
+        {
+          "name": "BBC Science",
+          "title": "'Fireball' meteor shower to end the year and start 2027",
+          "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 07:06:39 GMT",
+          "description": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January."
         }
       ],
       "summary": "'Fireball' meteor shower to end the year and start 2027",
@@ -490,17 +512,17 @@
     },
     {
       "section": "Videnskab",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "title": "Wildlife shelter to honour farmer",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 14:53:43 GMT",
-          "description": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled."
+          "title": "Wildlife shelter to honour farmer",
+          "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 08:11:52 GMT",
+          "description": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin."
         }
       ],
-      "summary": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "summary": "Wildlife shelter to honour farmer",
       "summary_type": "headline_digest"
     },
     {
@@ -546,36 +568,6 @@
         }
       ],
       "summary": "Rise in rare bird sightings part of climate change",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "How the West's new animal arrivals are settling in",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "How the West's new animal arrivals are settling in",
-          "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 25 Dec 2026 08:32:25 GMT",
-          "description": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals."
-        }
-      ],
-      "summary": "How the West's new animal arrivals are settling in",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Beavers return to valley after 500-year absence",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Beavers return to valley after 500-year absence",
-          "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 06:17:34 GMT",
-          "description": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire"
-        }
-      ],
-      "summary": "Beavers return to valley after 500-year absence",
       "summary_type": "headline_digest"
     },
     {
@@ -643,21 +635,6 @@
         }
       ],
       "summary": "Wales' longest drought in 20 years comes to an end",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 17 Dec 2026 16:38:34 GMT",
-          "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
-        }
-      ],
-      "summary": "Five countries first to receive cash from UN loss and damage climate fund",
       "summary_type": "headline_digest"
     },
     {
@@ -947,6 +924,66 @@
     },
     {
       "section": "Verden",
+      "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+          "published": "Tue, 29 Dec 2026 11:09:31 GMT",
+          "description": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident Good morning. On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-Canel, Cuba’s communist leader, struck a defiant tone as he addressed a crowd wearing military uniform. “Nobody here surrenders, damn it!” he said, as thousands of people took to the streets of Havana. What did Trump say yesterday? Trump said his administration was willing to talk with Cuba’s leaders to bring about what he called a “free future” for its people, and that secretary of state Marco Rubio had already done so. But he left the door open for additional attacks. “We’re not finished,” Trump said. “I’ll leave you with that. We’re not finished.” How was the US already pressuring Cuba? Since 3 January, when the US military abducted president Nicolás Maduro of Venezuela, Donald Trump has promised Cuba will fall. Washington has used sanctions to destroy Cuba’s industries. Foreign companies doing business on the island have been driven out, and Cuba has been hit with energy blackouts, water shortages and faltering services . This is a developing story. Follow our live coverage here . Arrests and detentions. The second Trump administration has made at least 582,000 immigration-related arrests in total. However, the Department of Homeland Security (DHS) has not published updated data since 11 July 2026. Children arrested and detained. More than 8,500 children have been arrested via immigration enforcement since January 2025, according to an analysis by the Marshall Project , co-published by the Guardian. Deaths in ICE custody. A record 33 people died in ICE custody between 1 January and 26 December, the most deaths since the agency was created in 2003. Deportations. It is difficult to measure the scale of deportations due to insufficient published data. But in the first half of 2026, there were 245,000 deportations from the US, compared with a total of more than 360,000 for all of 2025. Continue reading..."
+        }
+      ],
+      "summary": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
+          "published": "Tue, 29 Dec 2026 10:00:48 GMT",
+          "description": "The president has unleashed three military campaigns this year despite popular rejection of ‘forever wars’ It doesn’t look like the foreign policy of a democracy renowned for checks and balances – and it surely is not what the US electorate voted for in last month’s midterms. In launching military attacks this year against three different countries – all under the guise of “freedom” – Donald Trump has driven a tank through the idea that America’s actions abroad should reflect the wider will of the people. Continue reading..."
+        }
+      ],
+      "summary": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+          "published": "Tue, 29 Dec 2026 09:05:45 GMT",
+          "description": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attack on Cuba – live updates Ed Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen any evidence to “justify this military action in terms of international law”. The foreign secretary’s statement is far stronger than the UK’s previous position, which expressed “concern” and said it was “vital to uphold international law”. Continue reading..."
+        }
+      ],
+      "summary": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+          "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+          "published": "Tue, 29 Dec 2026 06:40:41 GMT",
+          "description": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Good morning. Across the world, thousands of people have been out on the streets to protest against, once more, the military actions of the United States. Holding “Hands off Cuba” signs, or in some cases, burning American flags, demonstrators from Berlin to Bogotá have rallied to condemn airstrikes on Havana, where US fighter jets dropped 32 bombs in the early hours of Monday. President Donald Trump described the US attack on Cuba, the most significant since the failed Bay of Pigs invasion of 1961, as a “flawless performance”, and later warned “as we did with Iran … we may go all the way”. He also advised French president Emmanuel Macron – just one of a host of world leaders to suggest the strikes may violate international law – to instead “focus on the French Revolution which seems to be taking place as we speak”. US | Donald Trump has warned the US “ may go all the way ” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Serbia | Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. Bangladesh | Ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. Northern Ireland | The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland’s incoming taoiseach said he would step up planning for reunification. Israel | A judge has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him to remain detained without charges or trial in harsh conditions. Continue reading..."
+        }
+      ],
+      "summary": "Tuesday briefing: What happened in Cuba, and what comes next?",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
       "sources": [
         {
@@ -954,70 +991,10 @@
           "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
           "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
           "published": "Tue, 29 Dec 2026 05:34:15 GMT",
-          "description": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government. The UN security council was to hold an emergency meeting at the request of Russia and China as they and much of the world condemned the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading..."
+          "description": "China and EU among those condemning strikes as violation of international law as Trump leaves door open to further attacks US attack on Cuba – latest updates Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government. The UN security council was to hold an emergency meeting at the request of Russia and China as they and much of the world condemned the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading..."
         }
       ],
       "summary": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-          "published": "Tue, 29 Dec 2026 00:42:34 GMT",
-          "description": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba , signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme, he refused to rule out further action should diplomatic solutions fail. Continue reading..."
-        }
-      ],
-      "summary": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-          "published": "Mon, 28 Dec 2026 22:24:45 GMT",
-          "description": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email , free app or daily news podcast Australia has opposed Donald Trump’s missile strikes on Cuba and urged the two countries to resolve the dispute diplomatically. The US president said an overnight assault on a naval shipyard in Havana was aimed at eliminating drone and missile programs – and had been a success. Trump said additional strikes weren’t planned but that could change if Cuba retaliated . Continue reading..."
-        }
-      ],
-      "summary": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-          "published": "Mon, 28 Dec 2026 20:02:43 GMT",
-          "description": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Protest rallies are planned in several Australian cities after the US president, Donald Trump, celebrated “precision strikes” on Havana to “eliminate” Cuba’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance, with the Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading..."
-        }
-      ],
-      "summary": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-          "published": "Mon, 28 Dec 2026 19:50:09 GMT",
-          "description": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his officials were only prepared to talk to the regime in Havana for a short period of time. Continue reading..."
-        }
-      ],
-      "summary": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
       "summary_type": "headline_digest"
     },
     {
@@ -1097,6 +1074,66 @@
     },
     {
       "section": "Verden",
+      "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+          "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+          "published": "Tue, 29 Dec 2026 09:24:16 GMT",
+          "description": "Damaging winds usher in cool change as Victorian SES registers nearly 1,000 calls for assistance in just six hours Follow our Australia politics live blog for latest updates A cool change sweeping across southern Victoria has brought damaging winds of more than 100 km/h, toppling hundreds of trees and branches and cutting power to 37,000 homes and businesses across central and western parts of the state. The Victorian State Emergency Service (SES) said it had received 945 requests for assistance in the six hours to shortly before 8pm on Tuesday. Of those, 776 were calls to help with trees down and 144 were for building damage. Continue reading..."
+        }
+      ],
+      "summary": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+          "published": "Tue, 29 Dec 2026 08:56:50 GMT",
+          "description": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone. A 66-year-old Dallas man, Walid Akoumi, and a 16-year-old girl from Melton West, who is yet to be identified, were struck by the jetski at Altona beach, in Melbourne’s south-west, on Monday. Continue reading..."
+        }
+      ],
+      "summary": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+          "published": "Tue, 29 Dec 2026 08:19:45 GMT",
+          "description": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action Get our breaking news email , free app or daily news podcast As in cities around the globe, Australia hosted rallies across the country in support of Cuba after the US launched military strikes against the Caribbean nation. More than 200 people gathered outside Sydney town hall on Tuesday evening for a snap rally calling for an end to US military action and its long-running economic blockade against Cuba. Continue reading..."
+        }
+      ],
+      "summary": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+          "published": "Tue, 29 Dec 2026 05:53:47 GMT",
+          "description": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died Sam Mitchell was close to tears as he paid tribute to Jarman Impey, saying he was in shock after the death of the popular AFL All-Australian player in a boating accident on the Murray River. “You can’t replace Jarman Impey. I’m not talking about football – it’s irrelevant. He’s a great man,” the devastated Hawthorn coach said. Continue reading..."
+        }
+      ],
+      "summary": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
       "sources": [
         {
@@ -1112,62 +1149,32 @@
     },
     {
       "section": "Verden",
-      "title": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
+      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
-          "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-          "published": "Tue, 29 Dec 2026 04:09:26 GMT",
-          "description": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have warned people in Grassmere and Winslow, Drumborg and West Sinclair, Cressy to “take shelter now” due to out-of-control bushfires, while those in Kiata east, Gerang Gerang and Kiata have been warned to “leave immediately”. In SA, the Country Fire Service advised people in the Riverland town of Swan Reach to seek shelter due to an uncontrolled grass fire in the area. Continue reading..."
+          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+          "published": "Tue, 29 Dec 2026 10:51:44 GMT",
+          "description": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had entered Finnish airspace and expressed regret over the incident, blaming a technical malfunction. Continue reading..."
         }
       ],
-      "summary": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
+      "summary": "A rare near-apology from Putin – but was Finland incursion really an accident?",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-          "published": "Tue, 29 Dec 2026 03:55:55 GMT",
-          "description": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone. A 66-year-old Dallas man, Walid Akoumi, and a 16-year-old girl from Melton West, who is yet to be identified, were struck by the jetski at Altona beach, in Melbourne’s south-west, on Monday. Continue reading..."
+          "title": "Ukraine on track to connect most renewable energy in almost five years",
+          "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+          "published": "Tue, 29 Dec 2026 06:00:42 GMT",
+          "description": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures. The war-torn country is expected to add enough new wind and solar projects to power the equivalent of almost 2m Ukrainian homes this year as it races to replace the energy infrastructure destroyed by Russian strikes. Continue reading..."
         }
       ],
-      "summary": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Steven Rogers-Irvine, 52, charged with murder after 92-year-old’s body found in freezer in NSW Snowy Mountains",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Steven Rogers-Irvine, 52, charged with murder after 92-year-old’s body found in freezer in NSW Snowy Mountains",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-          "published": "Tue, 29 Dec 2026 02:40:24 GMT",
-          "description": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading..."
-        }
-      ],
-      "summary": "Steven Rogers-Irvine, 52, charged with murder after 92-year-old’s body found in freezer in NSW Snowy Mountains",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-          "published": "Tue, 29 Dec 2026 01:35:27 GMT",
-          "description": "NSW police locate body of man believed to be 31-year-old player AFL working with club and relevant authorities to support family Warning: This article contains references to an Indigenous Australian believed to have died A man’s body has been found in the search for AFL player Jarman Impey, who had been missing following a boating accident on the Murray River. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading..."
-        }
-      ],
-      "summary": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
+      "summary": "Ukraine on track to connect most renewable energy in almost five years",
       "summary_type": "headline_digest"
     },
     {
@@ -1213,36 +1220,6 @@
         }
       ],
       "summary": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-          "published": "Sun, 27 Dec 2026 12:44:01 GMT",
-          "description": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended, killing at least one person on Boxing Day. Continue reading..."
-        }
-      ],
-      "summary": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
-          "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
-          "published": "Sun, 27 Dec 2026 07:00:46 GMT",
-          "description": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out under a forthcoming EU law, in response to a public outcry over animals in cages. The European commissioner responsible for animal welfare, Olivér Várhelyi, confirmed in early December he would table long-awaited draft legislation on pig welfare in the second quarter of 2027. This law would bring “a transition from crate to pen systems”, a European Commission spokesperson said. Continue reading..."
-        }
-      ],
-      "summary": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
       "summary_type": "headline_digest"
     },
     {
@@ -1397,77 +1374,122 @@
     },
     {
       "section": "Verden",
-      "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
+      "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
-          "url": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
-          "published": "Tue, 29 Dec 2026 05:00:42 GMT",
-          "description": "People in England hit by ‘double whammy’ of ‘shrinking social worlds’, particularly in deprived areas, say experts Andy Burnham’s pledge to reverse the “social vandalism” of austerity should ensure that 99% of people live within a mile of a library, youth club or green space, a leading thinktank has said. The prime minister promised as part of his 10-year plan that England’s most deprived areas would have access to all three facilities by 2030, with every community getting them by 2036. Continue reading..."
+          "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+          "published": "Tue, 29 Dec 2026 10:45:23 GMT",
+          "description": "Michael Shanks says government is ‘facing a line in the sand’ as decision on Rosebank oilfield approaches The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a policy-defining decision on the Rosebank oilfield. In the face of pressure to roll back net zero targets and approve drilling at Rosebank, Michael Shanks told the Guardian the UK was facing a “line in the sand” policy moment and could escape high energy prices only if it broke the link with fossil fuels. Continue reading..."
         }
       ],
-      "summary": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
+      "summary": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
-          "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
-          "published": "Tue, 29 Dec 2026 05:00:40 GMT",
-          "description": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming over the internet through broadband. Continue reading..."
+          "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+          "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+          "published": "Tue, 29 Dec 2026 10:36:47 GMT",
+          "description": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take the place of renewable energy generation. Households are likely to foot a record £4.7bn bill this year to cover the cost of balancing the grid, which includes firing up idle gas generators when windfarms are paid to turn off to avoid overloading gridlocked areas of the electricity network. Continue reading..."
         }
       ],
-      "summary": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "summary": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-          "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-          "published": "Mon, 28 Dec 2026 19:41:14 GMT",
-          "description": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”. The statement stopped short of condemning the US actions or accusing Donald Trump of violating international law, as France’s Emmanuel Macron has done. On Monday night, 43 MPs and peers wrote to the prime minister, Andy Burnham, and the foreign secretary, Ed Miliband, demanding the UK give its unequivocal condemnation. Continue reading..."
+          "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+          "published": "Tue, 29 Dec 2026 10:09:46 GMT",
+          "description": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company reported a near 80% drop in the number of graduate jobs advertised on its website over the past four years, from 180,000 to 40,000. Continue reading..."
         }
       ],
-      "summary": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+      "summary": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "London has had biggest exodus of residents among global capitals, says OECD",
+      "title": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "London has had biggest exodus of residents among global capitals, says OECD",
-          "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-          "published": "Mon, 28 Dec 2026 19:39:02 GMT",
-          "description": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as the city’s housing costs outweighed the benefits of its higher average income . Continue reading..."
+          "title": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+          "published": "Tue, 29 Dec 2026 10:04:04 GMT",
+          "description": "Sightseers left disappointed after travelling for hours to see Levenshulme Waterfall following rapturous online reviews It has been described as “incredible” and “breathtaking”, a waterfall to beat Victoria Falls in Zambia, attracting visitors to Manchester from as far afield as the Netherlands, Spain, Pakistan and Cambodia. However, make the journey to Levenshulme Waterfall and the reality may not be quite what one was expecting. Rather than being greeted by “one of the finest wonders of the UK”, disappointed visitors have turned up to find “a puddle”, a “trickle” and a “scam”. Continue reading..."
         }
       ],
-      "summary": "London has had biggest exodus of residents among global capitals, says OECD",
+      "summary": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+      "title": "Special educational needs overhaul in England is postcode lottery, minister says",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-          "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-          "published": "Mon, 28 Dec 2026 17:46:51 GMT",
-          "description": "Notice to kick off process reportedly expected as early as Tuesday after efforts to find viable offer for retailer fail The budget retail chain Poundstretcher is said to be considering calling in administrators, in a move that would threaten more than 3,000 jobs. Directors of the retailer, which is owned by a US private equity investor, are expected to file a notice of intention to appoint administrators as early as Tuesday, Sky News reported. Continue reading..."
+          "title": "Special educational needs overhaul in England is postcode lottery, minister says",
+          "url": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
+          "published": "Tue, 29 Dec 2026 09:57:43 GMT",
+          "description": "Georgia Gould says there is ‘a lot of work to do’ as councils warn of shortages of key professionals The government’s overhaul of special needs education in England is patchy and a “postcode lottery”, the schools minister has said, as local authorities warn of a chronically short supply of the necessary professionals. Speaking about the new “ experts at hand ” service provided by local authorities since September, which funds additional Send teachers and speech and language therapists, Georgia Gould said there was still “a lot of work to do”. Continue reading..."
         }
       ],
-      "summary": "Poundstretcher nears administration, putting thousands of jobs at risk",
+      "summary": "Special educational needs overhaul in England is postcode lottery, minister says",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+          "published": "Tue, 29 Dec 2026 11:23:36 GMT",
+          "description": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”, adding: “Nobody here surrenders, damn it!” Continue reading..."
+        }
+      ],
+      "summary": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+          "published": "Tue, 29 Dec 2026 11:00:51 GMT",
+          "description": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback A new analysis finds that the Environmental Protection Agency (EPA) plan to kill Biden-era methane air pollution limits would cause about 8,350 US deaths and about $159bn in economic damages – more than triple what Donald Trump’s administration estimates the move will save industry. The Trump EPA has stopped estimating the human health and economic toll of its regulatory cuts to air pollution, and only weighs the benefits to industry. But former agency air division officials now with the Environmental Protection Network (EPN) used the EPA’s peer-reviewed modelling tools to conduct the analysis. Continue reading..."
+        }
+      ],
+      "summary": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack",
+          "published": "Tue, 29 Dec 2026 10:00:48 GMT",
+          "description": "Intrigue deepens as Hegseth and Rubio appear by president’s side – while VP stays uncharacteristically silent Donald Trump understands television better than most and knows that every image tells a story. Setting out his reasons for striking Cuba during a press conference at his Mar-a-Lago resort on Monday, the US president was flanked by his secretary of state, Marco Rubio, and defence secretary, Pete Hegseth. Continue reading..."
+        }
+      ],
+      "summary": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
       "summary_type": "headline_digest"
     },
     {
@@ -1498,51 +1520,6 @@
         }
       ],
       "summary": "One person killed and others injured in California Sikh temple shooting",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
-          "published": "Mon, 28 Dec 2026 22:58:25 GMT",
-          "description": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously Donald Trump signed a major veterans benefits package into law on Monday that will extend benefits and compensation for approximately 59,000 medically retired, combat-injured veterans , their families and caregivers. The Major Richard Star Take Care of America’s Veterans Act allows combat-wounded, medically retired veterans to receive retirement pay and disability compensation simultaneously. Previously, combat-injured retirees with under 20 years of service had to give up a portion of their military retirement pay when they also received veterans affairs disability compensation. Continue reading..."
-        }
-      ],
-      "summary": "Trump signs law to boost retirement benefits for combat-injured veterans",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "US family killed in crash while driving wrongfully accused son home from jail",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "US family killed in crash while driving wrongfully accused son home from jail",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-          "published": "Mon, 28 Dec 2026 21:47:30 GMT",
-          "description": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a car crash killed a man who had been wrongfully accused of rape and arrested, before being cleared and released from an upstate New York detention center. The man killed was Jordy Lopez, 26 – and he died in the crash alongside his parents and older brother. It later emerged that the late older brother, Roberto Lopez, was the suspect in the reported rape preceding the crash, authorities later said. Continue reading..."
-        }
-      ],
-      "summary": "US family killed in crash while driving wrongfully accused son home from jail",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Strong atmospheric rivers to pummel California with ‘relentless’ stormy weather",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Strong atmospheric rivers to pummel California with ‘relentless’ stormy weather",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/atmospheric-rivers-california-weather-storms",
-          "published": "Mon, 28 Dec 2026 19:25:22 GMT",
-          "description": "Barrage of storms predicted to bring intense rain and snow across the state, raising the risk of flooding and mudslides California will get drenched again this week as a series of powerful storms are predicted to wallop the state, with intense rain and snow forecasted for days, creating risks of flooding and mudslides . In coastal parts of the west , communities were braced for the return of heavy rainfall on Monday, accompanied by heavy snow in mountainous areas, particularly in northern and central California, according to a National Weather Service (NWS) forecast . Continue reading..."
-        }
-      ],
-      "summary": "Strong atmospheric rivers to pummel California with ‘relentless’ stormy weather",
       "summary_type": "headline_digest"
     },
     {
@@ -1892,32 +1869,47 @@
     },
     {
       "section": "Verden",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 11:19:52 GMT",
+          "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
+        }
+      ],
+      "summary": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 09:13:04 GMT",
+          "description": "One survivor was recovered after the plane came down on Monday, authorities say."
+        }
+      ],
+      "summary": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
       "sources": [
         {
           "name": "BBC",
           "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
           "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 29 Dec 2026 05:11:42 GMT",
-          "description": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border."
+          "published": "Tue, 29 Dec 2026 11:22:35 GMT",
+          "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border."
         }
       ],
       "summary": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-          "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 28 Dec 2026 19:00:14 GMT",
-          "description": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner."
-        }
-      ],
-      "summary": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
       "summary_type": "headline_digest"
     },
     {
@@ -2008,6 +2000,21 @@
         }
       ],
       "summary": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+          "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 19:00:14 GMT",
+          "description": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner."
+        }
+      ],
+      "summary": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
       "summary_type": "headline_digest"
     },
     {
@@ -2173,6 +2180,66 @@
         }
       ],
       "summary": "Korean food is having a global moment - but is struggling at home",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "DSB lukker billetautomater over nytår",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "DSB lukker billetautomater over nytår",
+          "url": "https://www.dr.dk/nyheder/seneste/dsb-lukker-billetautomater-over-nytaar",
+          "published": "Tue, 29 Dec 2026 10:19:41 GMT",
+          "description": null
+        }
+      ],
+      "summary": "DSB lukker billetautomater over nytår",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Kosmetiktyv rev vagt i skægget",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Kosmetiktyv rev vagt i skægget",
+          "url": "https://www.dr.dk/nyheder/seneste/kosmetiktyv-rev-vagt-i-skaegget",
+          "published": "Tue, 29 Dec 2026 08:58:53 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Kosmetiktyv rev vagt i skægget",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Finland anskaffer nyt radarsystem",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Finland anskaffer nyt radarsystem",
+          "url": "https://www.dr.dk/nyheder/seneste/finland-anskaffer-nyt-radarsystem",
+          "published": "Tue, 29 Dec 2026 08:23:30 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Finland anskaffer nyt radarsystem",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Politi overvåger igen torv i Aarhus til nytår",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Politi overvåger igen torv i Aarhus til nytår",
+          "url": "https://www.dr.dk/nyheder/seneste/politi-overvaager-igen-torv-i-aarhus-til-nytaar",
+          "published": "Tue, 29 Dec 2026 08:03:08 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Politi overvåger igen torv i Aarhus til nytår",
       "summary_type": "headline_digest"
     },
     {
@@ -2416,63 +2483,33 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Mand stoppet med 500 ulovlige kanonslag i bilen",
+      "section": "Teknologi",
+      "title": "År 2026 gav den næstdyreste elpris nogensinde - trods rekord meget strøm",
       "sources": [
         {
-          "name": "DR",
-          "title": "Mand stoppet med 500 ulovlige kanonslag i bilen",
-          "url": "https://www.dr.dk/nyheder/seneste/mand-stoppet-med-500-ulovlige-kanonslag-i-bilen",
-          "published": "Mon, 28 Dec 2026 06:47:27 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "År 2026 gav den næstdyreste elpris nogensinde - trods rekord meget strøm",
+          "url": "https://ing.dk/artikel/aar-2026-gav-den-naestdyreste-elpris-nogensinde-trods-rekord-meget-stroem",
+          "published": "Tue, 29 Dec 2026 10:57:59 +0100",
+          "description": "Produktionen af strøm i 2026 slog rekord. Alligevel blev året det næstdyreste elpris-år."
         }
       ],
-      "summary": "Mand stoppet med 500 ulovlige kanonslag i bilen",
+      "summary": "År 2026 gav den næstdyreste elpris nogensinde - trods rekord meget strøm",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Japan henretter mand bag massedrab på bosted",
+      "section": "Teknologi",
+      "title": "Fragmenter fra nedskudte droner smadrer F-16: En løsning findes i Arizonas ørken",
       "sources": [
         {
-          "name": "DR",
-          "title": "Japan henretter mand bag massedrab på bosted",
-          "url": "https://www.dr.dk/nyheder/seneste/japan-henretter-mand-bag-massedrab-paa-bosted",
-          "published": "Mon, 28 Dec 2026 05:28:18 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Fragmenter fra nedskudte droner smadrer F-16: En løsning findes i Arizonas ørken",
+          "url": "https://ing.dk/artikel/fragmenter-fra-nedskudte-droner-smadrer-f-16-en-loesning-findes-i-arizonas-oerken",
+          "published": "Tue, 29 Dec 2026 10:29:33 +0100",
+          "description": "Manglen på reservedel til F-16 motorer holder størstedelen af Ukraines fly på jorden. Men nu vil Belgiens forsvarsminister hive motorer ud af pensionerede F-16 i USA."
         }
       ],
-      "summary": "Japan henretter mand bag massedrab på bosted",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Singapore sigter selskab bag Nvidia-skandale for to lovovertrædelser",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Singapore sigter selskab bag Nvidia-skandale for to lovovertrædelser",
-          "url": "https://www.dr.dk/nyheder/seneste/singapore-sigter-selskab-bag-nvidia-skandale-lovovertraedelser",
-          "published": "Mon, 28 Dec 2026 03:24:15 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Singapore sigter selskab bag Nvidia-skandale for to lovovertrædelser",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
-          "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804#liveblog-embed",
-          "published": "Sun, 27 Dec 2026 21:43:43 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
+      "summary": "Fragmenter fra nedskudte droner smadrer F-16: En løsning findes i Arizonas ørken",
       "summary_type": "headline_digest"
     },
     {
@@ -3246,43 +3283,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Skal produceres i Danmark: Nyt luftforsvar skyder missiler ned 175 km væk",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Skal produceres i Danmark: Nyt luftforsvar skyder missiler ned 175 km væk",
-          "url": "https://ing.dk/artikel/skal-produceres-i-danmark-nyt-luftforsvar-skyder-missiler-ned-175-km-vaek",
-          "published": "Fri, 18 Dec 2026 12:46:41 +0100",
-          "description": "Regeringen vil købe yderligere et SAMP/T-luftforsvarssystem til 8 mia. kr. Samtidig planlægger franske MBDA at producere Aster-missilet i Danmark."
-        }
-      ],
-      "summary": "Skal produceres i Danmark: Nyt luftforsvar skyder missiler ned 175 km væk",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
-          "url": "https://ing.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
-          "published": "Fri, 18 Dec 2026 12:21:32 +0100",
-          "description": "Danmark har gennem længere tid toppet europæiske lister, når det kommer til salg af elbiler. Nu er det også kommet tal på, hvor elbilerne befinder sig i landet pr. 1000 indbyggere."
-        },
-        {
-          "name": "Version2",
-          "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
-          "url": "https://www.version2.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
-          "published": "Fri, 18 Dec 2026 12:21:32 +0100",
-          "description": "Danmark har gennem længere tid toppet europæiske lister, når det kommer til salg af elbiler. Nu er det også kommet tal på, hvor elbilerne befinder sig i landet pr. 1000 indbyggere."
-        }
-      ],
-      "summary": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Blogindlæg: PHloggens 2027 Quiz",
       "sources": [
         {
@@ -3309,6 +3309,21 @@
         }
       ],
       "summary": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
+      "sources": [
+        {
+          "name": "Version2",
+          "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
+          "url": "https://www.version2.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
+          "published": "Fri, 18 Dec 2026 12:21:32 +0100",
+          "description": "Danmark har gennem længere tid toppet europæiske lister, når det kommer til salg af elbiler. Nu er det også kommet tal på, hvor elbilerne befinder sig i landet pr. 1000 indbyggere."
+        }
+      ],
+      "summary": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
       "summary_type": "headline_digest"
     },
     {
@@ -3913,6 +3928,36 @@
     },
     {
       "section": "Videnskab",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "published": "Tue, 29 Dec 2026 05:05:00 +0000",
+          "description": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]"
+        }
+      ],
+      "summary": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Counting Down to 2027: Three",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Counting Down to 2027: Three",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+          "published": "Tue, 29 Dec 2026 05:00:00 +0000",
+          "description": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015."
+        }
+      ],
+      "summary": "Counting Down to 2027: Three",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
       "sources": [
         {
@@ -4032,36 +4077,6 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Videnskab",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-          "published": "Thu, 24 Dec 2026 10:00:00 +0000",
-          "description": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field."
-        }
-      ],
-      "summary": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-          "published": "Thu, 24 Dec 2026 05:05:00 +0000",
-          "description": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]"
-        }
-      ],
-      "summary": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "summary_type": "headline_digest"
-    },
-    {
       "section": "Lokalt",
       "title": "Hjælp politiet med at opklare forbrydelser",
       "sources": [
@@ -4130,6 +4145,21 @@
     },
     {
       "section": "Lokalt",
+      "title": "Nordsjællands polit: uddrag af døgnrapporten 28.-29. december 2026",
+      "sources": [
+        {
+          "name": "Nordsjællands Politi (døgnrapport)",
+          "title": "Nordsjællands polit: uddrag af døgnrapporten 28.-29. december 2026",
+          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-28-29-december-2026/2026/12/29",
+          "published": "Tue, 29 Dec 2026 00:00:00 +0100",
+          "description": "Nordsjællands polit: uddrag af døgnrapporten 28.-29. december 2026 Indbrud, tyveri, brand, bedrageri, forsøg på bedrageri og fyrværkeri. Her er et uddrag af døgnrapporten. Husejer skræmte mand væk i sin have, Helsingør Mandag formiddag blev politiet kontaktet af en 63-årig mand, der havde overrasket en ukendt mand, der gik rundt i hans have. Da den ukendte mand så den 63-årige husejer, sprang han over hækken og videre henover naboejendommen. Herefter så manden ikke mere til den ukendte mand. En patrulje blev sendt til stedet, men fandt ikke personen med det beskrevne signalement. Indbrud i skur, Gentofte En 74-årig mand fra Gentofte anmeldte mandag lige før klokken 11 et indbrud i sit skur. Manden fortalte, at nøglen, der normalt sad et andet sted på skuret, sad i låsen til skuret. Han oplyste desuden, at der var stjålet opladere til elværktøj, batterier til diverse maskiner, gaffelnøgler, stjerneskruetrækker og bolteskruetrækker, tænger, gravlys og tykke vinterhandsker. Den samlede værdi af de stjålne gentagne var ukendt. Mand fik stjålet tøj og håndklæde ved vinterbadning, Charlottelund En 40-årig mand fik fredag den 25. december stjålet sin taske med tøj, diverse ting og håndklæde, mens han var i sauna efter en omgang vinterbadning. Manden vurderede, at tasken og dens indhold havde en værdi af ca. 15.000 kroner. Brand i staldbygning, Gilleleje Politiet modtog mandag kort før klokken 14 en anmeldelse om brand i en 500 km2 stald på en gård ved Gilleleje, som sandsynligvis var opstået efter gløder fra et bål, som var blæst over i staldbygningen. Flere patruljer og brandvæsen blev kaldt til stedet, og branden blev hurtigt kontrolleret og slukket. Ingen mennesker eller dyr blev udsat for røg eller flammer under branden. Bedrageri, Hundested Mandag eftermiddag kontaktede eksmanden til en kvinde politiet, fordi kvinden havde udleveret sit MitID til nogle ukendte personer, som skulle hjælpe hende med nogle ting. Personerne havde i den forbindelse misbrugt hendes MitID til at få adgang til hendes en fælleskonto, hvorfra der var blevet hævet 35.000 kr. Eksmanden oplyste, at han allerede havde kontaktet banken, som havde lukket kontoen. Manden ønskede vejledning i, hvordan og hvem der skulle anmelde misbruget. Forsøg på bedrageri, Hellerup En 82-årig kvinde fra Hellerup blev mandag eftermiddag ringet op af en gerningsperson, som udgav sig for at være fra Københavns Politi. Gerningspersonen havde sagt, at der er blevet anholdt fire personer, og at der i den forbindelse var fundet data på flere personer i Nordsjælland, deriblandt den 82-årige kvinde. Herefter havde gerningspersonen smidt røret på. Fyrværkeri, hele politikredsen Nordsjællands Politi har igen fået en lang række anmeldelser fra borgere, der har oplevet, at der er blevet affyret fyrværkeri på alle tider af døgnet. Fx anmeldte en 34-årig mand fra Espergærde en episode, hvor der var blevet affyret raketter mod fodgængere fra vinduet i en bil. Herfra skal der derfor igen lyde en venlig, men bestemt opfordring til alle jer, som har svært ved at vente med fyrværkeriet til nytårsaften. Vent indtil den 31. december, for det er først her, du må tænde ild til krudtet (og dagen efter). Det kan koste en bøde op til 2.500 kroner, hvis du bliver taget for at fyre af før den 31. december. Og så er der mange, som ikke er vilde med fyrværkeri. Så tag også hensyn til dem. Bil i tomgang stjålet, Dyssegård En 55-årig kvinde fik mandag aften stjålet sin bil, mens den holdt i tomgang på Vangedevej. Kvinden kunne efterfølgende tracke bilen og se, at den kørte mod København, og bilen blev også senere fundet i Gentofte  af Københavns Politi. Del Del"
+        }
+      ],
+      "summary": "Nordsjællands polit: uddrag af døgnrapporten 28.-29. december 2026",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Lokalt",
       "title": "Nordsjællands Politi: Uddrag af døgnrapporten 27.-28. december 2026",
       "sources": [
         {
@@ -4156,21 +4186,6 @@
         }
       ],
       "summary": "Nordsjællands Politi: Uddrag af døgnrapporten 22.-23. december 2026",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Lokalt",
-      "title": "Nordsjællands politi: uddrag af døgnrapporten 21.-22. december 2026",
-      "sources": [
-        {
-          "name": "Nordsjællands Politi (døgnrapport)",
-          "title": "Nordsjællands politi: uddrag af døgnrapporten 21.-22. december 2026",
-          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-21-22-december-2026/2026/12/22",
-          "published": "Tue, 22 Dec 2026 00:00:00 +0100",
-          "description": "Nordsjællands politi: uddrag af døgnrapporten 21.-22. december 2026 Indbrud, kufferttyveri, brand i lejlighed og euforiserende stoffer. Her er et uddrag af døgnrapporten. Indbrud i lager, Hillerød En medarbejder i en entreprenørvirksomhed i Hillerød ringede mandag morgen til politiet, fordi der i løbet af weekenden havde været indbrud i deres lager. Gerningspersonen var kommet ind i bygningen ved at smadre en rude. Ved første øjekast var der stjålet dæk og fælge for ca. 80.000 kr., men der var endnu ikke et fuldt overblik over kosterne. Medarbejderen oplyste, at der var mange andre ting af værdi, men det virkede som om, at man havde gået specifikt efter dæk og fælge. Tyveri af kuffert med gaver og tøj, Værløse En 46-årig mand anmeldte mandag formiddag et tyveri af sin røde kuffert, som var blevet stjålet, da han var i gang med at pakke sin bil. Kufferten stod ved siden af bilen og indeholdt tøj, sko, toiletsager og julegaver. Brand i lejlighed, Virum Politiet modtog mandag eftermiddag en anmeldelse om en brand i en lejlighed hos en 90-årig kvinde. Branden var opstået, mens kvinden sad og strikkede, hvor der pludselig faldt et billede fra væggen ned og ramte et stearinlys på et bord, som faldt ned i en kurv med stikketøj, som blev antændt. Ilden antændte desuden sofabordet og spredte sig herefter til lejligheden. Den 90-årige kvinde blev reddet ud fra lejlighedens balkon af brandvæsenet og kørt på hospitalet for at blive undersøgt for mulig røgforgiftning. Euforiserende stoffer, Kgs. Lyngby To unge fyre blev mandag aften standset af politiet og sigtet for at være i besiddelse af 28 salgsposer indeholdende skunk og hash. Den ene sigtede var desuden i besiddelse af 8.150 kr. og tre telefoner, som blev beslaglagt. På telefonerne fremgik det tydeligt, at der var tale om salg af stoffer. Del Del"
-        }
-      ],
-      "summary": "Nordsjællands politi: uddrag af døgnrapporten 21.-22. december 2026",
       "summary_type": "headline_digest"
     }
   ],
