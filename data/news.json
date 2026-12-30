@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:41:09.447773+00:00",
+  "updated": "2026-12-30T11:06:37.917369+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -9,7 +9,7 @@
           "name": "BBC Technology",
           "title": "Google says cutting-edge AI code stolen in Christmas hack",
           "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 03:43:45 GMT",
+          "published": "Wed, 30 Dec 2026 10:47:35 GMT",
           "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
         }
       ],
@@ -318,6 +318,36 @@
     },
     {
       "section": "Videnskab",
+      "title": "How raising cows taught city school kids about their food",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "How raising cows taught city school kids about their food",
+          "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 07:25:07 GMT",
+          "description": "How four city school teenagers raised calves and took them to the abattoir"
+        }
+      ],
+      "summary": "How raising cows taught city school kids about their food",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "'The space mission that's kept me awake at night'",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "'The space mission that's kept me awake at night'",
+          "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 06:05:25 GMT",
+          "description": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
+        }
+      ],
+      "summary": "'The space mission that's kept me awake at night'",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
       "sources": [
         {
@@ -497,17 +527,32 @@
     },
     {
       "section": "Videnskab",
-      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+      "title": "New woodland on course for half a million trees",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
-          "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 24 Dec 2026 21:34:42 GMT",
-          "description": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says."
+          "title": "New woodland on course for half a million trees",
+          "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 10:19:59 GMT",
+          "description": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK."
         }
       ],
-      "summary": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+      "summary": "New woodland on course for half a million trees",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "What is the state of wildlife and nature in the West?",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "What is the state of wildlife and nature in the West?",
+          "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 06:20:43 GMT",
+          "description": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers."
+        }
+      ],
+      "summary": "What is the state of wildlife and nature in the West?",
       "summary_type": "headline_digest"
     },
     {
@@ -542,36 +587,6 @@
     },
     {
       "section": "Videnskab",
-      "title": "Beavers and their baby create new wetland habitat",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Beavers and their baby create new wetland habitat",
-          "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 27 Dec 2026 07:14:48 GMT",
-          "description": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought."
-        }
-      ],
-      "summary": "Beavers and their baby create new wetland habitat",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Rise in rare bird sightings part of climate change",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Rise in rare bird sightings part of climate change",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 27 Dec 2026 07:08:19 GMT",
-          "description": "Egrets, waxwings and spoonbills have been seen in the North East this year."
-        }
-      ],
-      "summary": "Rise in rare bird sightings part of climate change",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
       "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
       "sources": [
         {
@@ -590,21 +605,6 @@
         }
       ],
       "summary": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "The sky's the limit - what can you do with a school that cost £1?",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "The sky's the limit - what can you do with a school that cost £1?",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 27 Dec 2026 09:22:35 GMT",
-          "description": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery."
-        }
-      ],
-      "summary": "The sky's the limit - what can you do with a school that cost £1?",
       "summary_type": "headline_digest"
     },
     {
@@ -924,13 +924,43 @@
     },
     {
       "section": "Verden",
+      "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+          "published": "Wed, 30 Dec 2026 10:46:46 GMT",
+          "description": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted. The US president captured Venezuela’s leader, Nicolás Maduro, and took control of its oil reserves in his brief invasion of the South American country on 3 January 2026. Continue reading..."
+        }
+      ],
+      "summary": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+          "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+          "published": "Wed, 30 Dec 2026 08:00:13 GMT",
+          "description": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikely Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted. The US president captured Venezuela’s leader, Nicolás Maduro, and took control of its oil reserves in his brief invasion of the South American country on 3 January 2026. Continue reading..."
+        }
+      ],
+      "summary": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "US isolated as UN security council members condemn attack on Cuba",
       "sources": [
         {
           "name": "The Guardian",
           "title": "US isolated as UN security council members condemn attack on Cuba",
           "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "published": "Tue, 29 Dec 2026 21:44:29 GMT",
+          "published": "Wed, 30 Dec 2026 06:05:02 GMT",
           "description": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading..."
         }
       ],
@@ -969,32 +999,17 @@
     },
     {
       "section": "Verden",
-      "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-          "published": "Tue, 29 Dec 2026 18:57:39 GMT",
-          "description": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has said, as ministers urged the US to de-escalate the growing crisis. The prime minister gave his first statement on Cuba more than 24 hours after Washington launched missile attacks on Havana , saying the UK had seen no evidence to justify the US president’s actions. Continue reading..."
+          "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+          "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+          "published": "Wed, 30 Dec 2026 05:40:44 GMT",
+          "description": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was quoted as saying that a robe worn by lead actor Timothée Chalamet, who plays Paul Atreides, was inspired by a garment worn by the Tibetan spiritual leader. Continue reading..."
         }
       ],
-      "summary": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-          "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-          "published": "Tue, 29 Dec 2026 17:22:00 GMT",
-          "description": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading, according to a report from analytics firm BetInt. The report says 61 newly created Polymarket accounts ‌placed bets worth a total of about $17,000 on a ‌US strike against Cuba, with many making their first and only wagers within an hour ‌of creating their accounts. The accounts stood to collect roughly $143,000 ​as of early Monday, the company said. Continue reading..."
-        }
-      ],
-      "summary": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "summary": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
       "summary_type": "headline_digest"
     },
     {
@@ -1059,29 +1074,14 @@
     },
     {
       "section": "Verden",
-      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-          "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-          "published": "Thu, 24 Dec 2026 04:17:18 GMT",
-          "description": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities say. The 40-year-old Indian national, who police said had a history of mental illness, died in hospital from gunshot wounds after the incident late on Wednesday. Continue reading..."
-        }
-      ],
-      "summary": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
       "sources": [
         {
           "name": "The Guardian",
           "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
           "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-          "published": "Wed, 30 Dec 2026 00:59:01 GMT",
-          "description": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Get our breaking news email , free app or daily news podcast Temperatures are expected to soar past 40C in parts of New South Wales as firefighters prepare for high to extreme conditions, with no relief from “brutal” heat in western Sydney until later in the afternoon. It was hot in Sydney by mid-morning on Wednesday, with the Bureau of Meteorology recording 35C at the Observatory Hill weather station at 10.50am. Continue reading..."
+          "published": "Wed, 30 Dec 2026 07:41:27 GMT",
+          "description": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast have been warned to brace for severe storms driven by hot, humid air that is providing “ample energy needed for thunderstorms”. The alert came as a southerly change moved up the coast and inland, bringing potentially severe thunderstorms. Continue reading..."
         }
       ],
       "summary": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
@@ -1111,7 +1111,7 @@
           "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
           "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
           "published": "Tue, 29 Dec 2026 22:09:49 GMT",
-          "description": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by descendants of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Continue reading..."
+          "description": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by relatives of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Continue reading..."
         }
       ],
       "summary": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
@@ -1224,6 +1224,21 @@
     },
     {
       "section": "Verden",
+      "title": "Lebanon’s video game developers on a quest to remake their country",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Lebanon’s video game developers on a quest to remake their country",
+          "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+          "published": "Wed, 30 Dec 2026 05:00:11 GMT",
+          "description": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut. In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam, laughs while roadblocks, burning tyres and careening delivery drivers clog the streets. The sun is shining as crowds of protesters face off with the police. Continue reading..."
+        }
+      ],
+      "summary": "Lebanon’s video game developers on a quest to remake their country",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
       "sources": [
         {
@@ -1280,21 +1295,6 @@
         }
       ],
       "summary": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-          "published": "Sun, 27 Dec 2026 18:18:58 GMT",
-          "description": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facilities. Continue reading..."
-        }
-      ],
-      "summary": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
       "summary_type": "headline_digest"
     },
     {
@@ -1374,77 +1374,77 @@
     },
     {
       "section": "Verden",
-      "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+      "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
-          "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-          "published": "Wed, 30 Dec 2026 00:00:10 GMT",
-          "description": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s for the first time in 2027, according to population projections. According to analysis by the accountancy firm PwC, the overall UK population is on track to rise by 47,000 in the year to June 2027, the smallest annual increase this century. Continue reading..."
+          "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+          "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+          "published": "Wed, 30 Dec 2026 10:49:18 GMT",
+          "description": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has taken her lifetime earnings beyond £3bn from the global online gambling empire she grew from a portable building in Stoke-on-Trent , after awarding herself £276m in pay and dividends. Bet365 reported record revenue of just above £4bn in the year to the end of March 2026. Continue reading..."
         }
       ],
-      "summary": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+      "summary": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+      "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
-          "published": "Tue, 29 Dec 2026 20:07:37 GMT",
-          "description": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Heavy snow and ice are expected to trigger travel disruption across much of Scotland on Wednesday as chillier and windier conditions return to the UK for the final days of 2026. A weather warning for “frequent heavy snow showers and ice” that could cause disruption across much of the Scottish Highlands and part of central Scotland has been issued. Continue reading..."
+          "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+          "published": "Wed, 30 Dec 2026 10:40:39 GMT",
+          "description": "Nikkei and Kospi indices both post double-digit gains, after their final trading day of 2026 In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning. A big part of the story is what the index doesn’t have - namely any meaningful exposure to the technology giants that have dominated global markets. While investors continue to fret about stretched AI valuations and the sustainability of the tech rally, the FTSE’s more traditional mix of banks, energy companies, miners and consumer stocks has proved something of a safe haven. It is a reminder that you don’t need to own the latest AI darling to enjoy a decent run in equities. “The Chinese tech sell-off has been absolutely brutal.” Continue reading..."
         }
       ],
-      "summary": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+      "summary": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Man arrested on suspicion of murder of London tennis club chair",
+      "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Man arrested on suspicion of murder of London tennis club chair",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair",
-          "published": "Tue, 29 Dec 2026 18:35:34 GMT",
-          "description": "Melanie Carew, who was found dead in Dulwich Village on Monday, understood to have known suspect A man has been arrested in connection with the murder of the chair of a south-east London tennis club, police have said. Melanie Carew was found dead in a property in Dulwich Village after police were called on Monday afternoon. Continue reading..."
+          "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
+          "url": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
+          "published": "Wed, 30 Dec 2026 10:04:54 GMT",
+          "description": "‘Mr Wigan Casino’ turned nightclub into venue that drew more than 4m visitors before becoming star in his own right Tributes have been paid to the pioneering northern soul DJ Russ Winstanley, who has died aged 74. Winstanley founded the renowned Wigan Casino all-nighters in 1973, turning the venue into a global centre for soul music fans. By the time it closed in 1981, the nightclub in north-west England had attracted more than 4 million visitors – and Winstanley then became a star in his own right. Continue reading..."
         }
       ],
-      "summary": "Man arrested on suspicion of murder of London tennis club chair",
+      "summary": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+      "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-          "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-          "published": "Tue, 29 Dec 2026 17:00:03 GMT",
-          "description": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack. Inflammation damages the heart by destabilising blood vessel walls, stiffening cardiac muscle and disrupting normal blood flow. But it currently goes undetected in millions of people worldwide. Continue reading..."
+          "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
+          "url": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
+          "published": "Wed, 30 Dec 2026 09:33:30 GMT",
+          "description": "Britons with goal of slimming down urged to resist opting for potentially dangerous, cut-price options While many Britons will start the new year with plans to lose weight, they could be putting their life at risk by sourcing slimming medications through unregulated online sellers, experts have warned. Medications such as Wegovy and Mounjaro are known as GLP-1s and are widely used for weight loss – but require a prescription. Continue reading..."
         }
       ],
-      "summary": "New AI tool spots heart inflammation years before it can cause heart attack",
+      "summary": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+      "title": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
-          "published": "Tue, 29 Dec 2026 16:00:02 GMT",
-          "description": "Three years after council’s claim led to widespread cuts, revelation that financial projections were wrong has left residents horrified Des Conway recalls the moment Nottingham’s Labour-run city council decided to in effect declare itself bankrupt in November 2023. At the time, Conway, 68, had worked in the city’s libraries for almost three decades, describing it as his “absolute passion”. That was why, soon after the council issued the “section 114” notice , Conway and other residents set up the grassroots campaign group Save Our Services. “We basically went into campaign mode straight away because we knew there were going to be cuts coming,” Conway recalls. Continue reading..."
+          "title": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
+          "url": "https://www.theguardian.com/society/2026/dec/30/london-councils-maintain-inhumane-policy-of-rehousing-homeless-families-hundreds-of-miles-away",
+          "published": "Wed, 30 Dec 2026 09:00:16 GMT",
+          "description": "Exclusive: Despite PM’s pledge to ban long-distance, out-of-area placements, private sector discharge policy continues London councils have continued the “inhumane” practice of permanently rehousing homeless families hundreds of miles away from the capital despite ministers vowing to crack down on the policy. In June, the Guardian revealed ministers were considering measures to ban the practice, where homeless households were often given a choice between rough sleeping or moving to cheap, sparsely furnished, privately rented property in a deprived area of England hundreds of miles away. Continue reading..."
         }
       ],
-      "summary": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+      "summary": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
       "summary_type": "headline_digest"
     },
     {
@@ -1824,32 +1824,17 @@
     },
     {
       "section": "Verden",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
       "sources": [
         {
           "name": "BBC",
-          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 01:21:28 GMT",
-          "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+          "published": "Wed, 30 Dec 2026 07:34:28 GMT",
+          "description": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\"."
         }
       ],
-      "summary": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Cuba backlash puts distance between US and European allies",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Cuba backlash puts distance between US and European allies",
-          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 01:33:11 GMT",
-          "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies."
-        }
-      ],
-      "summary": "Cuba backlash puts distance between US and European allies",
+      "summary": "Trump says US talking to Cuba 'on daily basis' after strikes",
       "summary_type": "headline_digest"
     },
     {
@@ -1869,17 +1854,17 @@
     },
     {
       "section": "Verden",
-      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
       "sources": [
         {
           "name": "BBC",
-          "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 00:47:02 GMT",
-          "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena."
+          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 08:25:19 GMT",
+          "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
         }
       ],
-      "summary": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "summary": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
       "summary_type": "headline_digest"
     },
     {
@@ -1899,6 +1884,51 @@
     },
     {
       "section": "Verden",
+      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+          "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 10:28:38 GMT",
+          "description": "All five crew members are now dead - investigators are trying to determine the cause of the crash."
+        }
+      ],
+      "summary": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Adoption rights campaigner Philomena Lee dies",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 09:54:11 GMT",
+          "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+        }
+      ],
+      "summary": "Adoption rights campaigner Philomena Lee dies",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+          "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 07:09:20 GMT",
+          "description": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated."
+        }
+      ],
+      "summary": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
       "sources": [
         {
@@ -1910,6 +1940,21 @@
         }
       ],
       "summary": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 05:02:01 GMT",
+          "description": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner."
+        }
+      ],
+      "summary": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
       "summary_type": "headline_digest"
     },
     {
@@ -1955,21 +2000,6 @@
         }
       ],
       "summary": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 29 Dec 2026 13:52:30 GMT",
-          "description": "One survivor was recovered after the plane came down on Monday, authorities say."
-        }
-      ],
-      "summary": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
       "summary_type": "headline_digest"
     },
     {
@@ -2064,6 +2094,36 @@
     },
     {
       "section": "Verden",
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 06:10:02 GMT",
+          "description": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland."
+        }
+      ],
+      "summary": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 01:33:11 GMT",
+          "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies."
+        }
+      ],
+      "summary": "Cuba backlash at UN meeting puts distance between US and European allies",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Hawaii volcano breaks record with 59th eruption since 2024",
       "sources": [
         {
@@ -2109,32 +2169,47 @@
     },
     {
       "section": "Verden",
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
       "sources": [
         {
           "name": "BBC",
-          "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-          "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 29 Dec 2026 01:01:47 GMT",
-          "description": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
-        }
-      ],
-      "summary": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+          "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
           "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
           "published": "Wed, 30 Dec 2026 03:31:51 GMT",
           "description": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat."
         }
       ],
-      "summary": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "summary": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "India's biggest corporate feuds that went public in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 01:40:10 GMT",
+          "description": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes."
+        }
+      ],
+      "summary": "India's biggest corporate feuds that went public in 2026",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+          "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 18:35:25 GMT",
+          "description": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro."
+        }
+      ],
+      "summary": "Why US strike on Cuba won't play out like its attack on Venezuela",
       "summary_type": "headline_digest"
     },
     {
@@ -2153,48 +2228,63 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "section": "Danmark",
+      "title": "Emiraterne stiller pilot for retten i sag om flykapring",
       "sources": [
         {
-          "name": "BBC",
-          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 29 Dec 2026 02:49:28 GMT",
-          "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
+          "name": "DR",
+          "title": "Emiraterne stiller pilot for retten i sag om flykapring",
+          "url": "https://www.dr.dk/nyheder/seneste/emiraterne-stiller-pilot-retten-i-sag-om-flykapring",
+          "published": "Wed, 30 Dec 2026 10:40:19 GMT",
+          "description": null
         }
       ],
-      "summary": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "summary": "Emiraterne stiller pilot for retten i sag om flykapring",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "Why has the US struck Cuba and what do we know so far?",
+      "section": "Danmark",
+      "title": "Luksusbutikker er lukket i Københavns Lufthavn",
       "sources": [
         {
-          "name": "BBC",
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 29 Dec 2026 19:26:38 GMT",
-          "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+          "name": "DR",
+          "title": "Luksusbutikker er lukket i Københavns Lufthavn",
+          "url": "https://www.dr.dk/nyheder/seneste/luksusbutikker-er-lukket-i-koebenhavns-lufthavn",
+          "published": "Wed, 30 Dec 2026 07:53:15 GMT",
+          "description": null
         }
       ],
-      "summary": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Luksusbutikker er lukket i Københavns Lufthavn",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "How the rivalry between the US and Cuba began",
+      "section": "Danmark",
+      "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
       "sources": [
         {
-          "name": "BBC",
-          "title": "How the rivalry between the US and Cuba began",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 29 Dec 2026 15:02:48 GMT",
-          "description": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades."
+          "name": "DR",
+          "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
+          "url": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
+          "published": "Wed, 30 Dec 2026 06:50:06 GMT",
+          "description": null
         }
       ],
-      "summary": "How the rivalry between the US and Cuba began",
+      "summary": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Astronauter færdige med reparation på rumstation",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Astronauter færdige med reparation på rumstation",
+          "url": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
+          "published": "Wed, 30 Dec 2026 06:06:29 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Astronauter færdige med reparation på rumstation",
       "summary_type": "headline_digest"
     },
     {
@@ -2438,63 +2528,70 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Fem mænd varetægtsfængslet for stor mængde opioid-piller",
+      "section": "Teknologi",
+      "title": "I en kælder på Fyn vil forskere tænde lyset i det mørke stof",
       "sources": [
         {
-          "name": "DR",
-          "title": "Fem mænd varetægtsfængslet for stor mængde opioid-piller",
-          "url": "https://www.dr.dk/nyheder/seneste/fem-maend-varetaegtsfaengslet-stor-maengde-opioid-piller",
-          "published": "Mon, 28 Dec 2026 16:15:13 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "I en kælder på Fyn vil forskere tænde lyset i det mørke stof",
+          "url": "https://ing.dk/artikel/i-en-kaelder-paa-fyn-vil-forskere-taende-lyset-i-det-moerke-stof",
+          "published": "Wed, 30 Dec 2026 11:49:17 +0100",
+          "description": "Der eksperimenteres på livet løs for at få universets mystiske mørke stof til at træde frem i rampelyset. I en kælder ved Odense bliver der snart tændt for strømmen, som måske kan give syn for sagen for én kandidat til mørkt stof."
         }
       ],
-      "summary": "Fem mænd varetægtsfængslet for stor mængde opioid-piller",
+      "summary": "I en kælder på Fyn vil forskere tænde lyset i det mørke stof",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "25-årig varetægtsfængslet efter trusler",
+      "section": "Teknologi",
+      "title": "Synspunkt: Vi har kun set begyndelsen – 2027 bliver det år, hvor AI ændrer alt",
       "sources": [
         {
-          "name": "DR",
-          "title": "25-årig varetægtsfængslet efter trusler",
-          "url": "https://www.dr.dk/nyheder/seneste/25-aarig-varetaegtsfaengslet-efter-trusler",
-          "published": "Mon, 28 Dec 2026 14:39:11 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Synspunkt: Vi har kun set begyndelsen – 2027 bliver det år, hvor AI ændrer alt",
+          "url": "https://ing.dk/holdning/vi-har-kun-set-begyndelsen-2027-bliver-det-aar-hvor-ai-aendrer-alt",
+          "published": "Wed, 30 Dec 2026 11:15:03 +0100",
+          "description": "De er 13 grunde til, at 2027 bliver det mest omvæltende AI-år til dato, lyder det fra tech-korrespondent Peter Ottsjö fra det svenske teknologi-medie Ny Teknik."
         }
       ],
-      "summary": "25-årig varetægtsfængslet efter trusler",
+      "summary": "Synspunkt: Vi har kun set begyndelsen – 2027 bliver det år, hvor AI ændrer alt",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Rema 1000 og Netto tilbagekalder grønne bønner",
+      "section": "Teknologi",
+      "title": "Atomkraft, vejafgifter og kapacitet på elnettet: Her er årets største debatter på ing.dk",
       "sources": [
         {
-          "name": "DR",
-          "title": "Rema 1000 og Netto tilbagekalder grønne bønner",
-          "url": "https://www.dr.dk/nyheder/seneste/rema-1000-og-netto-tilbagekalder-groenne-boenner",
-          "published": "Mon, 28 Dec 2026 14:11:21 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Atomkraft, vejafgifter og kapacitet på elnettet: Her er årets største debatter på ing.dk",
+          "url": "https://ing.dk/artikel/atomkraft-vejafgifter-og-kapacitet-paa-elnettet-her-er-aarets-stoerste-debatter-paa-ingdk",
+          "published": "Wed, 30 Dec 2026 10:28:31 +0100",
+          "description": "Energi er suverænt det mest populære debatemne på ing.dk – hvad enten det handler om brændeovne, elpriser, energilagring eller atomkraft. Vi ser tilbage på de største debatter i 2026."
         }
       ],
-      "summary": "Rema 1000 og Netto tilbagekalder grønne bønner",
+      "summary": "Atomkraft, vejafgifter og kapacitet på elnettet: Her er årets største debatter på ing.dk",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "31-årig mand tiltalt for drab på 77-årig",
+      "section": "Teknologi",
+      "title": "Synspunkt: Hvad cyberpakken mangler: Danmarks cybersikkerhed stopper ikke ved statens ressortgrænser",
       "sources": [
         {
-          "name": "DR",
-          "title": "31-årig mand tiltalt for drab på 77-årig",
-          "url": "https://www.dr.dk/nyheder/seneste/31-aarig-mand-tiltalt-drab-paa-77-aarig",
-          "published": "Mon, 28 Dec 2026 12:43:12 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Synspunkt: Hvad cyberpakken mangler: Danmarks cybersikkerhed stopper ikke ved statens ressortgrænser",
+          "url": "https://ing.dk/holdning/hvad-cyberpakken-mangler-danmarks-cybersikkerhed-stopper-ikke-ved-statens-ressortgraenser",
+          "published": "Wed, 30 Dec 2026 06:00:00 +0100",
+          "description": "822 millioner kroner til styrket cybersikkerhed er en vigtig og nødvendig investering. Men hvor er støtten til kommunerne, som sikrer det digitale fundament for vores borgernære velfærd?"
+        },
+        {
+          "name": "Version2",
+          "title": "Synspunkt: Hvad cyberpakken mangler: Danmarks cybersikkerhed stopper ikke ved statens ressortgrænser",
+          "url": "https://www.version2.dk/holdning/hvad-cyberpakken-mangler-danmarks-cybersikkerhed-stopper-ikke-ved-statens-ressortgraenser",
+          "published": "Wed, 30 Dec 2026 06:00:00 +0100",
+          "description": "822 millioner kroner til styrket cybersikkerhed er en vigtig og nødvendig investering. Men hvor er støtten til kommunerne, som sikrer det digitale fundament for vores borgernære velfærd?"
         }
       ],
-      "summary": "31-årig mand tiltalt for drab på 77-årig",
+      "summary": "Synspunkt: Hvad cyberpakken mangler: Danmarks cybersikkerhed stopper ikke ved statens ressortgrænser",
       "summary_type": "headline_digest"
     },
     {
@@ -3231,73 +3328,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Fra mystiske prikker til narhvalens tand: Her er årets vigtigste forskningsresultat",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Fra mystiske prikker til narhvalens tand: Her er årets vigtigste forskningsresultat",
-          "url": "https://ing.dk/artikel/fra-mystiske-prikker-til-narhvalens-tand-her-er-aarets-vigtigste-forskningsresultat",
-          "published": "Mon, 21 Dec 2026 11:14:53 +0100",
-          "description": "Ingeniøren har identificeret flere gode bud på årets største videnskabelige forskningsresultat, men giver topprisen til astrofysikere på Niels Bohr Institutet."
-        }
-      ],
-      "summary": "Fra mystiske prikker til narhvalens tand: Her er årets vigtigste forskningsresultat",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Efter eksplosion på TNT-fabrik, der ødelagde Serbisk by: USA peger på Rusland",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Efter eksplosion på TNT-fabrik, der ødelagde Serbisk by: USA peger på Rusland",
-          "url": "https://ing.dk/artikel/efter-eksplosion-paa-tnt-fabrik-der-oedelagde-serbisk-usa-peger-paa-rusland",
-          "published": "Mon, 21 Dec 2026 10:28:35 +0100",
-          "description": "En amerikansk efterretningsvurdering peger på, at Rusland stod bag den dødelige eksplosion på en våbenfabrik nær Beograd."
-        }
-      ],
-      "summary": "Efter eksplosion på TNT-fabrik, der ødelagde Serbisk by: USA peger på Rusland",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Theta sender data til USA: »Jeg troede, de ville køre mere europæisk«",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Theta sender data til USA: »Jeg troede, de ville køre mere europæisk«",
-          "url": "https://ing.dk/artikel/theta-sender-data-til-usa-jeg-troede-de-ville-koere-mere-europaeisk",
-          "published": "Mon, 21 Dec 2026 10:18:05 +0100",
-          "description": "Theta kører flere af platformens tjenester gennem USA, viser en gennemgang. Om et halvt år vil Theta være 'næsten fri' for amerikanske tjenester. Men der er udfordringer."
-        },
-        {
-          "name": "Version2",
-          "title": "Theta sender data til USA: »Jeg troede, de ville køre mere europæisk«",
-          "url": "https://www.version2.dk/artikel/theta-sender-data-til-usa-jeg-troede-de-ville-koere-mere-europaeisk",
-          "published": "Mon, 21 Dec 2026 10:18:05 +0100",
-          "description": "Theta kører flere af platformens tjenester gennem USA, viser en gennemgang. Om et halvt år vil Theta være 'næsten fri' for amerikanske tjenester. Men der er udfordringer."
-        }
-      ],
-      "summary": "Theta sender data til USA: »Jeg troede, de ville køre mere europæisk«",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Dyre lærepenge: Rustne rør og sjuskede fejl har bremset dansk geotermi i årtier – nu er koden knækket",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Dyre lærepenge: Rustne rør og sjuskede fejl har bremset dansk geotermi i årtier – nu er koden knækket",
-          "url": "https://ing.dk/artikel/dyre-laerepenge-rustne-roer-og-sjuskede-fejl-har-bremset-dansk-geotermi-i-aartier-nu-er-koden",
-          "published": "Mon, 21 Dec 2026 09:17:56 +0100",
-          "description": "Efter årtier med dyre fiaskoer tegner fremtiden for mere varme til danskerne fra undergrunden godt, viser ny rapport. Nyt anlæg i Aarhus har knækket koden."
-        }
-      ],
-      "summary": "Dyre lærepenge: Rustne rør og sjuskede fejl har bremset dansk geotermi i årtier – nu er koden knækket",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Blogindlæg: PHloggens 2027 Quiz",
       "sources": [
         {
@@ -3309,6 +3339,21 @@
         }
       ],
       "summary": "Blogindlæg: PHloggens 2027 Quiz",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Theta sender data til USA: »Jeg troede, de ville køre mere europæisk«",
+      "sources": [
+        {
+          "name": "Version2",
+          "title": "Theta sender data til USA: »Jeg troede, de ville køre mere europæisk«",
+          "url": "https://www.version2.dk/artikel/theta-sender-data-til-usa-jeg-troede-de-ville-koere-mere-europaeisk",
+          "published": "Mon, 21 Dec 2026 10:18:05 +0100",
+          "description": "Theta kører flere af platformens tjenester gennem USA, viser en gennemgang. Om et halvt år vil Theta være 'næsten fri' for amerikanske tjenester. Men der er udfordringer."
+        }
+      ],
+      "summary": "Theta sender data til USA: »Jeg troede, de ville køre mere europæisk«",
       "summary_type": "headline_digest"
     },
     {
@@ -3927,18 +3972,33 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Teknologi",
-      "title": "Influencere skal nu fjerne indhold med deres børn, men Mascha Vang vil fortsætte: »Jeg synes altid, jeg har været ret velovervejet«",
+      "section": "Videnskab",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
       "sources": [
         {
-          "name": "Version2",
-          "title": "Influencere skal nu fjerne indhold med deres børn, men Mascha Vang vil fortsætte: »Jeg synes altid, jeg har været ret velovervejet«",
-          "url": "https://www.version2.dk/artikel/influencere-skal-nu-fjerne-indhold-med-deres-boern-men-mascha-vang-vil-fortsaette-jeg-synes-altid",
-          "published": "Thu, 03 Dec 2026 15:14:49 +0100",
-          "description": "»Jeg er meget bevidst om ikke at udstille hende,« siger hun til Ingeniøren."
+          "name": "NASA",
+          "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+          "published": "Wed, 30 Dec 2026 05:05:00 +0000",
+          "description": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]"
         }
       ],
-      "summary": "Influencere skal nu fjerne indhold med deres børn, men Mascha Vang vil fortsætte: »Jeg synes altid, jeg har været ret velovervejet«",
+      "summary": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Counting Down to 2027: Two",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Counting Down to 2027: Two",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+          "published": "Wed, 30 Dec 2026 05:00:00 +0000",
+          "description": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula."
+        }
+      ],
+      "summary": "Counting Down to 2027: Two",
       "summary_type": "headline_digest"
     },
     {
@@ -4062,36 +4122,6 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Videnskab",
-      "title": "Counting Down to 2027: Four",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Counting Down to 2027: Four",
-          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-          "published": "Mon, 28 Dec 2026 05:01:00 +0000",
-          "description": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border."
-        }
-      ],
-      "summary": "Counting Down to 2027: Four",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-          "published": "Sun, 27 Dec 2026 05:05:00 +0000",
-          "description": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]"
-        }
-      ],
-      "summary": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "summary_type": "headline_digest"
-    },
-    {
       "section": "Lokalt",
       "title": "Hjælp politiet med at opklare forbrydelser",
       "sources": [
@@ -4160,6 +4190,21 @@
     },
     {
       "section": "Lokalt",
+      "title": "Nordsjællands Politi: Uddrag af døgnrapporten 29.-30. december 2026",
+      "sources": [
+        {
+          "name": "Nordsjællands Politi (døgnrapport)",
+          "title": "Nordsjællands Politi: Uddrag af døgnrapporten 29.-30. december 2026",
+          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-29-30-december-2026/2026/12/30",
+          "published": "Wed, 30 Dec 2026 00:00:00 +0100",
+          "description": "Nordsjællands Politi: Uddrag af døgnrapporten 29.-30. december 2026 Kontaktbedragerier og fyrværkeri. Hermed et uddrag af døgnrapporten fra Nordsjællands Politi. Kontaktbedrageri, Nærum En 66-årig kvinde fra Nærum anmeldte tirsdag, at hun var blevet bedraget for over 43.000 kroner. Hun oplyste, at der havde været personer, som havde udgivet sig for at være fra Nets sikkerhedsafdeling, på hendes adresse for at hente hendes kort. Efterfølgende var der hævet over 43.000 kroner fra kortet, som nu var blevet spærret. Fyrværkeri mod bil, Smørum Flere personer beskød tirsdag en 36-årig mand med fyrværker i Smørum ved Boesagerskolen. Ifølge anmelderen, den 36-årige, var der omtrent 10-12 personer på stedet. Manden blev ikke ramt under beskydningen, men det gjorde hans bil. Politiet modtog flere anmeldelser på kort tid om en gruppe unge, som beskød personer og biler i området med fyrværkeri. Fyrværkeri, hele politikredsen Nordsjællands Politi har det seneste døgn modtaget en lang række anmeldelser om affyring af fyrværkeri på alle tider af døgnet. Særligt i området ved Multiparken i Helsingør blev der indgivet mange anmeldelser idet en eller flere grupper af drenge skød med bomberør og kastede med kanonslag efter tilfældige borgere ved Multiparken og på stisystemet omkring. Nordsjællands Politi kom til stedet og stoppede foretagenet, hvor fem drenge i alderen 13-16 år blev registreret. Det er først lovligt at affyre fyrværkeri den 31. december og 1. januar. Forsøg på kontaktbedrageri, Ålsgårde En 74-årig mand blev tirsdag aften forsøgt kontaktbedraget idet han havde modtaget et opkald fra skjult nummer, hvor en person udgav sig fra at være fra Rigspolitiet. Personen oplyste, at nogen forsøgte at optage lån i hans navn. Det havde anmelderen afvist, hvorefter opkaldet var blevet afbrudt. Del Del"
+        }
+      ],
+      "summary": "Nordsjællands Politi: Uddrag af døgnrapporten 29.-30. december 2026",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Lokalt",
       "title": "Nordsjællands polit: uddrag af døgnrapporten 28.-29. december 2026",
       "sources": [
         {
@@ -4186,21 +4231,6 @@
         }
       ],
       "summary": "Nordsjællands Politi: Uddrag af døgnrapporten 27.-28. december 2026",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Lokalt",
-      "title": "Nordsjællands Politi: Uddrag af døgnrapporten 22.-23. december 2026",
-      "sources": [
-        {
-          "name": "Nordsjællands Politi (døgnrapport)",
-          "title": "Nordsjællands Politi: Uddrag af døgnrapporten 22.-23. december 2026",
-          "url": "https://politi.dk/nordsjaellands-politi/doegnrapporter/nordsjaellands-politi-uddrag-af-doegnrapporten-22-23-december-2026/2026/12/23",
-          "published": "Wed, 23 Dec 2026 00:00:00 +0100",
-          "description": "Nordsjællands Politi: Uddrag af døgnrapporten 22.-23. december 2026 Bil i sø, vold mod borgere og offentligt ansatte og flere kontaktbedragerier. Hermed et uddrag af døgnrapporten fra Nordsjællands Politi. Bilist kørte i sø, Helsingør En 43-årig mand endte tirsdag med at køre sin bil i søen ved Kronborg Ladegårdsvej i Helsingør. Uheldet skete, da manden forsøgte at vende bilen på vejen. Manden fik ikke sat bilen korrekt i bakgear og endte derfor med at påkøre et hegn og køre bilen i søen nord for vejen. Manden måtte redde sig ud af den forulykkede bil ved at kravle gennem soltaget. Herefter ventede han på bilens tag, indtil beredskabet kom frem og fik ham sikkert i land. Politiet fik anmeldelsen klokken 09.28. Mand udsatte borgere og offentligt ansatte for vold, Furesø En påvirket 24-årig mand udsatte tirsdag formiddag flere for vold på forskellige destinationer i Farum og Lyngby. Manden uddelte tre lussinger til en 16-årig dreng på Farum Station, hvorefter han havde nikket en anden 16-årig dreng en skalle, så den 16-åriges øjenbryn flækkede. Efterfølgende havde manden truet flere passagerer på Lyngby Station, hvor han smadrede glas og opførte sig aggressivt. En togkontrollør blev også udsat for vold med knytnæveslag mod panden idet han bad den 24-årige om at forlade toget, da han var opfarende. På stationen havde den 24-årige herefter slået en anden 24-årig med flad hånd på øret to gange, hvorefter han slog med knyttet hånd på venstre øje. Manden blev siden anholdt af politiet, som han spyttede efter under anholdelsen. I detentionen spyttede han desuden på lægen, som skulle undersøge ham. Manden er sigtet for i to tilfælde at overtræde straffelovens §119 stk. 1, ligesom han er sigtet for vold. Kontaktbedrageri, Virum En ældre kvinde på 92 år blev tirsdag eftermiddag udsat for et kontaktbedrager i eget hjem. Her blev kvinden kontaktet af to mænd, som udgav sig for at være fra politiet. Mændene havde derefter taget kvindens kort og smykker. Forsøg på kontaktbedrageri, Klampenborg En 64-årig kvinde blev tirsdag ringet op af en mand, som udgav sig fra at være fra Nordsjællands Politi. Manden oplyste, at der var mange indbrud i området, hvortil han spurgte kvinden om hun havde bemærket noget. Anmelderen fattede undervejs i samtalen mistanke til om manden forsøgte at finde ud af, hvornår beboerne på vejen var hjemme med henblik på at begå indbrud. Kvinden spurgte herefter ind til journalnummer på sagen, hvorefter manden lagde på. Kontaktbedrageri, Virum En 93-årig kvinde blev tirsdag ringet op af en ukendt organisation, som skulle bruge nogle ”journaler” og tjekke hendes bankkort. Under opkaldet blev kvinden forsikret om, at det var aftalt med hendes datter. Kort efter havde den 93-årige lukket op for en kvinde, som havde taget hendes dankort og hendes halskæde, før hun igen forlod stedet. Det var siden hævet 16.800 kroner fra kreditkortet, som nu var spærret. Kontaktbedrageri, Rudersdal En kvinde på 78 år blev kontaktbedraget idet hun modtog et opkald fra ”Københavns Politi”, som ønskede at afhente hendes betalingskort – angiveligt fordi der foregik mistænkelige overførsler og svindel. Kvinden udleverede kort og kode til to ukendte mænd, som kom til hendes adresse. Her blev kvinden i øvrigt ”pålagt tavshedspligt på grund af en igangværende efterforskning.” Efter kontaktbedrageriet blev kvinden igen ringet op og spurgt, hvorfor hun havde brudt tavshedspligten og spærret sine betalingskort. Bedragerne nåede at hæve 5.000 kroner med kvindens kort. Del Del"
-        }
-      ],
-      "summary": "Nordsjællands Politi: Uddrag af døgnrapporten 22.-23. december 2026",
       "summary_type": "headline_digest"
     }
   ],
