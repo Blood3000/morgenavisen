@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:26:46.699949+00:00",
+  "updated": "2027-01-01T05:01:49.899912+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -318,6 +318,96 @@
     },
     {
       "section": "Videnskab",
+      "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 04:01:24 GMT",
+          "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year."
+        }
+      ],
+      "summary": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 02:52:11 GMT",
+          "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
+        }
+      ],
+      "summary": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 02:43:08 GMT",
+          "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
+        }
+      ],
+      "summary": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 01:43:18 GMT",
+          "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
+        }
+      ],
+      "summary": "At least 60 dead after avalanche buries Kashmir village",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+          "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 19:11:20 GMT",
+          "description": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history."
+        }
+      ],
+      "summary": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 17:53:40 GMT",
+          "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+        }
+      ],
+      "summary": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "Yellow weather warning for icy surfaces across NI on NYE",
       "sources": [
         {
@@ -333,21 +423,6 @@
     },
     {
       "section": "Videnskab",
-      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 31 Dec 2026 11:19:18 GMT",
-          "description": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley."
-        }
-      ],
-      "summary": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
       "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
       "sources": [
         {
@@ -359,21 +434,6 @@
         }
       ],
       "summary": "Record rainfall and summer heatwaves, NI's weather in 2026",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "California's Rose Parade postponed for first time ever over relentless storm",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 31 Dec 2026 02:19:56 GMT",
-          "description": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
-        }
-      ],
-      "summary": "California's Rose Parade postponed for first time ever over relentless storm",
       "summary_type": "headline_digest"
     },
     {
@@ -453,69 +513,17 @@
     },
     {
       "section": "Videnskab",
-      "title": "Flooding and power outages as storms hit US coasts",
+      "title": "Wildcats breed in England for first time in a century",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "Flooding and power outages as storms hit US coasts",
-          "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 29 Dec 2026 18:15:14 GMT",
-          "description": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel."
+          "title": "Wildcats breed in England for first time in a century",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 16:30:59 GMT",
+          "description": "The critically endangered species has been spotted after being released in Somerset in 2025."
         }
       ],
-      "summary": "Flooding and power outages as storms hit US coasts",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Cushendun teenager joins project to save hometown coastline",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Cushendun teenager joins project to save hometown coastline",
-          "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 29 Dec 2026 06:58:34 GMT",
-          "description": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun."
-        }
-      ],
-      "summary": "Cushendun teenager joins project to save hometown coastline",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "'Fireball' meteor shower to end the year and start 2027",
-          "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 28 Dec 2026 14:16:14 GMT",
-          "description": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January."
-        },
-        {
-          "name": "BBC Science",
-          "title": "'Fireball' meteor shower to end the year and start 2027",
-          "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 29 Dec 2026 07:06:39 GMT",
-          "description": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January."
-        }
-      ],
-      "summary": "'Fireball' meteor shower to end the year and start 2027",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "US northeast braces for another powerful winter storm",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "US northeast braces for another powerful winter storm",
-          "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 27 Dec 2026 22:04:40 GMT",
-          "description": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region."
-        }
-      ],
-      "summary": "US northeast braces for another powerful winter storm",
+      "summary": "Wildcats breed in England for first time in a century",
       "summary_type": "headline_digest"
     },
     {
@@ -580,21 +588,6 @@
     },
     {
       "section": "Videnskab",
-      "title": "What is the state of wildlife and nature in the West?",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "What is the state of wildlife and nature in the West?",
-          "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 06:20:43 GMT",
-          "description": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers."
-        }
-      ],
-      "summary": "What is the state of wildlife and nature in the West?",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
       "title": "Astronaut wants to inspire more girls into space",
       "sources": [
         {
@@ -606,6 +599,21 @@
         }
       ],
       "summary": "Astronaut wants to inspire more girls into space",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "'Fireball' meteor shower to end the year and start 2027",
+          "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 07:06:39 GMT",
+          "description": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January."
+        }
+      ],
+      "summary": "'Fireball' meteor shower to end the year and start 2027",
       "summary_type": "headline_digest"
     },
     {
@@ -628,6 +636,21 @@
         }
       ],
       "summary": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Cushendun teenager joins project to save hometown coastline",
+          "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 06:58:34 GMT",
+          "description": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun."
+        }
+      ],
+      "summary": "Cushendun teenager joins project to save hometown coastline",
       "summary_type": "headline_digest"
     },
     {
@@ -749,6 +772,36 @@
         {
           "name": "BBC Science",
           "title": "BBC Inside Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 21:00:00 GMT",
+          "description": "What does 2027 have in store for science?"
+        }
+      ],
+      "summary": "BBC Inside Science",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "BBC Inside Science",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "BBC Inside Science",
+          "url": "https://www.bbc.co.uk/sounds/play/m0035v13?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 17:00:00 GMT",
+          "description": "What does 2027 have in store for science?"
+        }
+      ],
+      "summary": "BBC Inside Science",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "BBC Inside Science",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "BBC Inside Science",
           "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
           "published": "Thu, 24 Dec 2026 21:00:00 GMT",
           "description": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino"
@@ -767,36 +820,6 @@
           "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
           "published": "Thu, 17 Dec 2026 21:00:00 GMT",
           "description": "Backstage at the Ig Nobel Prizes where science first makes you laugh, then makes you think"
-        }
-      ],
-      "summary": "BBC Inside Science",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "BBC Inside Science",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "BBC Inside Science",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 10 Dec 2026 21:00:00 GMT",
-          "description": "The latest from the 2026 American Geophysical Union meeting in San Francisco."
-        }
-      ],
-      "summary": "BBC Inside Science",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "BBC Inside Science",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "BBC Inside Science",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 03 Dec 2026 21:00:00 GMT",
-          "description": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made."
         }
       ],
       "summary": "BBC Inside Science",
@@ -954,77 +977,114 @@
     },
     {
       "section": "Verden",
-      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-          "published": "Thu, 31 Dec 2026 04:49:39 GMT",
-          "description": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island nation. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading..."
+          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+          "published": "Fri, 01 Jan 2027 01:02:27 GMT",
+          "description": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendment unlikely to withstand legal scrutiny. On Thursday, Trump invoked the 1954 Communist Control Act, which opens the door to federal prosecution of anyone affiliated with that party who tries to overthrow the government of the United States. Continue reading..."
         }
       ],
-      "summary": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+      "summary": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-          "published": "Wed, 30 Dec 2026 22:27:55 GMT",
-          "description": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading..."
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "published": "Thu, 31 Dec 2026 23:20:27 GMT",
+          "description": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading..."
         }
       ],
-      "summary": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+      "summary": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-          "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-          "published": "Wed, 30 Dec 2026 19:58:33 GMT",
-          "description": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or there will be more attacks.” The deal would be Cuba opening up economically to the US and a rearranging of the positions at the top of the Cuban government. Continue reading..."
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+          "published": "Thu, 31 Dec 2026 20:27:00 GMT",
+          "description": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading..."
+        },
+        {
+          "name": "BBC",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 21:46:27 GMT",
+          "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
         }
       ],
-      "summary": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+      "summary": "Trump says US working to get stranded Americans out of Cuba",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-          "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-          "published": "Wed, 30 Dec 2026 19:50:05 GMT",
-          "description": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west. Continue reading..."
+          "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+          "published": "Thu, 31 Dec 2026 18:24:38 GMT",
+          "description": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday. Continue reading..."
         }
       ],
-      "summary": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "summary": "Cuba releases dissident arrested shortly after US attack on Havana base",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+      "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
-          "published": "Wed, 30 Dec 2026 16:48:18 GMT",
-          "description": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is having “extremely good talks” with unnamed officials in Cuba , after the airstrikes on a military facility in Havana on Monday. “We want to see a free Cuba, and I think it’s going to happen. Hopefully, quickly,” Trump said. He added that Rubio was speaking to Cuban officials on a “daily basis, on an hourly basis”. Continue reading..."
+          "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+          "published": "Thu, 31 Dec 2026 11:00:49 GMT",
+          "description": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban government equivalent to interim president Delcy Rodríguez who would be willing to follow Washington’s instructions. In a phone interview with the Guardian, Mario Díaz-Balart, a pro-intervention Cuban American congressman who spoke at Trump’s press conference at Mar-a-Lago on Monday following the US strikes on Havana, said this week he was “absolutely convinced” that Cuba’s communist government would not survive the remaining two years of Trump’s presidency. Continue reading..."
         }
       ],
-      "summary": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+      "summary": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "China accused of crackdown on unofficial Christian groups in 2026",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "China accused of crackdown on unofficial Christian groups in 2026",
+          "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+          "published": "Thu, 31 Dec 2026 14:18:30 GMT",
+          "description": "Guardian review of data from church and rights groups reveals raids and arrests across the country China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained. As early as 6 January, Early Rain Covenant Church in south-western Sichuan province said its leaders had been detained in a coordinated operation. Every month this year there have been incidents that resulted in at least one detention, a Guardian review of rights groups’ reports suggests. Continue reading..."
+        }
+      ],
+      "summary": "China accused of crackdown on unofficial Christian groups in 2026",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+          "published": "Thu, 31 Dec 2026 13:05:51 GMT",
+          "description": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row, former minister says Get our daily political email , free app or daily news podcast The Howard government lobbied the UN for Australia to lead military and policing operations in Timor-Leste during its 2006 political crisis , despite opposition from the country’s prime minister, as Asia’s youngest democracy struggled with a looming civil war. The unfolding crisis during John Howard’s final years in office came just months after Australia signed a contentious deal with the impoverished nation, securing a 50-50 split of revenue generated from the Greater Sunrise gasfields , estimated to be worth more than A$70bn. Continue reading..."
+        }
+      ],
+      "summary": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
       "summary_type": "headline_digest"
     },
     {
@@ -1036,7 +1096,7 @@
           "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
           "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
           "published": "Thu, 31 Dec 2026 10:27:05 GMT",
-          "description": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the manufacture, sale or import of vehicles and certain automotive parts and software linked to China, Russia, Iran or North Korea . Continue reading..."
+          "description": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the manufacture, sale or import of vehicles and certain automotive parts and software linked to China, Russia, Iran or North Korea . Continue reading..."
         }
       ],
       "summary": "Trump signs bill banning Chinese car sales in US until at least 2042",
@@ -1074,107 +1134,107 @@
     },
     {
       "section": "Verden",
-      "title": "China nearing completion of new military runway in disputed South China Sea",
+      "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "China nearing completion of new military runway in disputed South China Sea",
-          "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
-          "published": "Wed, 30 Dec 2026 04:00:10 GMT",
-          "description": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam, as Beijing cements control over one of the world’s most strategic waterways and projects power across south-east Asia. Recent satellite images show steady construction of a Chinese base on Antelope Reef, less than 200 miles from Vietnam’s coast, which analysts say would strengthen its footprint in an area filled with military bases and outposts. Continue reading..."
+          "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+          "published": "Fri, 01 Jan 2027 04:49:47 GMT",
+          "description": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near homes in a pitch to voters ahead of the March state election. Mike Newman said the party would not support datacentres “on prime agricultural land, near residential areas, or where they would consume large volumes of groundwater”, in a statement reported by the Sydney Morning Herald on Friday. Continue reading..."
         }
       ],
-      "summary": "China nearing completion of new military runway in disputed South China Sea",
+      "summary": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Extreme snowfall kills at least nine in Kashmir region",
+      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Extreme snowfall kills at least nine in Kashmir region",
-          "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
-          "published": "Mon, 28 Dec 2026 09:36:50 GMT",
-          "description": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of deaths. Kashmir’s exceptional snowfall was caused by a western disturbance – a storm that begins in the Mediterranean before sweeping rain into the Indian subcontinent. Continue reading..."
+          "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+          "published": "Fri, 01 Jan 2027 02:26:31 GMT",
+          "description": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident on the Murray River after Christmas. The investigation will examine the circumstances leading up to his death, a police spokesperson said on Friday. Continue reading..."
         }
       ],
-      "summary": "Extreme snowfall kills at least nine in Kashmir region",
+      "summary": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
+      "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
+          "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+          "published": "Fri, 01 Jan 2027 02:11:14 GMT",
+          "description": "Adam Forde swore repeatedly at referee Ruben Woolcock Taipans go down 104-83 to New Zealand Breakers Cairns head coach Adam Forde has been stood down by the club and is facing a lengthy NBL ban after being charged over his expletive-laden tirade against a referee. Forde lost the plot in the dying stages of the Taipans’ shock 104-83 loss to the last-placed New Zealand Breakers on Thursday night, in a disturbing incident that left players and fans stunned. Continue reading..."
+        }
+      ],
+      "summary": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
           "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-          "published": "Thu, 31 Dec 2026 10:45:23 GMT",
-          "description": "Early display paying tribute to First Nations history lights up city while 500,000 are expected in Melbourne Crowds have gathered around Sydney Harbour to see the early New Year’s Eve fireworks display ahead of the main event at midnight. A dazzling display lit up the Harbour Bridge as other wowns and cities across Australia counted down to their own celebrations. Continue reading..."
+          "published": "Thu, 31 Dec 2026 19:04:51 GMT",
+          "description": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied grim weather to gather around Sydney Harbour to celebrate the new year and watch the traditional fireworks display, while a police officer was injured during festivities in the city’s west. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations. Continue reading..."
         }
       ],
-      "summary": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
+      "summary": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+      "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
-          "published": "Thu, 31 Dec 2026 06:18:30 GMT",
-          "description": "Australian leader Joel Jammal denies claims it was never an official chapter of US organisation founded by the late Charlie Kirk, as accusations fly over Israel Get our breaking news email , free app or daily news podcast The Australian chapter of the rightwing activist group Turning Point has been disavowed by its new US leader, who claims there was never “any real communication or relationship” with the Australian offshoot and that it has “zero interest” in Australia. The claims have been rejected by Turning Point Australia, which says it is now rebranding to Vote Right Australia, describing the claims there was never a formal relationship as “completely and provably false”. Continue reading..."
+          "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+          "published": "Thu, 31 Dec 2026 13:05:52 GMT",
+          "description": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show Get our daily political email , free app or daily news podcast Coalition ministers authorised military commanders to intercept or shoot down unauthorised or hijacked aircraft approaching the Melbourne Cricket Ground during the 2006 Commonwealth Games, amid fears of a catastrophic terrorist attack. The 2006 cabinet papers, made public on Friday, show the Howard government agreed such an attack would cause “significant collateral damage, death and major casualties” and require military officials to make a decision within minutes to eliminate the threat. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading..."
         }
       ],
-      "summary": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+      "summary": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
-          "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
-          "published": "Thu, 31 Dec 2026 05:37:00 GMT",
-          "description": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December. The Woolworths announcement to the ASX on New Year’s eve came as embattled retailer David Jones confirmed on Thursday it had temporarily paused gift card and reward point redemption after “suspected fraudulent activity”. Continue reading..."
+          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+          "published": "Thu, 31 Dec 2026 22:45:18 GMT",
+          "description": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. Despite the pause, Ukraine reported that Russian drones struck Kharkiv twice in a violation of the ceasefire. Continue reading..."
         }
       ],
-      "summary": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+      "summary": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
-          "published": "Thu, 31 Dec 2026 03:56:28 GMT",
-          "description": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta, with police alleging ‘there was premeditation’ Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcyclist was treated by paramedics but died at the scene. Continue reading..."
+          "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+          "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+          "published": "Thu, 31 Dec 2026 15:38:06 GMT",
+          "description": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis. Continue reading..."
         }
       ],
-      "summary": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
-          "published": "Wed, 30 Dec 2026 14:00:25 GMT",
-          "description": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged changes to copyright ahead of a suite of artificial intelligence reforms in the new year. Addressing a group of creatives in mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing outlining the government’s approach to ensuring “AI the Australian way”. Continue reading..."
-        }
-      ],
-      "summary": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+      "summary": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
       "summary_type": "headline_digest"
     },
     {
@@ -1185,8 +1245,8 @@
           "name": "The Guardian",
           "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
           "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-          "published": "Thu, 31 Dec 2026 11:05:31 GMT",
-          "description": "Prime minister, Péter Magyar, returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats on social media shot and killed a nine-year-old Roma girl in Hungary, the country’s prime minister has said. The man walked to a neighbour’s house in the village of Zalaszentbalázs at about 6.30pm and shot the girl in the head with a shotgun that he possessed illegally, Péter Magyar said on social media late on Wednesday. Continue reading..."
+          "published": "Thu, 31 Dec 2026 13:41:41 GMT",
+          "description": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching TV, officials and local media have said. The country’s prime minister, Péter Magyar, urged calm and promised a thorough investigation on Thursday, saying police would examine any potential racist motive behind the “horrific, unacceptable, inexplicable, and incomprehensible” crime. Continue reading..."
         }
       ],
       "summary": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
@@ -1224,32 +1284,47 @@
     },
     {
       "section": "Verden",
-      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-          "published": "Wed, 30 Dec 2026 23:18:16 GMT",
-          "description": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday. The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had spoken to Vladimir Putin earlier on Wednesday and had come away with a “the strong feeling” that Russia’s president would like “peace”. Continue reading..."
+          "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "published": "Thu, 31 Dec 2026 17:05:15 GMT",
+          "description": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran. Continue reading..."
         }
       ],
-      "summary": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "summary": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+      "title": "Palestinian-American goes on hunger strike in Israeli detention",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
-          "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
-          "published": "Wed, 30 Dec 2026 18:02:05 GMT",
-          "description": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering When the French billionaire François-Henri Pinault was looking for a new chief executive to address slumping sales at its star brand Gucci, he turned to a fashion outsider. Luca de Meo, a long-serving car industry leader, was selected to run Kering, the listed company which owns Gucci and a stable of other luxury brands, for his reputation as a turnaround expert after his five years at the helm of Renault and previous stints leading Seat and Fiat. Continue reading..."
+          "title": "Palestinian-American goes on hunger strike in Israeli detention",
+          "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+          "published": "Thu, 31 Dec 2026 13:24:24 GMT",
+          "description": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in prison, his lawyer has said. Hatem Mohtaseb, a Palestinian community leader and solar project manager from California, was returning to the US from East Jerusalem on Sunday when Israeli forces detained him at the Allenby Bridge border crossing. Continue reading..."
         }
       ],
-      "summary": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+      "summary": "Palestinian-American goes on hunger strike in Israeli detention",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+          "published": "Thu, 31 Dec 2026 11:43:09 GMT",
+          "description": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington. The foreign minister, Abbas Araghchi, said Iranian forces were more prepared for war than at any time since the conflict started, in response to reports in the US media that Trump has been in discussions over a fresh offensive. Continue reading..."
+        }
+      ],
+      "summary": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
       "summary_type": "headline_digest"
     },
     {
@@ -1269,21 +1344,6 @@
     },
     {
       "section": "Verden",
-      "title": "Trump reportedly mulling new attacks on Iran",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Trump reportedly mulling new attacks on Iran",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-          "published": "Thu, 31 Dec 2026 02:29:02 GMT",
-          "description": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on Cuba. The New York Times, Axios and Reuters reported that Trump was convening a meeting on Iran with his national security team on Wednesday at his Mar-a-Lago residence in Florida, a day after US officials led by Vice-president JD Vance met in Ohio with an Israeli national security delegation. Continue reading..."
-        }
-      ],
-      "summary": "Trump reportedly mulling new attacks on Iran",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
       "sources": [
         {
@@ -1299,47 +1359,32 @@
     },
     {
       "section": "Verden",
-      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-          "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-          "published": "Wed, 30 Dec 2026 14:36:14 GMT",
-          "description": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar, long notorious for its history of anti-Arab abuse, and Bnei Sakhnin, the most successful Israeli Arab team, featured chants calling for the burning of Palestinian villages and invoking the death of Ahmad Tibi, a prominent Israeli Arab politician. Continue reading..."
+          "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+          "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+          "published": "Thu, 31 Dec 2026 14:49:08 GMT",
+          "description": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing weather extremes globally, has had an impact around the world. The UN has previously predicted it could push 50 million people into acute hunger before the end of 2027. Continue reading..."
         }
       ],
-      "summary": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "summary": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Lebanon’s video game developers on a quest to remake their country",
+      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Lebanon’s video game developers on a quest to remake their country",
-          "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
-          "published": "Wed, 30 Dec 2026 05:00:11 GMT",
-          "description": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut. In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam, laughs while roadblocks, burning tyres and careening delivery drivers clog the streets. The sun is shining as crowds of protesters face off with the police. Continue reading..."
-        }
-      ],
-      "summary": "Lebanon’s video game developers on a quest to remake their country",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+          "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
           "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-          "published": "Thu, 31 Dec 2026 11:12:01 GMT",
-          "description": "Rescue teams working at Indian Kashmiri village Gund Gul Sheikh have so far recovered 28 bodies At least 60 people are feared to have been killed in a massive avalanche that engulfed a village in Indian Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered so far. Continue reading..."
+          "published": "Thu, 31 Dec 2026 14:46:28 GMT",
+          "description": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered. Continue reading..."
         }
       ],
-      "summary": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+      "summary": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
       "summary_type": "headline_digest"
     },
     {
@@ -1389,107 +1434,122 @@
     },
     {
       "section": "Verden",
-      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+      "title": "New Traitors contestants include professional poker player and wrestler",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-          "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-          "published": "Sun, 27 Dec 2026 18:09:21 GMT",
-          "description": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups. Continue reading..."
+          "title": "New Traitors contestants include professional poker player and wrestler",
+          "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+          "published": "Fri, 01 Jan 2027 00:01:04 GMT",
+          "description": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf A professional poker player, a farmer and a wrestler are among the 23 contestants taking part in the fifth series of the BBC’s hit show The Traitors , which starts on New Year’s Day. The Traitors has been an overwhelming success for the BBC since it first aired in 2022, establishing itself as one of the most watched programmes on British television. Continue reading..."
         }
       ],
-      "summary": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+      "summary": "New Traitors contestants include professional poker player and wrestler",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
+      "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
-          "published": "Thu, 31 Dec 2026 10:47:07 GMT",
-          "description": "Report also cites former housekeeper who said Andrew Mountbatten-Windsor stayed at Zorro ranch in 2000 or 2001 The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to his New Mexico ranch, according to an account in a report by US investigators. The report also cites a former housekeeper’s account that Andrew Mountbatten-Windsor spent about three days at the disgraced financier’s estate in 2000 or 2001. Continue reading..."
+          "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+          "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+          "published": "Thu, 31 Dec 2026 23:30:03 GMT",
+          "description": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027. In his first new year message as prime minister, Burnham pointed to a £100 payment towards the energy bills of 20m households, but made no mention of the 26% rise in the energy price cap taking effect on New Year’s Day. Continue reading..."
         }
       ],
-      "summary": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
+      "summary": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
+      "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
-          "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
-          "published": "Thu, 31 Dec 2026 09:14:13 GMT",
-          "description": "Consultancy says millions in Great Britain facing steeper rises from 1 January may only see 1% fall in spring Business live – latest updates Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day have been warned that bills will remain high until the summer due to the cost of upgrading Great Britain’s energy grid. Gas and electricity rates will rise by 26% from 1 January, after the steepest increase in wholesale prices since the winter that followed Russia’s invasion of Ukraine. Continue reading..."
+          "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+          "published": "Thu, 31 Dec 2026 22:14:26 GMT",
+          "description": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell, Britain’s youngest female killer, was 11 when she was found guilty in December 1968 of the manslaughter of Martin Brown, four, and Brian Howe , three, in Newcastle upon Tyne. Continue reading..."
         }
       ],
-      "summary": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
+      "summary": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
-          "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
-          "published": "Thu, 31 Dec 2026 09:00:47 GMT",
-          "description": "The market for spirits may be shrinking, but brands such Buzzballz, Au Vodka and Moth are flying off the shelves Making cocktails was once an expensive faff involving ebottles of spirits, syrups and fruit juices – but this New Year’s Eve, you are just as likely to hear the sound of cans popping as the rattle of a shaker. Sales of spirits such as vodka, gin and rum are falling, but canned cocktails and other premixed drinks are flying off supermarket shelves. Continue reading..."
+          "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+          "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+          "published": "Thu, 31 Dec 2026 18:09:38 GMT",
+          "description": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027. Continue reading..."
         }
       ],
-      "summary": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+      "summary": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Cold-health alert across England as Storm Eric to bring snow and high winds to UK",
+      "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Cold-health alert across England as Storm Eric to bring snow and high winds to UK",
+          "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
           "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-          "published": "Thu, 31 Dec 2026 08:11:47 GMT",
-          "description": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland A cold-health alert has come into force for all of England, as Storm Eric is forecast to bring snow and winds of more than 80mph to parts of the UK on New Year’s Day. The UK Health Security Agency issued the yellow health alert and said it would be in place until 8am on Monday. Continue reading..."
+          "published": "Thu, 31 Dec 2026 17:03:58 GMT",
+          "description": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services. Storm Eric will bring windy conditions across southern England and Wales, with snow possible at higher elevations, according to the Met Office. Continue reading..."
         }
       ],
-      "summary": "Cold-health alert across England as Storm Eric to bring snow and high winds to UK",
+      "summary": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Scientists taking ingenious steps in search for aliens",
+      "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Scientists taking ingenious steps in search for aliens",
-          "url": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
-          "published": "Thu, 31 Dec 2026 08:00:45 GMT",
-          "description": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events Staring at a tree stump surrounded by litter, a small boy and his stuffed tiger contemplate the possibility of alien beings. “Sometimes I think the surest sign that intelligent life exists elsewhere in the universe is that none of it has tried to contact us,” the boy says. Continue reading..."
+          "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+          "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+          "published": "Fri, 01 Jan 2027 03:16:35 GMT",
+          "description": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly assaulted a ride-share driver in Los Angeles almost a year ago . On Wednesday, the LA city attorney charged the 60-year-old actor with one misdemeanor count each of criminal threats, battery and assault likely to produce great bodily injury. Continue reading..."
         }
       ],
-      "summary": "Scientists taking ingenious steps in search for aliens",
+      "summary": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
+      "title": "Potentially catastrophic new year storm bears down on California",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting",
-          "published": "Thu, 31 Dec 2026 11:00:48 GMT",
-          "description": "National Capital Planning Commission, made up of Trump-friendly members, to review proposals for Washington DC A federal commission that approves construction projects in and around Washington is meeting on New Year’s Eve to discuss several of Donald Trump’s pet projects, including the overhaul of the East Potomac golf course and beautification of the Eisenhower executive building. The National Capital Planning Commission (NCPC), a committee currently composed of mostly Trump-friendly members, is holding a “special meeting” via Zoom at 10am ET on Thursday to review, hear comments and approve several projects touted by the US president. Continue reading..."
+          "title": "Potentially catastrophic new year storm bears down on California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+          "published": "Fri, 01 Jan 2027 01:10:05 GMT",
+          "description": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with forecasters warning of “life-threatening” flooding risk from Los Angeles to San Diego . Heavy rain and snow was already falling across the state on Thursday afternoon, causing flash floods, a tornado , and other damage, with forecasters warning that the worst of the storm would not hit southern California until later on Thursday night. Continue reading..."
         }
       ],
-      "summary": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
+      "summary": "Potentially catastrophic new year storm bears down on California",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+          "published": "Thu, 31 Dec 2026 22:48:10 GMT",
+          "description": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement comes after Trump appointed Mike Waltz , the outgoing UN ambassador, to become the next White House Press secretary. Waltz is due to take up his role as Trump’s third press secretary of his second term on 1 January. Continue reading..."
+        }
+      ],
+      "summary": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
       "summary_type": "headline_digest"
     },
     {
@@ -1500,7 +1560,7 @@
           "name": "The Guardian",
           "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
           "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-          "published": "Thu, 31 Dec 2026 11:00:48 GMT",
+          "published": "Thu, 31 Dec 2026 14:43:00 GMT",
           "description": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after an absence of many decades – will soon be followed by evidence that the birds are successfully breeding. Flamingos were hunted almost to extinction in Florida by the early part of the 20th century, mostly for their plumage, with their long pink feathers in great demand for women’s hats. Continue reading..."
         }
       ],
@@ -1509,47 +1569,17 @@
     },
     {
       "section": "Verden",
-      "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+      "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
-          "published": "Thu, 31 Dec 2026 01:09:30 GMT",
-          "description": "Commission delivers scathing attack on officials for not following up on reports of trafficking and sexual abuse Interviews with workers at Jeffrey Epstein’s sprawling ranch in New Mexico reveal they saw young women coming and going but did not believe they were underage or in trouble, according to a nearly year-long study by state lawmakers released on Wednesday. The depositions were among new information gathered by the New Mexico Survivors’ Truth Commission in a final report that delivered a scathing attack on law enforcement for not following up on reports of trafficking and sexual abuse at Zorro Ranch. Continue reading..."
+          "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+          "published": "Thu, 31 Dec 2026 11:56:18 GMT",
+          "description": "US embassy in Cuba advises Americans to consider leaving amid ongoing tensions after strike on Havana. Plus: The dumb AI moments of 2026 Don’t already get First Thing in your inbox? Sign up here Good morning and happy last day of 2026. The Cuban president, Miguel Díaz-Canel, has accused the US of seeking geopolitical domination and using “lies, slander and manipulation” to justify its bombing of a naval shipyard this week. What does the US say? Trump has doubled down on his claims that Cuba possesses a menacing arsenal, reposting on Truth Social a supportive statement from Palmer Luckey, a US weapons manufacturer who offered a $1m bet that Cuban drones could hit the US. He has also maintained that some of the reasoning behind the attack was that “we want to see a free Cuba”. What will the US do next? Trump has given mixed signals about his next moves, reserving the right to order fresh airstrikes but also hailing what he described as “extremely good talks” that were happening on an hourly basis between the secretary of state, Marco Rubio, and Cuban officials. Diplomatic fallout: While Cuban-Americans rallied in the streets of Florida in support of the strikes, fresh street protests around the world underlined the Trump administration’s diplomatic isolation. ‘A recipe for unintended escalation’: Ricardo Zúñiga, the Cuba negotiator for the Obama administration, spoke to the Guardian about the US airstrikes and the future of US-Cuba relations. Trump’s shifting timeline: Several times in recent months, Trump has asserted that the hostility between Washington and Tehran began before the 1979 Islamic revolution. The Guardian’s Robert Tait delves into the possible reasons why the president’s timeline has changed. Continue reading..."
         }
       ],
-      "summary": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
-          "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
-          "published": "Thu, 31 Dec 2026 00:57:15 GMT",
-          "description": "Ruling paves way for prohibitions on ‘psychologically exploitative features’ to take effect on 1 January A federal judge has rejected a bid by Google, ⁠Meta and ​TikTok to block California from enforcing ⁠a new state law that aims to rein in excessive social media use by children and teens – paving the way for new limitations on the companies to take effect on 1 January. In a 61-page order on Wednesday, US district judge Edward Davila denied the social media companies’ motions for a preliminary injunction that would block portions of the California law. He said the companies were unlikely to succeed ‌on their claims that the law violated free ⁠speech protections and other federal laws. Continue reading..."
-        }
-      ],
-      "summary": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
-          "published": "Thu, 31 Dec 2026 00:11:28 GMT",
-          "description": "Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on Saturday California’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is predicted to hit the Los Angeles area on New Year’s Day. Organizers announced on Wednesday that the famous parade would be delayed due to the expected heavy rain and dangerous winds throughout southern California. Continue reading..."
-        }
-      ],
-      "summary": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+      "summary": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
       "summary_type": "headline_digest"
     },
     {
@@ -1854,47 +1884,92 @@
     },
     {
       "section": "Verden",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "sources": [
         {
           "name": "BBC",
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 04:10:27 GMT",
+          "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+        }
+      ],
+      "summary": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 21:09:02 GMT",
+          "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
+        }
+      ],
+      "summary": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 01:08:55 GMT",
+          "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
+        }
+      ],
+      "summary": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 31 Dec 2026 11:25:36 GMT",
-          "description": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+          "published": "Thu, 31 Dec 2026 20:15:31 GMT",
+          "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
         }
       ],
-      "summary": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "summary": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
       "sources": [
         {
           "name": "BBC",
-          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 31 Dec 2026 08:35:33 GMT",
-          "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 12:33:17 GMT",
+          "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
         }
       ],
-      "summary": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
       "sources": [
         {
           "name": "BBC",
-          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 31 Dec 2026 10:11:44 GMT",
-          "description": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited."
+          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 17:09:13 GMT",
+          "description": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
         }
       ],
-      "summary": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "summary": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
       "summary_type": "headline_digest"
     },
     {
@@ -1925,6 +2000,21 @@
         }
       ],
       "summary": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 10:11:44 GMT",
+          "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
+        }
+      ],
+      "summary": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
       "summary_type": "headline_digest"
     },
     {
@@ -2064,32 +2154,32 @@
     },
     {
       "section": "Verden",
-      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
       "sources": [
         {
           "name": "BBC",
-          "title": "New Dune film to be released in China despite cancellation of premiere",
-          "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 12:51:21 GMT",
-          "description": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama."
+          "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+          "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 22:01:34 GMT",
+          "description": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027."
         }
       ],
-      "summary": "New Dune film to be released in China despite cancellation of premiere",
+      "summary": "Fireworks, drones and bell tolling at new year celebrations across the world",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "title": "'This is no way to live': Cubans call for change after US strikes",
       "sources": [
         {
           "name": "BBC",
-          "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 17:50:01 GMT",
-          "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+          "title": "'This is no way to live': Cubans call for change after US strikes",
+          "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 17:51:20 GMT",
+          "description": "Cubans in Havana tell the BBC about what change they wish to see in their country."
         }
       ],
-      "summary": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "summary": "'This is no way to live': Cubans call for change after US strikes",
       "summary_type": "headline_digest"
     },
     {
@@ -2154,6 +2244,51 @@
     },
     {
       "section": "Verden",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "South Africans turn to drones to help tackle sky-high crime rate",
+          "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 00:38:44 GMT",
+          "description": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it."
+        }
+      ],
+      "summary": "South Africans turn to drones to help tackle sky-high crime rate",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 21:12:28 GMT",
+          "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+        }
+      ],
+      "summary": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Why has the US banned Chinese cars?",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Why has the US banned Chinese cars?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 15:16:36 GMT",
+          "description": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+        }
+      ],
+      "summary": "Why has the US banned Chinese cars?",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
       "sources": [
         {
@@ -2183,48 +2318,93 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "section": "Danmark",
+      "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
       "sources": [
         {
-          "name": "BBC",
-          "title": "The 'quiet' Indian films that made a mark in 2026",
-          "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 23:17:53 GMT",
-          "description": "Indian cinema saw many smaller films win over audiences in unexpected ways this year."
+          "name": "DR",
+          "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
+          "url": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
+          "published": "Thu, 31 Dec 2026 21:47:34 GMT",
+          "description": null
         }
       ],
-      "summary": "The 'quiet' Indian films that made a mark in 2026",
+      "summary": "Trump udpeger miljøchef til fungerende FN-ambassadør",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "section": "Danmark",
+      "title": "Kvinde i 80'erne død i lejlighedsbrand i Risskov",
       "sources": [
         {
-          "name": "BBC",
-          "title": "The end of the world? Why some experts are worried - and others aren't",
-          "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 01:03:49 GMT",
-          "description": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?"
+          "name": "DR",
+          "title": "Kvinde i 80'erne død i lejlighedsbrand i Risskov",
+          "url": "https://www.dr.dk/nyheder/seneste/kvinde-i-80-erne-doed-i-lejlighedsbrand-i-risskov",
+          "published": "Thu, 31 Dec 2026 21:10:33 GMT",
+          "description": null
         }
       ],
-      "summary": "The end of the world? Why some experts are worried - and others aren't",
+      "summary": "Kvinde i 80'erne død i lejlighedsbrand i Risskov",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "What reasons are US leaders giving for Cuba strikes?",
+      "section": "Danmark",
+      "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
       "sources": [
         {
-          "name": "BBC",
-          "title": "What reasons are US leaders giving for Cuba strikes?",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 11:43:44 GMT",
-          "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+          "name": "DR",
+          "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
+          "url": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
+          "published": "Thu, 31 Dec 2026 17:10:20 GMT",
+          "description": null
         }
       ],
-      "summary": "What reasons are US leaders giving for Cuba strikes?",
+      "summary": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Mindst 65 menes at være døde efter lavine i indisk landsby",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Mindst 65 menes at være døde efter lavine i indisk landsby",
+          "url": "https://www.dr.dk/nyheder/seneste/mindst-65-menes-vaere-doede-efter-lavine-i-indisk-landsby",
+          "published": "Thu, 31 Dec 2026 16:09:56 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Mindst 65 menes at være døde efter lavine i indisk landsby",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "USA forbyder salg af kinesiske biler",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "USA forbyder salg af kinesiske biler",
+          "url": "https://www.dr.dk/nyheder/seneste/usa-forbyder-salg-af-kinesiske-biler",
+          "published": "Thu, 31 Dec 2026 13:52:58 GMT",
+          "description": null
+        }
+      ],
+      "summary": "USA forbyder salg af kinesiske biler",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Guccis moderselskab smed 157.000 luksustasker og sko ud på ét år",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Guccis moderselskab smed 157.000 luksustasker og sko ud på ét år",
+          "url": "https://www.dr.dk/nyheder/seneste/guccis-moderselskab-smed-157-000-luksustasker-og-sko-ud-paa-et-aar",
+          "published": "Thu, 31 Dec 2026 13:31:27 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Guccis moderselskab smed 157.000 luksustasker og sko ud på ét år",
       "summary_type": "headline_digest"
     },
     {
@@ -2435,96 +2615,6 @@
         }
       ],
       "summary": "Houthi-ministerium melder om 12 dræbte i saudisk angreb",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Mand idømt retspsykiatrisk behandling for trusler ved svensk kongeslot",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Mand idømt retspsykiatrisk behandling for trusler ved svensk kongeslot",
-          "url": "https://www.dr.dk/nyheder/seneste/mand-idoemt-retspsykiatrisk-behandling-trusler-ved-svensk-kongeslot",
-          "published": "Wed, 30 Dec 2026 14:53:40 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Mand idømt retspsykiatrisk behandling for trusler ved svensk kongeslot",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Lavalamper tilbagekaldes",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Lavalamper tilbagekaldes",
-          "url": "https://www.dr.dk/nyheder/seneste/lavalamper-tilbagekaldes",
-          "published": "Wed, 30 Dec 2026 13:42:41 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Lavalamper tilbagekaldes",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Emiraterne stiller pilot for retten i sag om flykapring",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Emiraterne stiller pilot for retten i sag om flykapring",
-          "url": "https://www.dr.dk/nyheder/seneste/emiraterne-stiller-pilot-retten-i-sag-om-flykapring",
-          "published": "Wed, 30 Dec 2026 10:40:19 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Emiraterne stiller pilot for retten i sag om flykapring",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Luksusbutikker er lukket i Københavns Lufthavn",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Luksusbutikker er lukket i Københavns Lufthavn",
-          "url": "https://www.dr.dk/nyheder/seneste/luksusbutikker-er-lukket-i-koebenhavns-lufthavn",
-          "published": "Wed, 30 Dec 2026 07:53:15 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Luksusbutikker er lukket i Københavns Lufthavn",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
-          "url": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
-          "published": "Wed, 30 Dec 2026 06:50:06 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Astronauter færdige med reparation på rumstation",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Astronauter færdige med reparation på rumstation",
-          "url": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
-          "published": "Wed, 30 Dec 2026 06:06:29 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Astronauter færdige med reparation på rumstation",
       "summary_type": "headline_digest"
     },
     {
@@ -3957,6 +4047,51 @@
     },
     {
       "section": "Videnskab",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+          "url": "https://www.nasa.gov/news-release/nasa/",
+          "published": "Fri, 01 Jan 2027 03:02:03 +0000",
+          "description": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]"
+        }
+      ],
+      "summary": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+          "published": "Thu, 31 Dec 2026 17:00:05 +0000",
+          "description": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]"
+        }
+      ],
+      "summary": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "Artemis III SLS Short Stack Rolls Out",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+          "published": "Thu, 31 Dec 2026 15:38:20 +0000",
+          "description": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]"
+        }
+      ],
+      "summary": "Artemis III SLS Short Stack Rolls Out",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "APOD: 2026 December 31 – A Year of Launches",
       "sources": [
         {
@@ -4058,51 +4193,6 @@
         }
       ],
       "summary": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Counting Down to 2027: Two",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Counting Down to 2027: Two",
-          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-          "published": "Wed, 30 Dec 2026 05:00:00 +0000",
-          "description": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula."
-        }
-      ],
-      "summary": "Counting Down to 2027: Two",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "NASA Awards Program Analysis, Support Services Contract",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "NASA Awards Program Analysis, Support Services Contract",
-          "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-          "published": "Tue, 29 Dec 2026 21:05:59 +0000",
-          "description": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]"
-        }
-      ],
-      "summary": "NASA Awards Program Analysis, Support Services Contract",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Dramatic, Colorful Scene in Orion A",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Dramatic, Colorful Scene in Orion A",
-          "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-          "published": "Tue, 29 Dec 2026 15:23:02 +0000",
-          "description": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]"
-        }
-      ],
-      "summary": "Dramatic, Colorful Scene in Orion A",
       "summary_type": "headline_digest"
     },
     {
