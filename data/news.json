@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:01:49.899912+00:00",
+  "updated": "2027-01-01T11:41:05.489165+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -318,17 +318,62 @@
     },
     {
       "section": "Videnskab",
-      "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+      "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+          "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 10:15:18 GMT",
+          "description": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales."
+        }
+      ],
+      "summary": "Storm Eric brings snow and strong wind warnings for parts of UK",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 10:06:43 GMT",
+          "description": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+        }
+      ],
+      "summary": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
           "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 01 Jan 2027 04:01:24 GMT",
+          "published": "Fri, 01 Jan 2027 09:03:55 GMT",
           "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year."
         }
       ],
-      "summary": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+      "summary": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Meteor shower to light up sky",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Meteor shower to light up sky",
+          "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 06:39:03 GMT",
+          "description": "Meteor shower lights up sky"
+        }
+      ],
+      "summary": "Meteor shower to light up sky",
       "summary_type": "headline_digest"
     },
     {
@@ -359,21 +404,6 @@
         }
       ],
       "summary": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "At least 60 dead after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 01 Jan 2027 01:43:18 GMT",
-          "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
-        }
-      ],
-      "summary": "At least 60 dead after avalanche buries Kashmir village",
       "summary_type": "headline_digest"
     },
     {
@@ -483,32 +513,17 @@
     },
     {
       "section": "Videnskab",
-      "title": "How raising cows taught city school kids about their food",
+      "title": "Trust hopes to return wild beavers to county in 2027",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "How raising cows taught city school kids about their food",
-          "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 07:25:07 GMT",
-          "description": "How four city school teenagers raised calves and took them to the abattoir"
+          "title": "Trust hopes to return wild beavers to county in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 07:14:50 GMT",
+          "description": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding."
         }
       ],
-      "summary": "How raising cows taught city school kids about their food",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "'The space mission that's kept me awake at night'",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "'The space mission that's kept me awake at night'",
-          "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 06:05:25 GMT",
-          "description": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
-        }
-      ],
-      "summary": "'The space mission that's kept me awake at night'",
+      "summary": "Trust hopes to return wild beavers to county in 2027",
       "summary_type": "headline_digest"
     },
     {
@@ -573,21 +588,6 @@
     },
     {
       "section": "Videnskab",
-      "title": "New woodland on course for half a million trees",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "New woodland on course for half a million trees",
-          "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 10:19:59 GMT",
-          "description": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK."
-        }
-      ],
-      "summary": "New woodland on course for half a million trees",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
       "title": "Astronaut wants to inspire more girls into space",
       "sources": [
         {
@@ -599,6 +599,21 @@
         }
       ],
       "summary": "Astronaut wants to inspire more girls into space",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "'The space mission that's kept me awake at night'",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "'The space mission that's kept me awake at night'",
+          "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 06:05:25 GMT",
+          "description": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
+        }
+      ],
+      "summary": "'The space mission that's kept me awake at night'",
       "summary_type": "headline_digest"
     },
     {
@@ -625,13 +640,6 @@
           "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
           "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
           "published": "Sun, 27 Dec 2026 21:44:10 GMT",
-          "description": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
-        },
-        {
-          "name": "BBC Science",
-          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 27 Dec 2026 19:07:14 GMT",
           "description": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
         }
       ],
@@ -902,6 +910,21 @@
     },
     {
       "section": "Verden",
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+          "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+          "published": "Fri, 01 Jan 2027 10:45:20 GMT",
+          "description": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. Continue reading..."
+        }
+      ],
+      "summary": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "After 30 years, is the ANC’s domination of South African politics fading?",
       "sources": [
         {
@@ -962,21 +985,6 @@
     },
     {
       "section": "Verden",
-      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-          "published": "Sun, 27 Dec 2026 16:48:23 GMT",
-          "description": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night. Continue reading..."
-        }
-      ],
-      "summary": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
       "sources": [
         {
@@ -1015,13 +1023,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
           "published": "Thu, 31 Dec 2026 20:27:00 GMT",
           "description": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading..."
-        },
-        {
-          "name": "BBC",
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 31 Dec 2026 21:46:27 GMT",
-          "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
         }
       ],
       "summary": "Trump says US working to get stranded Americans out of Cuba",
@@ -1134,6 +1135,66 @@
     },
     {
       "section": "Verden",
+      "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+          "published": "Fri, 01 Jan 2027 10:56:01 GMT",
+          "description": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email , free app or daily news podcast A major manhunt is under way after an alleged attack left one woman dead and another seriously injured. Western Australian police are searching for Tristan Lemuel Archer, 37, following the “serious incident” about 11am on Friday on a section of road between the Wheatbelt towns of Wagin and Dumbleyung, southeast of Perth. Continue reading..."
+        }
+      ],
+      "summary": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+          "published": "Fri, 01 Jan 2027 06:58:16 GMT",
+          "description": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their personal information illegally accessed in a data breach. In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, customer personal information, and “the last four digits and expiry dates of the credit cards used in the declined payments”. Continue reading..."
+        }
+      ],
+      "summary": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+          "published": "Fri, 01 Jan 2027 05:27:42 GMT",
+          "description": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher regulations on the use of the water craft, but says she forgives the men arrested over the incident . Latoya Fulupualasi Tonuia and Hajj Walid Akoumi, 66, died and two others were injured after the jetski collided into them at Altona Beach on Monday. Continue reading..."
+        }
+      ],
+      "summary": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+          "published": "Fri, 01 Jan 2027 04:55:18 GMT",
+          "description": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email , free app or daily news podcast A farmer who allegedly trusted an old friend to help pay his bills is seeking more than $1m in compensation after his accounts were systematically emptied. Karen Maree Richardson, 56, was refused bail in a virtual court on Friday after she was charged with 18 counts of fraud relating to her alleged access to the farmer’s bank accounts. Continue reading..."
+        }
+      ],
+      "summary": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
       "sources": [
         {
@@ -1149,62 +1210,17 @@
     },
     {
       "section": "Verden",
-      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+      "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
-          "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
-          "published": "Fri, 01 Jan 2027 02:26:31 GMT",
-          "description": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident on the Murray River after Christmas. The investigation will examine the circumstances leading up to his death, a police spokesperson said on Friday. Continue reading..."
+          "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+          "url": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+          "published": "Fri, 01 Jan 2027 10:00:15 GMT",
+          "description": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tucked into the Downing Street declaration , a joint statement by the British and Irish governments that was announced to the world in December 1993 with a particular audience in mind: the Provisional IRA . Continue reading..."
         }
       ],
-      "summary": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
-          "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
-          "published": "Fri, 01 Jan 2027 02:11:14 GMT",
-          "description": "Adam Forde swore repeatedly at referee Ruben Woolcock Taipans go down 104-83 to New Zealand Breakers Cairns head coach Adam Forde has been stood down by the club and is facing a lengthy NBL ban after being charged over his expletive-laden tirade against a referee. Forde lost the plot in the dying stages of the Taipans’ shock 104-83 loss to the last-placed New Zealand Breakers on Thursday night, in a disturbing incident that left players and fans stunned. Continue reading..."
-        }
-      ],
-      "summary": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-          "published": "Thu, 31 Dec 2026 19:04:51 GMT",
-          "description": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied grim weather to gather around Sydney Harbour to celebrate the new year and watch the traditional fireworks display, while a police officer was injured during festivities in the city’s west. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations. Continue reading..."
-        }
-      ],
-      "summary": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
-          "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
-          "published": "Thu, 31 Dec 2026 13:05:52 GMT",
-          "description": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show Get our daily political email , free app or daily news podcast Coalition ministers authorised military commanders to intercept or shoot down unauthorised or hijacked aircraft approaching the Melbourne Cricket Ground during the 2006 Commonwealth Games, amid fears of a catastrophic terrorist attack. The 2006 cabinet papers, made public on Friday, show the Howard government agreed such an attack would cause “significant collateral damage, death and major casualties” and require military officials to make a decision within minutes to eliminate the threat. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading..."
-        }
-      ],
-      "summary": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+      "summary": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
       "summary_type": "headline_digest"
     },
     {
@@ -1265,21 +1281,6 @@
         }
       ],
       "summary": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-          "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-          "published": "Thu, 31 Dec 2026 06:00:43 GMT",
-          "description": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections. Ministers were due to give evidence from 15 January, but the government barred their testimony on Wednesday, citing 1976, 1985 and 2019 laws against disclosing information potentially harmful to Greece’s interests and national security. Continue reading..."
-        }
-      ],
-      "summary": "Greek cabinet ministers barred from testifying in Predator spyware trial",
       "summary_type": "headline_digest"
     },
     {
@@ -1434,77 +1435,107 @@
     },
     {
       "section": "Verden",
-      "title": "New Traitors contestants include professional poker player and wrestler",
+      "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "New Traitors contestants include professional poker player and wrestler",
-          "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
-          "published": "Fri, 01 Jan 2027 00:01:04 GMT",
-          "description": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf A professional poker player, a farmer and a wrestler are among the 23 contestants taking part in the fifth series of the BBC’s hit show The Traitors , which starts on New Year’s Day. The Traitors has been an overwhelming success for the BBC since it first aired in 2022, establishing itself as one of the most watched programmes on British television. Continue reading..."
+          "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
+          "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
+          "published": "Fri, 01 Jan 2027 11:00:17 GMT",
+          "description": "Judge says in newly emerged ruling that firm sought to avoid liability for rights that would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they were entitled to them, it has emerged. Rather than respect the court’s landmark 2018 decision that, one of its engineers was legally defined as a worker rather than being self-employed, an employment tribunal judge has said Pimlico Plumbers contrived a legal workaround designed to reimpose bogus self-employment. Continue reading..."
         }
       ],
-      "summary": "New Traitors contestants include professional poker player and wrestler",
+      "summary": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+      "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-          "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
-          "published": "Thu, 31 Dec 2026 23:30:03 GMT",
-          "description": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027. In his first new year message as prime minister, Burnham pointed to a £100 payment towards the energy bills of 20m households, but made no mention of the 26% rise in the energy price cap taking effect on New Year’s Day. Continue reading..."
+          "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
+          "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
+          "published": "Fri, 01 Jan 2027 10:18:09 GMT",
+          "description": "Snow expected in parts of Wales, Midlands and southern England after man dies in Cairngorms ‘small avalanche’ Storm Eric will bring heavy rain, strong winds and snow in England and Wales on New Year’s Day, while climbers in the Scottish Highlands have been urged to take extra care after the death of a mountaineer in the Cairngorms. Weather warnings remain in place across large parts of the UK on Friday. A yellow weather warning for ice stretches from Shetland down to north Wales, while the Met Office has issued another yellow warning for snow in southern Wales and central England. All of Northern Ireland is covered by a warning for ice, with icy surfaces posing a risk of injuries from slips and falls. Continue reading..."
         }
       ],
-      "summary": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+      "summary": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+      "title": "Nature boys and girls – here’s your chance to get published in the Guardian",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
-          "published": "Thu, 31 Dec 2026 22:14:26 GMT",
-          "description": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell, Britain’s youngest female killer, was 11 when she was found guilty in December 1968 of the manslaughter of Martin Brown, four, and Brian Howe , three, in Newcastle upon Tyne. Continue reading..."
+          "title": "Nature boys and girls – here’s your chance to get published in the Guardian",
+          "url": "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
+          "published": "Fri, 01 Jan 2027 10:00:45 GMT",
+          "description": "Our wildlife series Young Country Diary is looking for articles about nature in winter – and the age range now includes 15- and 16-years-olds Once again, the Young Country Diary series is open for submissions! Every three months we ask you to send us an article written by a child aged 8-16. The article needs to be about a recent encounter they’ve had with nature – whether it’s a thriving rockpool, a beetle on the move or a bird on a branch. Continue reading..."
         }
       ],
-      "summary": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+      "summary": "Nature boys and girls – here’s your chance to get published in the Guardian",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+      "title": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-          "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-          "published": "Thu, 31 Dec 2026 18:09:38 GMT",
-          "description": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027. Continue reading..."
+          "title": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
+          "url": "https://www.theguardian.com/uk-news/2027/jan/01/how-hot-fuzz-reinvented-englands-smallest-city-wells",
+          "published": "Fri, 01 Jan 2027 10:00:17 GMT",
+          "description": "As the comedy celebrates its 20th anniversary, film tourism is booming, and new generations of fanatics are visiting Tour guide and Hot Fuzz expert Siobhan Goodwin was pointing out key spots in St Cuthbert’s churchyard, the setting for the cult action comedy film’s blood-soaked fete scene. “The rifle range was over there and the splat the rat game took place about here,” Goodwin said. “And this is where the local newspaper reporter Tim Messenger was squished [by a church pinnacle pushed off the roof by a hooded figure]. Continue reading..."
         }
       ],
-      "summary": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+      "summary": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
+      "title": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-          "published": "Thu, 31 Dec 2026 17:03:58 GMT",
-          "description": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services. Storm Eric will bring windy conditions across southern England and Wales, with snow possible at higher elevations, according to the Met Office. Continue reading..."
+          "title": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
+          "url": "https://www.theguardian.com/world/2027/jan/01/non-biological-mother-stripped-parental-rights-dangerous-precedent",
+          "published": "Fri, 01 Jan 2027 09:00:17 GMT",
+          "description": "Ruling she has no legal ties to her children as they were not conceived via artificial insemination sets ‘dangerous’ precedent, warns parent known as M2 A woman who was stripped of her parental rights after a judge found that her wife had conceived their children through sexual intercourse with a male colleague rather than artificial insemination has said the ruling sets a “dangerous” precedent. The woman, referred to as M2 in a family court judgment, is now hoping to take the case to the European court of human rights (ECHR). She has described the ruling as a shocking injustice that raises concerns for non-biological parents in same-sex relationships. Continue reading..."
         }
       ],
-      "summary": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
+      "summary": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+          "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+          "published": "Fri, 01 Jan 2027 09:59:43 GMT",
+          "description": "Chart-topping band announce death of multi-instrumentalist and lyricist and pay tribute to ‘a life of music, friendship, laughter and brotherhood’ Louie Pérez, the songwriter and multi-instrumentalist who cofounded the chart-topping Latin rock band Los Lobos, has died at 73 from a stroke. The band announced the news on their website, writing: “For more than five decades, we shared a life of music, friendship, laughter and brotherhood. There are no words to express the depth of our loss … Rest easy, brother. We love you.” Continue reading..."
+        }
+      ],
+      "summary": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+          "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+          "published": "Fri, 01 Jan 2027 05:00:10 GMT",
+          "description": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.” Continue reading..."
+        }
+      ],
+      "summary": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
       "summary_type": "headline_digest"
     },
     {
@@ -1553,33 +1584,63 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
+      "section": "Danmark",
+      "title": "ANALYSE Mette Frederiksen har tre hovedpiner med ind i det nye år",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-          "published": "Thu, 31 Dec 2026 14:43:00 GMT",
-          "description": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after an absence of many decades – will soon be followed by evidence that the birds are successfully breeding. Flamingos were hunted almost to extinction in Florida by the early part of the 20th century, mostly for their plumage, with their long pink feathers in great demand for women’s hats. Continue reading..."
+          "name": "DR Politik",
+          "title": "ANALYSE Mette Frederiksen har tre hovedpiner med ind i det nye år",
+          "url": "https://www.dr.dk/nyheder/politik/analyse-mette-frederiksen-har-tre-hovedpiner-med-ind-i-det-nye-aar",
+          "published": "Fri, 01 Jan 2027 09:55:00 GMT",
+          "description": "Der venter regeringen alvorlige armlægninger i tre centrale sager i 2027. Også internt mellem de fire regeringspartier."
         }
       ],
-      "summary": "Conservationists optimistic Florida flamingos can flourish after long absence",
+      "summary": "ANALYSE Mette Frederiksen har tre hovedpiner med ind i det nye år",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+      "section": "Danmark",
+      "title": "Største slagsmål i 2027? Analytikere kigger i spåkuglen",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
-          "published": "Thu, 31 Dec 2026 11:56:18 GMT",
-          "description": "US embassy in Cuba advises Americans to consider leaving amid ongoing tensions after strike on Havana. Plus: The dumb AI moments of 2026 Don’t already get First Thing in your inbox? Sign up here Good morning and happy last day of 2026. The Cuban president, Miguel Díaz-Canel, has accused the US of seeking geopolitical domination and using “lies, slander and manipulation” to justify its bombing of a naval shipyard this week. What does the US say? Trump has doubled down on his claims that Cuba possesses a menacing arsenal, reposting on Truth Social a supportive statement from Palmer Luckey, a US weapons manufacturer who offered a $1m bet that Cuban drones could hit the US. He has also maintained that some of the reasoning behind the attack was that “we want to see a free Cuba”. What will the US do next? Trump has given mixed signals about his next moves, reserving the right to order fresh airstrikes but also hailing what he described as “extremely good talks” that were happening on an hourly basis between the secretary of state, Marco Rubio, and Cuban officials. Diplomatic fallout: While Cuban-Americans rallied in the streets of Florida in support of the strikes, fresh street protests around the world underlined the Trump administration’s diplomatic isolation. ‘A recipe for unintended escalation’: Ricardo Zúñiga, the Cuba negotiator for the Obama administration, spoke to the Guardian about the US airstrikes and the future of US-Cuba relations. Trump’s shifting timeline: Several times in recent months, Trump has asserted that the hostility between Washington and Tehran began before the 1979 Islamic revolution. The Guardian’s Robert Tait delves into the possible reasons why the president’s timeline has changed. Continue reading..."
+          "name": "DR Politik",
+          "title": "Største slagsmål i 2027? Analytikere kigger i spåkuglen",
+          "url": "https://www.dr.dk/nyheder/politik/reels/stoerste-slagsmaal-i-2027-analytikere-kigger-i-spaakuglen",
+          "published": "Fri, 01 Jan 2027 07:08:00 GMT",
+          "description": null
         }
       ],
-      "summary": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+      "summary": "Største slagsmål i 2027? Analytikere kigger i spåkuglen",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Flere love træder i kraft i dag – og nogle af dem kan være gode for din pengepung",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Flere love træder i kraft i dag – og nogle af dem kan være gode for din pengepung",
+          "url": "https://www.dr.dk/nyheder/politik/flere-love-traeder-i-kraft-i-dag-og-nogle-af-dem-kan-vaere-gode-din-pengepung",
+          "published": "Fri, 01 Jan 2027 06:32:50 GMT",
+          "description": "Fra i dag slipper udvalgte grupper for at betale regning efter et tandlægebesøg."
+        }
+      ],
+      "summary": "Flere love træder i kraft i dag – og nogle af dem kan være gode for din pengepung",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Regeringspartier: En pakke cigaretter skal koste ’mindst 100 kroner’",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Regeringspartier: En pakke cigaretter skal koste ’mindst 100 kroner’",
+          "url": "https://www.dr.dk/nyheder/politik/regeringspartier-en-pakke-cigaretter-skal-koste-mindst-100-kroner",
+          "published": "Fri, 01 Jan 2027 05:15:00 GMT",
+          "description": "For at nedbringe antallet af rygere skal prisen markant op, mener Radikale, som får opbakning fra flere andre regeringspartier og fra Venstre. S er dog tavse."
+        }
+      ],
+      "summary": "Regeringspartier: En pakke cigaretter skal koste ’mindst 100 kroner’",
       "summary_type": "headline_digest"
     },
     {
@@ -1823,63 +1884,48 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Ny havaftale bliver kaldt både 'en julegave' og 'rendyrket hykleri'",
+      "section": "Verden",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
       "sources": [
         {
-          "name": "DR Politik",
-          "title": "Ny havaftale bliver kaldt både 'en julegave' og 'rendyrket hykleri'",
-          "url": "https://www.dr.dk/nyheder/politik/ny-havaftale-bliver-kaldt-baade-en-julegave-og-rendyrket-hykleri",
-          "published": "Tue, 22 Dec 2026 13:15:00 GMT",
-          "description": "Mens naturorganisationer jubler, mener fiskeriforening, at ny aftale spænder ben for skånsomt kystfiskeri."
+          "name": "BBC",
+          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 06:13:43 GMT",
+          "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
         }
       ],
-      "summary": "Ny havaftale bliver kaldt både 'en julegave' og 'rendyrket hykleri'",
+      "summary": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Plan for håndtering af datacentre er forsinket",
+      "section": "Verden",
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "sources": [
         {
-          "name": "DR Politik",
-          "title": "Plan for håndtering af datacentre er forsinket",
-          "url": "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket",
-          "published": "Tue, 22 Dec 2026 06:48:22 GMT",
-          "description": "Erhvervs- og konkurrencekraftministeren oplyser, at handlingsplan nu ventes i begyndelsen af 2027."
+          "name": "BBC",
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 10:41:37 GMT",
+          "description": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
         }
       ],
-      "summary": "Plan for håndtering af datacentre er forsinket",
+      "summary": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Efter minglen i Mar-a-Lago: Danske toppolitikere fortæller, hvad vodka og whiskey betyder for Putins højre hånd",
+      "section": "Verden",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
       "sources": [
         {
-          "name": "DR Politik",
-          "title": "Efter minglen i Mar-a-Lago: Danske toppolitikere fortæller, hvad vodka og whiskey betyder for Putins højre hånd",
-          "url": "https://www.dr.dk/nyheder/udland/efter-minglen-i-mar-lago-danske-toppolitikere-fortaeller-hvad-vodka-og-whiskey-betyder-putins",
-          "published": "Mon, 21 Dec 2026 20:02:00 GMT",
-          "description": "Både Anders Fogh Rasmussen, Per Stig Møller og Pia Kjærsgaard har på nært hold oplevet russiske politikeres forhold til de våde varer."
+          "name": "BBC",
+          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 11:03:29 GMT",
+          "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
         }
       ],
-      "summary": "Efter minglen i Mar-a-Lago: Danske toppolitikere fortæller, hvad vodka og whiskey betyder for Putins højre hånd",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Skal politikere fjerne billeder af deres børn? 'Et meget godt sted at starte', siger professor",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Skal politikere fjerne billeder af deres børn? 'Et meget godt sted at starte', siger professor",
-          "url": "https://www.dr.dk/nyheder/politik/professor-politikere-boer-omgaaende-fjerne-alle-billeder-af-deres-boern-fra-sociale-medier",
-          "published": "Sun, 20 Dec 2026 21:00:00 GMT",
-          "description": "To influencere har fået pålagt at fjerne alle billeder af deres børn."
-        }
-      ],
-      "summary": "Skal politikere fjerne billeder af deres børn? 'Et meget godt sted at starte', siger professor",
+      "summary": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
       "summary_type": "headline_digest"
     },
     {
@@ -1899,21 +1945,6 @@
     },
     {
       "section": "Verden",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "'The toughest year for Cubans' - BBC reports from Havana",
-          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 31 Dec 2026 21:09:02 GMT",
-          "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
-        }
-      ],
-      "summary": "'The toughest year for Cubans' - BBC reports from Havana",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
       "sources": [
         {
@@ -1925,6 +1956,21 @@
         }
       ],
       "summary": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 21:09:02 GMT",
+          "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
+        }
+      ],
+      "summary": "'The toughest year for Cubans' - BBC reports from Havana",
       "summary_type": "headline_digest"
     },
     {
@@ -2124,36 +2170,6 @@
     },
     {
       "section": "Verden",
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-          "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 10:28:38 GMT",
-          "description": "All five crew members are now dead - investigators are trying to determine the cause of the crash."
-        }
-      ],
-      "summary": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Corsican crime figure shot dead in French Riviera",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Corsican crime figure shot dead in French Riviera",
-          "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 11:50:23 GMT",
-          "description": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes."
-        }
-      ],
-      "summary": "Corsican crime figure shot dead in French Riviera",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
       "sources": [
         {
@@ -2161,7 +2177,7 @@
           "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
           "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
           "published": "Thu, 31 Dec 2026 22:01:34 GMT",
-          "description": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027."
+          "description": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027."
         }
       ],
       "summary": "Fireworks, drones and bell tolling at new year celebrations across the world",
@@ -2315,6 +2331,21 @@
         }
       ],
       "summary": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Ung pige i kritisk tilstand efter påkørsel i nat",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Ung pige i kritisk tilstand efter påkørsel i nat",
+          "url": "https://www.dr.dk/nyheder/seneste/ung-pige-i-kritisk-tilstand-efter-paakoersel-i-nat",
+          "published": "Fri, 01 Jan 2027 07:53:00 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Ung pige i kritisk tilstand efter påkørsel i nat",
       "summary_type": "headline_digest"
     },
     {
@@ -2603,18 +2634,33 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Houthi-ministerium melder om 12 dræbte i saudisk angreb",
+      "section": "Teknologi",
+      "title": "Brummelyd driver folk til vanvid: Efter et års jagt har Thomas en mulig forklaring",
       "sources": [
         {
-          "name": "DR",
-          "title": "Houthi-ministerium melder om 12 dræbte i saudisk angreb",
-          "url": "https://www.dr.dk/nyheder/seneste/houthi-ministerium-melder-om-12-draebte-i-saudisk-angreb",
-          "published": "Wed, 30 Dec 2026 15:40:25 GMT",
-          "description": null
+          "name": "Ingeniøren",
+          "title": "Brummelyd driver folk til vanvid: Efter et års jagt har Thomas en mulig forklaring",
+          "url": "https://ing.dk/artikel/brummelyd-driver-folk-til-vanvid-efter-et-aars-jagt-har-thomas-en-mulig-forklaring-0",
+          "published": "Fri, 01 Jan 2027 12:00:00 +0100",
+          "description": "Redaktionens favoritter: Udstyret med mikrofoner og AI tog Thomas Græbe sagen i egen hånd, da en lavfrekvent brummen fratog ham og andre roen på landet. Nu håber han, at sagen kan afsluttes i mindelighed. Få historien og se videoen her."
         }
       ],
-      "summary": "Houthi-ministerium melder om 12 dræbte i saudisk angreb",
+      "summary": "Brummelyd driver folk til vanvid: Efter et års jagt har Thomas en mulig forklaring",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Teknologi",
+      "title": "Eksperter: Sådan får du sunde tarmbakterier",
+      "sources": [
+        {
+          "name": "Ingeniøren",
+          "title": "Eksperter: Sådan får du sunde tarmbakterier",
+          "url": "https://ing.dk/artikel/eksperter-saadan-faar-du-sunde-tarmbakterier-0",
+          "published": "Fri, 01 Jan 2027 08:00:00 +0100",
+          "description": "Tarmbakterier har vist sig at være afgørende for store dele af vores fysiske og mentale helbred. Vi har samlet eksperter i studiet med speciale i mikrobiomet og kost."
+        }
+      ],
+      "summary": "Eksperter: Sådan får du sunde tarmbakterier",
       "summary_type": "headline_digest"
     },
     {
@@ -3402,36 +3448,6 @@
     },
     {
       "section": "Teknologi",
-      "title": "Sværme af undervandsdroner tjekker kabler: Kommunikerer som delfiner",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Sværme af undervandsdroner tjekker kabler: Kommunikerer som delfiner",
-          "url": "https://ing.dk/artikel/svaerme-af-undervandsdroner-tjekker-kabler-kommunikerer-som-delfiner",
-          "published": "Tue, 22 Dec 2026 09:56:30 +0100",
-          "description": "Et tysk konsortium har med et delfininspireret kommunikationssystem skabt en ny slags undervandsdrone. To europæiske lande har købt deres droner til overvågning af undersøisk infrastruktur, miner og fjendtlig aktivitet."
-        }
-      ],
-      "summary": "Sværme af undervandsdroner tjekker kabler: Kommunikerer som delfiner",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
-      "title": "Blogindlæg: Vejafgifterne vil også være på dagsordenen i 2027",
-      "sources": [
-        {
-          "name": "Ingeniøren",
-          "title": "Blogindlæg: Vejafgifterne vil også være på dagsordenen i 2027",
-          "url": "https://ing.dk/holdning/vejafgifterne-vil-ogsaa-vaere-paa-dagsordenen-i-2027",
-          "published": "Tue, 22 Dec 2026 09:20:48 +0100",
-          "description": "Mulighederne for at indføre vejafgifter for personbiler har været drøftet i mange år. Det ser nu ud til, at 2027 bliver året, hvor politikerne får et reelt beslutningsgrundlag for, om der skal indføres vejafgifter for personbiler i forlængelse af vejafgifter for lastbiler, som blev etableret for to år siden."
-        }
-      ],
-      "summary": "Blogindlæg: Vejafgifterne vil også være på dagsordenen i 2027",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Teknologi",
       "title": "Blogindlæg: Det er (mere) kompliceret",
       "sources": [
         {
@@ -4047,6 +4063,36 @@
     },
     {
       "section": "Videnskab",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+          "published": "Fri, 01 Jan 2027 05:05:00 +0000",
+          "description": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An […]"
+        }
+      ],
+      "summary": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "2027 and Still Counting",
+      "sources": [
+        {
+          "name": "NASA",
+          "title": "2027 and Still Counting",
+          "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+          "published": "Fri, 01 Jan 2027 05:00:00 +0000",
+          "description": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own."
+        }
+      ],
+      "summary": "2027 and Still Counting",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
       "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
       "sources": [
         {
@@ -4163,36 +4209,6 @@
         }
       ],
       "summary": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Snowy Chicago",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "Snowy Chicago",
-          "url": "https://www.nasa.gov/image-article/snowy-chicago/",
-          "published": "Wed, 30 Dec 2026 16:33:12 +0000",
-          "description": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]"
-        }
-      ],
-      "summary": "Snowy Chicago",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "sources": [
-        {
-          "name": "NASA",
-          "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-          "published": "Wed, 30 Dec 2026 05:05:00 +0000",
-          "description": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]"
-        }
-      ],
-      "summary": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
       "summary_type": "headline_digest"
     },
     {
