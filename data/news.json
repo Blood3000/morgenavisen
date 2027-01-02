@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:41:05.489165+00:00",
+  "updated": "2027-01-02T04:36:02.374002+00:00",
   "articles": [
     {
       "section": "Teknologi",
@@ -318,32 +318,107 @@
     },
     {
       "section": "Videnskab",
-      "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+          "title": "Storm Eric brings snow and ice for parts of the UK",
           "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 01 Jan 2027 10:15:18 GMT",
-          "description": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales."
+          "published": "Sat, 02 Jan 2027 03:28:08 GMT",
+          "description": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption."
         }
       ],
-      "summary": "Storm Eric brings snow and strong wind warnings for parts of UK",
+      "summary": "Storm Eric brings snow and ice for parts of the UK",
       "summary_type": "headline_digest"
     },
     {
       "section": "Videnskab",
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
       "sources": [
         {
           "name": "BBC Science",
-          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 01 Jan 2027 10:06:43 GMT",
-          "description": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+          "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+          "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 02 Jan 2027 01:17:07 GMT",
+          "description": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027."
         }
       ],
-      "summary": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+          "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 22:23:24 GMT",
+          "description": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals."
+        }
+      ],
+      "summary": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 21:48:47 GMT",
+          "description": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
+        }
+      ],
+      "summary": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Kashmir avalanches kill at least 72 people",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Kashmir avalanches kill at least 72 people",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 18:29:39 GMT",
+          "description": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir."
+        }
+      ],
+      "summary": "Kashmir avalanches kill at least 72 people",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 17:44:05 GMT",
+          "description": "Search and rescue operations are taking place after avalanches struck a valley."
+        }
+      ],
+      "summary": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 17:37:50 GMT",
+          "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+        }
+      ],
+      "summary": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "summary_type": "headline_digest"
     },
     {
@@ -354,7 +429,7 @@
           "name": "BBC Science",
           "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
           "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 01 Jan 2027 09:03:55 GMT",
+          "published": "Fri, 01 Jan 2027 15:42:07 GMT",
           "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year."
         }
       ],
@@ -374,21 +449,6 @@
         }
       ],
       "summary": "Meteor shower to light up sky",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 01 Jan 2027 02:52:11 GMT",
-          "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
-        }
-      ],
-      "summary": "Tornado hits LA as powerful storm upends California New Year celebrations",
       "summary_type": "headline_digest"
     },
     {
@@ -423,21 +483,6 @@
     },
     {
       "section": "Videnskab",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 31 Dec 2026 17:53:40 GMT",
-          "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
-        }
-      ],
-      "summary": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
       "title": "Yellow weather warning for icy surfaces across NI on NYE",
       "sources": [
         {
@@ -464,51 +509,6 @@
         }
       ],
       "summary": "Record rainfall and summer heatwaves, NI's weather in 2026",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-          "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 31 Dec 2026 00:10:50 GMT",
-          "description": "The world's longest managed coastal path is having to be moved inland because of the forces of nature."
-        }
-      ],
-      "summary": "England's record-breaking coastal path facing rerouting in battle with sea",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-          "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 21:31:57 GMT",
-          "description": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations."
-        }
-      ],
-      "summary": "Powerful storm pummels California, flooding streets and submerging vehicles",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Videnskab",
-      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 12:01:59 GMT",
-          "description": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather."
-        }
-      ],
-      "summary": "Six dead during US East Coast storm as West Coast braces for own disruption",
       "summary_type": "headline_digest"
     },
     {
@@ -644,6 +644,21 @@
         }
       ],
       "summary": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Videnskab",
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 00:10:50 GMT",
+          "description": "The world's longest managed coastal path is having to be moved inland because of the forces of nature."
+        }
+      ],
+      "summary": "England's record-breaking coastal path facing rerouting in battle with sea",
       "summary_type": "headline_digest"
     },
     {
@@ -916,7 +931,7 @@
           "name": "The Guardian",
           "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
           "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-          "published": "Fri, 01 Jan 2027 10:45:20 GMT",
+          "published": "Fri, 01 Jan 2027 15:49:49 GMT",
           "description": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. Continue reading..."
         }
       ],
@@ -985,6 +1000,51 @@
     },
     {
       "section": "Verden",
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+          "published": "Sat, 02 Jan 2027 02:24:40 GMT",
+          "description": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words – 56 of which were entirely in capital letters – and three exclamation marks. Continue reading..."
+        }
+      ],
+      "summary": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+          "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+          "published": "Fri, 01 Jan 2027 14:59:01 GMT",
+          "description": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for everyone. Come and see for yourself,” said a voiceover from Khan, whose office is spending £7m on a campaign to challenge disinformation about the capital promoted by the US president and others. Continue reading..."
+        }
+      ],
+      "summary": "London offers ‘message of togetherness’ as world welcomes in new year",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+          "published": "Fri, 01 Jan 2027 13:24:26 GMT",
+          "description": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island Raúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since the US military strikes on Havana. The former president said in a new year message published by state media on Friday that a population “united by duty and principles” could move forward and make 2027 a good year. Continue reading..."
+        }
+      ],
+      "summary": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
       "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
       "sources": [
         {
@@ -1007,55 +1067,10 @@
           "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
           "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
           "published": "Thu, 31 Dec 2026 23:20:27 GMT",
-          "description": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading..."
+          "description": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading..."
         }
       ],
       "summary": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-          "published": "Thu, 31 Dec 2026 20:27:00 GMT",
-          "description": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading..."
-        }
-      ],
-      "summary": "Trump says US working to get stranded Americans out of Cuba",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-          "published": "Thu, 31 Dec 2026 18:24:38 GMT",
-          "description": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday. Continue reading..."
-        }
-      ],
-      "summary": "Cuba releases dissident arrested shortly after US attack on Havana base",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-          "published": "Thu, 31 Dec 2026 11:00:49 GMT",
-          "description": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban government equivalent to interim president Delcy Rodríguez who would be willing to follow Washington’s instructions. In a phone interview with the Guardian, Mario Díaz-Balart, a pro-intervention Cuban American congressman who spoke at Trump’s press conference at Mar-a-Lago on Monday following the US strikes on Havana, said this week he was “absolutely convinced” that Cuba’s communist government would not survive the remaining two years of Trump’s presidency. Continue reading..."
-        }
-      ],
-      "summary": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
       "summary_type": "headline_digest"
     },
     {
@@ -1120,17 +1135,62 @@
     },
     {
       "section": "Verden",
-      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
-          "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
-          "published": "Wed, 30 Dec 2026 05:40:44 GMT",
-          "description": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was quoted as saying that a robe worn by lead actor Timothée Chalamet, who plays Paul Atreides, was inspired by a garment worn by the Tibetan spiritual leader. Continue reading..."
+          "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+          "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+          "published": "Wed, 30 Dec 2026 19:50:05 GMT",
+          "description": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west. Continue reading..."
         }
       ],
-      "summary": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+      "summary": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+          "published": "Sat, 02 Jan 2027 03:52:06 GMT",
+          "description": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Iran to “immediately halt their continued attacks on commercial shipping and infrastructure”. The United States president, Donald Trump, announced the latest strikes – a joint attack with Israel – on Saturday morning, Australian time, re-escalating the ongoing war. Continue reading..."
+        }
+      ],
+      "summary": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+          "published": "Sat, 02 Jan 2027 01:52:09 GMT",
+          "description": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 43C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Queensland. The Bureau of Meteorology has issued an extreme heatwave warning extending into Monday for the Kimberley in northern WA, and a severe warning for the Pilbara, where temperatures were forecast to reach the high 40s inland. Continue reading..."
+        }
+      ],
+      "summary": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+          "published": "Fri, 01 Jan 2027 21:59:00 GMT",
+          "description": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”. Western Australian police were searching for Tristan Lemuel Archer , 37, after an alleged attack at about 11am, local time, on Friday on a section of road between the Wheatbelt towns of Wagin and Dumbleyung, south-east of Perth. Continue reading..."
+        }
+      ],
+      "summary": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
       "summary_type": "headline_digest"
     },
     {
@@ -1165,47 +1225,32 @@
     },
     {
       "section": "Verden",
-      "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+      "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-          "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
-          "published": "Fri, 01 Jan 2027 05:27:42 GMT",
-          "description": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher regulations on the use of the water craft, but says she forgives the men arrested over the incident . Latoya Fulupualasi Tonuia and Hajj Walid Akoumi, 66, died and two others were injured after the jetski collided into them at Altona Beach on Monday. Continue reading..."
+          "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+          "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+          "published": "Fri, 01 Jan 2027 13:49:01 GMT",
+          "description": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept through a crowded ski resort bar, killing 41 mainly young partygoers. As a criminal investigation into the blaze at Le Constellation bar in Crans-Montana continues, Ignazio Cassis told the several hundred people attending Friday’s ceremony that authorities’ duty to them went beyond remembrance and solidarity. Continue reading..."
         }
       ],
-      "summary": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+      "summary": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+      "title": "Russia violated new year ceasefire killing six people, says Ukraine",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
-          "url": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
-          "published": "Fri, 01 Jan 2027 04:55:18 GMT",
-          "description": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email , free app or daily news podcast A farmer who allegedly trusted an old friend to help pay his bills is seeking more than $1m in compensation after his accounts were systematically emptied. Karen Maree Richardson, 56, was refused bail in a virtual court on Friday after she was charged with 18 counts of fraud relating to her alleged access to the farmer’s bank accounts. Continue reading..."
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+          "published": "Fri, 01 Jan 2027 13:26:36 GMT",
+          "description": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in Russia according to the Orthodox calendar. Continue reading..."
         }
       ],
-      "summary": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
-          "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
-          "published": "Fri, 01 Jan 2027 04:49:47 GMT",
-          "description": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near homes in a pitch to voters ahead of the March state election. Mike Newman said the party would not support datacentres “on prime agricultural land, near residential areas, or where they would consume large volumes of groundwater”, in a statement reported by the Sydney Morning Herald on Friday. Continue reading..."
-        }
-      ],
-      "summary": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+      "summary": "Russia violated new year ceasefire killing six people, says Ukraine",
       "summary_type": "headline_digest"
     },
     {
@@ -1247,7 +1292,7 @@
           "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
           "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
           "published": "Thu, 31 Dec 2026 15:38:06 GMT",
-          "description": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis. Continue reading..."
+          "description": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent more than 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis. Continue reading..."
         }
       ],
       "summary": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
@@ -1255,107 +1300,92 @@
     },
     {
       "section": "Verden",
-      "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-          "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-          "published": "Thu, 31 Dec 2026 13:41:41 GMT",
-          "description": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching TV, officials and local media have said. The country’s prime minister, Péter Magyar, urged calm and promised a thorough investigation on Thursday, saying police would examine any potential racist motive behind the “horrific, unacceptable, inexplicable, and incomprehensible” crime. Continue reading..."
+          "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+          "published": "Sat, 02 Jan 2027 04:15:29 GMT",
+          "description": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading..."
         }
       ],
-      "summary": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+      "summary": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-          "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
-          "published": "Thu, 31 Dec 2026 06:57:46 GMT",
-          "description": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives and 25 others have been injured,” the interior minister, Mustafa Ciftci, said on X of the accident, which occurred in wintry conditions. Continue reading..."
+          "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+          "published": "Sat, 02 Jan 2027 02:14:50 GMT",
+          "description": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting a barrage of missiles launched by Tehran at Israel. Donald Trump confirmed the new offensive on social media. Continue reading..."
         }
       ],
-      "summary": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+      "summary": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-          "published": "Thu, 31 Dec 2026 17:05:15 GMT",
-          "description": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran. Continue reading..."
+          "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+          "published": "Sat, 02 Jan 2027 00:30:16 GMT",
+          "description": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations after a months-long pause in the 10-month-old conflict. Hakeem Jeffries, the incoming House speaker, vowed that congressional Democrats “will advance binding legislation to end the reckless and costly war of choice in Iran” early next week, as Democrats take control of both the US House and Senate. Continue reading..."
         }
       ],
-      "summary": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "summary": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Palestinian-American goes on hunger strike in Israeli detention",
+      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Palestinian-American goes on hunger strike in Israeli detention",
-          "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
-          "published": "Thu, 31 Dec 2026 13:24:24 GMT",
-          "description": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in prison, his lawyer has said. Hatem Mohtaseb, a Palestinian community leader and solar project manager from California, was returning to the US from East Jerusalem on Sunday when Israeli forces detained him at the Allenby Bridge border crossing. Continue reading..."
+          "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+          "published": "Fri, 01 Jan 2027 22:48:52 GMT",
+          "description": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry of diplomatic moves unfurled amid rising fears about renewed military action by the US. Axios reported earlier on Friday on Trump’s plans to convene another meeting on Iran, two days after he met with advisers to discuss potential strikes. Continue reading..."
         }
       ],
-      "summary": "Palestinian-American goes on hunger strike in Israeli detention",
+      "summary": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-          "published": "Thu, 31 Dec 2026 11:43:09 GMT",
-          "description": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington. The foreign minister, Abbas Araghchi, said Iranian forces were more prepared for war than at any time since the conflict started, in response to reports in the US media that Trump has been in discussions over a fresh offensive. Continue reading..."
+          "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+          "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+          "published": "Fri, 01 Jan 2027 15:56:35 GMT",
+          "description": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading..."
         }
       ],
-      "summary": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "summary": "Israeli strikes in Gaza kill at least 20 Palestinians",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+      "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
-          "published": "Thu, 31 Dec 2026 05:00:40 GMT",
-          "description": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature and roots of his antagonism towards its rulers. Continue reading..."
+          "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+          "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+          "published": "Fri, 01 Jan 2027 18:28:40 GMT",
+          "description": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing. Continue reading..."
         }
       ],
-      "summary": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-          "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
-          "published": "Wed, 30 Dec 2026 22:30:00 GMT",
-          "description": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reported a tanker had been struck by an unidentified projectile at a refinery on the ⁠Red Sea coast. The Houthis said they had also attacked Abha airport and a power station in ​the Saudi capital, Riyadh. There was no immediate Saudi confirmation ‌of the group’s claims. Continue reading..."
-        }
-      ],
-      "summary": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+      "summary": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
       "summary_type": "headline_digest"
     },
     {
@@ -1420,167 +1450,212 @@
     },
     {
       "section": "Verden",
-      "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+      "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
-          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
-          "published": "Mon, 28 Dec 2026 06:27:01 GMT",
-          "description": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via the Benapole Land Port despite facing a death sentence. Continue reading..."
+          "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+          "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+          "published": "Fri, 01 Jan 2027 17:06:05 GMT",
+          "description": "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figures How £72m from crypto billionaires is transforming Reform’s gameplan Reform UK has sharply increased its spending on online advertising and gone on a hiring spree since receiving £72m from two crypto billionaires, as the party seeks to reboot its flagging drive for power, Guardian analysis has found. Nigel Farage’s party appears to have rapidly raised its spending in the months since Christopher Harborne and Ben Delo each gave £36m in July , as it battles to reverse its plunge in the polls to lag behind Labour. Continue reading..."
         }
       ],
-      "summary": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+      "summary": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
+      "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
-          "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
-          "published": "Fri, 01 Jan 2027 11:00:17 GMT",
-          "description": "Judge says in newly emerged ruling that firm sought to avoid liability for rights that would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they were entitled to them, it has emerged. Rather than respect the court’s landmark 2018 decision that, one of its engineers was legally defined as a worker rather than being self-employed, an employment tribunal judge has said Pimlico Plumbers contrived a legal workaround designed to reimpose bogus self-employment. Continue reading..."
+          "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+          "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+          "published": "Fri, 01 Jan 2027 17:05:16 GMT",
+          "description": "Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes on hiring spree after £72m donation If 2026 was Nigel Farage’s political annus horribilis, at least he ended it on a personal high – by getting married for the third time. But he badly needs his party to make a political comeback in 2027. The last six months were particularly grim for Reform UK, which was polling eight points ahead of Labour as recently as June. Then came Labour’s recovery under Andy Burnham, Restore Britain’s emergence as a hard-right rival and signs of life in the Conservative party. Continue reading..."
         }
       ],
-      "summary": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
+      "summary": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
+      "title": "Police Christmas cards prompt suspects to hand themselves in",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
-          "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
-          "published": "Fri, 01 Jan 2027 10:18:09 GMT",
-          "description": "Snow expected in parts of Wales, Midlands and southern England after man dies in Cairngorms ‘small avalanche’ Storm Eric will bring heavy rain, strong winds and snow in England and Wales on New Year’s Day, while climbers in the Scottish Highlands have been urged to take extra care after the death of a mountaineer in the Cairngorms. Weather warnings remain in place across large parts of the UK on Friday. A yellow weather warning for ice stretches from Shetland down to north Wales, while the Met Office has issued another yellow warning for snow in southern Wales and central England. All of Northern Ireland is covered by a warning for ice, with icy surfaces posing a risk of injuries from slips and falls. Continue reading..."
+          "title": "Police Christmas cards prompt suspects to hand themselves in",
+          "url": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
+          "published": "Fri, 01 Jan 2027 17:02:25 GMT",
+          "description": "Bedfordshire police sent cards to 50 people on wanted list urging them to surrender or be arrested A select few opened their Christmas cards to discover they were on a special list – their local police force’s most wanted. The list, put together by Bedfordshire police force, was considerably less festive than Santa Claus’s version. Under Operation Advent, police sent 50 Christmas cards to people wanted for a range of offences in the county, including possession of a weapon. Continue reading..."
         }
       ],
-      "summary": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
+      "summary": "Police Christmas cards prompt suspects to hand themselves in",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Nature boys and girls – here’s your chance to get published in the Guardian",
+      "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Nature boys and girls – here’s your chance to get published in the Guardian",
-          "url": "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
-          "published": "Fri, 01 Jan 2027 10:00:45 GMT",
-          "description": "Our wildlife series Young Country Diary is looking for articles about nature in winter – and the age range now includes 15- and 16-years-olds Once again, the Young Country Diary series is open for submissions! Every three months we ask you to send us an article written by a child aged 8-16. The article needs to be about a recent encounter they’ve had with nature – whether it’s a thriving rockpool, a beetle on the move or a bird on a branch. Continue reading..."
+          "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+          "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+          "published": "Fri, 01 Jan 2027 16:54:55 GMT",
+          "description": "Groom reportedly wore blue tuxedo and union flag shoes and guests were not told in advance that it was a wedding Nigel Farage has married his longtime partner, Laure Ferrari, on New Year’s Eve, with his close ally the convicted fraudster George Cottrell as his best man. The Reform UK leader invited about 60 guests for a secret ceremony at the St Osyth Priory estate in Essex, with those attending not told in advance that it was a wedding, the Sun reported. Reform’s honorary treasurer, Nick Candy, was among the guests. Continue reading..."
         }
       ],
-      "summary": "Nature boys and girls – here’s your chance to get published in the Guardian",
+      "summary": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
+      "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
-          "url": "https://www.theguardian.com/uk-news/2027/jan/01/how-hot-fuzz-reinvented-englands-smallest-city-wells",
-          "published": "Fri, 01 Jan 2027 10:00:17 GMT",
-          "description": "As the comedy celebrates its 20th anniversary, film tourism is booming, and new generations of fanatics are visiting Tour guide and Hot Fuzz expert Siobhan Goodwin was pointing out key spots in St Cuthbert’s churchyard, the setting for the cult action comedy film’s blood-soaked fete scene. “The rifle range was over there and the splat the rat game took place about here,” Goodwin said. “And this is where the local newspaper reporter Tim Messenger was squished [by a church pinnacle pushed off the roof by a hooded figure]. Continue reading..."
+          "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
+          "url": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
+          "published": "Fri, 01 Jan 2027 16:46:48 GMT",
+          "description": "DfT says cost of agreement would be mitigated by service no longer having to pay more for Sunday working The government has proposed an 18% pay increase for Great Western Railway (GWR) train drivers as part of a “buyout” deal in return for a change in “outdated” working practices. If the offer is accepted by members of the train drivers’ union Aslef, Sundays would be considered part of the working week, with drivers no longer paid a premium to work them. Continue reading..."
         }
       ],
-      "summary": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
+      "summary": "GWR train drivers offered 18% pay rise and end to Sunday premium",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
+      "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
-          "url": "https://www.theguardian.com/world/2027/jan/01/non-biological-mother-stripped-parental-rights-dangerous-precedent",
-          "published": "Fri, 01 Jan 2027 09:00:17 GMT",
-          "description": "Ruling she has no legal ties to her children as they were not conceived via artificial insemination sets ‘dangerous’ precedent, warns parent known as M2 A woman who was stripped of her parental rights after a judge found that her wife had conceived their children through sexual intercourse with a male colleague rather than artificial insemination has said the ruling sets a “dangerous” precedent. The woman, referred to as M2 in a family court judgment, is now hoping to take the case to the European court of human rights (ECHR). She has described the ruling as a shocking injustice that raises concerns for non-biological parents in same-sex relationships. Continue reading..."
+          "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+          "published": "Sat, 02 Jan 2027 00:17:54 GMT",
+          "description": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood international airport, the Federal Aviation Administration said. Continue reading..."
         }
       ],
-      "summary": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
+      "summary": "JetBlue plane slides partially off Florida runway after nose gear failure",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
-          "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
-          "published": "Fri, 01 Jan 2027 09:59:43 GMT",
-          "description": "Chart-topping band announce death of multi-instrumentalist and lyricist and pay tribute to ‘a life of music, friendship, laughter and brotherhood’ Louie Pérez, the songwriter and multi-instrumentalist who cofounded the chart-topping Latin rock band Los Lobos, has died at 73 from a stroke. The band announced the news on their website, writing: “For more than five decades, we shared a life of music, friendship, laughter and brotherhood. There are no words to express the depth of our loss … Rest easy, brother. We love you.” Continue reading..."
+          "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+          "published": "Fri, 01 Jan 2027 21:54:17 GMT",
+          "description": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer. Evers’s action means that Brendan Dassey will enter extended supervision outside prison in 2036, rather than having to wait until 2048 – an additional 12 years – even to become eligible. Continue reading..."
         }
       ],
-      "summary": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+      "summary": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+      "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-          "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
-          "published": "Fri, 01 Jan 2027 05:00:10 GMT",
-          "description": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.” Continue reading..."
+          "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+          "published": "Fri, 01 Jan 2027 21:32:45 GMT",
+          "description": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California ’s supreme court has blocked the outgoing governor, Gavin Newsom , from carrying out mass commutations for hundreds of people with death sentences. In November, in one of his final major acts in office, the Democrat announced that he was granting clemency to all 548 people in California’s prisons who have been condemned to execution, saying he was changing their sentences to life without the possibility of parole. Continue reading..."
         }
       ],
-      "summary": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+      "summary": "California supreme court blocks Newsom’s mass commutations for death row inmates",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+      "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
-          "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
-          "published": "Fri, 01 Jan 2027 03:16:35 GMT",
-          "description": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly assaulted a ride-share driver in Los Angeles almost a year ago . On Wednesday, the LA city attorney charged the 60-year-old actor with one misdemeanor count each of criminal threats, battery and assault likely to produce great bodily injury. Continue reading..."
+          "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+          "published": "Fri, 01 Jan 2027 21:20:29 GMT",
+          "description": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 210 East 10th Street, between First and Second Avenues. Continue reading..."
         }
       ],
-      "summary": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+      "summary": "Manhattan explosion linked to makeshift stove on truck injures eight",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Potentially catastrophic new year storm bears down on California",
+      "title": "California starts new year drenched by powerful winter storm",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Potentially catastrophic new year storm bears down on California",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-          "published": "Fri, 01 Jan 2027 01:10:05 GMT",
-          "description": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with forecasters warning of “life-threatening” flooding risk from Los Angeles to San Diego . Heavy rain and snow was already falling across the state on Thursday afternoon, causing flash floods, a tornado , and other damage, with forecasters warning that the worst of the storm would not hit southern California until later on Thursday night. Continue reading..."
+          "title": "California starts new year drenched by powerful winter storm",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+          "published": "Fri, 01 Jan 2027 19:29:08 GMT",
+          "description": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches. Thunder roared across Los Angeles, and meteorologists predicted rainfall of up to 2in (5cm) an hour for some areas. Cars were submerged in rising water, power lines were down, and mudslides closed canyon routes near Malibu. The sidewalk stars on the Walk of Fame along Hollywood Boulevard were underwater and the LA River, normally a trickle, became a raging torrent. Continue reading..."
         }
       ],
-      "summary": "Potentially catastrophic new year storm bears down on California",
+      "summary": "California starts new year drenched by powerful winter storm",
       "summary_type": "headline_digest"
     },
     {
-      "section": "Verden",
-      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "section": "Danmark",
+      "title": "Analytiker: Bag optimismen gemmer sig en dyster analyse",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-          "published": "Thu, 31 Dec 2026 22:48:10 GMT",
-          "description": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement comes after Trump appointed Mike Waltz , the outgoing UN ambassador, to become the next White House Press secretary. Waltz is due to take up his role as Trump’s third press secretary of his second term on 1 January. Continue reading..."
+          "name": "DR Politik",
+          "title": "Analytiker: Bag optimismen gemmer sig en dyster analyse",
+          "url": "https://www.dr.dk/nyheder/politik/reels/analytiker-bag-optimismen-gemmer-sig-en-dyster-analyse",
+          "published": "Fri, 01 Jan 2027 20:52:39 GMT",
+          "description": null
         }
       ],
-      "summary": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "summary": "Analytiker: Bag optimismen gemmer sig en dyster analyse",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Messerschmidt vil være Mette Frederiksens Spørge Jørgen",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Messerschmidt vil være Mette Frederiksens Spørge Jørgen",
+          "url": "https://www.dr.dk/nyheder/politik/live-seneste-nyt-fra-dansk-politik-2?focusId=13136593#liveblog-embed",
+          "published": "Fri, 01 Jan 2027 19:37:45 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Messerschmidt vil være Mette Frederiksens Spørge Jørgen",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Mette Frederiksen advarer om flere russiske angreb",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Mette Frederiksen advarer om flere russiske angreb",
+          "url": "https://www.dr.dk/nyheder/politik/mette-frederiksen-advarer-om-flere-russiske-angreb",
+          "published": "Fri, 01 Jan 2027 18:03:56 GMT",
+          "description": "I sin nytårstale siger statsminister Mette Frederiksen, at flere russiske angreb i Europa må forventes."
+        }
+      ],
+      "summary": "Mette Frederiksen advarer om flere russiske angreb",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Stil spørgsmål til DR's politiske analytiker",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "Stil spørgsmål til DR's politiske analytiker",
+          "url": "https://www.dr.dk/nyheder/politik/stil-spoergsmaal-til-dr-s-politiske-analytiker",
+          "published": "Fri, 01 Jan 2027 16:28:28 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Stil spørgsmål til DR's politiske analytiker",
       "summary_type": "headline_digest"
     },
     {
@@ -1596,6 +1671,21 @@
         }
       ],
       "summary": "ANALYSE Mette Frederiksen har tre hovedpiner med ind i det nye år",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "LIVE Seneste nyt fra dansk politik",
+      "sources": [
+        {
+          "name": "DR Politik",
+          "title": "LIVE Seneste nyt fra dansk politik",
+          "url": "https://www.dr.dk/nyheder/politik/live-seneste-nyt-fra-dansk-politik-2",
+          "published": "Fri, 01 Jan 2027 09:30:00 GMT",
+          "description": null
+        }
+      ],
+      "summary": "LIVE Seneste nyt fra dansk politik",
       "summary_type": "headline_digest"
     },
     {
@@ -1809,123 +1899,123 @@
       "summary_type": "headline_digest"
     },
     {
-      "section": "Danmark",
-      "title": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
+      "section": "Verden",
+      "title": "Inside Havana shipyard targeted by US strikes",
       "sources": [
         {
-          "name": "DR Politik",
-          "title": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
-          "url": "https://www.dr.dk/nyheder/politik/kulturminister-om-ny-medieombudsmand-det-var-ikke-min-ide",
-          "published": "Sat, 26 Dec 2026 04:00:00 GMT",
-          "description": "Kulturminister Zenia Stampe forholder sig nu til kritikken af medieombudsmanden i et Facebook-opslag. Hun kritiserer blandt andet sine folketingskollegaer for ikke at bringe deres kritik op under behandlingen af lovforslaget."
+          "name": "BBC",
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+          "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
         }
       ],
-      "summary": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "ANALYSE Samme statsminister, ny regering, en liter benzin, en tandlæge – og et maleri af en 63-årig mand",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "ANALYSE Samme statsminister, ny regering, en liter benzin, en tandlæge – og et maleri af en 63-årig mand",
-          "url": "https://www.dr.dk/nyheder/politik/analyse-samme-statsminister-ny-regering-en-liter-benzin-en-tandlaege-og-et-maleri-af-en-63-aarig",
-          "published": "Fri, 25 Dec 2026 09:26:00 GMT",
-          "description": "2026 blev et turbulent år i dansk politik – også selv om der stadig står Frederiksen og Løkke på magten. Jens Ringberg genopfrisker året der gik."
-        }
-      ],
-      "summary": "ANALYSE Samme statsminister, ny regering, en liter benzin, en tandlæge – og et maleri af en 63-årig mand",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Dansk minister til britisk avis: Økonomien bliver ikke bremset af grøn omstilling",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Dansk minister til britisk avis: Økonomien bliver ikke bremset af grøn omstilling",
-          "url": "https://www.dr.dk/nyheder/politik/dansk-minister-til-britisk-avis-oekonomien-bliver-ikke-bremset-af-groen-omstilling",
-          "published": "Thu, 24 Dec 2026 18:35:11 GMT",
-          "description": "De danske klimamål har ikke hæmmet den danske økonomi, siger Lars Aagaard til The Guardian."
-        }
-      ],
-      "summary": "Dansk minister til britisk avis: Økonomien bliver ikke bremset af grøn omstilling",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Her er de sprængfarlige politiske emner, du (med fordel) kan undgå rundt om julebordet",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "Her er de sprængfarlige politiske emner, du (med fordel) kan undgå rundt om julebordet",
-          "url": "https://www.dr.dk/nyheder/politik/her-er-de-spraengfarlige-politiske-emner-du-med-fordel-kan-undgaa-rundt-om-julebordet",
-          "published": "Thu, 24 Dec 2026 11:36:00 GMT",
-          "description": "DR's politiske analytiker Jens Ringberg peger på de politiske emner, der kan sætte julefreden på prøve, mens en konfliktmægler giver gode råd til at komme helskindet gennem julemiddagen."
-        }
-      ],
-      "summary": "Her er de sprængfarlige politiske emner, du (med fordel) kan undgå rundt om julebordet",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "I værste fald en strafferamme på to års fængsel: Frandsens grisesalg kan have været i strid med fødevarelovgivningen",
-      "sources": [
-        {
-          "name": "DR Politik",
-          "title": "I værste fald en strafferamme på to års fængsel: Frandsens grisesalg kan have været i strid med fødevarelovgivningen",
-          "url": "https://www.dr.dk/nyheder/politik/i-vaerste-fald-en-strafferamme-paa-aars-faengsel-frandsens-grisesalg-kan-have-vaeret-i-strid-med",
-          "published": "Wed, 23 Dec 2026 15:37:31 GMT",
-          "description": "Folketingets formand indrømmer, at han har solgt grise til private, da han drev svinelandbrug i Skærbæk. Nu advarer Fødevarestyrelsen om, at stalddørssalg ofte er ulovligt."
-        }
-      ],
-      "summary": "I værste fald en strafferamme på to års fængsel: Frandsens grisesalg kan have været i strid med fødevarelovgivningen",
+      "summary": "Inside Havana shipyard targeted by US strikes",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "sources": [
         {
           "name": "BBC",
-          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 01 Jan 2027 06:13:43 GMT",
-          "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+          "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
         }
       ],
-      "summary": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "summary": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "sources": [
         {
           "name": "BBC",
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 01 Jan 2027 10:41:37 GMT",
-          "description": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
-        }
-      ],
-      "summary": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
           "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 01 Jan 2027 11:03:29 GMT",
+          "published": "Fri, 01 Jan 2027 22:20:53 GMT",
           "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
         }
       ],
-      "summary": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "summary": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+          "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 15:21:46 GMT",
+          "description": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+        }
+      ],
+      "summary": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 23:42:46 GMT",
+          "description": "BBC News has been told British bases were not used in the US strikes on Friday evening."
+        }
+      ],
+      "summary": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "In pictures: World rings in new year with spectacular celebrations",
+          "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 11:47:07 GMT",
+          "description": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
+        }
+      ],
+      "summary": "In pictures: World rings in new year with spectacular celebrations",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Truck explosion in New York City injures eight people",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Truck explosion in New York City injures eight people",
+          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 20:38:39 GMT",
+          "description": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
+        }
+      ],
+      "summary": "Truck explosion in New York City injures eight people",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+          "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 19:52:32 GMT",
+          "description": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky."
+        }
+      ],
+      "summary": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
       "summary_type": "headline_digest"
     },
     {
@@ -1956,21 +2046,6 @@
         }
       ],
       "summary": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Verden",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "'The toughest year for Cubans' - BBC reports from Havana",
-          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 31 Dec 2026 21:09:02 GMT",
-          "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
-        }
-      ],
-      "summary": "'The toughest year for Cubans' - BBC reports from Havana",
       "summary_type": "headline_digest"
     },
     {
@@ -2140,32 +2215,47 @@
     },
     {
       "section": "Verden",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
       "sources": [
         {
           "name": "BBC",
-          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-          "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 08:25:19 GMT",
-          "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
+          "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 12:16:53 GMT",
+          "description": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
         }
       ],
-      "summary": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "summary": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
       "summary_type": "headline_digest"
     },
     {
       "section": "Verden",
-      "title": "Resident investigated after eight killed in German building collapse",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
       "sources": [
         {
           "name": "BBC",
-          "title": "Resident investigated after eight killed in German building collapse",
-          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 30 Dec 2026 11:30:30 GMT",
-          "description": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 31 Dec 2026 21:09:02 GMT",
+          "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
         }
       ],
-      "summary": "Resident investigated after eight killed in German building collapse",
+      "summary": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Verden",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+          "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 14:39:55 GMT",
+          "description": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead."
+        }
+      ],
+      "summary": "As war drags on, what are Russians' hopes and fears for 2027?",
       "summary_type": "headline_digest"
     },
     {
@@ -2331,6 +2421,36 @@
         }
       ],
       "summary": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Iranske statsmedier melder om eksplosioner i Teheran",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Iranske statsmedier melder om eksplosioner i Teheran",
+          "url": "https://www.dr.dk/nyheder/seneste/iranske-statsmedier-melder-om-eksplosioner-i-teheran",
+          "published": "Fri, 01 Jan 2027 22:45:28 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Iranske statsmedier melder om eksplosioner i Teheran",
+      "summary_type": "headline_digest"
+    },
+    {
+      "section": "Danmark",
+      "title": "Esbjergmotorvejen er helt åben igen efter uheld",
+      "sources": [
+        {
+          "name": "DR",
+          "title": "Esbjergmotorvejen er helt åben igen efter uheld",
+          "url": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
+          "published": "Fri, 01 Jan 2027 11:43:48 GMT",
+          "description": null
+        }
+      ],
+      "summary": "Esbjergmotorvejen er helt åben igen efter uheld",
       "summary_type": "headline_digest"
     },
     {
@@ -2601,36 +2721,6 @@
         }
       ],
       "summary": "Nu kører der igen tog mellem Varde og Nr. Nebel",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Magnus Carlsen vinder VM i lynskak for tiende gang",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Magnus Carlsen vinder VM i lynskak for tiende gang",
-          "url": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-vinder-vm-i-lynskak-tiende-gang",
-          "published": "Wed, 30 Dec 2026 17:52:41 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Magnus Carlsen vinder VM i lynskak for tiende gang",
-      "summary_type": "headline_digest"
-    },
-    {
-      "section": "Danmark",
-      "title": "Større mængde ulovligt fyrværkeri beslaglagt i Tønder",
-      "sources": [
-        {
-          "name": "DR",
-          "title": "Større mængde ulovligt fyrværkeri beslaglagt i Tønder",
-          "url": "https://www.dr.dk/nyheder/seneste/stoerre-maengde-ulovligt-fyrvaerkeri-beslaglagt-i-toender",
-          "published": "Wed, 30 Dec 2026 16:45:08 GMT",
-          "description": null
-        }
-      ],
-      "summary": "Større mængde ulovligt fyrværkeri beslaglagt i Tønder",
       "summary_type": "headline_digest"
     },
     {
